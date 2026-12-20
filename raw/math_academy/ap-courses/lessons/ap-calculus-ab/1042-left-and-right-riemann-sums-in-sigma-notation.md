@@ -75,7 +75,7 @@ Therefore, using sigma notation, the left Riemann sum can be expressed as
 $$
 
 
-\begin{aligned}\underset{\underset{𝑘=0}{∑}}{\overset{}{𝑛−1}}𝑓(𝑥_{𝑘})Δ𝑥 & =\underset{\underset{𝑘=0}{∑}}{\overset{}{𝑛−1}}𝑓(𝑎+𝑘Δ𝑥)Δ𝑥 \\ & =\underset{\underset{𝑘=0}{∑}}{\overset{}{3−1}}𝑓(−1+𝑘⋅1)⋅1 \\ & =\underset{\underset{𝑘=0}{∑}}{\overset{}{2}}𝑓(𝑘−1) \\ & =\underset{\underset{𝑘=0}{∑}}{\overset{}{2}}(4−(𝑘−1)^{2}) \\ & =\underset{\underset{𝑘=0}{∑}}{\overset{}{2}}(4−𝑘^{2}+2𝑘−1) \\ & =\underset{\underset{𝑘=0}{∑}}{\overset{}{2}}(3+2𝑘−𝑘^{2}).\end{aligned}
+\begin{aligned}\sum_{k=0}^{n-1}𝑓(𝑥_{𝑘})Δ𝑥 & =\sum_{k=0}^{n-1}𝑓(𝑎+𝑘Δ𝑥)Δ𝑥 \\ & =\sum_{k=0}^{3-1}𝑓(−1+𝑘⋅1)⋅1 \\ & =\sum_{k=0}^{2}𝑓(𝑘−1) \\ & =\sum_{k=0}^{2}(4−(𝑘−1)^{2}) \\ & =\sum_{k=0}^{2}(4−𝑘^{2}+2𝑘−1) \\ & =\sum_{k=0}^{2}(3+2𝑘−𝑘^{2}).\end{aligned}
 
 
 $$
@@ -143,7 +143,7 @@ Therefore, using sigma notation, the right Riemann sum can be expressed as
 $$
 
 
-\begin{aligned}\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑓(𝑥_{𝑖})Δ𝑥 & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑓(𝑎+𝑖Δ𝑥)Δ𝑥 \\ & =\underset{\underset{𝑖=1}{∑}}{\overset{}{3}}𝑓(0+𝑖⋅1)⋅1 \\ & =\underset{\underset{𝑖=1}{∑}}{\overset{}{3}}𝑓(𝑖) \\ & =\underset{\underset{𝑖=1}{∑}}{\overset{}{3}}cos⁡(\frac{𝑖}{2}).\end{aligned}
+\begin{aligned}\sum_{i=1}^{n}𝑓(𝑥_{𝑖})Δ𝑥 & =\sum_{i=1}^{n}𝑓(𝑎+𝑖Δ𝑥)Δ𝑥 \\ & =\sum_{i=1}^{3}𝑓(0+𝑖⋅1)⋅1 \\ & =\sum_{i=1}^{3}𝑓(𝑖) \\ & =\sum_{i=1}^{3}cos⁡(\frac{𝑖}{2}).\end{aligned}
 
 
 $$

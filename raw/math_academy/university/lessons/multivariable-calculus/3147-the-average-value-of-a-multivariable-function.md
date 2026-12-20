@@ -84,7 +84,7 @@ Evaluating the integral on the left-hand side, we have
 $$
 
 
-\begin{aligned}\underset{𝐷}{∬}𝑓(𝑥,𝑦)\,d𝐴 & =\underset{𝐷}{∬}(𝑥+3𝑦^{2}+2)\,d𝐴 \\ & =∫_{20}∫_{20}(𝑥+3𝑦^{2}+2)\,d𝑦\,d𝑥 \\ & =∫_{20}[𝑥𝑦+𝑦^{3}+2𝑦]_{𝑦=2𝑦=0}\,d𝑥 \\ & =∫_{20}(2𝑥+12)\,d𝑥 \\ & =[𝑥^{2}+12𝑥]_{𝑥=2𝑥=0} \\ & =28.\end{aligned}
+\begin{aligned}\underset{𝐷}{∬}𝑓(𝑥,𝑦)\,d𝐴 & =\underset{𝐷}{∬}(𝑥+3𝑦^{2}+2)\,d𝐴 \\ & =\int_{0}^{2}\int_{0}^{2}(𝑥+3𝑦^{2}+2)\,d𝑦\,d𝑥 \\ & =\int_{0}^{2}[𝑥𝑦+𝑦^{3}+2𝑦]_{y=0}^{y=2}\,d𝑥 \\ & =\int_{0}^{2}(2𝑥+12)\,d𝑥 \\ & =[𝑥^{2}+12𝑥]_{x=0}^{x=2} \\ & =28.\end{aligned}
 
 
 $$
@@ -150,7 +150,7 @@ Evaluating the integral on the left-hand side, we have
 $$
 
 
-\begin{aligned}\underset{𝐷}{∬}𝑓(𝑥,𝑦)\,d𝐴 & =\underset{𝐷}{∬}\frac{𝑥𝑦}{2}\,d𝐴 \\ & =∫_{40}∫_{2𝑦0}\frac{𝑥𝑦}{2}\,d𝑥\,d𝑦 \\ & =∫_{40}[\frac{𝑥^{2}𝑦}{4}]_{𝑥=2𝑦𝑥=0}\,d𝑦 \\ & =∫_{40}𝑦^{3}\,d𝑦 \\ & =[\frac{𝑦^{4}}{4}]_{𝑦=4𝑦=0} \\ & =64.\end{aligned}
+\begin{aligned}\underset{𝐷}{∬}𝑓(𝑥,𝑦)\,d𝐴 & =\underset{𝐷}{∬}\frac{𝑥𝑦}{2}\,d𝐴 \\ & =\int_{0}^{4}\int_{0}^{2y}\frac{𝑥𝑦}{2}\,d𝑥\,d𝑦 \\ & =\int_{0}^{4}[\frac{𝑥^{2}𝑦}{4}]_{x=0}^{x=2y}\,d𝑦 \\ & =\int_{0}^{4}𝑦^{3}\,d𝑦 \\ & =[\frac{𝑦^{4}}{4}]_{y=0}^{y=4} \\ & =64.\end{aligned}
 
 
 $$
@@ -160,7 +160,7 @@ Next, we have
 $$
 
 
-\begin{aligned}Area(𝐷) & =\underset{𝐷}{∬}d𝐴 \\ & =∫_{40}∫_{2𝑦0}d𝑥\,d𝑦 \\ & =∫_{40}[𝑥]_{𝑥=2𝑦𝑥=0}\,d𝑦 \\ & =∫_{40}2𝑦\,d𝑦 \\ & =[𝑦^{2}]_{𝑦=4𝑦=0} \\ & =16.\end{aligned}
+\begin{aligned}Area(𝐷) & =\underset{𝐷}{∬}d𝐴 \\ & =\int_{0}^{4}\int_{0}^{2y}d𝑥\,d𝑦 \\ & =\int_{0}^{4}[𝑥]_{x=0}^{x=2y}\,d𝑦 \\ & =\int_{0}^{4}2𝑦\,d𝑦 \\ & =[𝑦^{2}]_{y=0}^{y=4} \\ & =16.\end{aligned}
 
 
 $$
@@ -214,7 +214,7 @@ Applying the average value formula, we find that the average value of the functi
 $$
 
 
-\begin{aligned}𝑓_{ave} & =\frac{1}{Area(𝐷)}\,\underset{𝐷}{∬}𝑓(𝑥,𝑦)\,d𝐴 \\ & =\frac{1}{3}\underset{𝐷}{∬}𝑥𝑦\,d𝐴 \\ & =\frac{1}{3}∫_{2−1}∫_{3𝑥𝑥}𝑥𝑦\,d𝑦\,d𝑥 \\ & =\frac{1}{3}∫_{2−1}[\frac{𝑥𝑦^{2}}{2}]_{𝑦=3𝑥𝑦=𝑥}\,d𝑥 \\ & =\frac{1}{3}∫_{2−1}4𝑥^{3}\,d𝑥 \\ & =\frac{1}{3}[𝑥^{4}]_{𝑥=2𝑥=−1} \\ & =\frac{1}{3}(16−1) \\ & =5.\end{aligned}
+\begin{aligned}𝑓_{ave} & =\frac{1}{Area(𝐷)}\,\underset{𝐷}{∬}𝑓(𝑥,𝑦)\,d𝐴 \\ & =\frac{1}{3}\underset{𝐷}{∬}𝑥𝑦\,d𝐴 \\ & =\frac{1}{3}\int_{-1}^{2}\int_{x}^{3x}𝑥𝑦\,d𝑦\,d𝑥 \\ & =\frac{1}{3}\int_{-1}^{2}[\frac{𝑥𝑦^{2}}{2}]_{y=x}^{y=3x}\,d𝑥 \\ & =\frac{1}{3}\int_{-1}^{2}4𝑥^{3}\,d𝑥 \\ & =\frac{1}{3}[𝑥^{4}]_{x=-1}^{x=2} \\ & =\frac{1}{3}(16−1) \\ & =5.\end{aligned}
 
 
 $$
@@ -276,7 +276,7 @@ Using the change of variables formula, we obtain
 $$
 
 
-\begin{aligned}\underset{𝐷}{∬}15𝑥𝑦^{2}\,d𝐴 & =\underset{Δ}{∬}15𝑟cos⁡𝜃⋅(𝑟sin⁡𝜃)^{2}\,𝑟\,d𝑟d𝜃 \\ & =∫_{2𝜋3𝜋/2}∫_{10}15𝑟^{4}cos⁡𝜃sin^{2}⁡𝜃\,d𝑟\,d𝜃 \\ & =∫_{2𝜋3𝜋/2}3cos⁡𝜃sin^{2}⁡𝜃∫_{10}5𝑟^{4}\,d𝑟\,d𝜃 \\ & =∫_{2𝜋3𝜋/2}3cos⁡𝜃sin^{2}⁡𝜃\,[𝑟^{5}]_{10}\,d𝜃 \\ & =∫_{2𝜋3𝜋/2}3cos⁡𝜃sin^{2}⁡𝜃(1^{5}−0)d𝜃 \\ & =∫_{2𝜋3𝜋/2}3cos⁡𝜃sin^{2}⁡𝜃\,d𝜃 \\ & =[sin^{3}⁡𝜃]_{2𝜋3𝜋/2} \\ & =(sin^{3}⁡(2𝜋)−sin^{3}⁡(\frac{3𝜋}{2})) \\ & =(0−(−1)) \\ & =1.\end{aligned}
+\begin{aligned}\underset{𝐷}{∬}15𝑥𝑦^{2}\,d𝐴 & =\underset{Δ}{∬}15𝑟cos⁡𝜃⋅(𝑟sin⁡𝜃)^{2}\,𝑟\,d𝑟d𝜃 \\ & =\int_{3\pi /2}^{2\pi}\int_{0}^{1}15𝑟^{4}cos⁡𝜃sin^{2}⁡𝜃\,d𝑟\,d𝜃 \\ & =\int_{3\pi /2}^{2\pi}3cos⁡𝜃sin^{2}⁡𝜃\int_{0}^{1}5𝑟^{4}\,d𝑟\,d𝜃 \\ & =\int_{3\pi /2}^{2\pi}3cos⁡𝜃sin^{2}⁡𝜃\,[𝑟^{5}]_{0}^{1}\,d𝜃 \\ & =\int_{3\pi /2}^{2\pi}3cos⁡𝜃sin^{2}⁡𝜃(1^{5}−0)d𝜃 \\ & =\int_{3\pi /2}^{2\pi}3cos⁡𝜃sin^{2}⁡𝜃\,d𝜃 \\ & =[sin^{3}⁡𝜃]_{3\pi /2}^{2\pi} \\ & =(sin^{3}⁡(2𝜋)−sin^{3}⁡(\frac{3𝜋}{2})) \\ & =(0−(−1)) \\ & =1.\end{aligned}
 
 
 $$

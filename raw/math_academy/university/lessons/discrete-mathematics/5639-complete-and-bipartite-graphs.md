@@ -51,7 +51,7 @@ $$
 
 
 
-\begin{aligned}(𝑛−1)+(𝑛−2)+⋯+2+1=\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛−1}}𝑖=\frac{𝑛(𝑛−1)}{2}.\end{aligned}
+\begin{aligned}(𝑛−1)+(𝑛−2)+⋯+2+1=\sum_{i=1}^{n-1}𝑖=\frac{𝑛(𝑛−1)}{2}.\end{aligned}
 
 
 

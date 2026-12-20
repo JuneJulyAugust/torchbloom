@@ -43,7 +43,7 @@ The sum over all the shells will approximate the total volume that we want. This
 $$
 
 
-\begin{aligned}𝑉 & =2𝜋∫_{𝑑𝑐}𝑦𝑥\,d𝑦 \\ & =2𝜋∫_{𝑑𝑐}𝑦\,𝑓(𝑦)\,d𝑦.\end{aligned}
+\begin{aligned}𝑉 & =2𝜋\int_{c}^{d}𝑦𝑥\,d𝑦 \\ & =2𝜋\int_{c}^{d}𝑦\,𝑓(𝑦)\,d𝑦.\end{aligned}
 
 
 $$
@@ -75,7 +75,7 @@ Using the shell method, the volume of the solid can be expressed as follows:
 $$
 
 
-\begin{aligned}𝑉 & =2𝜋∫_{𝑑𝑐}𝑦𝑓(𝑦)\,d𝑦 \\ & =2𝜋∫_{40}𝑦(4𝑦−𝑦^{2})d𝑦\end{aligned}
+\begin{aligned}𝑉 & =2𝜋\int_{c}^{d}𝑦𝑓(𝑦)\,d𝑦 \\ & =2𝜋\int_{0}^{4}𝑦(4𝑦−𝑦^{2})d𝑦\end{aligned}
 
 
 $$
@@ -93,7 +93,7 @@ According to the shell method, the volume $V$ is given by the following straight
 $$
 
 
-\begin{aligned}𝑉 & =2𝜋∫_{10}𝑦𝑓(𝑦)\,d𝑦 \\ & =2𝜋∫_{10}𝑦(2𝑦−2𝑦^{2})\,d𝑦 \\ & =2𝜋∫_{10}2𝑦^{2}−2𝑦^{3}\,d𝑦\end{aligned}
+\begin{aligned}𝑉 & =2𝜋\int_{0}^{1}𝑦𝑓(𝑦)\,d𝑦 \\ & =2𝜋\int_{0}^{1}𝑦(2𝑦−2𝑦^{2})\,d𝑦 \\ & =2𝜋\int_{0}^{1}2𝑦^{2}−2𝑦^{3}\,d𝑦\end{aligned}
 
 
 $$
@@ -151,7 +151,7 @@ Using the shell method, the volume of the solid can be found as follows:
 $$
 
 
-\begin{aligned}𝑉 & =2𝜋∫_{𝑑𝑐}𝑦𝑓(𝑦)\,d𝑦 \\ & =2𝜋∫_{10}𝑦(2𝑦−2𝑦^{2})d𝑦 \\ & =4𝜋∫_{10}(𝑦^{2}−𝑦^{3})d𝑦 \\ & =4𝜋(∫_{10}𝑦^{2}\,d𝑦−∫_{10}𝑦^{3}d𝑦) \\ & =4𝜋(\frac{𝑦^{3}}{3}_{10}−\frac{𝑦^{4}}{4}_{10}) \\ & =4𝜋((\frac{1}{3}−0)−(\frac{1}{4}−0)) \\ & =4𝜋(\frac{1}{3}−\frac{1}{4}) \\ & =\frac{𝜋}{3}\end{aligned}
+\begin{aligned}𝑉 & =2𝜋\int_{c}^{d}𝑦𝑓(𝑦)\,d𝑦 \\ & =2𝜋\int_{0}^{1}𝑦(2𝑦−2𝑦^{2})d𝑦 \\ & =4𝜋\int_{0}^{1}(𝑦^{2}−𝑦^{3})d𝑦 \\ & =4𝜋(\int_{0}^{1}𝑦^{2}\,d𝑦−\int_{0}^{1}𝑦^{3}d𝑦) \\ & =4𝜋(\frac{𝑦^{3}}{3}\big|_{0}^{1}−\frac{𝑦^{4}}{4}\big|_{0}^{1}) \\ & =4𝜋((\frac{1}{3}−0)−(\frac{1}{4}−0)) \\ & =4𝜋(\frac{1}{3}−\frac{1}{4}) \\ & =\frac{𝜋}{3}\end{aligned}
 
 
 $$

@@ -61,7 +61,7 @@ First, we compute the product $\mathbf{A} \mathbf{x}$, which gives us an $n\time
 $$
 
 
-\begin{aligned}𝐀𝐱 & =\begin{matrix}𝑎_{11} & 𝑎_{12} & ⋯ & 𝑎_{1𝑛} \\ 𝑎_{21} & 𝑎_{22} & ⋯ & 𝑎_{2𝑛} \\ ⋮ & ⋮ & ⋱ & ⋮ \\ 𝑎_{𝑛1} & 𝑎_{𝑛2} & ⋯ & 𝑎_{𝑛𝑛}\end{matrix}⋅\begin{matrix}𝑥_{1} \\ 𝑥_{2} \\ ⋮ \\ 𝑥_{𝑛}\end{matrix} \\ & =\begin{matrix}𝑎_{11}𝑥_{1}+𝑎_{12}𝑥_{2}+⋯+𝑎_{1𝑛}𝑥_{𝑛} \\ 𝑎_{21}𝑥_{1}+𝑎_{22}𝑥_{2}+⋯+𝑎_{2𝑛}𝑥_{𝑛} \\ ⋮ \\ 𝑎_{𝑛1}𝑥_{1}+𝑎_{𝑛2}𝑥_{2}+⋯+𝑎_{𝑛𝑛}𝑥_{𝑛}\end{matrix} \\ & =\begin{matrix}\underset{\underset{𝑗=1}{∑}}{\overset{}{𝑛}}𝑎_{1𝑗}𝑥_{𝑗} \\ \underset{\underset{𝑗=1}{∑}}{\overset{}{𝑛}}𝑎_{2𝑗}𝑥_{𝑗} \\ ⋮ \\ \underset{\underset{𝑗=1}{∑}}{\overset{}{𝑛}}𝑎_{𝑛𝑗}𝑥_{𝑗}\end{matrix}.\end{aligned}
+\begin{aligned}𝐀𝐱 & =\begin{matrix}𝑎_{11} & 𝑎_{12} & ⋯ & 𝑎_{1𝑛} \\ 𝑎_{21} & 𝑎_{22} & ⋯ & 𝑎_{2𝑛} \\ ⋮ & ⋮ & ⋱ & ⋮ \\ 𝑎_{𝑛1} & 𝑎_{𝑛2} & ⋯ & 𝑎_{𝑛𝑛}\end{matrix}⋅\begin{matrix}𝑥_{1} \\ 𝑥_{2} \\ ⋮ \\ 𝑥_{𝑛}\end{matrix} \\ & =\begin{matrix}𝑎_{11}𝑥_{1}+𝑎_{12}𝑥_{2}+⋯+𝑎_{1𝑛}𝑥_{𝑛} \\ 𝑎_{21}𝑥_{1}+𝑎_{22}𝑥_{2}+⋯+𝑎_{2𝑛}𝑥_{𝑛} \\ ⋮ \\ 𝑎_{𝑛1}𝑥_{1}+𝑎_{𝑛2}𝑥_{2}+⋯+𝑎_{𝑛𝑛}𝑥_{𝑛}\end{matrix} \\ & =\begin{matrix}\sum_{j=1}^{n}𝑎_{1𝑗}𝑥_{𝑗} \\ \sum_{j=1}^{n}𝑎_{2𝑗}𝑥_{𝑗} \\ ⋮ \\ \sum_{j=1}^{n}𝑎_{𝑛𝑗}𝑥_{𝑗}\end{matrix}.\end{aligned}
 
 
 $$
@@ -147,7 +147,7 @@ We can now compute our derivative term by term in a structured way. Differentiat
 $$
 
 
-\begin{aligned}\frac{𝜕𝑓}{𝜕𝑥_{𝑘}} & =\frac{𝜕}{𝜕𝑥_{𝑘}}[\underset{𝑖≠𝑘}{∑}\underset{𝑗≠𝑘}{∑}𝐴_{𝑖𝑗}𝑥_{𝑖}𝑥_{𝑗}+\underset{𝑖≠𝑘}{∑}𝐴_{𝑖𝑘}𝑥_{𝑖}𝑥_{𝑘}+\underset{𝑗≠𝑘}{∑}𝐴_{𝑘𝑗}𝑥_{𝑘}𝑥_{𝑗}+𝐴_{𝑘𝑘}𝑥_{2𝑘}] \\ & =\underset{𝑖≠𝑘}{∑}𝐴_{𝑖𝑘}𝑥_{𝑖}+\underset{𝑗≠𝑘}{∑}𝐴_{𝑘𝑗}𝑥_{𝑗}+2𝐴_{𝑘𝑘}𝑥_{𝑘} \\ & =(\underset{𝑖≠𝑘}{∑}𝐴_{𝑖𝑘}𝑥_{𝑖})+𝐴_{𝑘𝑘}𝑥_{𝑘}+(\underset{𝑗≠𝑘}{∑}𝐴_{𝑘𝑗}𝑥_{𝑗})+𝐴_{𝑘𝑘}𝑥_{𝑘} \\ & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝐴_{𝑖𝑘}𝑥_{𝑖}+\underset{\underset{𝑗=1}{∑}}{\overset{}{𝑛}}𝐴_{𝑘𝑗}𝑥_{𝑗} \\ & =(𝐴^{𝑇}𝐱)_{𝑘}+(𝐴𝐱)_{𝑘}.\end{aligned}
+\begin{aligned}\frac{𝜕𝑓}{𝜕𝑥_{𝑘}} & =\frac{𝜕}{𝜕𝑥_{𝑘}}[\underset{𝑖≠𝑘}{∑}\underset{𝑗≠𝑘}{∑}𝐴_{𝑖𝑗}𝑥_{𝑖}𝑥_{𝑗}+\underset{𝑖≠𝑘}{∑}𝐴_{𝑖𝑘}𝑥_{𝑖}𝑥_{𝑘}+\underset{𝑗≠𝑘}{∑}𝐴_{𝑘𝑗}𝑥_{𝑘}𝑥_{𝑗}+𝐴_{𝑘𝑘}x_{k}^{2}] \\ & =\underset{𝑖≠𝑘}{∑}𝐴_{𝑖𝑘}𝑥_{𝑖}+\underset{𝑗≠𝑘}{∑}𝐴_{𝑘𝑗}𝑥_{𝑗}+2𝐴_{𝑘𝑘}𝑥_{𝑘} \\ & =(\underset{𝑖≠𝑘}{∑}𝐴_{𝑖𝑘}𝑥_{𝑖})+𝐴_{𝑘𝑘}𝑥_{𝑘}+(\underset{𝑗≠𝑘}{∑}𝐴_{𝑘𝑗}𝑥_{𝑗})+𝐴_{𝑘𝑘}𝑥_{𝑘} \\ & =\sum_{i=1}^{n}𝐴_{𝑖𝑘}𝑥_{𝑖}+\sum_{j=1}^{n}𝐴_{𝑘𝑗}𝑥_{𝑗} \\ & =(𝐴^{𝑇}𝐱)_{𝑘}+(𝐴𝐱)_{𝑘}.\end{aligned}
 
 
 $$

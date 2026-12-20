@@ -145,7 +145,7 @@ Assuming the null hypothesis, i.e., $\mu=0,$ we compute the test statistic:
 $$
 
 
-\begin{aligned}𝑡 & =\frac{\overset{𝑑}{–}−𝜇}{𝑠/\sqrt{𝑛}} \\ & =\frac{−3.6−0}{\sqrt{12.3}/\sqrt{5}} \\ & ≈−2.295\end{aligned}
+\begin{aligned}𝑡 & =\frac{\overline{d}−𝜇}{𝑠/\sqrt{𝑛}} \\ & =\frac{−3.6−0}{\sqrt{12.3}/\sqrt{5}} \\ & ≈−2.295\end{aligned}
 
 
 $$
@@ -223,7 +223,7 @@ Assuming the null hypothesis, i.e., $\mu=0,$ we compute the test statistic:
 $$
 
 
-\begin{aligned}𝑡 & =\frac{\overset{𝑑}{–}−𝜇}{𝑠/\sqrt{𝑛}} \\ & =\frac{1.8−0}{6/\sqrt{64}} \\ & =2.4\end{aligned}
+\begin{aligned}𝑡 & =\frac{\overline{d}−𝜇}{𝑠/\sqrt{𝑛}} \\ & =\frac{1.8−0}{6/\sqrt{64}} \\ & =2.4\end{aligned}
 
 
 $$
@@ -323,7 +323,7 @@ Assuming the null hypothesis, i.e., $\mu=0,$ we compute the test statistic:
 $$
 
 
-\begin{aligned}𝑡 & =\frac{\overset{𝑑}{–}−𝜇}{𝑠/\sqrt{𝑛}} \\ & =\frac{−5−0}{\sqrt{19}/\sqrt{5}} \\ & ≈−2.565\end{aligned}
+\begin{aligned}𝑡 & =\frac{\overline{d}−𝜇}{𝑠/\sqrt{𝑛}} \\ & =\frac{−5−0}{\sqrt{19}/\sqrt{5}} \\ & ≈−2.565\end{aligned}
 
 
 $$

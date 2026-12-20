@@ -34,7 +34,7 @@ We can now compute the expected value of $X\mathbin{:}$
 $$
 
 
-\begin{aligned}E[𝑋] & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑥_{𝑖}\,𝑓_{𝑋}(𝑥_{𝑖}) \\ & =1⋅0.2+2⋅0.8 \\ & =0.2+1.6 \\ & =1.8\end{aligned}
+\begin{aligned}E[𝑋] & =\sum_{i=1}^{n}𝑥_{𝑖}\,𝑓_{𝑋}(𝑥_{𝑖}) \\ & =1⋅0.2+2⋅0.8 \\ & =0.2+1.6 \\ & =1.8\end{aligned}
 
 
 $$
@@ -58,7 +58,7 @@ Now, we can compute the expected values for $X$ and $Y{:}$
 $$
 
 
-\begin{aligned}E[𝑋] & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑥_{𝑖}\,𝑓_{𝑋}(𝑥_{𝑖}) \\ & =(−1)⋅0.35+2⋅0.35+4⋅0.3 \\ & =−0.35+0.7+1.2 \\ & =1.55\end{aligned}
+\begin{aligned}E[𝑋] & =\sum_{i=1}^{n}𝑥_{𝑖}\,𝑓_{𝑋}(𝑥_{𝑖}) \\ & =(−1)⋅0.35+2⋅0.35+4⋅0.3 \\ & =−0.35+0.7+1.2 \\ & =1.55\end{aligned}
 
 
 $$
@@ -66,7 +66,7 @@ $$
 $$
 
 
-\begin{aligned}E[𝑌] & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑦_{𝑖}\,𝑓_{𝑌}(𝑦_{𝑖}) \\ & =0⋅0.3+1⋅0.2+3⋅0.2+5⋅0.3 \\ & =0+0.2+0.6+1.5 \\ & =2.3\end{aligned}
+\begin{aligned}E[𝑌] & =\sum_{i=1}^{n}𝑦_{𝑖}\,𝑓_{𝑌}(𝑦_{𝑖}) \\ & =0⋅0.3+1⋅0.2+3⋅0.2+5⋅0.3 \\ & =0+0.2+0.6+1.5 \\ & =2.3\end{aligned}
 
 
 $$
@@ -118,7 +118,7 @@ The marginal density function for $Y$ when $y \geq 1$ is
 $$
 
 
-\begin{aligned}𝑓_{𝑌}(𝑦) & =∫_{∞1}\frac{4}{𝑥^{3}𝑦^{3}}\,d𝑥 \\ & =\frac{4}{𝑦^{3}}\underset{𝑏→∞}{lim}∫_{𝑏1}\frac{1}{𝑥^{3}}\,d𝑥 \\ & =\frac{4}{𝑦^{3}}\underset{𝑏→∞}{lim}[−\frac{1}{2𝑥^{2}}]_{𝑏1} \\ & =\frac{4}{𝑦^{3}}\underset{𝑏→∞}{lim}(\frac{1}{2}−\frac{1}{2𝑏^{2}}) \\ & =\frac{4}{𝑦^{3}}(\frac{1}{2}−0) \\ & =\frac{2}{𝑦^{3}}.\end{aligned}
+\begin{aligned}𝑓_{𝑌}(𝑦) & =\int_{1}^{\infty}\frac{4}{𝑥^{3}𝑦^{3}}\,d𝑥 \\ & =\frac{4}{𝑦^{3}}\underset{𝑏→∞}{lim}\int_{1}^{b}\frac{1}{𝑥^{3}}\,d𝑥 \\ & =\frac{4}{𝑦^{3}}\underset{𝑏→∞}{lim}[−\frac{1}{2𝑥^{2}}]_{1}^{b} \\ & =\frac{4}{𝑦^{3}}\underset{𝑏→∞}{lim}(\frac{1}{2}−\frac{1}{2𝑏^{2}}) \\ & =\frac{4}{𝑦^{3}}(\frac{1}{2}−0) \\ & =\frac{2}{𝑦^{3}}.\end{aligned}
 
 
 $$
@@ -138,7 +138,7 @@ Finally, the expected value of $Y$ is
 $$
 
 
-\begin{aligned}E[𝑌] & =∫_{∞−∞}𝑦⋅𝑓_{𝑌}(𝑦)\,d𝑦 \\ & =∫_{∞1}𝑦⋅\frac{2}{𝑦^{3}}\,d𝑦 \\ & =2\underset{𝑏→∞}{lim}∫_{𝑏1}\frac{1}{𝑦^{2}}\,d𝑦 \\ & =2\underset{𝑏→∞}{lim}[−\frac{1}{𝑦}]_{𝑏1} \\ & =2\underset{𝑏→∞}{lim}(1−\frac{1}{𝑏}) \\ & =2.\end{aligned}
+\begin{aligned}E[𝑌] & =\int_{-\infty}^{\infty}𝑦⋅𝑓_{𝑌}(𝑦)\,d𝑦 \\ & =\int_{1}^{\infty}𝑦⋅\frac{2}{𝑦^{3}}\,d𝑦 \\ & =2\underset{𝑏→∞}{lim}\int_{1}^{b}\frac{1}{𝑦^{2}}\,d𝑦 \\ & =2\underset{𝑏→∞}{lim}[−\frac{1}{𝑦}]_{1}^{b} \\ & =2\underset{𝑏→∞}{lim}(1−\frac{1}{𝑏}) \\ & =2.\end{aligned}
 
 
 $$

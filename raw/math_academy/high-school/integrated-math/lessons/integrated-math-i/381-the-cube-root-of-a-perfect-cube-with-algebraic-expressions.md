@@ -68,7 +68,7 @@ $$
 
 
 
-\begin{aligned}\sqrt[√−8𝑥^{6}]{3} & = \\ \sqrt[√(−2𝑥^{2})⋅(−2𝑥^{2})⋅(−2𝑥^{2})]{3} & = \\ \sqrt[√(−2𝑥^{2})^{3}]{3} & = \\ −2𝑥^{2} & \end{aligned}
+\begin{aligned}\sqrt[3]{−8𝑥^{6}} & = \\ \sqrt[3]{(−2𝑥^{2})⋅(−2𝑥^{2})⋅(−2𝑥^{2})} & = \\ \sqrt[3]{(−2𝑥^{2})^{3}} & = \\ −2𝑥^{2} & \end{aligned}
 
 
 
@@ -88,7 +88,7 @@ $$
 
 
 
-\begin{aligned}\sqrt[√(5𝑥−4)^{3}]{3} & =5𝑥−4.\end{aligned}
+\begin{aligned}\sqrt[3]{(5𝑥−4)^{3}} & =5𝑥−4.\end{aligned}
 
 
 
@@ -108,7 +108,7 @@ $$
 
 
 
-\begin{aligned}\sqrt[√\frac{𝑎^{3}}{(𝑏−1)^{3}}]{3} & = \\ \sqrt[√\frac{𝑎}{(𝑏−1)}⋅\frac{𝑎}{(𝑏−1)}⋅\frac{𝑎}{(𝑏−1)}]{3} & = \\ \sqrt[√(\frac{𝑎}{𝑏−1})^{3}]{3} & = \\ \frac{𝑎}{𝑏−1} & \end{aligned}
+\begin{aligned}\sqrt[3]{\frac{𝑎^{3}}{(𝑏−1)^{3}}} & = \\ \sqrt[3]{\frac{𝑎}{(𝑏−1)}⋅\frac{𝑎}{(𝑏−1)}⋅\frac{𝑎}{(𝑏−1)}} & = \\ \sqrt[3]{(\frac{𝑎}{𝑏−1})^{3}} & = \\ \frac{𝑎}{𝑏−1} & \end{aligned}
 
 
 

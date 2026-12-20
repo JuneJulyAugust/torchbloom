@@ -59,7 +59,7 @@ To apply the root test, we calculate the limit of $\sqrt[n]{a_n}$ as $n\to\infty
 $$
 
 
-\begin{aligned}𝐿 & =\underset{𝑛→∞}{lim}\sqrt[√\frac{1}{2^{𝑛}}]{𝑛} \\ & =\underset{𝑛→∞}{lim}\frac{\sqrt[√1]{𝑛}}{\sqrt[√2^{𝑛}]{𝑛}} \\ & =\underset{𝑛→∞}{lim}\frac{1}{2} \\ & =\frac{1}{2}\end{aligned}
+\begin{aligned}𝐿 & =\underset{𝑛→∞}{lim}\sqrt[𝑛]{\frac{1}{2^{𝑛}}} \\ & =\underset{𝑛→∞}{lim}\frac{\sqrt[𝑛]{1}}{\sqrt[𝑛]{2^{𝑛}}} \\ & =\underset{𝑛→∞}{lim}\frac{1}{2} \\ & =\frac{1}{2}\end{aligned}
 
 
 $$
@@ -123,7 +123,7 @@ To apply the root test, we find the limit of $\sqrt[n]{a_n}$ as $n\to\infty\math
 $$
 
 
-\begin{aligned}𝐿 & =\underset{𝑛→∞}{lim}\sqrt[√𝑎_{𝑛}]{𝑛} \\ & =\underset{𝑛→∞}{lim}(𝑎_{𝑛})^{1/𝑛} \\ & =\underset{𝑛→∞}{lim}[\frac{(7𝑛)^{𝑛}𝑛}{(8𝑛+1)^{𝑛}}]^{1/𝑛} \\ & =\underset{𝑛→∞}{lim}\frac{7𝑛⋅\sqrt[√𝑛]{𝑛}}{8𝑛+1} \\ & =\underset{𝑛→∞}{lim}\frac{(\frac{7𝑛⋅\sqrt[√𝑛]{𝑛}}{𝑛})}{𝑛} \\ & =\underset{𝑛→∞}{lim}\frac{7\sqrt[√𝑛]{𝑛}}{(8+\frac{1}{𝑛})} \\ & =\frac{7⋅1}{8+0} \\ & =\frac{7}{8}\end{aligned}
+\begin{aligned}𝐿 & =\underset{𝑛→∞}{lim}\sqrt[𝑛]{𝑎_{𝑛}} \\ & =\underset{𝑛→∞}{lim}(𝑎_{𝑛})^{1/𝑛} \\ & =\underset{𝑛→∞}{lim}[\frac{(7𝑛)^{𝑛}𝑛}{(8𝑛+1)^{𝑛}}]^{1/𝑛} \\ & =\underset{𝑛→∞}{lim}\frac{7𝑛⋅\sqrt[𝑛]{𝑛}}{8𝑛+1} \\ & =\underset{𝑛→∞}{lim}\frac{(\frac{7𝑛⋅\sqrt[𝑛]{𝑛}}{𝑛})}{𝑛} \\ & =\underset{𝑛→∞}{lim}\frac{7\sqrt[𝑛]{𝑛}}{(8+\frac{1}{𝑛})} \\ & =\frac{7⋅1}{8+0} \\ & =\frac{7}{8}\end{aligned}
 
 
 $$
@@ -189,7 +189,7 @@ To apply the root test, we find the limit of $\sqrt[n]{a_n}$ as $n\to\infty\math
 $$
 
 
-\begin{aligned}𝐿 & =\underset{𝑛→∞}{lim}\sqrt[√𝑎_{𝑛}]{𝑛} \\ & =\underset{𝑛→∞}{lim}(𝑎_{𝑛})^{1/𝑛} \\ & =\underset{𝑛→∞}{lim}(\frac{𝑛^{4}5^{𝑛}}{3^{𝑛}})^{1/𝑛} \\ & =\underset{𝑛→∞}{lim}(\frac{\sqrt[√𝑛^{4}]{𝑛}⋅5}{3}) \\ & =\frac{5}{3}\underset{𝑛→∞}{lim}\sqrt[√𝑛^{4}]{𝑛} \\ & =\frac{5}{3}⋅1^{4} \\ & =\frac{5}{3}\end{aligned}
+\begin{aligned}𝐿 & =\underset{𝑛→∞}{lim}\sqrt[𝑛]{𝑎_{𝑛}} \\ & =\underset{𝑛→∞}{lim}(𝑎_{𝑛})^{1/𝑛} \\ & =\underset{𝑛→∞}{lim}(\frac{𝑛^{4}5^{𝑛}}{3^{𝑛}})^{1/𝑛} \\ & =\underset{𝑛→∞}{lim}(\frac{\sqrt[𝑛]{𝑛^{4}}⋅5}{3}) \\ & =\frac{5}{3}\underset{𝑛→∞}{lim}\sqrt[𝑛]{𝑛^{4}} \\ & =\frac{5}{3}⋅1^{4} \\ & =\frac{5}{3}\end{aligned}
 
 
 $$

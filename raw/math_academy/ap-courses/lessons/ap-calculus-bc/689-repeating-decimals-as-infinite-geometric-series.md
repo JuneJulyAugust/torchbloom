@@ -18,7 +18,7 @@ For example, the number $0.\overline{8}$ can be expressed as
 $$
 
 
-\begin{aligned}0.\overset{8}{–} & =0.8+0.08+0.008+… \\ & =\frac{8}{10}+\frac{8}{100}+\frac{8}{1\,000}+…\end{aligned}
+\begin{aligned}0.\overline{8} & =0.8+0.08+0.008+… \\ & =\frac{8}{10}+\frac{8}{100}+\frac{8}{1\,000}+…\end{aligned}
 
 
 $$
@@ -28,7 +28,7 @@ We have $a_1 = \dfrac{8}{10}$ and $r = \dfrac {0.08}{0.8} = \dfrac 1 {10}.$ Ther
 $$
 
 
-\begin{aligned}0.\overset{8}{–} & =\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}𝑎_{1}𝑟^{𝑛−1} \\ & =\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}\frac{8}{10}(\frac{1}{10})^{𝑛−1} \\ & =\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}8⋅\frac{1}{10}⋅(\frac{1}{10})^{𝑛}⋅(\frac{1}{10})^{−1} \\ & =\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}8⋅\frac{1}{10}⋅(\frac{1}{10})^{𝑛}⋅(\frac{1}{10})^{−1} \\ & =\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}8⋅\frac{1}{10}⋅(\frac{1}{10})^{𝑛}⋅10 \\ & =\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}8(\frac{1}{10})^{𝑛}.\end{aligned}
+\begin{aligned}0.\overline{8} & =\sum_{n=1}^{∞}𝑎_{1}𝑟^{𝑛−1} \\ & =\sum_{n=1}^{∞}\frac{8}{10}(\frac{1}{10})^{𝑛−1} \\ & =\sum_{n=1}^{∞}8⋅\frac{1}{10}⋅(\frac{1}{10})^{𝑛}⋅(\frac{1}{10})^{−1} \\ & =\sum_{n=1}^{∞}8⋅\frac{1}{10}⋅(\frac{1}{10})^{𝑛}⋅(\frac{1}{10})^{−1} \\ & =\sum_{n=1}^{∞}8⋅\frac{1}{10}⋅(\frac{1}{10})^{𝑛}⋅10 \\ & =\sum_{n=1}^{∞}8(\frac{1}{10})^{𝑛}.\end{aligned}
 
 
 $$
@@ -64,7 +64,7 @@ where the first term is $a_1 = \dfrac{23}{100}$ and the common ratio is $\dfrac{
 $$
 
 
-\begin{aligned}0.\overset{23}{} & =\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}𝑎_{1}𝑟^{𝑛−1} \\ & =\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}\frac{23}{100}⋅(\frac{1}{100})^{𝑛−1} \\ & =\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}23⋅\frac{1}{100}⋅(\frac{1}{100})^{𝑛−1} \\ & =\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}23⋅\frac{1}{100}⋅(\frac{1}{100})^{𝑛}⋅(\frac{1}{100})^{−1} \\ & =\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}23(\frac{1}{100})^{𝑛}.\end{aligned}
+\begin{aligned}0.\overline{23} & =\sum_{n=1}^{∞}𝑎_{1}𝑟^{𝑛−1} \\ & =\sum_{n=1}^{∞}\frac{23}{100}⋅(\frac{1}{100})^{𝑛−1} \\ & =\sum_{n=1}^{∞}23⋅\frac{1}{100}⋅(\frac{1}{100})^{𝑛−1} \\ & =\sum_{n=1}^{∞}23⋅\frac{1}{100}⋅(\frac{1}{100})^{𝑛}⋅(\frac{1}{100})^{−1} \\ & =\sum_{n=1}^{∞}23(\frac{1}{100})^{𝑛}.\end{aligned}
 
 
 $$
@@ -82,7 +82,7 @@ The given repeating decimal can be written as
 $$
 
 
-\begin{aligned}0.1\overset{4}{–} & =0.144\,4... \\ & =0.1+0.04+0.004+0.000\,4+… \\ & =\frac{1}{10}+(\frac{4}{100}+\frac{4}{1000}+\frac{4}{10\,000}+…).\end{aligned}
+\begin{aligned}0.1\overline{4} & =0.144\,4... \\ & =0.1+0.04+0.004+0.000\,4+… \\ & =\frac{1}{10}+(\frac{4}{100}+\frac{4}{1000}+\frac{4}{10\,000}+…).\end{aligned}
 
 
 $$
@@ -92,7 +92,7 @@ The series in the parentheses is a geometric series with the first term $a_1 = \
 $$
 
 
-\begin{aligned}0.1\overset{4}{–} & =\frac{1}{10}+\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}𝑎_{1}𝑟^{𝑛−1} \\ & =\frac{1}{10}+\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}\frac{4}{100}(\frac{1}{10})^{𝑛−1} \\ & =\frac{1}{10}+\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}\frac{4⋅10}{100}(\frac{1}{10})^{𝑛} \\ & =\frac{1}{10}+\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}\frac{4}{10}(\frac{1}{10})^{𝑛}.\end{aligned}
+\begin{aligned}0.1\overline{4} & =\frac{1}{10}+\sum_{n=1}^{∞}𝑎_{1}𝑟^{𝑛−1} \\ & =\frac{1}{10}+\sum_{n=1}^{∞}\frac{4}{100}(\frac{1}{10})^{𝑛−1} \\ & =\frac{1}{10}+\sum_{n=1}^{∞}\frac{4⋅10}{100}(\frac{1}{10})^{𝑛} \\ & =\frac{1}{10}+\sum_{n=1}^{∞}\frac{4}{10}(\frac{1}{10})^{𝑛}.\end{aligned}
 
 
 $$

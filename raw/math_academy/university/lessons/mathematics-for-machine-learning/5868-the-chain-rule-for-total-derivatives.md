@@ -175,7 +175,7 @@ First, we substitute $\mathbf{y}$ into $\mathbf{f}$ to write $\mathbf{f}$ explic
 $$
 
 
-[\begin{aligned}𝑥_{21}+𝑥_{22} \\ 𝑥_{21}−2𝑥_{22}\end{aligned}]
+[\begin{aligned}x_{1}^{2}+x_{2}^{2} \\ x_{1}^{2}−2x_{2}^{2}\end{aligned}]
 
 
 $$

@@ -136,7 +136,7 @@ We know that the line passes through the points $P(3,3,-5)$ and $Q(1,0,-1)$. Now
 $$
 
 
-\begin{aligned}𝐯 & =\overset{𝑃𝑄}{} \\ & =\overset{𝑂𝑄}{}−\overset{𝑂𝑃}{} \\ & =\begin{matrix}1 \\ 0 \\ −1\end{matrix}−\begin{matrix}3 \\ 3 \\ −5\end{matrix} \\ & =\begin{matrix}−2 \\ −3 \\ 4\end{matrix}.\end{aligned}
+\begin{aligned}𝐯 & =\overrightarrow{PQ} \\ & =\overrightarrow{OQ}−\overrightarrow{OP} \\ & =\begin{matrix}1 \\ 0 \\ −1\end{matrix}−\begin{matrix}3 \\ 3 \\ −5\end{matrix} \\ & =\begin{matrix}−2 \\ −3 \\ 4\end{matrix}.\end{aligned}
 
 
 $$
@@ -174,7 +174,7 @@ First, we need to find a direction vector that is parallel to the line passing t
 $$
 
 
-\begin{aligned}𝐯 & =\overset{𝑃𝑄}{} \\ & =\overset{𝑂𝑄}{}−\overset{𝑂𝑃}{} \\ & =\begin{matrix}0 \\ 4 \\ −4\end{matrix}−\begin{matrix}1 \\ −5 \\ 3\end{matrix} \\ & =\begin{matrix}−1 \\ 9 \\ −7\end{matrix}\end{aligned}
+\begin{aligned}𝐯 & =\overrightarrow{PQ} \\ & =\overrightarrow{OQ}−\overrightarrow{OP} \\ & =\begin{matrix}0 \\ 4 \\ −4\end{matrix}−\begin{matrix}1 \\ −5 \\ 3\end{matrix} \\ & =\begin{matrix}−1 \\ 9 \\ −7\end{matrix}\end{aligned}
 
 
 $$

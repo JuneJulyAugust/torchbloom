@@ -27,7 +27,7 @@ Let's check these criteria for our polygons $\mathcal{P}$ and $\mathcal{Q}.$ We 
 
 $$
 
-\begin{aligned}\overset{𝐴𝐵}{} & ≅\overset{𝑋𝑌}{}\,, & \overset{𝐴𝐶}{} & ≅\overset{𝑋𝑍}{}\,, & \overset{𝐵𝐶}{} & ≅\overset{𝑌𝑍}{}\,, \\ ∠𝑋 & ≅∠𝐴\,, & ∠𝑌 & ≅∠𝐵\,, & ∠𝑍 & ≅∠𝐶\,.\end{aligned}
+\begin{aligned}\overline{AB} & ≅\overline{XY}\,, & \overline{AC} & ≅\overline{XZ}\,, & \overline{BC} & ≅\overline{YZ}\,, \\ ∠𝑋 & ≅∠𝐴\,, & ∠𝑌 & ≅∠𝐵\,, & ∠𝑍 & ≅∠𝐶\,.\end{aligned}
 
 $$
 

@@ -189,7 +189,7 @@ Substituting this into the integral gives
 $$
 
 
-\begin{aligned}⟨sin⁡(6𝑥),cos⁡(4𝑥)⟩ & =∫_{2𝜋0}sin⁡(6𝑥)cos⁡(4𝑥)\,d𝑥 \\ & =∫_{2𝜋0}\frac{1}{2}sin⁡(10𝑥)+\frac{1}{2}sin⁡(2𝑥)\,d𝑥 \\ & =[−\frac{1}{20}cos⁡(10𝑥)−\frac{1}{4}cos⁡(2𝑥)]_{2𝜋0} \\ & =−\frac{1}{20}(cos⁡(20𝜋)−cos⁡(0))−\frac{1}{4}(cos⁡(4𝜋)−cos⁡(0)) \\ & =−\frac{1}{20}(1−1)−\frac{1}{4}(1−1) \\ & =0.\end{aligned}
+\begin{aligned}⟨sin⁡(6𝑥),cos⁡(4𝑥)⟩ & =\int_{0}^{2\pi}sin⁡(6𝑥)cos⁡(4𝑥)\,d𝑥 \\ & =\int_{0}^{2\pi}\frac{1}{2}sin⁡(10𝑥)+\frac{1}{2}sin⁡(2𝑥)\,d𝑥 \\ & =[−\frac{1}{20}cos⁡(10𝑥)−\frac{1}{4}cos⁡(2𝑥)]_{0}^{2\pi} \\ & =−\frac{1}{20}(cos⁡(20𝜋)−cos⁡(0))−\frac{1}{4}(cos⁡(4𝜋)−cos⁡(0)) \\ & =−\frac{1}{20}(1−1)−\frac{1}{4}(1−1) \\ & =0.\end{aligned}
 
 
 $$
@@ -303,7 +303,7 @@ Now, we find the inner product of $f(x)$ with $\cos(4x){:}$
 $$
 
 
-\begin{aligned}⟨𝑓(𝑥),cos⁡(4𝑥)⟩ & = \\ ⟨\frac{𝑎_{0}}{2}+\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}(𝑎_{𝑛}cos⁡(𝑛𝑥)+𝑏_{𝑛}sin⁡(𝑛𝑥)),cos⁡(4𝑥)⟩ & = \\ ⟨\frac{𝑎_{0}}{2},cos⁡(4𝑥)⟩+\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}⟨𝑎_{𝑛}cos⁡(𝑛𝑥),cos⁡(4𝑥)⟩+\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}⟨𝑏_{𝑛}sin⁡(𝑛𝑥),cos⁡(4𝑥)⟩ & = \\ \frac{𝑎_{0}}{2}⟨1,cos⁡(4𝑥)⟩+\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}𝑎_{𝑛}⟨cos⁡(𝑛𝑥),cos⁡(4𝑥)⟩+\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}𝑏_{𝑛}⟨sin⁡(𝑛𝑥),cos⁡(4𝑥)⟩ & \end{aligned}
+\begin{aligned}⟨𝑓(𝑥),cos⁡(4𝑥)⟩ & = \\ ⟨\frac{𝑎_{0}}{2}+\sum_{n=1}^{∞}(𝑎_{𝑛}cos⁡(𝑛𝑥)+𝑏_{𝑛}sin⁡(𝑛𝑥)),cos⁡(4𝑥)⟩ & = \\ ⟨\frac{𝑎_{0}}{2},cos⁡(4𝑥)⟩+\sum_{n=1}^{∞}⟨𝑎_{𝑛}cos⁡(𝑛𝑥),cos⁡(4𝑥)⟩+\sum_{n=1}^{∞}⟨𝑏_{𝑛}sin⁡(𝑛𝑥),cos⁡(4𝑥)⟩ & = \\ \frac{𝑎_{0}}{2}⟨1,cos⁡(4𝑥)⟩+\sum_{n=1}^{∞}𝑎_{𝑛}⟨cos⁡(𝑛𝑥),cos⁡(4𝑥)⟩+\sum_{n=1}^{∞}𝑏_{𝑛}⟨sin⁡(𝑛𝑥),cos⁡(4𝑥)⟩ & \end{aligned}
 
 
 $$
@@ -323,7 +323,7 @@ Computing the inner product, we have
 $$
 
 
-\begin{aligned}⟨cos⁡(4𝑥),cos⁡(4𝑥)⟩ & =∫_{2𝜋0}cos^{2}⁡(4𝑥)\,d𝑥 \\ & =∫_{2𝜋0}\frac{1}{2}+\frac{1}{2}cos⁡(8𝑥)\,d𝑥 \\ & =[\frac{1}{2}𝑥+\frac{1}{16}sin⁡(8𝑥)]_{2𝜋0} \\ & =\frac{1}{2}(2𝜋−0)−\frac{1}{16}(sin⁡(16𝜋)−sin⁡(0)) \\ & =𝜋.\end{aligned}
+\begin{aligned}⟨cos⁡(4𝑥),cos⁡(4𝑥)⟩ & =\int_{0}^{2\pi}cos^{2}⁡(4𝑥)\,d𝑥 \\ & =\int_{0}^{2\pi}\frac{1}{2}+\frac{1}{2}cos⁡(8𝑥)\,d𝑥 \\ & =[\frac{1}{2}𝑥+\frac{1}{16}sin⁡(8𝑥)]_{0}^{2\pi} \\ & =\frac{1}{2}(2𝜋−0)−\frac{1}{16}(sin⁡(16𝜋)−sin⁡(0)) \\ & =𝜋.\end{aligned}
 
 
 $$
@@ -333,7 +333,7 @@ Finally, we obtain that
 $$
 
 
-\begin{aligned}⟨𝑓(𝑥),cos⁡(4𝑥)⟩ & =𝑎_{4}⟨cos⁡(4𝑥),cos⁡(4𝑥)⟩ \\ 𝑎_{4} & =\frac{⟨𝑓(𝑥),cos⁡(4𝑥)⟩}{⟨cos⁡(4𝑥),cos⁡(4𝑥)⟩} \\ 𝑎_{4} & =\frac{1}{𝜋}∫_{2𝜋0}𝑓(𝑥)cos⁡(4𝑥)\,d𝑥 \\ & =\frac{1}{𝜋}⋅∫_{2𝜋0}(2𝑥^{2}+5)cos⁡(4𝑥)\,d𝑥.\end{aligned}
+\begin{aligned}⟨𝑓(𝑥),cos⁡(4𝑥)⟩ & =𝑎_{4}⟨cos⁡(4𝑥),cos⁡(4𝑥)⟩ \\ 𝑎_{4} & =\frac{⟨𝑓(𝑥),cos⁡(4𝑥)⟩}{⟨cos⁡(4𝑥),cos⁡(4𝑥)⟩} \\ 𝑎_{4} & =\frac{1}{𝜋}\int_{0}^{2\pi}𝑓(𝑥)cos⁡(4𝑥)\,d𝑥 \\ & =\frac{1}{𝜋}⋅\int_{0}^{2\pi}(2𝑥^{2}+5)cos⁡(4𝑥)\,d𝑥.\end{aligned}
 
 
 $$
@@ -383,7 +383,7 @@ Putting these together, the Fourier coefficients are the following:
 $$
 
 
-\begin{aligned}𝑎_{0} & =\frac{1}{𝜋}∫_{𝜋−𝜋}𝑓(𝑥)\,d𝑥 \\ 𝑎_{𝑛} & =\frac{1}{𝜋}∫_{𝜋−𝜋}𝑓(𝑥)cos⁡(𝑛𝑥)\,d𝑥,\,𝑛≥1 \\ 𝑏_{𝑛} & =\frac{1}{𝜋}∫_{𝜋−𝜋}𝑓(𝑥)sin⁡(𝑛𝑥)\,d𝑥,\,𝑛≥1\end{aligned}
+\begin{aligned}𝑎_{0} & =\frac{1}{𝜋}\int_{-\pi}^{\pi}𝑓(𝑥)\,d𝑥 \\ 𝑎_{𝑛} & =\frac{1}{𝜋}\int_{-\pi}^{\pi}𝑓(𝑥)cos⁡(𝑛𝑥)\,d𝑥,\,𝑛≥1 \\ 𝑏_{𝑛} & =\frac{1}{𝜋}\int_{-\pi}^{\pi}𝑓(𝑥)sin⁡(𝑛𝑥)\,d𝑥,\,𝑛≥1\end{aligned}
 
 
 $$

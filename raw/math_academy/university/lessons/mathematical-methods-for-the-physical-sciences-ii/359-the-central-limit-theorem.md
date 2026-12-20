@@ -132,7 +132,7 @@ Therefore, by the CLT, we have that the distribution of the sample mean can be a
 $$
 
 
-\begin{aligned}\overset{𝑋}{} & ∼𝑁\,(𝜇,\frac{𝜎^{2}}{𝑛}) \\ & ∼𝑁\,(100,\frac{60^{2}}{120}) \\ & ∼𝑁(100,30).\end{aligned}
+\begin{aligned}\overline{X} & ∼𝑁\,(𝜇,\frac{𝜎^{2}}{𝑛}) \\ & ∼𝑁\,(100,\frac{60^{2}}{120}) \\ & ∼𝑁(100,30).\end{aligned}
 
 
 $$
@@ -142,7 +142,7 @@ We want to find $P(102 \lt \overline{X} \lt 105).$ So, we convert $\overline{X}$
 $$
 
 
-\begin{aligned}𝑃(102<\overset{𝑋}{}<105) & =𝑃(\frac{102−100}{\sqrt{30}}<𝑍<\frac{105−100}{\sqrt{30}}) \\ & =𝑃(\frac{2}{\sqrt{30}}<𝑍<\frac{5}{\sqrt{30}}) \\ & ≈𝑃(0.37<𝑍<0.91) \\ & =𝑃(𝑍<0.91)−𝑃(𝑍<0.37) \\ & =Φ(0.91)−Φ(0.37)\end{aligned}
+\begin{aligned}𝑃(102<\overline{X}<105) & =𝑃(\frac{102−100}{\sqrt{30}}<𝑍<\frac{105−100}{\sqrt{30}}) \\ & =𝑃(\frac{2}{\sqrt{30}}<𝑍<\frac{5}{\sqrt{30}}) \\ & ≈𝑃(0.37<𝑍<0.91) \\ & =𝑃(𝑍<0.91)−𝑃(𝑍<0.37) \\ & =Φ(0.91)−Φ(0.37)\end{aligned}
 
 
 $$
@@ -162,7 +162,7 @@ Therefore,
 $$
 
 
-\begin{aligned}𝑃(102<\overset{𝑋}{}<105) & =Φ(0.91)−Φ(0.37) \\ & =0.8186−0.6443 \\ & =0.1743.\end{aligned}
+\begin{aligned}𝑃(102<\overline{X}<105) & =Φ(0.91)−Φ(0.37) \\ & =0.8186−0.6443 \\ & =0.1743.\end{aligned}
 
 
 $$
@@ -200,7 +200,7 @@ Therefore, by the CLT, we have that the distribution of the sample mean can be a
 $$
 
 
-\begin{aligned}\overset{𝑋}{} & ∼𝑁\,(𝜇,\frac{𝜎^{2}}{𝑛}) \\ & ∼𝑁\,(0,\frac{7.4}{185}) \\ & ∼𝑁(0,0.04).\end{aligned}
+\begin{aligned}\overline{X} & ∼𝑁\,(𝜇,\frac{𝜎^{2}}{𝑛}) \\ & ∼𝑁\,(0,\frac{7.4}{185}) \\ & ∼𝑁(0,0.04).\end{aligned}
 
 
 $$
@@ -210,7 +210,7 @@ We want to find $P(|\overline{X}| \gt 0.1).$ So, we convert $\overline{X}$ to a 
 $$
 
 
-\begin{aligned}𝑃(|\overset{𝑋}{}|>0.1) & =𝑃(\overset{𝑋}{}<−0.1)+𝑃(\overset{𝑋}{}>0.1) \\ & ≈𝑃(𝑍<\frac{−0.1−0}{\sqrt{0.04}})+𝑃(𝑍>\frac{0.1−0}{\sqrt{0.04}}) \\ & =𝑃(𝑍<−0.5)+𝑃(𝑍>0.5) \\ & =𝑃(𝑍<−0.5)+1−𝑃(𝑍<0.5) \\ & =1+Φ(−0.5)−Φ(0.5).\end{aligned}
+\begin{aligned}𝑃(|\overline{X}|>0.1) & =𝑃(\overline{X}<−0.1)+𝑃(\overline{X}>0.1) \\ & ≈𝑃(𝑍<\frac{−0.1−0}{\sqrt{0.04}})+𝑃(𝑍>\frac{0.1−0}{\sqrt{0.04}}) \\ & =𝑃(𝑍<−0.5)+𝑃(𝑍>0.5) \\ & =𝑃(𝑍<−0.5)+1−𝑃(𝑍<0.5) \\ & =1+Φ(−0.5)−Φ(0.5).\end{aligned}
 
 
 $$
@@ -230,7 +230,7 @@ Therefore, we conclude that
 $$
 
 
-\begin{aligned}𝑃(|\overset{𝑋}{}|>0.1) & =1+Φ(−0.5)−Φ(0.5) \\ & =1+(1−Φ(0.5))−Φ(0.5) \\ & =2−2Φ(0.5) \\ & =2(1−Φ(0.5)).\end{aligned}
+\begin{aligned}𝑃(|\overline{X}|>0.1) & =1+Φ(−0.5)−Φ(0.5) \\ & =1+(1−Φ(0.5))−Φ(0.5) \\ & =2−2Φ(0.5) \\ & =2(1−Φ(0.5)).\end{aligned}
 
 
 $$
@@ -278,7 +278,7 @@ Therefore, by the CLT, we have that the distribution of the sample mean can be a
 $$
 
 
-\begin{aligned}\overset{𝑋}{} & ∼𝑁\,(𝜇,\frac{𝜎^{2}}{𝑛}) \\ & ∼𝑁\,(2,\frac{0.5}{100}) \\ & ∼𝑁(2,0.005).\end{aligned}
+\begin{aligned}\overline{X} & ∼𝑁\,(𝜇,\frac{𝜎^{2}}{𝑛}) \\ & ∼𝑁\,(2,\frac{0.5}{100}) \\ & ∼𝑁(2,0.005).\end{aligned}
 
 
 $$
@@ -288,7 +288,7 @@ We want to find $P(\overline{X}>1.9).$ So, we convert $\overline{X}$ to a standa
 $$
 
 
-\begin{aligned}𝑃(\overset{𝑋}{}>1.9) & =𝑃(𝑍>\frac{1.9−2}{\sqrt{0.005}}) \\ & ≈𝑃(𝑍>−1.41).\end{aligned}
+\begin{aligned}𝑃(\overline{X}>1.9) & =𝑃(𝑍>\frac{1.9−2}{\sqrt{0.005}}) \\ & ≈𝑃(𝑍>−1.41).\end{aligned}
 
 
 $$
@@ -318,7 +318,7 @@ Therefore,
 $$
 
 
-\begin{aligned}𝑃(\overset{𝑋}{}>1.9) & =1−Φ(−1.41) \\ & =1−0.0793 \\ & =0.9207.\end{aligned}
+\begin{aligned}𝑃(\overline{X}>1.9) & =1−Φ(−1.41) \\ & =1−0.0793 \\ & =0.9207.\end{aligned}
 
 
 $$

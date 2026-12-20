@@ -206,7 +206,7 @@ and computing the derivative, we get
 $$
 
 
-\begin{aligned}𝑓^{′}(𝑥) & =\frac{d}{d𝑥}(\sqrt[√𝑥]{3}) \\ & =\frac{d}{d𝑥}(𝑥^{1/3}) \\ & =\frac{1}{3\sqrt[√𝑥^{2}]{3}},\end{aligned}
+\begin{aligned}𝑓^{′}(𝑥) & =\frac{d}{d𝑥}(\sqrt[3]{𝑥}) \\ & =\frac{d}{d𝑥}(𝑥^{1/3}) \\ & =\frac{1}{3\sqrt[3]{𝑥^{2}}},\end{aligned}
 
 
 $$
@@ -236,7 +236,7 @@ We can approximate $\sqrt[3]{9}$ by evaluating the tangent line approximation at
 $$
 
 
-\begin{aligned}\sqrt[√9]{3} & ≈𝐿(9) \\ & =2+\frac{1}{12}(9−8) \\ & =2+\frac{1}{12}(1) \\ & =\frac{25}{12}.\end{aligned}
+\begin{aligned}\sqrt[3]{9} & ≈𝐿(9) \\ & =2+\frac{1}{12}(9−8) \\ & =2+\frac{1}{12}(1) \\ & =\frac{25}{12}.\end{aligned}
 
 
 $$

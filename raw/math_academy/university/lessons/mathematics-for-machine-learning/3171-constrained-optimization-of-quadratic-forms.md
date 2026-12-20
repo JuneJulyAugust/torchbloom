@@ -42,7 +42,7 @@ As a result,
 $$
 
 
-\begin{aligned}𝑄(𝐱) & =2𝑥_{21}+4𝑥_{22} \\ & ≤4𝑥_{21}+4𝑥_{22} \\ & =4(𝑥_{21}+𝑥_{22}).\end{aligned}
+\begin{aligned}𝑄(𝐱) & =2x_{1}^{2}+4x_{2}^{2} \\ & ≤4x_{1}^{2}+4x_{2}^{2} \\ & =4(x_{1}^{2}+x_{2}^{2}).\end{aligned}
 
 
 $$
@@ -52,7 +52,7 @@ Now, recall that $\| \mathbf{x} \| = 1$ is equivalent to $x_1^2 + x_2^2 =1.$ So,
 $$
 
 
-\begin{aligned}4(𝑥_{21}+𝑥_{22})=4(1)=4,\end{aligned}
+\begin{aligned}4(x_{1}^{2}+x_{2}^{2})=4(1)=4,\end{aligned}
 
 
 $$
@@ -74,7 +74,7 @@ Indeed, we can. Setting $[\begin{aligned}0 & 1\end{aligned}]$ we get
 $$
 
 
-\begin{aligned}𝑄(𝐱) & =2𝑥_{21}+4𝑥_{22} \\ & =2(0)^{2}+4(1)^{2} \\ & =4.\end{aligned}
+\begin{aligned}𝑄(𝐱) & =2x_{1}^{2}+4x_{2}^{2} \\ & =2(0)^{2}+4(1)^{2} \\ & =4.\end{aligned}
 
 
 $$
@@ -108,7 +108,7 @@ As a result,
 $$
 
 
-\begin{aligned}𝑄(𝐱) & =2𝑥_{21}−5𝑥_{22}+3𝑥_{23} \\ & ≤3𝑥_{21}+3𝑥_{22}+3𝑥_{23} \\ & =3(𝑥_{21}+𝑥_{22}+𝑥_{23}).\end{aligned}
+\begin{aligned}𝑄(𝐱) & =2x_{1}^{2}−5x_{2}^{2}+3x_{3}^{2} \\ & ≤3x_{1}^{2}+3x_{2}^{2}+3x_{3}^{2} \\ & =3(x_{1}^{2}+x_{2}^{2}+x_{3}^{2}).\end{aligned}
 
 
 $$
@@ -118,7 +118,7 @@ Now, recall that $\| \mathbf{x} \| = 1$ is equivalent to $x_1^2 + x_2^2 + x_3^2 
 $$
 
 
-\begin{aligned}3(𝑥_{21}+𝑥_{22}+𝑥_{23})=3(1)=3,\end{aligned}
+\begin{aligned}3(x_{1}^{2}+x_{2}^{2}+x_{3}^{2})=3(1)=3,\end{aligned}
 
 
 $$
@@ -132,7 +132,7 @@ Notice that when $[\begin{aligned}0 & 0 & 1\end{aligned}]$ we get
 $$
 
 
-\begin{aligned}𝑄(𝐱) & =2𝑥_{21}−5𝑥_{22}+3𝑥_{23} \\ & =2(0)^{2}−5(0)^{2}+3(1)^{2} \\ & =3.\end{aligned}
+\begin{aligned}𝑄(𝐱) & =2x_{1}^{2}−5x_{2}^{2}+3x_{3}^{2} \\ & =2(0)^{2}−5(0)^{2}+3(1)^{2} \\ & =3.\end{aligned}
 
 
 $$
@@ -162,7 +162,7 @@ As a result,
 $$
 
 
-\begin{aligned}𝑄(𝐱) & =5𝑥_{21}−4𝑥_{22}−6𝑥_{23} \\ & ≥−6𝑥_{21}−6𝑥_{22}−6𝑥_{23} \\ & =−6(𝑥_{21}+𝑥_{22}+𝑥_{23}).\end{aligned}
+\begin{aligned}𝑄(𝐱) & =5x_{1}^{2}−4x_{2}^{2}−6x_{3}^{2} \\ & ≥−6x_{1}^{2}−6x_{2}^{2}−6x_{3}^{2} \\ & =−6(x_{1}^{2}+x_{2}^{2}+x_{3}^{2}).\end{aligned}
 
 
 $$
@@ -172,7 +172,7 @@ Now, recall that $\| \mathbf{x} \| = 1$ is equivalent to $x_1^2 + x_2^2 + x_3^2 
 $$
 
 
-\begin{aligned}−6(𝑥_{21}+𝑥_{22}+𝑥_{23})=−6(1)=−6.\end{aligned}
+\begin{aligned}−6(x_{1}^{2}+x_{2}^{2}+x_{3}^{2})=−6(1)=−6.\end{aligned}
 
 
 $$
@@ -186,7 +186,7 @@ Notice that when $[\begin{aligned}0 & 0 & 1\end{aligned}]$ we get
 $$
 
 
-\begin{aligned}𝑄(𝐱) & =5𝑥_{21}−4𝑥_{22}−6𝑥_{23} \\ & =5(0)^{2}−4(0)^{2}−6(1)^{2} \\ & =−6.\end{aligned}
+\begin{aligned}𝑄(𝐱) & =5x_{1}^{2}−4x_{2}^{2}−6x_{3}^{2} \\ & =5(0)^{2}−4(0)^{2}−6(1)^{2} \\ & =−6.\end{aligned}
 
 
 $$

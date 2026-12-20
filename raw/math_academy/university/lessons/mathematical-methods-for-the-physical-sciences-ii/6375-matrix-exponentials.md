@@ -466,7 +466,7 @@ To prove the formula, we differentiate the series above term-by-term:
 $$
 
 
-\begin{aligned}\frac{d}{d𝑡}(𝑒^{𝐴𝑡}) & =\underset{\underset{𝑘=1}{∑}}{\overset{}{∞}}\frac{𝐴^{𝑘}⋅𝑘𝑡^{𝑘−1}}{𝑘!} \\ & =\underset{\underset{𝑘=1}{∑}}{\overset{}{∞}}\frac{𝐴^{𝑘}𝑡^{𝑘−1}}{(𝑘−1)!} \\ & =𝐴\underset{\underset{𝑘=1}{∑}}{\overset{}{∞}}\frac{𝐴^{𝑘−1}𝑡^{𝑘−1}}{(𝑘−1)!} \\ & =𝐴\underset{\underset{𝑗=0}{∑}}{\overset{}{∞}}\frac{𝐴^{𝑗}𝑡^{𝑗}}{𝑗!} \\ & =𝐴\,𝑒^{𝐴𝑡}\end{aligned}
+\begin{aligned}\frac{d}{d𝑡}(𝑒^{𝐴𝑡}) & =\sum_{k=1}^{∞}\frac{𝐴^{𝑘}⋅𝑘𝑡^{𝑘−1}}{𝑘!} \\ & =\sum_{k=1}^{∞}\frac{𝐴^{𝑘}𝑡^{𝑘−1}}{(𝑘−1)!} \\ & =𝐴\sum_{k=1}^{∞}\frac{𝐴^{𝑘−1}𝑡^{𝑘−1}}{(𝑘−1)!} \\ & =𝐴\sum_{j=0}^{∞}\frac{𝐴^{𝑗}𝑡^{𝑗}}{𝑗!} \\ & =𝐴\,𝑒^{𝐴𝑡}\end{aligned}
 
 
 $$

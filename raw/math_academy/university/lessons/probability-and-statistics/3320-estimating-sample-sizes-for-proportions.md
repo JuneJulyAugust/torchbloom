@@ -183,7 +183,7 @@ into the inequality for $n,$ we obtain
 $$
 
 
-\begin{aligned}𝑛 & ≥\frac{𝑧_{2𝛼/2}\,\overset{\,𝑝}{ˆ}(1−\overset{\,𝑝}{ˆ})}{𝜀^{2}} \\ & =\frac{(1.96)^{2}\,0.84(1−0.84)}{(0.06)^{2}} \\ & =143.42\end{aligned}
+\begin{aligned}𝑛 & ≥\frac{𝑧_{2𝛼/2}\,\hat{\,p}(1−\hat{\,p})}{𝜀^{2}} \\ & =\frac{(1.96)^{2}\,0.84(1−0.84)}{(0.06)^{2}} \\ & =143.42\end{aligned}
 
 
 $$
@@ -245,7 +245,7 @@ into our inequality for $n,$ we finally arrive at
 $$
 
 
-\begin{aligned}𝑛 & ≥\frac{𝑧_{2𝛼/2}\,\overset{\,𝑝}{ˆ}(1−\overset{\,𝑝}{ˆ})}{𝜀^{2}} \\ & =\frac{(1.96)^{2}}{(0.03)^{2}}⋅\frac{1}{4} \\ & ≈1067.11.\end{aligned}
+\begin{aligned}𝑛 & ≥\frac{𝑧_{2𝛼/2}\,\hat{\,p}(1−\hat{\,p})}{𝜀^{2}} \\ & =\frac{(1.96)^{2}}{(0.03)^{2}}⋅\frac{1}{4} \\ & ≈1067.11.\end{aligned}
 
 
 $$
@@ -451,7 +451,7 @@ into the inequality for $n,$ we obtain
 $$
 
 
-\begin{aligned}𝑛 & ≥\frac{𝑧_{2𝛼/2}\,\overset{\,𝑝}{ˆ}(1−\overset{\,𝑝}{ˆ})}{𝜀^{2}} \\ & =\frac{(2.326)^{2}\,0.24}{(0.04)^{2}} \\ & =811.54.\end{aligned}
+\begin{aligned}𝑛 & ≥\frac{𝑧_{2𝛼/2}\,\hat{\,p}(1−\hat{\,p})}{𝜀^{2}} \\ & =\frac{(2.326)^{2}\,0.24}{(0.04)^{2}} \\ & =811.54.\end{aligned}
 
 
 $$
@@ -515,7 +515,7 @@ So, we have
 $$
 
 
-\begin{aligned}𝑛_{1} & =\frac{𝑧_{2𝛼/2}\,\overset{\,𝑝}{ˆ}(1−\overset{\,𝑝}{ˆ})}{𝜀_{21}}, \\ 𝑛_{2} & =\frac{𝑧_{2𝛼/2}\,\overset{\,𝑝}{ˆ}(1−\overset{\,𝑝}{ˆ})}{𝜀_{22}}, \\ \frac{𝑛_{1}}{𝑛_{2}} & =\frac{𝜀_{22}}{𝜀_{21}} \\ & =(\frac{𝜀_{2}}{𝜀_{1}})^{2} \\ & =(\frac{1}{2})^{2} \\ & =\frac{1}{4}.\end{aligned}
+\begin{aligned}𝑛_{1} & =\frac{𝑧_{2𝛼/2}\,\hat{\,p}(1−\hat{\,p})}{𝜀_{21}}, \\ 𝑛_{2} & =\frac{𝑧_{2𝛼/2}\,\hat{\,p}(1−\hat{\,p})}{𝜀_{22}}, \\ \frac{𝑛_{1}}{𝑛_{2}} & =\frac{𝜀_{22}}{𝜀_{21}} \\ & =(\frac{𝜀_{2}}{𝜀_{1}})^{2} \\ & =(\frac{1}{2})^{2} \\ & =\frac{1}{4}.\end{aligned}
 
 
 $$
@@ -581,7 +581,7 @@ So, we have
 $$
 
 
-\begin{aligned}𝑛_{1} & =\frac{𝑧_{20.05}\,\overset{\,𝑝}{ˆ}(1−\overset{\,𝑝}{ˆ})}{𝜀_{21}}, \\ 𝑛_{2} & =\frac{𝑧_{20.005}\,\overset{\,𝑝}{ˆ}(1−\overset{\,𝑝}{ˆ})}{𝜀_{22}}, \\ \frac{𝑛_{2}}{𝑛_{1}} & =\frac{𝑧_{20.005}}{𝑧_{20.05}}\end{aligned}
+\begin{aligned}𝑛_{1} & =\frac{𝑧_{20.05}\,\hat{\,p}(1−\hat{\,p})}{𝜀_{21}}, \\ 𝑛_{2} & =\frac{𝑧_{20.005}\,\hat{\,p}(1−\hat{\,p})}{𝜀_{22}}, \\ \frac{𝑛_{2}}{𝑛_{1}} & =\frac{𝑧_{20.005}}{𝑧_{20.05}}\end{aligned}
 
 
 $$

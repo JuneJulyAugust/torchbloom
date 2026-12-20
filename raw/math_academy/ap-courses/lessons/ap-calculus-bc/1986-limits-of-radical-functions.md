@@ -183,7 +183,7 @@ We substitute $x=-3$ into the expression, and get
 $$
 
 
-\begin{aligned}\underset{𝑥→−3}{lim}\sqrt[√3𝑥−2𝑥^{2}]{3} & =\sqrt[√3(−3)−2(−3)^{2}]{3} \\ & =\sqrt[√−9−18]{3} \\ & =\sqrt[√−27]{3} \\ & =−3.\end{aligned}
+\begin{aligned}\underset{𝑥→−3}{lim}\sqrt[3]{3𝑥−2𝑥^{2}} & =\sqrt[3]{3(−3)−2(−3)^{2}} \\ & =\sqrt[3]{−9−18} \\ & =\sqrt[3]{−27} \\ & =−3.\end{aligned}
 
 
 $$

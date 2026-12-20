@@ -80,7 +80,7 @@ we can calculate $\textrm E[X]$ and $\text{Var}[X]$ using the properties of mean
 $$
 
 
-\begin{aligned}E[𝑋] & =E[𝑛\overset{𝑋}{}] \\ & =𝑛⋅E[\overset{𝑋}{}] \\ & =𝑛𝜇 \\ Var[𝑋] & =Var[𝑛\overset{𝑋}{}] \\ & =𝑛^{2}⋅Var[\overset{𝑋}{}] \\ & =𝑛^{2}⋅\frac{𝜎^{2}}{𝑛} \\ & =𝑛𝜎^{2}\end{aligned}
+\begin{aligned}E[𝑋] & =E[𝑛\overline{X}] \\ & =𝑛⋅E[\overline{X}] \\ & =𝑛𝜇 \\ Var[𝑋] & =Var[𝑛\overline{X}] \\ & =𝑛^{2}⋅Var[\overline{X}] \\ & =𝑛^{2}⋅\frac{𝜎^{2}}{𝑛} \\ & =𝑛𝜎^{2}\end{aligned}
 
 
 $$
@@ -232,7 +232,7 @@ Therefore, for the approximate distribution of the sample mean $\overline{X},$ w
 $$
 
 
-\begin{aligned}\overset{𝑋}{} & ∼𝑁\,(𝜇,\frac{𝜎^{2}}{𝑛}) \\ & ∼𝑁(\frac{45}{4},\,\frac{99}{16}⋅\frac{1}{66}) \\ & ∼𝑁(\frac{45}{4},\frac{3}{32}).\end{aligned}
+\begin{aligned}\overline{X} & ∼𝑁\,(𝜇,\frac{𝜎^{2}}{𝑛}) \\ & ∼𝑁(\frac{45}{4},\,\frac{99}{16}⋅\frac{1}{66}) \\ & ∼𝑁(\frac{45}{4},\frac{3}{32}).\end{aligned}
 
 
 $$
@@ -372,7 +372,7 @@ Therefore, for the approximate distribution of the sample mean $\overline{X},$ w
 $$
 
 
-\begin{aligned}\overset{𝑋}{} & ∼𝑁\,(𝜇,\frac{𝜎^{2}}{𝑛}) \\ & ∼𝑁\,(12,\frac{12}{60}) \\ & ∼𝑁\,(12,\frac{1}{5}).\end{aligned}
+\begin{aligned}\overline{X} & ∼𝑁\,(𝜇,\frac{𝜎^{2}}{𝑛}) \\ & ∼𝑁\,(12,\frac{12}{60}) \\ & ∼𝑁\,(12,\frac{1}{5}).\end{aligned}
 
 
 $$

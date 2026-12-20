@@ -63,7 +63,7 @@ Therefore,
 $$
 
 
-\begin{aligned}∫_{𝑎−𝑎}𝑓(𝑥)\,d𝑥 & =𝐴+𝐴 \\ & =2𝐴 \\ & =2∫_{𝑎0}𝑓(𝑥)\,d𝑥.\end{aligned}
+\begin{aligned}\int_{-a}^{a}𝑓(𝑥)\,d𝑥 & =𝐴+𝐴 \\ & =2𝐴 \\ & =2\int_{0}^{a}𝑓(𝑥)\,d𝑥.\end{aligned}
 
 
 $$
@@ -106,9 +106,9 @@ Simplify the integral $\displaystyle \int_{-2}^2 x \sin{x} \, \textrm dx$ using 
 
 Recall the following:
 
-- a function $f(x)$ is ** if $f(-x) = f(x)$
+- a function $f(x)$ is **even** if $f(-x) = f(x)$
 
-- a function $f(x)$ is ** if $f(-x) = -f(x)$
+- a function $f(x)$ is **odd** if $f(-x) = -f(x)$
 
 Moreover, for any even function $f(x),$ the graph of $y=f(x)$ is symmetric across the $y$-axis, so we have
 
@@ -194,9 +194,9 @@ Which of the following integrals evaluate to zero due to symmetry?
 
 Recall the following:
 
-- a function $f(x)$ is ** if $f(-x) = f(x)$
+- a function $f(x)$ is **even** if $f(-x) = f(x)$
 
-- a function $f(x)$ is ** if $f(-x) = -f(x)$
+- a function $f(x)$ is **odd** if $f(-x) = -f(x)$
 
 Moreover, for any odd function $f(x),$ the graph of $y=f(x)$ has rotational symmetry of order $2$ about the origin, so we have
 
@@ -228,9 +228,9 @@ Given that $\displaystyle \int_{0}^{1} x\cos x \, \textrm dx = A,$ what is the v
 
 Recall the following:
 
-- a function $f(x)$ is ** if $f(-x) = f(x)$
+- a function $f(x)$ is **even** if $f(-x) = f(x)$
 
-- a function $f(x)$ is ** if $f(-x) = -f(x)$
+- a function $f(x)$ is **odd** if $f(-x) = -f(x)$
 
 Moreover, for any odd function $f(x),$ the graph of $y=f(x)$ has rotational symmetry of order $2$ about the origin, so we have
 
@@ -267,7 +267,7 @@ Finally, using the adjacent intervals rule for integration, we obtain
 $$
 
 
-\begin{aligned}∫_{1−1}𝑥cos⁡𝑥\,d𝑥 & =0 \\ ∫_{0−1}𝑥cos⁡𝑥\,d𝑥+∫_{10}𝑥cos⁡𝑥\,d𝑥 & =0 \\ ∫_{0−1}𝑥cos⁡𝑥\,d𝑥+𝐴 & =0 \\ ∫_{0−1}𝑥cos⁡𝑥\,d𝑥 & =−𝐴.\end{aligned}
+\begin{aligned}\int_{-1}^{1}𝑥cos⁡𝑥\,d𝑥 & =0 \\ \int_{-1}^{0}𝑥cos⁡𝑥\,d𝑥+\int_{0}^{1}𝑥cos⁡𝑥\,d𝑥 & =0 \\ \int_{-1}^{0}𝑥cos⁡𝑥\,d𝑥+𝐴 & =0 \\ \int_{-1}^{0}𝑥cos⁡𝑥\,d𝑥 & =−𝐴.\end{aligned}
 
 
 $$

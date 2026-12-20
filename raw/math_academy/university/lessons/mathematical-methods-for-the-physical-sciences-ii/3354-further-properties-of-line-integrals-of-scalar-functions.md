@@ -163,7 +163,7 @@ Therefore, the expression for our line integral is
 $$
 
 
-\begin{aligned}∫_{𝐶}\,d𝑠 & =∫_{𝜃_{2}𝜃_{1}}^{}\sqrt{𝑟^{2}+(\frac{d𝑟}{d𝜃})^{2}}\,d𝜃 \\ & =∫_{𝜋0}\sqrt{(1−sin⁡𝜃)^{2}+(−cos⁡𝜃)^{2}}\,d𝜃 \\ & =∫_{𝜋0}\sqrt{1−2sin⁡𝜃+sin^{2}⁡𝜃+cos^{2}⁡𝜃}\,d𝜃 \\ & =∫_{𝜋0}\sqrt{2−2sin⁡𝜃}\,d𝜃 \\ & =\sqrt{2}∫_{𝜋0}\sqrt{1−sin⁡𝜃}\,d𝜃\,.\end{aligned}
+\begin{aligned}∫_{𝐶}\,d𝑠 & =\int_{\theta _{1}}^{\theta _{2}}\sqrt{𝑟^{2}+(\frac{d𝑟}{d𝜃})^{2}}\,d𝜃 \\ & =\int_{0}^{\pi}\sqrt{(1−sin⁡𝜃)^{2}+(−cos⁡𝜃)^{2}}\,d𝜃 \\ & =\int_{0}^{\pi}\sqrt{1−2sin⁡𝜃+sin^{2}⁡𝜃+cos^{2}⁡𝜃}\,d𝜃 \\ & =\int_{0}^{\pi}\sqrt{2−2sin⁡𝜃}\,d𝜃 \\ & =\sqrt{2}\int_{0}^{\pi}\sqrt{1−sin⁡𝜃}\,d𝜃\,.\end{aligned}
 
 
 $$
@@ -223,7 +223,7 @@ Therefore, we evaluate our line integral as follows:
 $$
 
 
-\begin{aligned}𝐿 & =∫_{𝜃_{2}𝜃_{1}}^{}\sqrt{𝑟^{2}+(\frac{d𝑟}{d𝜃})^{2}}\,d𝜃 \\ & =∫_{𝜋0}\sqrt{4(1+sin⁡𝜃)^{2}+4(cos⁡𝜃)^{2}}\,d𝜃 \\ & =2∫_{𝜋0}\sqrt{1+2sin⁡𝜃+sin^{2}⁡𝜃+cos^{2}⁡𝜃}\,d𝜃 \\ & =2∫_{𝜋0}\sqrt{1+2sin⁡𝜃+1}\,d𝜃 \\ & =2∫_{𝜋0}\sqrt{2+2sin⁡𝜃}\,d𝜃 \\ & =2\sqrt{2}∫_{𝜋0}\sqrt{1+sin⁡𝜃}\,d𝜃\end{aligned}
+\begin{aligned}𝐿 & =\int_{\theta _{1}}^{\theta _{2}}\sqrt{𝑟^{2}+(\frac{d𝑟}{d𝜃})^{2}}\,d𝜃 \\ & =\int_{0}^{\pi}\sqrt{4(1+sin⁡𝜃)^{2}+4(cos⁡𝜃)^{2}}\,d𝜃 \\ & =2\int_{0}^{\pi}\sqrt{1+2sin⁡𝜃+sin^{2}⁡𝜃+cos^{2}⁡𝜃}\,d𝜃 \\ & =2\int_{0}^{\pi}\sqrt{1+2sin⁡𝜃+1}\,d𝜃 \\ & =2\int_{0}^{\pi}\sqrt{2+2sin⁡𝜃}\,d𝜃 \\ & =2\sqrt{2}\int_{0}^{\pi}\sqrt{1+sin⁡𝜃}\,d𝜃\end{aligned}
 
 
 $$
@@ -243,7 +243,7 @@ Rewriting our integral using the above identities, we can evaluate it as follows
 $$
 
 
-\begin{aligned}𝐿 & =2\sqrt{2}∫_{𝜋0}\sqrt{1+sin⁡𝜃}\,d𝜃 \\ & =2\sqrt{2}∫_{𝜋0}\sqrt{sin^{2}⁡(\frac{𝜃}{2})+cos^{2}⁡(\frac{𝜃}{2})+2sin⁡(\frac{𝜃}{2})cos⁡(\frac{𝜃}{2})}\,d𝜃 \\ & =2\sqrt{2}∫_{𝜋0}\sqrt{(sin⁡(\frac{𝜃}{2})+cos⁡(\frac{𝜃}{2}))^{2}}\,d𝜃 \\ & =2\sqrt{2}∫_{𝜋0}sin⁡(\frac{𝜃}{2})+cos⁡(\frac{𝜃}{2})\,d𝜃 \\ & =4\sqrt{2}[−cos⁡(\frac{𝜃}{2})+sin⁡(\frac{𝜃}{2})]_{𝜋0} \\ & =4\sqrt{2}(−cos⁡(\frac{𝜋}{2})+sin⁡(\frac{𝜋}{2}))−(−cos⁡(0)+sin⁡(0)) \\ & =4\sqrt{2}((0+1)−(−1+0)) \\ & =8\sqrt{2}\end{aligned}
+\begin{aligned}𝐿 & =2\sqrt{2}\int_{0}^{\pi}\sqrt{1+sin⁡𝜃}\,d𝜃 \\ & =2\sqrt{2}\int_{0}^{\pi}\sqrt{sin^{2}⁡(\frac{𝜃}{2})+cos^{2}⁡(\frac{𝜃}{2})+2sin⁡(\frac{𝜃}{2})cos⁡(\frac{𝜃}{2})}\,d𝜃 \\ & =2\sqrt{2}\int_{0}^{\pi}\sqrt{(sin⁡(\frac{𝜃}{2})+cos⁡(\frac{𝜃}{2}))^{2}}\,d𝜃 \\ & =2\sqrt{2}\int_{0}^{\pi}sin⁡(\frac{𝜃}{2})+cos⁡(\frac{𝜃}{2})\,d𝜃 \\ & =4\sqrt{2}[−cos⁡(\frac{𝜃}{2})+sin⁡(\frac{𝜃}{2})]_{0}^{\pi} \\ & =4\sqrt{2}(−cos⁡(\frac{𝜋}{2})+sin⁡(\frac{𝜋}{2}))−(−cos⁡(0)+sin⁡(0)) \\ & =4\sqrt{2}((0+1)−(−1+0)) \\ & =8\sqrt{2}\end{aligned}
 
 
 $$

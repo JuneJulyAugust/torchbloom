@@ -344,7 +344,7 @@ $$
 
 
 
-\begin{aligned}\underset{𝑥∈𝑆}{∑}𝑓(𝑥) & =\underset{\underset{𝑥=1}{∑}}{\overset{}{∞}}𝑝(1−𝑝)^{𝑥−1} \\ & =\frac{𝑝}{1−(1−𝑝)} \\ & =\frac{𝑝}{𝑝} \\ & =1\end{aligned}
+\begin{aligned}\underset{𝑥∈𝑆}{∑}𝑓(𝑥) & =\sum_{x=1}^{∞}𝑝(1−𝑝)^{𝑥−1} \\ & =\frac{𝑝}{1−(1−𝑝)} \\ & =\frac{𝑝}{𝑝} \\ & =1\end{aligned}
 
 
 

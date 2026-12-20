@@ -79,7 +79,7 @@ We can simplify the right-hand side of our equivalence using De Morgan's law for
 $$
 
 
-\begin{aligned}𝑥∉(𝐵∖𝐴) & \,⇔\,¬[(𝑥∈𝐵)∧(𝑥∉𝐴)] \\ & \,⇔\,¬(𝑥∈𝐵)∨¬(𝑥∉𝐴) \\ & \,⇔\,(𝑥∉𝐵)∨(𝑥∈𝐴) \\ & \,⇔\,(𝑥∈\overset{𝐵}{})∨(𝑥∈𝐴) \\ & \,⇔\,(𝑥∈𝑈∖𝐵)∨(𝑥∈𝐴)\end{aligned}
+\begin{aligned}𝑥∉(𝐵∖𝐴) & \,⇔\,¬[(𝑥∈𝐵)∧(𝑥∉𝐴)] \\ & \,⇔\,¬(𝑥∈𝐵)∨¬(𝑥∉𝐴) \\ & \,⇔\,(𝑥∉𝐵)∨(𝑥∈𝐴) \\ & \,⇔\,(𝑥∈\overline{B})∨(𝑥∈𝐴) \\ & \,⇔\,(𝑥∈𝑈∖𝐵)∨(𝑥∈𝐴)\end{aligned}
 
 
 $$
@@ -125,7 +125,7 @@ Now, we express the set operations as logical operations and simplify (if possib
 $$
 
 
-\begin{aligned}𝑥∈\overset{𝐴∖\overset{𝐵}{}\, & ⇔\,𝑥∉𝐴∖\overset{𝐵}{} \\ \, & ⇔\,¬(𝑥∈𝐴∖\overset{𝐵}{}) \\ \, & ⇔\,¬((𝑥∈𝐴)∧(𝑥∉\overset{𝐵}{})) \\ \, & ⇔\,¬((𝑥∈𝐴)∧(𝑥∈𝐵)) \\ \, & ⇔\,¬(𝑥∈𝐴)∨¬(𝑥∈𝐵) \\ \, & ⇔\,(𝑥∉𝐴)∨(𝑥∉𝐵) \\ \, & ⇔\,𝑥∉𝐴∨𝑥∉𝐵\end{aligned}
+\begin{aligned}𝑥∈\overline{A\setminus\overline{B}}\, & ⇔\,𝑥∉𝐴∖\overline{B} \\ \, & ⇔\,¬(𝑥∈𝐴∖\overline{B}) \\ \, & ⇔\,¬((𝑥∈𝐴)∧(𝑥∉\overline{B})) \\ \, & ⇔\,¬((𝑥∈𝐴)∧(𝑥∈𝐵)) \\ \, & ⇔\,¬(𝑥∈𝐴)∨¬(𝑥∈𝐵) \\ \, & ⇔\,(𝑥∉𝐴)∨(𝑥∉𝐵) \\ \, & ⇔\,𝑥∉𝐴∨𝑥∉𝐵\end{aligned}
 
 
 $$

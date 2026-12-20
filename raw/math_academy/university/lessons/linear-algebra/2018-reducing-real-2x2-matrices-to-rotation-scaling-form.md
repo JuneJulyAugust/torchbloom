@@ -263,7 +263,7 @@ while
 $$
 
 
-[\begin{aligned}Re(\overset{𝜆}{}) & Im(\overset{𝜆}{}) \\ −Im(\overset{𝜆}{}) & Re(\overset{𝜆}{})\end{aligned}]
+[\begin{aligned}Re(\overline{𝜆}) & Im(\overline{𝜆}) \\ −Im(\overline{𝜆}) & Re(\overline{𝜆})\end{aligned}]
 
 
 $$
@@ -275,7 +275,7 @@ Next, we find the real and imaginary parts of our eigenvector:
 $$
 
 
-\begin{aligned}\overset{𝐯}{} & =[\begin{matrix}2i \\ 7\end{matrix}]=\underset{Re(\overset{𝐯}{})}{\underset{}{[\begin{matrix}0 \\ 7\end{matrix}]}}+i\underset{Im(\overset{𝐯}{})}{\underset{}{[\begin{matrix}2 \\ 0\end{matrix}]}}\end{aligned}
+\begin{aligned}\overline{𝐯} & =[\begin{matrix}2i \\ 7\end{matrix}]=\underset{Re(\overline{𝐯})}{\underset{}{[\begin{matrix}0 \\ 7\end{matrix}]}}+i\underset{Im(\overline{𝐯})}{\underset{}{[\begin{matrix}2 \\ 0\end{matrix}]}}\end{aligned}
 
 
 $$
@@ -285,7 +285,7 @@ Finally, we can now construct $P\mathbin{:}$
 $$
 
 
-\begin{aligned}𝑃 & =\begin{matrix}| & | \\ Re(\overset{𝐯}{}) & Im(\overset{𝐯}{}) \\ | & |\end{matrix}=[\begin{matrix}0 & 2 \\ 7 & 0\end{matrix}].\end{aligned}
+\begin{aligned}𝑃 & =\begin{matrix}| & | \\ Re(\overline{𝐯}) & Im(\overline{𝐯}) \\ | & |\end{matrix}=[\begin{matrix}0 & 2 \\ 7 & 0\end{matrix}].\end{aligned}
 
 
 $$

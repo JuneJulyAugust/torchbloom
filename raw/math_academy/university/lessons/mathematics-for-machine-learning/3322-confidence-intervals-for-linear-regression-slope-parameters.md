@@ -374,7 +374,7 @@ We can show this is true using some straightforward manipulations of the summati
 $$
 
 
-\begin{aligned}𝑆_{𝑥𝑦} & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}(𝑥_{𝑖}−\overset{𝑥}{})(𝑦_{𝑖}−\overset{𝑦}{–}) \\ & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}(𝑥_{𝑖}−\overset{𝑥}{})𝑦_{𝑖}−\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}(𝑥_{𝑖}−\overset{𝑥}{})\overset{𝑦}{–} \\ & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}(𝑥_{𝑖}−\overset{𝑥}{})𝑦_{𝑖}−\overset{𝑦}{–}\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}(𝑥_{𝑖}−\overset{𝑥}{}) \\ & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}(𝑥_{𝑖}−\overset{𝑥}{})𝑦_{𝑖}−\overset{𝑦}{–}\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑥_{𝑖}+\overset{𝑦}{–}\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}\overset{𝑥}{} \\ & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}(𝑥_{𝑖}−\overset{𝑥}{})𝑦_{𝑖}−\overset{𝑦}{–}\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑥_{𝑖}+\overset{𝑦}{–}𝑛\overset{𝑥}{} \\ & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}(𝑥_{𝑖}−\overset{𝑥}{})𝑦_{𝑖}−\overset{𝑦}{–}\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑥_{𝑖}+\overset{𝑦}{–}\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑥_{𝑖} \\ & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}(𝑥_{𝑖}−\overset{𝑥}{})𝑦_{𝑖}.\end{aligned}
+\begin{aligned}𝑆_{𝑥𝑦} & =\sum_{i=1}^{n}(𝑥_{𝑖}−\overline{x})(𝑦_{𝑖}−\overline{y}) \\ & =\sum_{i=1}^{n}(𝑥_{𝑖}−\overline{x})𝑦_{𝑖}−\sum_{i=1}^{n}(𝑥_{𝑖}−\overline{x})\overline{y} \\ & =\sum_{i=1}^{n}(𝑥_{𝑖}−\overline{x})𝑦_{𝑖}−\overline{y}\sum_{i=1}^{n}(𝑥_{𝑖}−\overline{x}) \\ & =\sum_{i=1}^{n}(𝑥_{𝑖}−\overline{x})𝑦_{𝑖}−\overline{y}\sum_{i=1}^{n}𝑥_{𝑖}+\overline{y}\sum_{i=1}^{n}\overline{x} \\ & =\sum_{i=1}^{n}(𝑥_{𝑖}−\overline{x})𝑦_{𝑖}−\overline{y}\sum_{i=1}^{n}𝑥_{𝑖}+\overline{y}𝑛\overline{x} \\ & =\sum_{i=1}^{n}(𝑥_{𝑖}−\overline{x})𝑦_{𝑖}−\overline{y}\sum_{i=1}^{n}𝑥_{𝑖}+\overline{y}\sum_{i=1}^{n}𝑥_{𝑖} \\ & =\sum_{i=1}^{n}(𝑥_{𝑖}−\overline{x})𝑦_{𝑖}.\end{aligned}
 
 
 $$
@@ -384,7 +384,7 @@ Using our result for $S_{xy},$ we can write
 $$
 
 
-\begin{aligned}\overset{𝛽_{1}}{ˆ}=\frac{𝑆_{𝑥𝑦}}{𝑆_{𝑥𝑥}}=\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑘_{𝑖}𝑦_{𝑖}\end{aligned}
+\begin{aligned}\hat{𝛽_{1}}=\frac{𝑆_{𝑥𝑦}}{𝑆_{𝑥𝑥}}=\sum_{i=1}^{n}𝑘_{𝑖}𝑦_{𝑖}\end{aligned}
 
 
 $$

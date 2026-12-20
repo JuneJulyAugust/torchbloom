@@ -114,7 +114,7 @@ Finally, we can write the integral as
 $$
 
 
-\begin{aligned}\underset{𝐶}{∫}(𝑦^{2}−𝑥)\,d𝑠 & =∫_{𝜋/40}𝑓(𝑟cos⁡𝜃,𝑟sin⁡𝜃)\,\sqrt{𝑟^{2}+(\frac{d𝑟}{d𝜃})^{2}}\,d𝜃 \\ & =∫_{𝜋/40}−cos^{4}⁡𝜃⋅1⋅d𝜃 \\ & =−∫_{𝜋/40}cos^{4}⁡𝜃\,d𝜃.\end{aligned}
+\begin{aligned}\underset{𝐶}{∫}(𝑦^{2}−𝑥)\,d𝑠 & =\int_{0}^{\pi /4}𝑓(𝑟cos⁡𝜃,𝑟sin⁡𝜃)\,\sqrt{𝑟^{2}+(\frac{d𝑟}{d𝜃})^{2}}\,d𝜃 \\ & =\int_{0}^{\pi /4}−cos^{4}⁡𝜃⋅1⋅d𝜃 \\ & =−\int_{0}^{\pi /4}cos^{4}⁡𝜃\,d𝜃.\end{aligned}
 
 
 $$
@@ -184,7 +184,7 @@ Finally, we now evaluate the integral, as follows:
 $$
 
 
-\begin{aligned}\underset{𝐶}{∫}\frac{𝑥^{2}+𝑦^{2}}{𝑦^{2}}\,d𝑠 & =∫_{𝜋/2𝜋/6}𝑓(𝑟cos⁡𝜃,𝑟sin⁡𝜃)\,\sqrt{𝑟^{2}+(\frac{d𝑟}{d𝜃})^{2}}\,d𝜃 \\ & =∫_{𝜋/2𝜋/6}csc^{2}⁡𝜃⋅1⋅d𝜃 \\ & =∫_{𝜋/2𝜋/6}csc^{2}⁡𝜃\,d𝜃 \\ & =−cot⁡𝜃\,_{𝜋/2𝜋/6} \\ & =−(0−\sqrt{3}) \\ & =\sqrt{3}\end{aligned}
+\begin{aligned}\underset{𝐶}{∫}\frac{𝑥^{2}+𝑦^{2}}{𝑦^{2}}\,d𝑠 & =\int_{\pi /6}^{\pi /2}𝑓(𝑟cos⁡𝜃,𝑟sin⁡𝜃)\,\sqrt{𝑟^{2}+(\frac{d𝑟}{d𝜃})^{2}}\,d𝜃 \\ & =\int_{\pi /6}^{\pi /2}csc^{2}⁡𝜃⋅1⋅d𝜃 \\ & =\int_{\pi /6}^{\pi /2}csc^{2}⁡𝜃\,d𝜃 \\ & =−cot⁡𝜃\,\big|_{\pi /6}^{\pi /2} \\ & =−(0−\sqrt{3}) \\ & =\sqrt{3}\end{aligned}
 
 
 $$
@@ -254,7 +254,7 @@ We can now write the integral as
 $$
 
 
-\begin{aligned}\underset{𝐶}{∫}𝑥𝑦(1−𝑥^{2})\,d𝑠 & =∫_{𝜋/20}𝑓(𝑟cos⁡𝜃,𝑟sin⁡𝜃)\,\sqrt{𝑟^{2}+(\frac{d𝑟}{d𝜃})^{2}}\,d𝜃 \\ & =∫_{𝜋/20}cos^{3}⁡𝜃sin⁡𝜃(1−cos^{4}⁡𝜃)⋅1⋅d𝜃 \\ & =∫_{𝜋/20}cos^{3}⁡𝜃sin⁡𝜃(1−cos^{4}⁡𝜃)\,d𝜃.\end{aligned}
+\begin{aligned}\underset{𝐶}{∫}𝑥𝑦(1−𝑥^{2})\,d𝑠 & =\int_{0}^{\pi /2}𝑓(𝑟cos⁡𝜃,𝑟sin⁡𝜃)\,\sqrt{𝑟^{2}+(\frac{d𝑟}{d𝜃})^{2}}\,d𝜃 \\ & =\int_{0}^{\pi /2}cos^{3}⁡𝜃sin⁡𝜃(1−cos^{4}⁡𝜃)⋅1⋅d𝜃 \\ & =\int_{0}^{\pi /2}cos^{3}⁡𝜃sin⁡𝜃(1−cos^{4}⁡𝜃)\,d𝜃.\end{aligned}
 
 
 $$
@@ -264,7 +264,7 @@ We can solve this using the substitution $u=\cos\theta,$ $\textrm d u=-\sin\thet
 $$
 
 
-\begin{aligned}∫_{𝜋/20}cos^{3}⁡𝜃sin⁡𝜃(1−cos^{4}⁡𝜃)\,d𝜃 & =∫_{01}−𝑢^{3}(1−𝑢^{4})\,d𝑢 \\ & =∫_{10}(𝑢^{3}−𝑢^{7})\,d𝑢 \\ & =[\frac{𝑢^{4}}{4}−\frac{𝑢^{8}}{8}]_{10} \\ & =(\frac{1}{4}−\frac{1}{8})−0 \\ & =\frac{1}{8}\end{aligned}
+\begin{aligned}\int_{0}^{\pi /2}cos^{3}⁡𝜃sin⁡𝜃(1−cos^{4}⁡𝜃)\,d𝜃 & =\int_{1}^{0}−𝑢^{3}(1−𝑢^{4})\,d𝑢 \\ & =\int_{0}^{1}(𝑢^{3}−𝑢^{7})\,d𝑢 \\ & =[\frac{𝑢^{4}}{4}−\frac{𝑢^{8}}{8}]_{0}^{1} \\ & =(\frac{1}{4}−\frac{1}{8})−0 \\ & =\frac{1}{8}\end{aligned}
 
 
 $$

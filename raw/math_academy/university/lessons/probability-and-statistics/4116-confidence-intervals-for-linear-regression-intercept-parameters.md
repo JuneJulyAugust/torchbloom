@@ -372,7 +372,7 @@ We can show this is true using some straightforward manipulations of the summati
 $$
 
 
-\begin{aligned}𝑆_{𝑥𝑦} & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}(𝑥_{𝑖}−\overset{𝑥}{})(𝑦_{𝑖}−\overset{𝑦}{–}) \\ & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}(𝑥_{𝑖}−\overset{𝑥}{})𝑦_{𝑖}−\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}(𝑥_{𝑖}−\overset{𝑥}{})\overset{𝑦}{–} \\ & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}(𝑥_{𝑖}−\overset{𝑥}{})𝑦_{𝑖}−\overset{𝑦}{–}\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}(𝑥_{𝑖}−\overset{𝑥}{}) \\ & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}(𝑥_{𝑖}−\overset{𝑥}{})𝑦_{𝑖}−\overset{𝑦}{–}\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑥_{𝑖}+\overset{𝑦}{–}\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}\overset{𝑥}{} \\ & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}(𝑥_{𝑖}−\overset{𝑥}{})𝑦_{𝑖}−\overset{𝑦}{–}\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑥_{𝑖}+\overset{𝑦}{–}𝑛\overset{𝑥}{} \\ & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}(𝑥_{𝑖}−\overset{𝑥}{})𝑦_{𝑖}−\overset{𝑦}{–}\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑥_{𝑖}+\overset{𝑦}{–}\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑥_{𝑖} \\ & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}(𝑥_{𝑖}−\overset{𝑥}{})𝑦_{𝑖}.\end{aligned}
+\begin{aligned}𝑆_{𝑥𝑦} & =\sum_{i=1}^{n}(𝑥_{𝑖}−\overline{x})(𝑦_{𝑖}−\overline{y}) \\ & =\sum_{i=1}^{n}(𝑥_{𝑖}−\overline{x})𝑦_{𝑖}−\sum_{i=1}^{n}(𝑥_{𝑖}−\overline{x})\overline{y} \\ & =\sum_{i=1}^{n}(𝑥_{𝑖}−\overline{x})𝑦_{𝑖}−\overline{y}\sum_{i=1}^{n}(𝑥_{𝑖}−\overline{x}) \\ & =\sum_{i=1}^{n}(𝑥_{𝑖}−\overline{x})𝑦_{𝑖}−\overline{y}\sum_{i=1}^{n}𝑥_{𝑖}+\overline{y}\sum_{i=1}^{n}\overline{x} \\ & =\sum_{i=1}^{n}(𝑥_{𝑖}−\overline{x})𝑦_{𝑖}−\overline{y}\sum_{i=1}^{n}𝑥_{𝑖}+\overline{y}𝑛\overline{x} \\ & =\sum_{i=1}^{n}(𝑥_{𝑖}−\overline{x})𝑦_{𝑖}−\overline{y}\sum_{i=1}^{n}𝑥_{𝑖}+\overline{y}\sum_{i=1}^{n}𝑥_{𝑖} \\ & =\sum_{i=1}^{n}(𝑥_{𝑖}−\overline{x})𝑦_{𝑖}.\end{aligned}
 
 
 $$
@@ -410,7 +410,7 @@ We can rewrite our expression for $\widehat{\beta_0}$ as follows:
 $$
 
 
-\begin{aligned}\overset{𝛽_{0}}{ˆ} & =\overset{𝑦}{–}−𝛽_{1}\overset{𝑥}{} \\ & =\frac{1}{𝑛}\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑦_{𝑖}−\frac{𝑆_{𝑥𝑦}}{𝑆_{𝑥𝑥}}\overset{𝑥}{} \\ & =\frac{1}{𝑛}\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑦_{𝑖}−\frac{\underset{𝑛𝑖=1}{\overset{}{∑}}(𝑥_{𝑖}−\overset{𝑥}{})𝑦_{𝑖}}{𝑆_{𝑥𝑥}}\overset{𝑥}{} \\ & =\frac{1}{𝑛}\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑦_{𝑖}−\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑘_{𝑖}𝑦_{𝑖}\overset{𝑥}{} \\ & =\frac{1}{𝑛}\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑦_{𝑖}−\overset{𝑥}{}\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑘_{𝑖}𝑦_{𝑖}\end{aligned}
+\begin{aligned}\hat{𝛽_{0}} & =\overline{y}−𝛽_{1}\overline{x} \\ & =\frac{1}{𝑛}\sum_{i=1}^{n}𝑦_{𝑖}−\frac{𝑆_{𝑥𝑦}}{𝑆_{𝑥𝑥}}\overline{x} \\ & =\frac{1}{𝑛}\sum_{i=1}^{n}𝑦_{𝑖}−\frac{\sum_{i=1}^{n}(𝑥_{𝑖}−\overline{x})𝑦_{𝑖}}{𝑆_{𝑥𝑥}}\overline{x} \\ & =\frac{1}{𝑛}\sum_{i=1}^{n}𝑦_{𝑖}−\sum_{i=1}^{n}𝑘_{𝑖}𝑦_{𝑖}\overline{x} \\ & =\frac{1}{𝑛}\sum_{i=1}^{n}𝑦_{𝑖}−\overline{x}\sum_{i=1}^{n}𝑘_{𝑖}𝑦_{𝑖}\end{aligned}
 
 
 $$

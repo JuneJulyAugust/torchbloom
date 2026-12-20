@@ -181,7 +181,7 @@ Then, we set the derivative equal to $0$ and solve for $\theta{:}$
 $$
 
 
-\begin{aligned}\frac{𝑆}{𝜃}+\frac{𝑛−𝑆}{𝜃−1} & =0 \\ \frac{𝑆(𝜃−1)+(𝑛−𝑆)𝜃}{𝜃(𝜃−1)} & =0 \\ 𝑆(𝜃−1)+(𝑛−𝑆)𝜃 & =0 \\ 𝑆𝜃−𝑆+𝑛𝜃−𝑆𝜃 & =0 \\ 𝑛𝜃−𝑆 & =0 \\ 𝑛𝜃 & =𝑆 \\ 𝜃 & =\frac{𝑆}{𝑛} \\ 𝜃 & =\frac{1}{𝑛}\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑥_{𝑖}\end{aligned}
+\begin{aligned}\frac{𝑆}{𝜃}+\frac{𝑛−𝑆}{𝜃−1} & =0 \\ \frac{𝑆(𝜃−1)+(𝑛−𝑆)𝜃}{𝜃(𝜃−1)} & =0 \\ 𝑆(𝜃−1)+(𝑛−𝑆)𝜃 & =0 \\ 𝑆𝜃−𝑆+𝑛𝜃−𝑆𝜃 & =0 \\ 𝑛𝜃−𝑆 & =0 \\ 𝑛𝜃 & =𝑆 \\ 𝜃 & =\frac{𝑆}{𝑛} \\ 𝜃 & =\frac{1}{𝑛}\sum_{i=1}^{n}𝑥_{𝑖}\end{aligned}
 
 
 $$

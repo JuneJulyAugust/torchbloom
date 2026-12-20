@@ -12,8 +12,6 @@ Topic ID: 304
 
 ### Introduction
 
-$$
-
 We know that the derivative of the hyperbolic sine is the hyperbolic cosine:
 
 $$
@@ -48,8 +46,6 @@ $$
 
 #### Question
 
-$$
-
 Calculate $\displaystyle \int 8\cosh t \,\text{d}t.$
 
 #### Explanation
@@ -76,8 +72,6 @@ $$
 
 ### Integration Using Reciprocal Hyperbolic Functions
 
-$$
-
 By considering the derivatives of the hyperbolic tangent, secant, cosecant, and cotangent, we arrive at the following results:
 
 $$
@@ -92,13 +86,11 @@ $$
 
 #### Question
 
-$$
+
 
 $\displaystyle \int \left(-3\operatorname{sech} x \tanh x\right) \,\text{d}x =$
 
 #### Explanation
-
-$$
 
 Recall that
 
@@ -124,13 +116,11 @@ $$
 
 #### Question
 
-$$
+
 
 $\displaystyle \int 6\operatorname{sech}^2 x \,\text{d}x =$
 
 #### Explanation
-
-$$
 
 Recall that
 
@@ -156,13 +146,11 @@ $$
 
 #### Question
 
-$$
+
 
 $\displaystyle \int (-8\operatorname{csch}^2 x)\,\text{d}x =$
 
 #### Explanation
-
-$$
 
 Recall that
 

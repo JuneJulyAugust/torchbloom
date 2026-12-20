@@ -41,7 +41,7 @@ Let's now find the variance of the sampling distribution of $\overline{X}.$ Usin
 $$
 
 
-\begin{aligned}Var[\overset{𝑋}{}] & =Var[\frac{1}{𝑛}\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑋_{𝑖}] \\ & =(\frac{1}{𝑛})^{2}⋅Var[\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑋_{𝑖}] \\ & =\frac{1}{𝑛^{2}}⋅Var[𝑋_{1}+𝑋_{2}+⋯+𝑋_{𝑛}] \\ & =\frac{1}{𝑛^{2}}⋅(Var[𝑋_{1}]+Var[𝑋_{2}]+⋯+Var[𝑋_{𝑛}]) \\ & =\frac{1}{𝑛^{2}}⋅(𝜎^{2}+𝜎^{2}+⋯+𝜎^{2}) \\ & =\frac{1}{𝑛^{2}}⋅𝑛𝜎^{2} \\ & =\frac{𝜎^{2}}{𝑛}\end{aligned}
+\begin{aligned}Var[\overline{X}] & =Var[\frac{1}{𝑛}\sum_{i=1}^{n}𝑋_{𝑖}] \\ & =(\frac{1}{𝑛})^{2}⋅Var[\sum_{i=1}^{n}𝑋_{𝑖}] \\ & =\frac{1}{𝑛^{2}}⋅Var[𝑋_{1}+𝑋_{2}+⋯+𝑋_{𝑛}] \\ & =\frac{1}{𝑛^{2}}⋅(Var[𝑋_{1}]+Var[𝑋_{2}]+⋯+Var[𝑋_{𝑛}]) \\ & =\frac{1}{𝑛^{2}}⋅(𝜎^{2}+𝜎^{2}+⋯+𝜎^{2}) \\ & =\frac{1}{𝑛^{2}}⋅𝑛𝜎^{2} \\ & =\frac{𝜎^{2}}{𝑛}\end{aligned}
 
 
 $$
@@ -101,7 +101,7 @@ and the population variance is
 $$
 
 
-\begin{aligned}𝜎^{2} & =\frac{1}{3}\underset{𝑖}{∑}𝑥_{2𝑖}−𝜇^{2} \\ & =\frac{1}{3}(30^{2}+2⋅15^{2})−20^{2} \\ & =\frac{1}{3}(900+450)−400 \\ & =\frac{1}{3}⋅1\,350−400 \\ & =450−400 \\ & =50\,(mg/ml)^{2}.\end{aligned}
+\begin{aligned}𝜎^{2} & =\frac{1}{3}\underset{𝑖}{∑}x_{i}^{2}−𝜇^{2} \\ & =\frac{1}{3}(30^{2}+2⋅15^{2})−20^{2} \\ & =\frac{1}{3}(900+450)−400 \\ & =\frac{1}{3}⋅1\,350−400 \\ & =450−400 \\ & =50\,(mg/ml)^{2}.\end{aligned}
 
 
 $$
@@ -171,7 +171,7 @@ Since the population variance is $\sigma^2 = 4$ and the sample size is $n=200,$ 
 $$
 
 
-\begin{aligned}Var[\overset{𝑋}{}] & =\frac{4}{200} \\ & =0.02.\end{aligned}
+\begin{aligned}Var[\overline{X}] & =\frac{4}{200} \\ & =0.02.\end{aligned}
 
 
 $$
@@ -279,7 +279,7 @@ and the population variance is
 $$
 
 
-\begin{aligned}𝜎^{2} & =\frac{1}{5}\underset{𝑖}{∑}𝑥_{2𝑖}−𝜇^{2} \\ & =\frac{1}{5}(2⋅1.5^{2}+3⋅2^{2})−1.8^{2} \\ & =\frac{1}{5}(16.5)−3.24 \\ & =3.3−3.24 \\ & =0.06\,lb^{2}.\end{aligned}
+\begin{aligned}𝜎^{2} & =\frac{1}{5}\underset{𝑖}{∑}x_{i}^{2}−𝜇^{2} \\ & =\frac{1}{5}(2⋅1.5^{2}+3⋅2^{2})−1.8^{2} \\ & =\frac{1}{5}(16.5)−3.24 \\ & =3.3−3.24 \\ & =0.06\,lb^{2}.\end{aligned}
 
 
 $$

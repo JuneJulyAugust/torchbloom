@@ -41,7 +41,7 @@ $$
 
 
 
-\begin{aligned}\underset{\underset{𝑖=1}{∑}}{\overset{}{10}}2𝑎_{𝑖} & =2𝑎_{1}+2𝑎_{2}+⋯+2𝑎_{10} \\ & =2⋅(𝑎_{1}+𝑎_{2}+⋯+𝑎_{10}) \\ & =2⋅\underset{\underset{𝑖=1}{∑}}{\overset{}{10}}𝑎_{𝑖} \\ & =2⋅25 \\ & =50\end{aligned}
+\begin{aligned}\sum_{i=1}^{10}2𝑎_{𝑖} & =2𝑎_{1}+2𝑎_{2}+⋯+2𝑎_{10} \\ & =2⋅(𝑎_{1}+𝑎_{2}+⋯+𝑎_{10}) \\ & =2⋅\sum_{i=1}^{10}𝑎_{𝑖} \\ & =2⋅25 \\ & =50\end{aligned}
 
 
 
@@ -97,7 +97,7 @@ $$
 
 
 
-\begin{aligned}\underset{\underset{𝑖=1}{∑}}{\overset{}{10}}(−2𝑎_{𝑖}) & =−2⋅\underset{\underset{𝑖=1}{∑}}{\overset{}{10}}𝑎_{𝑖} \\ & =−2⋅5 \\ & =−10.\end{aligned}
+\begin{aligned}\sum_{i=1}^{10}(−2𝑎_{𝑖}) & =−2⋅\sum_{i=1}^{10}𝑎_{𝑖} \\ & =−2⋅5 \\ & =−10.\end{aligned}
 
 
 
@@ -245,7 +245,7 @@ $$
 
 
 
-\begin{aligned}\underset{\underset{𝑖=1}{∑}}{\overset{}{10}}(2𝑎_{𝑖}−3𝑏_{𝑖}) & =\underset{\underset{𝑖=1}{∑}}{\overset{}{10}}(2𝑎_{𝑖}+(−3𝑏_{𝑖})) \\ & =\underset{\underset{𝑖=1}{∑}}{\overset{}{10}}2𝑎_{𝑖}+\underset{\underset{𝑖=1}{∑}}{\overset{}{10}}(−3𝑏_{𝑖})\end{aligned}
+\begin{aligned}\sum_{i=1}^{10}(2𝑎_{𝑖}−3𝑏_{𝑖}) & =\sum_{i=1}^{10}(2𝑎_{𝑖}+(−3𝑏_{𝑖})) \\ & =\sum_{i=1}^{10}2𝑎_{𝑖}+\sum_{i=1}^{10}(−3𝑏_{𝑖})\end{aligned}
 
 
 
@@ -269,7 +269,7 @@ $$
 
 
 
-\begin{aligned}\underset{\underset{𝑖=1}{∑}}{\overset{}{10}}2𝑎_{𝑖}+\underset{\underset{𝑖=1}{∑}}{\overset{}{10}}(−3𝑏_{𝑖}) & =2⋅\underset{\underset{𝑖=1}{∑}}{\overset{}{10}}𝑎_{𝑖}−3⋅\underset{\underset{𝑖=1}{∑}}{\overset{}{10}}𝑏_{𝑖} \\ & =2⋅5−3⋅8 \\ & =−14.\end{aligned}
+\begin{aligned}\sum_{i=1}^{10}2𝑎_{𝑖}+\sum_{i=1}^{10}(−3𝑏_{𝑖}) & =2⋅\sum_{i=1}^{10}𝑎_{𝑖}−3⋅\sum_{i=1}^{10}𝑏_{𝑖} \\ & =2⋅5−3⋅8 \\ & =−14.\end{aligned}
 
 
 
@@ -297,7 +297,7 @@ $$
 
 
 
-\begin{aligned}\underset{\underset{𝑖=1}{∑}}{\overset{}{20}}(10𝑠_{𝑖}+12𝑡_{𝑖}+5) & =\underset{\underset{𝑖=1}{∑}}{\overset{}{20}}10𝑠_{𝑖}+\underset{\underset{𝑖=1}{∑}}{\overset{}{20}}12𝑡_{𝑖}+\underset{\underset{𝑖=1}{∑}}{\overset{}{20}}5 \\ & =10⋅\underset{\underset{𝑖=1}{∑}}{\overset{}{20}}𝑠_{𝑖}+12⋅\underset{\underset{𝑖=1}{∑}}{\overset{}{20}}𝑡_{𝑖}+5⋅\underset{\underset{𝑖=1}{∑}}{\overset{}{20}}1 \\ & =10⋅(−7)+12⋅9+5⋅20 \\ & =138.\end{aligned}
+\begin{aligned}\sum_{i=1}^{20}(10𝑠_{𝑖}+12𝑡_{𝑖}+5) & =\sum_{i=1}^{20}10𝑠_{𝑖}+\sum_{i=1}^{20}12𝑡_{𝑖}+\sum_{i=1}^{20}5 \\ & =10⋅\sum_{i=1}^{20}𝑠_{𝑖}+12⋅\sum_{i=1}^{20}𝑡_{𝑖}+5⋅\sum_{i=1}^{20}1 \\ & =10⋅(−7)+12⋅9+5⋅20 \\ & =138.\end{aligned}
 
 
 

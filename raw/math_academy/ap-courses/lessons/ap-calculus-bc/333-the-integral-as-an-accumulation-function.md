@@ -38,7 +38,7 @@ We can evaluate this integral in the usual way:
 $$
 
 
-\begin{aligned}∫_{𝑥0}𝑡^{2}\,d𝑡 & =\frac{1}{3}𝑡^{3}_{𝑥0} \\ & =\frac{1}{3}𝑥^{3}−0 \\ & =\frac{1}{3}𝑥^{3}\end{aligned}
+\begin{aligned}\int_{0}^{x}𝑡^{2}\,d𝑡 & =\frac{1}{3}𝑡^{3}\big|_{0}^{x} \\ & =\frac{1}{3}𝑥^{3}−0 \\ & =\frac{1}{3}𝑥^{3}\end{aligned}
 
 
 $$
@@ -92,7 +92,7 @@ Then, computing the definite integral, we get
 $$
 
 
-\begin{aligned}𝐹(𝜋) & =∫_{𝜋1}\frac{1}{𝑡}\,d𝑡 \\ & =ln⁡|𝑡|\,_{𝜋1} \\ & =ln⁡𝜋−ln⁡1 \\ & =ln⁡𝜋.\end{aligned}
+\begin{aligned}𝐹(𝜋) & =\int_{1}^{\pi}\frac{1}{𝑡}\,d𝑡 \\ & =ln⁡|𝑡|\,\big|_{1}^{\pi} \\ & =ln⁡𝜋−ln⁡1 \\ & =ln⁡𝜋.\end{aligned}
 
 
 $$
@@ -148,7 +148,7 @@ Therefore, we obtain
 $$
 
 
-\begin{aligned}𝑔(3) & =∫_{3−2}𝑓(𝑥)\,d𝑥=𝐴_{1}+𝐴_{2}=5+9=14.\end{aligned}
+\begin{aligned}𝑔(3) & =\int_{-2}^{3}𝑓(𝑥)\,d𝑥=𝐴_{1}+𝐴_{2}=5+9=14.\end{aligned}
 
 
 $$
@@ -216,7 +216,7 @@ Substituting the known information and carrying out the necessary integration gi
 $$
 
 
-\begin{aligned}𝐹(𝑇) & =𝐹(0)+∫_{𝑇0}𝑓(𝑡)\,d𝑡 \\ & =100−∫_{𝑇0}𝑡^{1/3}\,d𝑡 \\ & =100−\frac{3𝑡^{4/3}}{4}_{𝑇0} \\ & =100−\frac{3(𝑇)^{4/3}}{4}+\frac{3(0)^{4/3}}{4} \\ & =100−\frac{3}{4}𝑇^{4/3}.\end{aligned}
+\begin{aligned}𝐹(𝑇) & =𝐹(0)+\int_{0}^{T}𝑓(𝑡)\,d𝑡 \\ & =100−\int_{0}^{T}𝑡^{1/3}\,d𝑡 \\ & =100−\frac{3𝑡^{4/3}}{4}\big|_{0}^{T} \\ & =100−\frac{3(𝑇)^{4/3}}{4}+\frac{3(0)^{4/3}}{4} \\ & =100−\frac{3}{4}𝑇^{4/3}.\end{aligned}
 
 
 $$

@@ -103,7 +103,7 @@ First, we complete the squares for the variables $x_1$ and $x_2\mathbin{:}$
 $$
 
 
-\begin{aligned}2𝑥_{21}+𝑥_{22}−4𝑥_{1}+4𝑥_{2} & =2 \\ 2(𝑥_{21}−2𝑥_{1})+(𝑥_{22}+4𝑥_{2}) & =2 \\ 2(𝑥_{21}−2𝑥_{1}+1−1)+(𝑥_{22}+4𝑥_{2}+4−4) & =2 \\ 2(𝑥_{1}−1)^{2}−2+(𝑥_{2}+2)^{2}−4 & =2 \\ 2(𝑥_{1}−1)^{2}+(𝑥_{2}+2)^{2} & =8\end{aligned}
+\begin{aligned}2x_{1}^{2}+x_{2}^{2}−4𝑥_{1}+4𝑥_{2} & =2 \\ 2(x_{1}^{2}−2𝑥_{1})+(x_{2}^{2}+4𝑥_{2}) & =2 \\ 2(x_{1}^{2}−2𝑥_{1}+1−1)+(x_{2}^{2}+4𝑥_{2}+4−4) & =2 \\ 2(𝑥_{1}−1)^{2}−2+(𝑥_{2}+2)^{2}−4 & =2 \\ 2(𝑥_{1}−1)^{2}+(𝑥_{2}+2)^{2} & =8\end{aligned}
 
 
 $$
@@ -123,7 +123,7 @@ we get the following equation in standard form:
 $$
 
 
-\begin{aligned}2𝑦_{21}+𝑦_{22} & =8 \\ \frac{𝑦_{21}}{4}+\frac{𝑦_{22}}{8} & =1 \\ \frac{𝑦_{21}}{2^{2}}+\frac{𝑦_{22}}{(\sqrt{8})^{2}} & =1\end{aligned}
+\begin{aligned}2y_{1}^{2}+y_{2}^{2} & =8 \\ \frac{y_{1}^{2}}{4}+\frac{y_{2}^{2}}{8} & =1 \\ \frac{y_{1}^{2}}{2^{2}}+\frac{y_{2}^{2}}{(\sqrt{8})^{2}} & =1\end{aligned}
 
 
 $$
@@ -151,7 +151,7 @@ First, we complete the square for the variable $x_1\mathbin{:}$
 $$
 
 
-\begin{aligned}3𝑥_{21}+2𝑥_{1}−𝑥_{2} & =\frac{5}{3} \\ 3(𝑥_{21}+\frac{2}{3}𝑥_{1})−𝑥_{2} & =\frac{5}{3} \\ 3(𝑥_{21}+\frac{2}{3}𝑥_{1}+(\frac{1}{3})^{2}−(\frac{1}{3})^{2})−𝑥_{2} & =\frac{5}{3} \\ 3(𝑥_{1}+\frac{1}{3})^{2}−3(\frac{1}{3})^{2}−𝑥_{2} & =\frac{5}{3} \\ 3(𝑥_{1}+\frac{1}{3})^{2}−\frac{1}{3}−𝑥_{2} & =\frac{5}{3} \\ 3(𝑥_{1}+\frac{1}{3})^{2} & =𝑥_{2}+2\end{aligned}
+\begin{aligned}3x_{1}^{2}+2𝑥_{1}−𝑥_{2} & =\frac{5}{3} \\ 3(x_{1}^{2}+\frac{2}{3}𝑥_{1})−𝑥_{2} & =\frac{5}{3} \\ 3(x_{1}^{2}+\frac{2}{3}𝑥_{1}+(\frac{1}{3})^{2}−(\frac{1}{3})^{2})−𝑥_{2} & =\frac{5}{3} \\ 3(𝑥_{1}+\frac{1}{3})^{2}−3(\frac{1}{3})^{2}−𝑥_{2} & =\frac{5}{3} \\ 3(𝑥_{1}+\frac{1}{3})^{2}−\frac{1}{3}−𝑥_{2} & =\frac{5}{3} \\ 3(𝑥_{1}+\frac{1}{3})^{2} & =𝑥_{2}+2\end{aligned}
 
 
 $$
@@ -171,7 +171,7 @@ we get the following:
 $$
 
 
-\begin{aligned}3𝑦_{21} & =𝑦_{2} \\ 𝑦_{21} & =\frac{1}{3}𝑦_{2}\end{aligned}
+\begin{aligned}3y_{1}^{2} & =𝑦_{2} \\ y_{1}^{2} & =\frac{1}{3}𝑦_{2}\end{aligned}
 
 
 $$
@@ -229,7 +229,7 @@ We know that this change of variables reduces the corresponding quadratic form $
 $$
 
 
-\begin{aligned}2𝑥_{1}𝑥_{2}−2\sqrt{2}𝑥_{1}+2\sqrt{2}𝑥_{2}=8\,⟹\,𝑦_{21}−𝑦_{22}+4𝑦_{2}=8,\end{aligned}
+\begin{aligned}2𝑥_{1}𝑥_{2}−2\sqrt{2}𝑥_{1}+2\sqrt{2}𝑥_{2}=8\,⟹\,y_{1}^{2}−y_{2}^{2}+4𝑦_{2}=8,\end{aligned}
 
 
 $$
@@ -239,7 +239,7 @@ and, by completing the square for the variable $y_2$, we get the equation
 $$
 
 
-\begin{aligned}𝑦_{21}−(𝑦_{2}−2)^{2} & =4.\end{aligned}
+\begin{aligned}y_{1}^{2}−(𝑦_{2}−2)^{2} & =4.\end{aligned}
 
 
 $$
@@ -277,7 +277,7 @@ we get the following:
 $$
 
 
-\begin{aligned}𝑦_{21}−(𝑦_{2}−2)^{2} & =4 \\ \frac{𝑧_{21}}{4}−\frac{𝑧_{22}}{4} & =1 \\ \frac{𝑧_{21}}{2^{2}}−\frac{𝑧_{22}}{2^{2}} & =1\end{aligned}
+\begin{aligned}y_{1}^{2}−(𝑦_{2}−2)^{2} & =4 \\ \frac{z_{1}^{2}}{4}−\frac{z_{2}^{2}}{4} & =1 \\ \frac{z_{1}^{2}}{2^{2}}−\frac{z_{2}^{2}}{2^{2}} & =1\end{aligned}
 
 
 $$
@@ -349,7 +349,7 @@ We know that the given change of variables reduces $Q(\mathbf x)$ to its canonic
 $$
 
 
-\begin{aligned}2𝑥_{21}+6𝑥_{1}𝑥_{2}+2𝑥_{22}−2𝑥_{1}+2𝑥_{2} & =7 \\ 5𝑦_{21}−𝑦_{22}−2(\frac{1}{\sqrt{2}}𝑦_{1}−\frac{1}{\sqrt{2}}𝑦_{2})+2(\frac{1}{\sqrt{2}}𝑦_{1}+\frac{1}{\sqrt{2}}𝑦_{2}) & =7 \\ 5𝑦_{21}−𝑦_{22}+\frac{4}{\sqrt{2}}𝑦_{2} & =7 \\ 5𝑦_{21}−𝑦_{22}+2\sqrt{2}𝑦_{2} & =7\end{aligned}
+\begin{aligned}2x_{1}^{2}+6𝑥_{1}𝑥_{2}+2x_{2}^{2}−2𝑥_{1}+2𝑥_{2} & =7 \\ 5y_{1}^{2}−y_{2}^{2}−2(\frac{1}{\sqrt{2}}𝑦_{1}−\frac{1}{\sqrt{2}}𝑦_{2})+2(\frac{1}{\sqrt{2}}𝑦_{1}+\frac{1}{\sqrt{2}}𝑦_{2}) & =7 \\ 5y_{1}^{2}−y_{2}^{2}+\frac{4}{\sqrt{2}}𝑦_{2} & =7 \\ 5y_{1}^{2}−y_{2}^{2}+2\sqrt{2}𝑦_{2} & =7\end{aligned}
 
 
 $$
@@ -359,7 +359,7 @@ Now, we complete the square for the variable $y_2\mathbin{:}$
 $$
 
 
-\begin{aligned}5𝑦_{21}−𝑦_{22}+2\sqrt{2}𝑦_{2} & =7 \\ 5𝑦_{21}−(𝑦_{22}−2\sqrt{2}𝑦_{2}) & =7 \\ 5𝑦_{21}−(𝑦_{22}−2\sqrt{2}𝑦_{2}+(\sqrt{2})^{2})+2 & =7 \\ 5𝑦_{21}−(𝑦_{22}−2\sqrt{2}𝑦_{2}+(\sqrt{2})^{2})+(\sqrt{2})^{2} & =7 \\ 5𝑦_{21}−(𝑦_{2}−\sqrt{2})^{2}+2 & =7 \\ 5𝑦_{21}−(𝑦_{2}−\sqrt{2})^{2} & =5\end{aligned}
+\begin{aligned}5y_{1}^{2}−y_{2}^{2}+2\sqrt{2}𝑦_{2} & =7 \\ 5y_{1}^{2}−(y_{2}^{2}−2\sqrt{2}𝑦_{2}) & =7 \\ 5y_{1}^{2}−(y_{2}^{2}−2\sqrt{2}𝑦_{2}+(\sqrt{2})^{2})+2 & =7 \\ 5y_{1}^{2}−(y_{2}^{2}−2\sqrt{2}𝑦_{2}+(\sqrt{2})^{2})+(\sqrt{2})^{2} & =7 \\ 5y_{1}^{2}−(𝑦_{2}−\sqrt{2})^{2}+2 & =7 \\ 5y_{1}^{2}−(𝑦_{2}−\sqrt{2})^{2} & =5\end{aligned}
 
 
 $$
@@ -379,7 +379,7 @@ we get the following:
 $$
 
 
-\begin{aligned}5𝑦_{21}−(𝑦_{2}−\sqrt{2})^{2} & =5 \\ 5𝑧_{21}−𝑧_{22} & =5 \\ \frac{𝑧_{21}}{1^{2}}−\frac{𝑧_{22}}{(\sqrt{5})^{2}} & =1\end{aligned}
+\begin{aligned}5y_{1}^{2}−(𝑦_{2}−\sqrt{2})^{2} & =5 \\ 5z_{1}^{2}−z_{2}^{2} & =5 \\ \frac{z_{1}^{2}}{1^{2}}−\frac{z_{2}^{2}}{(\sqrt{5})^{2}} & =1\end{aligned}
 
 
 $$

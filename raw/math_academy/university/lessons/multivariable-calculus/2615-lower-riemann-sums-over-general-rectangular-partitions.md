@@ -109,7 +109,7 @@ The lower Riemann sum is given by
 $$
 
 
-\begin{aligned}𝐿(𝑓,𝑃) & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑚}}\underset{\underset{𝑗=1}{∑}}{\overset{}{𝑛}}𝑚_{𝑖𝑗}Δ𝑥_{𝑖}Δ𝑦_{𝑗}\end{aligned}
+\begin{aligned}𝐿(𝑓,𝑃) & =\sum_{i=1}^{m}\sum_{j=1}^{n}𝑚_{𝑖𝑗}Δ𝑥_{𝑖}Δ𝑦_{𝑗}\end{aligned}
 
 
 $$
@@ -149,7 +149,7 @@ Finally, the lower Riemann sum is
 $$
 
 
-\begin{aligned}𝐿(𝑓,𝑃) & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑚}}\underset{\underset{𝑗=1}{∑}}{\overset{}{𝑛}}(𝑥_{𝑖−1}+2𝑦_{𝑗−1})Δ𝑥_{𝑖}Δ𝑦_{𝑗}\,.\end{aligned}
+\begin{aligned}𝐿(𝑓,𝑃) & =\sum_{i=1}^{m}\sum_{j=1}^{n}(𝑥_{𝑖−1}+2𝑦_{𝑗−1})Δ𝑥_{𝑖}Δ𝑦_{𝑗}\,.\end{aligned}
 
 
 $$
@@ -177,7 +177,7 @@ The lower Riemann sum is given by
 $$
 
 
-\begin{aligned}𝐿(𝑓,𝑃) & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑚}}\underset{\underset{𝑗=1}{∑}}{\overset{}{𝑛}}𝑚_{𝑖𝑗}Δ𝑥_{𝑖}Δ𝑦_{𝑗}\end{aligned}
+\begin{aligned}𝐿(𝑓,𝑃) & =\sum_{i=1}^{m}\sum_{j=1}^{n}𝑚_{𝑖𝑗}Δ𝑥_{𝑖}Δ𝑦_{𝑗}\end{aligned}
 
 
 $$
@@ -205,7 +205,7 @@ Therefore,
 $$
 
 
-\begin{aligned}𝑚_{𝑖𝑗} & =𝑓(𝑥_{𝑖},𝑦_{𝑗})=10−𝑥_{2𝑖}−𝑦_{2𝑗}.\end{aligned}
+\begin{aligned}𝑚_{𝑖𝑗} & =𝑓(𝑥_{𝑖},𝑦_{𝑗})=10−x_{i}^{2}−y_{j}^{2}.\end{aligned}
 
 
 $$
@@ -217,7 +217,7 @@ Finally, the lower Riemann sum is
 $$
 
 
-\begin{aligned}𝐿(𝑓,𝑃) & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑚}}\underset{\underset{𝑗=1}{∑}}{\overset{}{𝑛}}(10−𝑥_{2𝑖}−𝑦_{2𝑗})Δ𝑥_{𝑖}Δ𝑦_{𝑗}.\end{aligned}
+\begin{aligned}𝐿(𝑓,𝑃) & =\sum_{i=1}^{m}\sum_{j=1}^{n}(10−x_{i}^{2}−y_{j}^{2})Δ𝑥_{𝑖}Δ𝑦_{𝑗}.\end{aligned}
 
 
 $$
@@ -245,7 +245,7 @@ The lower Riemann sum is given by
 $$
 
 
-\begin{aligned}𝐿(𝑓,𝑃) & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑚}}\underset{\underset{𝑗=1}{∑}}{\overset{}{𝑛}}𝑚_{𝑖𝑗}Δ𝑥_{𝑖}Δ𝑦_{𝑗}\end{aligned}
+\begin{aligned}𝐿(𝑓,𝑃) & =\sum_{i=1}^{m}\sum_{j=1}^{n}𝑚_{𝑖𝑗}Δ𝑥_{𝑖}Δ𝑦_{𝑗}\end{aligned}
 
 
 $$
@@ -285,7 +285,7 @@ Finally, the lower Riemann sum is
 $$
 
 
-\begin{aligned}𝐿_{(}𝑓,𝑃) & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑚}}\underset{\underset{𝑗=1}{∑}}{\overset{}{𝑛}}(𝑥_{𝑖−1}−𝑦_{𝑗}+3)Δ𝑥_{𝑖}Δ𝑦_{𝑗}.\end{aligned}
+\begin{aligned}𝐿_{(}𝑓,𝑃) & =\sum_{i=1}^{m}\sum_{j=1}^{n}(𝑥_{𝑖−1}−𝑦_{𝑗}+3)Δ𝑥_{𝑖}Δ𝑦_{𝑗}.\end{aligned}
 
 
 $$

@@ -63,7 +63,7 @@ Carrying out the integration, we find that the total mass of the rod is
 $$
 
 
-\begin{aligned}𝑚 & =∫_{31}3𝑥^{2}\,d𝑥 \\ & =[𝑥^{3}]_{31} \\ & =3^{3}−1^{3} \\ & =26\,kg.\end{aligned}
+\begin{aligned}𝑚 & =\int_{1}^{3}3𝑥^{2}\,d𝑥 \\ & =[𝑥^{3}]_{1}^{3} \\ & =3^{3}−1^{3} \\ & =26\,kg.\end{aligned}
 
 
 $$
@@ -113,7 +113,7 @@ We calculate the mass of the rod as follows:
 $$
 
 
-\begin{aligned}𝑚 & =∫_{31}2𝑥\,d𝑥 \\ & =[𝑥^{2}]_{31} \\ & =3^{2}−1^{2} \\ & =8\end{aligned}
+\begin{aligned}𝑚 & =\int_{1}^{3}2𝑥\,d𝑥 \\ & =[𝑥^{2}]_{1}^{3} \\ & =3^{2}−1^{2} \\ & =8\end{aligned}
 
 
 $$
@@ -161,7 +161,7 @@ Evaluating this integral, we find that the total moment about $O$ of the rod is 
 $$
 
 
-\begin{aligned}𝑀_{𝑂} & =∫_{31}3𝑥^{3}\,d𝑥 \\ & =[\frac{3𝑥^{4}}{4}]_{31} \\ & =\frac{3(3)^{4}}{4}−\frac{3(1)^{4}}{4} \\ & =60\,kg⋅m.\end{aligned}
+\begin{aligned}𝑀_{𝑂} & =\int_{1}^{3}3𝑥^{3}\,d𝑥 \\ & =[\frac{3𝑥^{4}}{4}]_{1}^{3} \\ & =\frac{3(3)^{4}}{4}−\frac{3(1)^{4}}{4} \\ & =60\,kg⋅m.\end{aligned}
 
 
 $$
@@ -211,7 +211,7 @@ We calculate the moment of the rod about the origin as follows:
 $$
 
 
-\begin{aligned}𝑀_{𝑂} & =∫_{30}𝑥⋅(𝑥+4)\,d𝑥 \\ & =∫_{30}𝑥^{2}+4𝑥\,d𝑥 \\ & =[\frac{𝑥^{3}}{3}+2𝑥^{2}]_{30} \\ & =(\frac{3^{3}}{3}+2⋅3^{2})−0 \\ & =27.\end{aligned}
+\begin{aligned}𝑀_{𝑂} & =\int_{0}^{3}𝑥⋅(𝑥+4)\,d𝑥 \\ & =\int_{0}^{3}𝑥^{2}+4𝑥\,d𝑥 \\ & =[\frac{𝑥^{3}}{3}+2𝑥^{2}]_{0}^{3} \\ & =(\frac{3^{3}}{3}+2⋅3^{2})−0 \\ & =27.\end{aligned}
 
 
 $$
@@ -279,7 +279,7 @@ So, the moment of the rod about the origin is
 $$
 
 
-\begin{aligned}𝑀_{𝑂} & =∫_{20}𝑥⋅𝑥^{3}\,d𝑥 \\ & =∫_{20}𝑥^{4}\,d𝑥 \\ & =[\frac{1}{5}𝑥^{5}]_{20} \\ & =\frac{1}{5}(32−0) \\ & =\frac{32}{5}.\end{aligned}
+\begin{aligned}𝑀_{𝑂} & =\int_{0}^{2}𝑥⋅𝑥^{3}\,d𝑥 \\ & =\int_{0}^{2}𝑥^{4}\,d𝑥 \\ & =[\frac{1}{5}𝑥^{5}]_{0}^{2} \\ & =\frac{1}{5}(32−0) \\ & =\frac{32}{5}.\end{aligned}
 
 
 $$

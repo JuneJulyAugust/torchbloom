@@ -80,9 +80,9 @@ Notice that
 
 - the two fractions have the same number of parts, and
 
-- the fraction on the left has **.
+- the fraction on the left has **more shaded parts**.
 
-Therefore, the fraction on the left must be ** than the fraction on the right.
+Therefore, the fraction on the left must be **greater** than the fraction on the right.
 
 ![Instructional graphic](../../../lesson-assets/grade-4/topic-538/bd1548d7aef2f874.png)
 

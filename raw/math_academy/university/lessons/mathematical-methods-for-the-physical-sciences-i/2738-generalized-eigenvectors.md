@@ -191,7 +191,7 @@ where $\mathbf{v}_{n-1}, \mathbf{v}_{n-2},\ldots, \mathbf{v}_{1} \neq \mathbf{0}
 $$
 
 
-\begin{aligned}𝐮\overset{}{𝐴+3𝐼\,}𝐯\overset{}{𝐴+3𝐼\,}𝐰\overset{}{𝐴+3𝐼\,}𝟎 \\ 𝐱\overset{}{𝐴−5𝐼\,}𝐲\overset{}{𝐴−5𝐼\,}𝟎\end{aligned}
+\begin{aligned}𝐮\xrightarrow{A+3I}𝐯\xrightarrow{A+3I}𝐰\xrightarrow{A+3I}𝟎 \\ 𝐱\xrightarrow{A-5I}𝐲\xrightarrow{A-5I}𝟎\end{aligned}
 
 
 $$

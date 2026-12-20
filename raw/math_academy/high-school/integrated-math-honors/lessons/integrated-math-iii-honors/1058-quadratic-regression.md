@@ -199,7 +199,7 @@ As a result,
 $$
 
 
-\begin{aligned}Residual & =Actual−Estimated \\ & =𝑦−\overset{𝑦}{ˆ} \\ & =60−50 \\ & =10.\end{aligned}
+\begin{aligned}Residual & =Actual−Estimated \\ & =𝑦−\hat{y} \\ & =60−50 \\ & =10.\end{aligned}
 
 
 $$

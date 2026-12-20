@@ -132,7 +132,7 @@ We're given that $\displaystyle\sum_{i=1}^{81} \left(x_i - \overline{x} \right)^
 $$
 
 
-\begin{aligned}\hat{𝜎}^{2} & =𝑠^{2} \\ & =\frac{1}{𝑛−1}\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}(𝑥_{𝑖}−\overset{𝑥}{})^{2} \\ & =\frac{1}{81−1}⋅180 \\ & =\frac{1}{80}⋅180 \\ & =2.25.\end{aligned}
+\begin{aligned}\hat{𝜎}^{2} & =𝑠^{2} \\ & =\frac{1}{𝑛−1}\sum_{i=1}^{n}(𝑥_{𝑖}−\overline{x})^{2} \\ & =\frac{1}{81−1}⋅180 \\ & =\frac{1}{80}⋅180 \\ & =2.25.\end{aligned}
 
 
 $$
@@ -198,7 +198,7 @@ Therefore, an unbiased estimate of the population variance is
 $$
 
 
-\begin{aligned}\hat{𝜎}^{2} & =𝑠^{2} \\ & =\frac{𝑛}{𝑛−1}[\overset{𝑥^{2}}{}−(\overset{𝑥}{})^{2}] \\ & =\frac{9}{9−1}⋅4 \\ & =\frac{36}{8} \\ & =4.5.\end{aligned}
+\begin{aligned}\hat{𝜎}^{2} & =𝑠^{2} \\ & =\frac{𝑛}{𝑛−1}[\overline{x^{2}}−(\overline{x})^{2}] \\ & =\frac{9}{9−1}⋅4 \\ & =\frac{36}{8} \\ & =4.5.\end{aligned}
 
 
 $$
@@ -258,7 +258,7 @@ Therefore,
 $$
 
 
-\begin{aligned}\overset{𝑥^{2}}{}−(\overset{𝑥}{})^{2} & =27−5^{2} \\ & =2.\end{aligned}
+\begin{aligned}\overline{x^{2}}−(\overline{x})^{2} & =27−5^{2} \\ & =2.\end{aligned}
 
 
 $$
@@ -268,7 +268,7 @@ Finally, the sample variance is
 $$
 
 
-\begin{aligned}\hat{𝜎}^{2} & =𝑠^{2} \\ & =\frac{𝑛}{𝑛−1}[\overset{𝑥^{2}}{}−(\overset{𝑥}{})^{2}] \\ & =\frac{5}{5−1}⋅2 \\ & =2.5.\end{aligned}
+\begin{aligned}\hat{𝜎}^{2} & =𝑠^{2} \\ & =\frac{𝑛}{𝑛−1}[\overline{x^{2}}−(\overline{x})^{2}] \\ & =\frac{5}{5−1}⋅2 \\ & =2.5.\end{aligned}
 
 
 $$
@@ -302,7 +302,7 @@ Expanding the parentheses and distributing the summation, we have
 $$
 
 
-\begin{aligned}𝑆^{2} & =\frac{1}{𝑛−1}\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}(𝑋_{2𝑖}−2𝑋_{𝑖}\overset{𝑋}{}+(\overset{𝑋}{})^{2}) \\ & =\frac{1}{𝑛−1}[\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑋_{2𝑖}−\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}2𝑋_{𝑖}\overset{𝑋}{}+\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}(\overset{𝑋}{})^{2}] \\ & =\frac{1}{𝑛−1}[\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑋_{2𝑖}−2\overset{𝑋}{}\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑋_{𝑖}+(\overset{𝑋}{})^{2}⋅\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}1].\end{aligned}
+\begin{aligned}𝑆^{2} & =\frac{1}{𝑛−1}\sum_{i=1}^{n}(X_{i}^{2}−2𝑋_{𝑖}\overline{X}+(\overline{X})^{2}) \\ & =\frac{1}{𝑛−1}[\sum_{i=1}^{n}X_{i}^{2}−\sum_{i=1}^{n}2𝑋_{𝑖}\overline{X}+\sum_{i=1}^{n}(\overline{X})^{2}] \\ & =\frac{1}{𝑛−1}[\sum_{i=1}^{n}X_{i}^{2}−2\overline{X}\sum_{i=1}^{n}𝑋_{𝑖}+(\overline{X})^{2}⋅\sum_{i=1}^{n}1].\end{aligned}
 
 
 $$
@@ -320,7 +320,7 @@ Therefore,
 $$
 
 
-\begin{aligned}𝑆^{2} & =\frac{1}{𝑛−1}[\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑋_{2𝑖}−2\overset{𝑋}{}\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑋_{𝑖}+(\overset{𝑋}{})^{2}⋅\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}1] \\ & =\frac{1}{𝑛−1}[𝑛⋅\overset{𝑋^{2}}{}−2\overset{𝑋}{}⋅𝑛⋅\overset{𝑋}{}+(\overset{𝑋}{})^{2}⋅𝑛] \\ & =\frac{𝑛}{𝑛−1}[\overset{𝑋^{2}}{}−2(\overset{𝑋}{})^{2}+(\overset{𝑋}{})^{2}] \\ & =\frac{𝑛}{𝑛−1}[\overset{𝑋^{2}}{}−(\overset{𝑋}{})^{2}],\end{aligned}
+\begin{aligned}𝑆^{2} & =\frac{1}{𝑛−1}[\sum_{i=1}^{n}X_{i}^{2}−2\overline{X}\sum_{i=1}^{n}𝑋_{𝑖}+(\overline{X})^{2}⋅\sum_{i=1}^{n}1] \\ & =\frac{1}{𝑛−1}[𝑛⋅\overline{X^{2}}−2\overline{X}⋅𝑛⋅\overline{X}+(\overline{X})^{2}⋅𝑛] \\ & =\frac{𝑛}{𝑛−1}[\overline{X^{2}}−2(\overline{X})^{2}+(\overline{X})^{2}] \\ & =\frac{𝑛}{𝑛−1}[\overline{X^{2}}−(\overline{X})^{2}],\end{aligned}
 
 
 $$
@@ -384,7 +384,7 @@ Squaring and applying the laws of summations, we get
 $$
 
 
-\begin{aligned}\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}((𝑋_{𝑖}−\overset{𝑋}{})+(\overset{𝑋}{}−𝜇))^{2} & = \\ \underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}((𝑋_{𝑖}−\overset{𝑋}{})^{2}+2(𝑋_{𝑖}−\overset{𝑋}{})(\overset{𝑋}{}−𝜇)+(\overset{𝑋}{}−𝜇)^{2}) & = \\ \underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}(𝑋_{𝑖}−\overset{𝑋}{})^{2}+2\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}(𝑋_{𝑖}−\overset{𝑋}{})(\overset{𝑋}{}−𝜇)+\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}(\overset{𝑋}{}−𝜇)^{2} & = \\ \underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}(𝑋_{𝑖}−\overset{𝑋}{})^{2}+2(\overset{𝑋}{}−𝜇)\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}(𝑋_{𝑖}−\overset{𝑋}{})+\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}(\overset{𝑋}{}−𝜇)^{2} & = \\ \underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}(𝑋_{𝑖}−\overset{𝑋}{})^{2}+\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}(\overset{𝑋}{}−𝜇)^{2} & = \\ \underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}(𝑋_{𝑖}−\overset{𝑋}{})^{2}+𝑛(\overset{𝑋}{}−𝜇)^{2} & \end{aligned}
+\begin{aligned}\sum_{i=1}^{n}((𝑋_{𝑖}−\overline{X})+(\overline{X}−𝜇))^{2} & = \\ \sum_{i=1}^{n}((𝑋_{𝑖}−\overline{X})^{2}+2(𝑋_{𝑖}−\overline{X})(\overline{X}−𝜇)+(\overline{X}−𝜇)^{2}) & = \\ \sum_{i=1}^{n}(𝑋_{𝑖}−\overline{X})^{2}+2\sum_{i=1}^{n}(𝑋_{𝑖}−\overline{X})(\overline{X}−𝜇)+\sum_{i=1}^{n}(\overline{X}−𝜇)^{2} & = \\ \sum_{i=1}^{n}(𝑋_{𝑖}−\overline{X})^{2}+2(\overline{X}−𝜇)\sum_{i=1}^{n}(𝑋_{𝑖}−\overline{X})+\sum_{i=1}^{n}(\overline{X}−𝜇)^{2} & = \\ \sum_{i=1}^{n}(𝑋_{𝑖}−\overline{X})^{2}+\sum_{i=1}^{n}(\overline{X}−𝜇)^{2} & = \\ \sum_{i=1}^{n}(𝑋_{𝑖}−\overline{X})^{2}+𝑛(\overline{X}−𝜇)^{2} & \end{aligned}
 
 
 $$
@@ -416,7 +416,7 @@ Now, we make use of the following results:
 $$
 
 
-\begin{aligned}E[(𝑋_{𝑖}−𝜇)^{2}] & =𝜎^{2} \\ E[(\overset{𝑋}{}−𝜇)^{2}] & =Var[\overset{𝑋}{}]=\frac{𝜎^{2}}{𝑛}\end{aligned}
+\begin{aligned}E[(𝑋_{𝑖}−𝜇)^{2}] & =𝜎^{2} \\ E[(\overline{X}−𝜇)^{2}] & =Var[\overline{X}]=\frac{𝜎^{2}}{𝑛}\end{aligned}
 
 
 $$
@@ -426,7 +426,7 @@ Finding the expectation of $(\ast\ast),$ we have
 $$
 
 
-\begin{aligned}E[\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}(𝑋_{𝑖}−\overset{𝑋}{})^{2}] & =E[\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}(𝑋_{𝑖}−𝜇)^{2}]−𝑛E[(\overset{𝑋}{}−𝜇)^{2}] \\ & =𝑛𝜎^{2}−𝑛⋅\frac{𝜎^{2}}{𝑛} \\ & =𝑛𝜎^{2}−𝜎^{2} \\ & =(𝑛−1)𝜎^{2}.\end{aligned}
+\begin{aligned}E[\sum_{i=1}^{n}(𝑋_{𝑖}−\overline{X})^{2}] & =E[\sum_{i=1}^{n}(𝑋_{𝑖}−𝜇)^{2}]−𝑛E[(\overline{X}−𝜇)^{2}] \\ & =𝑛𝜎^{2}−𝑛⋅\frac{𝜎^{2}}{𝑛} \\ & =𝑛𝜎^{2}−𝜎^{2} \\ & =(𝑛−1)𝜎^{2}.\end{aligned}
 
 
 $$
@@ -436,7 +436,7 @@ Therefore,
 $$
 
 
-\begin{aligned}E[\frac{1}{𝑛}\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}(𝑋_{𝑖}−\overset{𝑋}{})^{2}]=\frac{(𝑛−1)𝜎^{2}}{𝑛}.\end{aligned}
+\begin{aligned}E[\frac{1}{𝑛}\sum_{i=1}^{n}(𝑋_{𝑖}−\overline{X})^{2}]=\frac{(𝑛−1)𝜎^{2}}{𝑛}.\end{aligned}
 
 
 $$
@@ -458,7 +458,7 @@ Therefore, we conclude that
 $$
 
 
-\begin{aligned}E[𝑆^{2}] & =E[\frac{1}{𝑛−1}\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}(𝑋_{𝑖}−\overset{𝑋}{})^{2}] \\ & =\frac{1}{𝑛−1}⋅(𝑛−1)𝜎^{2} \\ & =𝜎^{2}\end{aligned}
+\begin{aligned}E[𝑆^{2}] & =E[\frac{1}{𝑛−1}\sum_{i=1}^{n}(𝑋_{𝑖}−\overline{X})^{2}] \\ & =\frac{1}{𝑛−1}⋅(𝑛−1)𝜎^{2} \\ & =𝜎^{2}\end{aligned}
 
 
 $$

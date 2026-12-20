@@ -222,7 +222,7 @@ So, let $z_1,z_2 \in \mathbb{C},$ and suppose that $f(z_1)=f(z_2).$ Then, we hav
 $$
 
 
-\begin{aligned}𝑓(𝑧_{1}) & =𝑓(𝑧_{2}) \\ (\frac{1}{2}(𝑧_{1}+\overset{𝑧_{1}}{}),\frac{i}{2}(\overset{𝑧_{1}}{}−𝑧_{1})) & =(\frac{1}{2}(𝑧_{2}+\overset{𝑧_{2}}{}),\frac{i}{2}(\overset{𝑧_{2}}{}−𝑧_{2})).\end{aligned}
+\begin{aligned}𝑓(𝑧_{1}) & =𝑓(𝑧_{2}) \\ (\frac{1}{2}(𝑧_{1}+\overline{z_{1}}),\frac{i}{2}(\overline{z_{1}}−𝑧_{1})) & =(\frac{1}{2}(𝑧_{2}+\overline{z_{2}}),\frac{i}{2}(\overline{z_{2}}−𝑧_{2})).\end{aligned}
 
 
 $$
@@ -232,7 +232,7 @@ Since two pairs are equal if and only if their respective components are equal, 
 $$
 
 
-\begin{aligned}\begin{matrix}\frac{1}{2}(𝑧_{1}+\overset{𝑧_{1}}{})=\frac{1}{2}(𝑧_{2}+\overset{𝑧_{2}}{}) \\ \frac{i}{2}(\overset{𝑧_{1}}{}−𝑧_{1})=\frac{i}{2}(\overset{𝑧_{2}}{}−𝑧_{2})\end{matrix}\, & ⇒\,\begin{matrix}𝑧_{1}+\overset{𝑧_{1}}{}=𝑧_{2}+\overset{𝑧_{2}}{} \\ \overset{𝑧_{1}}{}−𝑧_{1}=\overset{𝑧_{2}}{}−𝑧_{2}\end{matrix}\end{aligned}
+\begin{aligned}\begin{matrix}\frac{1}{2}(𝑧_{1}+\overline{z_{1}})=\frac{1}{2}(𝑧_{2}+\overline{z_{2}}) \\ \frac{i}{2}(\overline{z_{1}}−𝑧_{1})=\frac{i}{2}(\overline{z_{2}}−𝑧_{2})\end{matrix}\, & ⇒\,\begin{matrix}𝑧_{1}+\overline{z_{1}}=𝑧_{2}+\overline{z_{2}} \\ \overline{z_{1}}−𝑧_{1}=\overline{z_{2}}−𝑧_{2}\end{matrix}\end{aligned}
 
 
 $$

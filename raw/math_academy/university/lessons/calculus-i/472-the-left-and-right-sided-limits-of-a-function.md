@@ -69,7 +69,7 @@ Find $\displaystyle\lim_{x\rightarrow 0^-} f(x)$ and $\displaystyle\lim_{x\right
 
 #### Explanation
 
-As $x$ approaches $0$ from the **, the function $f(x)$ approaches $1.$ Therefore,
+As $x$ approaches $0$ from the **left**, the function $f(x)$ approaches $1.$ Therefore,
 
 $$
 
@@ -79,7 +79,7 @@ $$
 
 $$
 
-Likewise, as $x$ approaches $0$ from the **, the function $f(x)$ approaches $1.$ Therefore,
+Likewise, as $x$ approaches $0$ from the **right**, the function $f(x)$ approaches $1.$ Therefore,
 
 $$
 

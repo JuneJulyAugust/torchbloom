@@ -94,7 +94,7 @@ First, we find the direction vector and the corresponding unit vector:
 $$
 
 
-\begin{aligned}\overset{𝐴𝐵}{} & =⟨1,4⟩−⟨0,1⟩ \\ & =⟨1,3⟩ \\ 𝐮 & =\frac{\overset{𝐴𝐵}{‖\overset{𝐴𝐵}{}‖} \\ & =\frac{1}{\sqrt{1^{2}+3^{2}}}⟨1,3⟩ \\ & =\frac{1}{\sqrt{10}}⟨1,3⟩\end{aligned}
+\begin{aligned}\overrightarrow{AB} & =⟨1,4⟩−⟨0,1⟩ \\ & =⟨1,3⟩ \\ 𝐮 & =\frac{\overrightarrow{AB}}{\lVert\overrightarrow{AB}\rVert} \\ & =\frac{1}{\sqrt{1^{2}+3^{2}}}⟨1,3⟩ \\ & =\frac{1}{\sqrt{10}}⟨1,3⟩\end{aligned}
 
 
 $$

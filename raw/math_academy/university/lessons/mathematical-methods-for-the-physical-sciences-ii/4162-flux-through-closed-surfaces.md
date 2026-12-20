@@ -93,7 +93,7 @@ Applying a change of variables $(x,y) \to (r,\theta), \textrm d A = r\,\textrm d
 $$
 
 
-\begin{aligned}4\underset{𝐷}{∬}\sqrt{𝑥^{2}+𝑦^{2}}\,d𝐴 & =4\underset{𝐷}{∬}𝑟⋅𝑟\,d𝑟\,d𝜃 \\ & =4∫_{2𝜋0}∫_{10}𝑟^{2}\,d𝑟\,d𝜃 \\ & =4∫_{2𝜋0}\,d𝜃∫_{10}𝑟^{2}\,d𝑟 \\ & =4⋅2𝜋⋅[\frac{1}{3}𝑟^{3}]_{10} \\ & =8𝜋(\frac{1}{3}) \\ & =\frac{8𝜋}{3}.\end{aligned}
+\begin{aligned}4\underset{𝐷}{∬}\sqrt{𝑥^{2}+𝑦^{2}}\,d𝐴 & =4\underset{𝐷}{∬}𝑟⋅𝑟\,d𝑟\,d𝜃 \\ & =4\int_{0}^{2\pi}\int_{0}^{1}𝑟^{2}\,d𝑟\,d𝜃 \\ & =4\int_{0}^{2\pi}\,d𝜃\int_{0}^{1}𝑟^{2}\,d𝑟 \\ & =4⋅2𝜋⋅[\frac{1}{3}𝑟^{3}]_{0}^{1} \\ & =8𝜋(\frac{1}{3}) \\ & =\frac{8𝜋}{3}.\end{aligned}
 
 
 $$

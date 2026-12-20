@@ -126,7 +126,7 @@ We perform the multiplication under a single radical and then simplify the resul
 $$
 
 
-\begin{aligned}\sqrt[√16𝑥^{2}]{3}⋅\sqrt[√4𝑥]{3} & = \\ \sqrt[√16𝑥^{2}⋅4𝑥]{3} & = \\ \sqrt[√64𝑥^{3}]{3} & = \\ \sqrt[√(4𝑥)^{3}]{3} & = \\ 4𝑥 & \end{aligned}
+\begin{aligned}\sqrt[3]{16𝑥^{2}}⋅\sqrt[3]{4𝑥} & = \\ \sqrt[3]{16𝑥^{2}⋅4𝑥} & = \\ \sqrt[3]{64𝑥^{3}} & = \\ \sqrt[3]{(4𝑥)^{3}} & = \\ 4𝑥 & \end{aligned}
 
 
 $$

@@ -39,7 +39,7 @@ Since both series converge, we can take the constant factors outside the summati
 $$
 
 
-\begin{aligned}\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}\frac{3}{4^{𝑛}}+\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}\frac{4}{5^{𝑛}} & =3\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}\frac{1}{4^{𝑛}}+4\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}\frac{1}{5^{𝑛}} \\ & =3(\frac{1}{3})+4(\frac{1}{4}) \\ & =2\end{aligned}
+\begin{aligned}\sum_{n=1}^{∞}\frac{3}{4^{𝑛}}+\sum_{n=1}^{∞}\frac{4}{5^{𝑛}} & =3\sum_{n=1}^{∞}\frac{1}{4^{𝑛}}+4\sum_{n=1}^{∞}\frac{1}{5^{𝑛}} \\ & =3(\frac{1}{3})+4(\frac{1}{4}) \\ & =2\end{aligned}
 
 
 $$
@@ -73,7 +73,7 @@ is also convergent, and
 $$
 
 
-\begin{aligned}\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}𝛼𝑎_{𝑛}+\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}𝛽𝑏_{𝑛} & =𝛼\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}𝑎_{𝑛}+𝛽\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}𝑏_{𝑛} \\ & =𝛼𝐴+𝛽𝐵.\end{aligned}
+\begin{aligned}\sum_{n=1}^{∞}𝛼𝑎_{𝑛}+\sum_{n=1}^{∞}𝛽𝑏_{𝑛} & =𝛼\sum_{n=1}^{∞}𝑎_{𝑛}+𝛽\sum_{n=1}^{∞}𝑏_{𝑛} \\ & =𝛼𝐴+𝛽𝐵.\end{aligned}
 
 
 $$
@@ -91,7 +91,7 @@ Taking the constant factors outside of the summation signs gives
 $$
 
 
-\begin{aligned}\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}2𝑎_{𝑛}+\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}4𝑏_{𝑛} & =2\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}𝑎_{𝑛}+4\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}𝑏_{𝑛} \\ & =2(3)+4(\frac{3}{4}) \\ & =6+3 \\ & =9.\end{aligned}
+\begin{aligned}\sum_{n=1}^{∞}2𝑎_{𝑛}+\sum_{n=1}^{∞}4𝑏_{𝑛} & =2\sum_{n=1}^{∞}𝑎_{𝑛}+4\sum_{n=1}^{∞}𝑏_{𝑛} \\ & =2(3)+4(\frac{3}{4}) \\ & =6+3 \\ & =9.\end{aligned}
 
 
 $$

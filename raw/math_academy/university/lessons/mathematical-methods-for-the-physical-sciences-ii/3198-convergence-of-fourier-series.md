@@ -186,7 +186,7 @@ Hence, we have the following equation:
 $$
 
 
-\begin{aligned}𝑓(0) & =\frac{𝜋^{2}}{3}+4\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}\frac{(−1)^{𝑛}}{𝑛^{2}}⋅cos⁡(𝑛⋅0) \\ 0 & =\frac{𝜋^{2}}{3}+4\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}\frac{(−1)^{𝑛}}{𝑛^{2}}⋅1 \\ −\frac{𝜋^{2}}{3} & =4\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}\frac{(−1)^{𝑛}}{𝑛^{2}} \\ −\frac{𝜋^{2}}{12} & =\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}\frac{(−1)^{𝑛}}{𝑛^{2}}\end{aligned}
+\begin{aligned}𝑓(0) & =\frac{𝜋^{2}}{3}+4\sum_{n=1}^{∞}\frac{(−1)^{𝑛}}{𝑛^{2}}⋅cos⁡(𝑛⋅0) \\ 0 & =\frac{𝜋^{2}}{3}+4\sum_{n=1}^{∞}\frac{(−1)^{𝑛}}{𝑛^{2}}⋅1 \\ −\frac{𝜋^{2}}{3} & =4\sum_{n=1}^{∞}\frac{(−1)^{𝑛}}{𝑛^{2}} \\ −\frac{𝜋^{2}}{12} & =\sum_{n=1}^{∞}\frac{(−1)^{𝑛}}{𝑛^{2}}\end{aligned}
 
 
 $$
@@ -264,7 +264,7 @@ Therefore,
 $$
 
 
-\begin{aligned}1 & =\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}\frac{4}{𝜋(2𝑛−1)}(−1)^{𝑛+1} \\ \frac{𝜋}{4} & =\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}\frac{(−1)^{𝑛+1}}{2𝑛−1}.\end{aligned}
+\begin{aligned}1 & =\sum_{n=1}^{∞}\frac{4}{𝜋(2𝑛−1)}(−1)^{𝑛+1} \\ \frac{𝜋}{4} & =\sum_{n=1}^{∞}\frac{(−1)^{𝑛+1}}{2𝑛−1}.\end{aligned}
 
 
 $$

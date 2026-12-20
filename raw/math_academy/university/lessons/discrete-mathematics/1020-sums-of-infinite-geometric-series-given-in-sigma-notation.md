@@ -68,7 +68,7 @@ $$
 
 
 
-\begin{aligned}\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}3(\frac{1}{4})^{𝑛} & =\frac{𝑎_{1}}{1−𝑟} \\ & =\frac{(\frac{3}{4})}{4} \\ & =\frac{(\frac{3}{4})}{4} \\ & =1.\end{aligned}
+\begin{aligned}\sum_{n=1}^{∞}3(\frac{1}{4})^{𝑛} & =\frac{𝑎_{1}}{1−𝑟} \\ & =\frac{(\frac{3}{4})}{4} \\ & =\frac{(\frac{3}{4})}{4} \\ & =1.\end{aligned}
 
 
 
@@ -128,7 +128,7 @@ $$
 
 
 
-\begin{aligned}\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}𝑎_{𝑛} & =\frac{𝑎_{1}}{1−𝑟} \\ & =\frac{−2}{1−(−0.4)} \\ & =\frac{−2}{1.4} \\ & =−\frac{10}{7}.\end{aligned}
+\begin{aligned}\sum_{n=1}^{∞}𝑎_{𝑛} & =\frac{𝑎_{1}}{1−𝑟} \\ & =\frac{−2}{1−(−0.4)} \\ & =\frac{−2}{1.4} \\ & =−\frac{10}{7}.\end{aligned}
 
 
 
@@ -188,7 +188,7 @@ $$
 
 
 
-\begin{aligned}\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}2(0.5)^{𝑛} & =\frac{𝑎_{1}}{1−𝑟} \\ & =\frac{1}{1−0.5} \\ & =\frac{1}{0.5} \\ & =2.\end{aligned}
+\begin{aligned}\sum_{n=1}^{∞}2(0.5)^{𝑛} & =\frac{𝑎_{1}}{1−𝑟} \\ & =\frac{1}{1−0.5} \\ & =\frac{1}{0.5} \\ & =2.\end{aligned}
 
 
 
@@ -246,7 +246,7 @@ $$
 
 
 
-\begin{aligned}\underset{\underset{𝑛=2}{∑}}{\overset{}{∞}}(\frac{2}{3})^{𝑛} & =\frac{𝑎_{2}}{1−𝑟} \\ & =\frac{(\frac{4}{9})}{9} \\ & =\frac{(\frac{4}{9})}{9} \\ & =\frac{4⋅3}{9} \\ & =\frac{4}{3}\end{aligned}
+\begin{aligned}\sum_{n=2}^{∞}(\frac{2}{3})^{𝑛} & =\frac{𝑎_{2}}{1−𝑟} \\ & =\frac{(\frac{4}{9})}{9} \\ & =\frac{(\frac{4}{9})}{9} \\ & =\frac{4⋅3}{9} \\ & =\frac{4}{3}\end{aligned}
 
 
 
@@ -312,7 +312,7 @@ $$
 
 
 
-\begin{aligned}\underset{\underset{𝑛=3}{∑}}{\overset{}{∞}}\frac{5}{2}(\frac{1}{2})^{2𝑛} & =\frac{𝑎_{3}}{1−𝑟} \\ & =\frac{5(\frac{1}{2})^{7}}{2} \\ & =\frac{(\frac{5}{128})}{128} \\ & =(\frac{5}{128})(\frac{4}{3}) \\ & =\frac{5}{3(32)} \\ & =\frac{5}{96}.\end{aligned}
+\begin{aligned}\sum_{n=3}^{∞}\frac{5}{2}(\frac{1}{2})^{2𝑛} & =\frac{𝑎_{3}}{1−𝑟} \\ & =\frac{5(\frac{1}{2})^{7}}{2} \\ & =\frac{(\frac{5}{128})}{128} \\ & =(\frac{5}{128})(\frac{4}{3}) \\ & =\frac{5}{3(32)} \\ & =\frac{5}{96}.\end{aligned}
 
 
 

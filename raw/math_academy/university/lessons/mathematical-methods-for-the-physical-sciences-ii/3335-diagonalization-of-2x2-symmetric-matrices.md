@@ -56,7 +56,7 @@ has the orthogonal diagonalization
 $$
 
 
-\begin{aligned}𝐴 & =\underset{𝑃}{\begin{matrix}\frac{3}{\sqrt{10}} & \frac{1}{\sqrt{10}} \\ \frac{1}{\sqrt{10}} & −\frac{3}{\sqrt{10}}\end{matrix}}\underset{𝐷}{\begin{matrix}4 & 0 \\ 0 & −6\end{matrix}}\underset{𝑃^{𝑇}}{\begin{matrix}\frac{3}{\sqrt{10}} & \frac{1}{\sqrt{10}} \\ \frac{1}{\sqrt{10}} & −\frac{3}{\sqrt{10}}\end{matrix}^{𝑇}}},\end{aligned}
+\begin{aligned}𝐴 & =\underset{𝑃}{\begin{matrix}\frac{3}{\sqrt{10}} & \frac{1}{\sqrt{10}} \\ \frac{1}{\sqrt{10}} & −\frac{3}{\sqrt{10}}\end{matrix}}\underset{𝐷}{\begin{matrix}4 & 0 \\ 0 & −6\end{matrix}}\underset{𝑃^{𝑇}}{\begin{matrix}\frac{3}{\sqrt{10}} & \frac{1}{\sqrt{10}} \\ \frac{1}{\sqrt{10}} & −\frac{3}{\sqrt{10}}\end{matrix}^{𝑇}},\end{aligned}
 
 
 $$

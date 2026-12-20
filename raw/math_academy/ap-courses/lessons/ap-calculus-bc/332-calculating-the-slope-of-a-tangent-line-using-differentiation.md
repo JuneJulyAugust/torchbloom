@@ -64,7 +64,7 @@ This time, we'll use $\dfrac{\textrm d y}{\textrm d x}$ notation. First, we comp
 $$
 
 
-\begin{aligned}\frac{d𝑦}{d𝑥} & =\frac{d}{d𝑥}(𝑥^{4}+3\sqrt[√𝑥^{2}]{3}) \\ & =\frac{d}{d𝑥}(𝑥^{4}+3𝑥^{2/3}) \\ & =4⋅𝑥^{3}+3⋅\frac{2}{3}⋅𝑥^{−1/3} \\ & =4𝑥^{3}+2𝑥^{−1/3}.\end{aligned}
+\begin{aligned}\frac{d𝑦}{d𝑥} & =\frac{d}{d𝑥}(𝑥^{4}+3\sqrt[3]{𝑥^{2}}) \\ & =\frac{d}{d𝑥}(𝑥^{4}+3𝑥^{2/3}) \\ & =4⋅𝑥^{3}+3⋅\frac{2}{3}⋅𝑥^{−1/3} \\ & =4𝑥^{3}+2𝑥^{−1/3}.\end{aligned}
 
 
 $$

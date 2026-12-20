@@ -29,7 +29,7 @@ represents the sum of the first $4$ terms of the sequence $a_i = 2i-3.$ We evalu
 $$
 
 
-\begin{aligned}\underset{\underset{𝑖=1}{∑}}{\overset{}{4}}(2𝑖−3) & =(2(1)−3)+(2(2)−3)+(2(3)−3)+(2(4)−3) \\ & =(−1)+1+3+5 \\ & =8\end{aligned}
+\begin{aligned}\sum_{i=1}^{4}(2𝑖−3) & =(2(1)−3)+(2(2)−3)+(2(3)−3)+(2(4)−3) \\ & =(−1)+1+3+5 \\ & =8\end{aligned}
 
 
 $$
@@ -51,7 +51,7 @@ This represents the *product* of the first $4$ terms of the sequence $a_i = 2i-3
 $$
 
 
-\begin{aligned}\underset{\underset{𝑖=1}{∏}}{\overset{}{4}}(2𝑖−3) & =(2(1)−3)⋅(2(2)−3)⋅(2(3)−3)⋅(2(4)−3)⋅ \\ & =(−1)⋅1⋅3⋅5 \\ & =−15\end{aligned}
+\begin{aligned}\prod_{i=1}^{4}(2𝑖−3) & =(2(1)−3)⋅(2(2)−3)⋅(2(3)−3)⋅(2(4)−3)⋅ \\ & =(−1)⋅1⋅3⋅5 \\ & =−15\end{aligned}
 
 
 $$
@@ -69,7 +69,7 @@ We expand the product by multiplying over the index $k$ from $k = 1$ to $k = 4{:
 $$
 
 
-\begin{aligned}\underset{\underset{𝑘=1}{∏}}{\overset{}{4}}\frac{3𝑘−1}{6𝑘−1} & =\frac{3(1)−1}{6(1)−1}⋅\frac{3(2)−1}{6(2)−1}⋅\frac{3(3)−1}{6(3)−1}⋅\frac{3(4)−1}{6(4)−1} \\ & =\frac{2}{5}⋅\frac{5}{11}⋅\frac{8}{17}⋅\frac{11}{23} \\ & =\frac{2}{5}⋅\frac{5}{11}⋅\frac{8}{17}⋅\frac{11}{23} \\ & =\frac{2⋅8}{17⋅23} \\ & =\frac{16}{391}\end{aligned}
+\begin{aligned}\prod_{k=1}^{4}\frac{3𝑘−1}{6𝑘−1} & =\frac{3(1)−1}{6(1)−1}⋅\frac{3(2)−1}{6(2)−1}⋅\frac{3(3)−1}{6(3)−1}⋅\frac{3(4)−1}{6(4)−1} \\ & =\frac{2}{5}⋅\frac{5}{11}⋅\frac{8}{17}⋅\frac{11}{23} \\ & =\frac{2}{5}⋅\frac{5}{11}⋅\frac{8}{17}⋅\frac{11}{23} \\ & =\frac{2⋅8}{17⋅23} \\ & =\frac{16}{391}\end{aligned}
 
 
 $$
@@ -95,7 +95,7 @@ We can collapse the given expression using product notation over the index $i$ f
 $$
 
 
-\begin{aligned}(2−3^{2})⋅(2−4^{2})⋅(2−5^{2})⋅\,…\,⋅(2−12^{2})=\underset{\underset{𝑖=3}{∏}}{\overset{}{12}}(2−𝑖^{2})\end{aligned}
+\begin{aligned}(2−3^{2})⋅(2−4^{2})⋅(2−5^{2})⋅\,…\,⋅(2−12^{2})=\prod_{i=3}^{12}(2−𝑖^{2})\end{aligned}
 
 
 $$

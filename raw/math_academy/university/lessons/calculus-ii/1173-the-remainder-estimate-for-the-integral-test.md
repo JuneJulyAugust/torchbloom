@@ -158,7 +158,7 @@ Let's now calculate the upper bound:
 $$
 
 
-\begin{aligned}𝑅_{4} & ≤∫_{∞4}\frac{1}{5^{𝑥}}\,d𝑥 \\ & =∫_{∞4}5^{−𝑥}\,d𝑥 \\ & =−\frac{1}{5^{𝑥}ln⁡5}\,_{∞4} \\ & =−\frac{1}{ln⁡5}\underset{𝑏→∞}{lim}⁡[\frac{1}{5^{𝑥}}]_{𝑏4} \\ & =−\frac{1}{ln⁡5}\underset{𝑏→∞}{lim}⁡(\frac{1}{5^{𝑏}}−\frac{1}{5^{4}}) \\ & =−\frac{1}{ln⁡5}(0−\frac{1}{625}) \\ & =−\frac{1}{ln⁡5}(−\frac{1}{625}) \\ & =\frac{1}{625ln⁡5} \\ & ≈0.000\,994\end{aligned}
+\begin{aligned}𝑅_{4} & ≤\int_{4}^{\infty}\frac{1}{5^{𝑥}}\,d𝑥 \\ & =\int_{4}^{\infty}5^{−𝑥}\,d𝑥 \\ & =−\frac{1}{5^{𝑥}ln⁡5}\,\big|_{4}^{\infty} \\ & =−\frac{1}{ln⁡5}\underset{𝑏→∞}{lim}⁡[\frac{1}{5^{𝑥}}]_{4}^{b} \\ & =−\frac{1}{ln⁡5}\underset{𝑏→∞}{lim}⁡(\frac{1}{5^{𝑏}}−\frac{1}{5^{4}}) \\ & =−\frac{1}{ln⁡5}(0−\frac{1}{625}) \\ & =−\frac{1}{ln⁡5}(−\frac{1}{625}) \\ & =\frac{1}{625ln⁡5} \\ & ≈0.000\,994\end{aligned}
 
 
 $$
@@ -232,7 +232,7 @@ Let's now calculate the lower bound:
 $$
 
 
-\begin{aligned}𝑅_{8} & ≥∫_{∞9}\frac{1}{(2𝑥+1)^{3}}\,d𝑥 \\ & =∫_{∞9}(2𝑥+1)^{−3}\,d𝑥 \\ & =−\frac{1}{4(2𝑥+1)^{2}}\,_{∞9} \\ & =−\frac{1}{4}\underset{𝑏→∞}{lim}⁡[\frac{1}{(2𝑥+1)^{2}}]_{𝑏9} \\ & =−\frac{1}{4}\underset{𝑏→∞}{lim}⁡(\frac{1}{(2𝑏+1)^{2}}−\frac{1}{(2⋅9+1)^{2}}) \\ & =−\frac{1}{4}(0−\frac{1}{361}) \\ & =−\frac{1}{4}(−\frac{1}{361}) \\ & =\frac{1}{1\,444}\end{aligned}
+\begin{aligned}𝑅_{8} & ≥\int_{9}^{\infty}\frac{1}{(2𝑥+1)^{3}}\,d𝑥 \\ & =\int_{9}^{\infty}(2𝑥+1)^{−3}\,d𝑥 \\ & =−\frac{1}{4(2𝑥+1)^{2}}\,\big|_{9}^{\infty} \\ & =−\frac{1}{4}\underset{𝑏→∞}{lim}⁡[\frac{1}{(2𝑥+1)^{2}}]_{9}^{b} \\ & =−\frac{1}{4}\underset{𝑏→∞}{lim}⁡(\frac{1}{(2𝑏+1)^{2}}−\frac{1}{(2⋅9+1)^{2}}) \\ & =−\frac{1}{4}(0−\frac{1}{361}) \\ & =−\frac{1}{4}(−\frac{1}{361}) \\ & =\frac{1}{1\,444}\end{aligned}
 
 
 $$
@@ -376,7 +376,7 @@ Let's now calculate the upper bound:
 $$
 
 
-\begin{aligned}𝑅_{11} & ≤∫_{∞11}\frac{1}{𝑒^{𝑥}}\,d𝑥 \\ & =∫_{∞11}𝑒^{−𝑥}\,d𝑥 \\ & =−\frac{1}{𝑒^{𝑥}}_{∞11} \\ & =−\underset{𝑏→∞}{lim}⁡[\frac{1}{𝑒^{𝑥}}]_{𝑏11} \\ & =−\underset{𝑏→∞}{lim}⁡(\frac{1}{𝑒^{𝑏}}−\frac{1}{𝑒^{11}}) \\ & =−(0−\frac{1}{𝑒^{11}}) \\ & =−(−\frac{1}{𝑒^{11}}) \\ & =\frac{1}{𝑒^{11}}\end{aligned}
+\begin{aligned}𝑅_{11} & ≤\int_{11}^{\infty}\frac{1}{𝑒^{𝑥}}\,d𝑥 \\ & =\int_{11}^{\infty}𝑒^{−𝑥}\,d𝑥 \\ & =−\frac{1}{𝑒^{𝑥}}\big|_{11}^{\infty} \\ & =−\underset{𝑏→∞}{lim}⁡[\frac{1}{𝑒^{𝑥}}]_{11}^{b} \\ & =−\underset{𝑏→∞}{lim}⁡(\frac{1}{𝑒^{𝑏}}−\frac{1}{𝑒^{11}}) \\ & =−(0−\frac{1}{𝑒^{11}}) \\ & =−(−\frac{1}{𝑒^{11}}) \\ & =\frac{1}{𝑒^{11}}\end{aligned}
 
 
 $$

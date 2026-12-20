@@ -106,7 +106,7 @@ We can find a direction vector by computing the displacement vector between the 
 $$
 
 
-\begin{aligned}𝐯 & =\overset{𝑃𝑄}{} \\ & =⟨3,2,7⟩−⟨1,−1,2⟩ \\ & =⟨2,3,5⟩\end{aligned}
+\begin{aligned}𝐯 & =\overrightarrow{PQ} \\ & =⟨3,2,7⟩−⟨1,−1,2⟩ \\ & =⟨2,3,5⟩\end{aligned}
 
 
 $$
@@ -168,7 +168,7 @@ and
 $$
 
 
-\begin{aligned}\overset{𝑃𝐴}{} & =\overset{𝑂𝐴}{}−\overset{𝑂𝑃}{} \\ & =(⟨1,2,0⟩+𝑡⟨−4,1,1⟩)−⟨1,2,0⟩ \\ & =𝑡\,⟨−4,\,1,\,1⟩ \\ & =⟨−4𝑡,\,𝑡,\,𝑡⟩.\end{aligned}
+\begin{aligned}\overrightarrow{PA} & =\overrightarrow{OA}−\overrightarrow{OP} \\ & =(⟨1,2,0⟩+𝑡⟨−4,1,1⟩)−⟨1,2,0⟩ \\ & =𝑡\,⟨−4,\,1,\,1⟩ \\ & =⟨−4𝑡,\,𝑡,\,𝑡⟩.\end{aligned}
 
 
 $$
@@ -178,7 +178,7 @@ Using the fact that $PA=6\sqrt{2},$ we get:
 $$
 
 
-\begin{aligned}𝑃𝐴 & =6\sqrt{2} \\ |\overset{𝑃𝐴}{}| & =6\sqrt{2} \\ |⟨−4𝑡,\,𝑡,\,𝑡⟩| & =6\sqrt{2} \\ \sqrt{(−4𝑡)^{2}+𝑡^{2}+𝑡^{2}} & =6\sqrt{2} \\ \sqrt{18𝑡^{2}} & =6\sqrt{2} \\ ±3𝑡\sqrt{2} & =6\sqrt{2} \\ 𝑡 & =±2\end{aligned}
+\begin{aligned}𝑃𝐴 & =6\sqrt{2} \\ |\overrightarrow{PA}| & =6\sqrt{2} \\ |⟨−4𝑡,\,𝑡,\,𝑡⟩| & =6\sqrt{2} \\ \sqrt{(−4𝑡)^{2}+𝑡^{2}+𝑡^{2}} & =6\sqrt{2} \\ \sqrt{18𝑡^{2}} & =6\sqrt{2} \\ ±3𝑡\sqrt{2} & =6\sqrt{2} \\ 𝑡 & =±2\end{aligned}
 
 
 $$
@@ -188,7 +188,7 @@ Finally, putting the values $t=\pm 2$ into the equation for the line, we obtain
 $$
 
 
-\begin{aligned} & \overset{𝑂𝐴_{1}}{}=⟨1,2,0⟩+2⟨−4,1,1⟩=⟨−7,4,2⟩, \\ & \overset{𝑂𝐴_{2}}{}=⟨1,2,0⟩−2⟨−4,1,1⟩=⟨9,0,−2⟩.\end{aligned}
+\begin{aligned} & \overrightarrow{OA_{1}}=⟨1,2,0⟩+2⟨−4,1,1⟩=⟨−7,4,2⟩, \\ & \overrightarrow{OA_{2}}=⟨1,2,0⟩−2⟨−4,1,1⟩=⟨9,0,−2⟩.\end{aligned}
 
 
 $$
@@ -208,7 +208,7 @@ First, we need to find a direction vector parallel to the given line. We can use
 $$
 
 
-\begin{aligned}𝐯 & =\overset{𝑃𝑄}{} \\ & =\overset{𝑂𝑄}{}−\overset{𝑂𝑃}{} \\ & =\begin{matrix}3 \\ 4 \\ 4\end{matrix}−\begin{matrix}3 \\ −1 \\ 7\end{matrix} \\ & =\begin{matrix}0 \\ 5 \\ −3\end{matrix}\end{aligned}
+\begin{aligned}𝐯 & =\overrightarrow{PQ} \\ & =\overrightarrow{OQ}−\overrightarrow{OP} \\ & =\begin{matrix}3 \\ 4 \\ 4\end{matrix}−\begin{matrix}3 \\ −1 \\ 7\end{matrix} \\ & =\begin{matrix}0 \\ 5 \\ −3\end{matrix}\end{aligned}
 
 
 $$
@@ -272,7 +272,7 @@ We need to find a direction vector that is parallel to the given line. We can us
 $$
 
 
-\begin{aligned}𝐯 & =\overset{𝑃𝑄}{} \\ & =\overset{𝑂𝑄}{}−\overset{𝑂𝑃}{} \\ & =(−2\,𝐢+5\,𝐣−𝐤)−(−4\,𝐢+𝐣+2\,𝐤) \\ & =2\,𝐢+4\,𝐣−3\,𝐤\end{aligned}
+\begin{aligned}𝐯 & =\overrightarrow{PQ} \\ & =\overrightarrow{OQ}−\overrightarrow{OP} \\ & =(−2\,𝐢+5\,𝐣−𝐤)−(−4\,𝐢+𝐣+2\,𝐤) \\ & =2\,𝐢+4\,𝐣−3\,𝐤\end{aligned}
 
 
 $$

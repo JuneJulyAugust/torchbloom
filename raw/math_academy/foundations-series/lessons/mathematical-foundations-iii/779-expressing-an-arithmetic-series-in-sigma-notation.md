@@ -215,7 +215,7 @@ Finally, the sum of the first ${\color{red}11}$ terms can be written as
 $$
 
 
-\begin{aligned}\underset{\underset{𝑛=1}{∑}}{\overset{}{11}}(−\frac{5}{2}𝑛+\frac{59}{2}).\end{aligned}
+\begin{aligned}\sum_{n=1}^{11}(−\frac{5}{2}𝑛+\frac{59}{2}).\end{aligned}
 
 
 $$

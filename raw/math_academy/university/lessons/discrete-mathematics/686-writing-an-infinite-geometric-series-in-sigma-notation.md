@@ -107,7 +107,7 @@ $$
 
 
 
-\begin{aligned}\frac{5}{3}−\frac{5}{9}+\frac{5}{27}−\frac{5}{81}+⋯ & =\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}𝑎_{𝑛} \\ & =\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}(−5)(−\frac{1}{3})^{𝑛}.\end{aligned}
+\begin{aligned}\frac{5}{3}−\frac{5}{9}+\frac{5}{27}−\frac{5}{81}+⋯ & =\sum_{n=1}^{∞}𝑎_{𝑛} \\ & =\sum_{n=1}^{∞}(−5)(−\frac{1}{3})^{𝑛}.\end{aligned}
 
 
 

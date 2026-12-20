@@ -295,7 +295,7 @@ Recall that the nullity of $A-I$ gives the number of eigenvectors corresponding 
 $$
 
 
-\begin{aligned}𝐯_{2}\overset{}{𝐴+𝐼\,}𝐯_{1}\overset{}{𝐴+𝐼\,}𝟎 & \\ 𝐯_{3}\overset{}{𝐴+𝐼\,}𝟎 & \end{aligned}
+\begin{aligned}𝐯_{2}\xrightarrow{A+I}𝐯_{1}\xrightarrow{A+I}𝟎 & \\ 𝐯_{3}\xrightarrow{A+I}𝟎 & \end{aligned}
 
 
 $$

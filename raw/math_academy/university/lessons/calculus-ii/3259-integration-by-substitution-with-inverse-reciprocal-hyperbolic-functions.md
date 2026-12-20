@@ -32,7 +32,7 @@ $$
 
 $$
 
-which becomes very similar to the basic integral for the inverse hyperbolic secant, $$
+which becomes very similar to the basic integral for the inverse hyperbolic secant,
 
 $$
 
@@ -68,13 +68,11 @@ $$
 
 #### Question
 
-$$
+
 
 $\displaystyle \int \dfrac{1}{|3x|\sqrt{1+9x^2}} \, \text{d}x =$
 
 #### Explanation
-
-$$
 
 This integral resembles the basic integral for inverse hyperbolic cosecant,
 
@@ -112,13 +110,11 @@ $$
 
 #### Question
 
-$$
+
 
 $\displaystyle \int \dfrac{1}{x\sqrt{4-x^2}} \,\text{d}x =$
 
 #### Explanation
-
-$$
 
 Let's rewrite our integral as
 
@@ -166,13 +162,11 @@ $$
 
 #### Question
 
-$$
+
 
 $\displaystyle \int \dfrac{5}{1 - 4x^2} \, \text{d}x =$
 
 #### Explanation
-
-$$
 
 This integral resembles the basic integral for the inverse hyperbolic cotangent,
 
@@ -212,13 +206,9 @@ Note that this result is subject to the condition $\left|2x \right| > 1.$
 
 #### Question
 
-$$
-
 Evaluate the integral $\displaystyle{\int_{1/9}^{1/6} \dfrac{1}{x\sqrt{1-9x^2}}\, \text{d}x}.$
 
 #### Explanation
-
-$$
 
 Note that we can rewrite this integral as
 

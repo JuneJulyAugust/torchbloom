@@ -318,7 +318,7 @@ We know that the line passes through the points $P\left(-1,1, 0\right)$ and $Q\l
 $$
 
 
-\begin{aligned}\overset{𝑃𝑄}{} & =⟨5,−1,0⟩−⟨−1,1,0⟩ \\ & =⟨6,−2,0⟩.\end{aligned}
+\begin{aligned}\overrightarrow{PQ} & =⟨5,−1,0⟩−⟨−1,1,0⟩ \\ & =⟨6,−2,0⟩.\end{aligned}
 
 
 $$

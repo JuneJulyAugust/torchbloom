@@ -207,7 +207,7 @@ Finally, we evaluate the integral and get
 $$
 
 
-\begin{aligned}∫_{𝜋/50}𝑥sin⁡(5𝑥)\,d𝑥 & =−\frac{1}{5}𝑥cos⁡(5𝑥)_{𝜋/50}+\frac{1}{5}∫_{𝜋/50}cos⁡(5𝑥)\,d𝑥 \\ & =−\frac{1}{5}𝑥cos⁡(5𝑥)_{𝜋/50}+\frac{1}{5}(\frac{sin⁡(5𝑥)}{5})_{𝜋/50} \\ & =[−\frac{1}{5}⋅\frac{𝜋}{5}cos⁡(𝜋)+\frac{1}{5}⋅0⋅cos⁡(0)]+[\frac{1}{25}sin⁡(𝜋)−\frac{1}{25}sin⁡(0)] \\ & =[−\frac{𝜋}{25}⋅(−1)+0]+[0−0] \\ & =\frac{𝜋}{25}.\end{aligned}
+\begin{aligned}\int_{0}^{\pi /5}𝑥sin⁡(5𝑥)\,d𝑥 & =−\frac{1}{5}𝑥cos⁡(5𝑥)\big|_{0}^{\pi /5}+\frac{1}{5}\int_{0}^{\pi /5}cos⁡(5𝑥)\,d𝑥 \\ & =−\frac{1}{5}𝑥cos⁡(5𝑥)\big|_{0}^{\pi /5}+\frac{1}{5}(\frac{sin⁡(5𝑥)}{5})\big|_{0}^{\pi /5} \\ & =[−\frac{1}{5}⋅\frac{𝜋}{5}cos⁡(𝜋)+\frac{1}{5}⋅0⋅cos⁡(0)]+[\frac{1}{25}sin⁡(𝜋)−\frac{1}{25}sin⁡(0)] \\ & =[−\frac{𝜋}{25}⋅(−1)+0]+[0−0] \\ & =\frac{𝜋}{25}.\end{aligned}
 
 
 $$

@@ -476,7 +476,7 @@ First, we rewrite each term of $\text{SST}$ in a more convenient form by adding 
 $$
 
 
-\begin{aligned}(𝑥_{𝑗𝑘}−\overset{𝑥}{})^{2} & =(𝑥_{𝑗𝑘}−\overset{𝑥}{}_{𝑘}+\overset{𝑥}{}_{𝑘}−\overset{𝑥}{})^{2} \\ & =(𝑥_{𝑗𝑘}−\overset{𝑥}{}_{𝑘})^{2}+(\overset{𝑥}{}_{𝑘}−\overset{𝑥}{})^{2}+2(𝑥_{𝑗𝑘}−\overset{𝑥}{}_{𝑘})(\overset{𝑥}{}_{𝑘}−\overset{𝑥}{})\end{aligned}
+\begin{aligned}(𝑥_{𝑗𝑘}−\overline{x})^{2} & =(𝑥_{𝑗𝑘}−\overline{x}_{𝑘}+\overline{x}_{𝑘}−\overline{x})^{2} \\ & =(𝑥_{𝑗𝑘}−\overline{x}_{𝑘})^{2}+(\overline{x}_{𝑘}−\overline{x})^{2}+2(𝑥_{𝑗𝑘}−\overline{x}_{𝑘})(\overline{x}_{𝑘}−\overline{x})\end{aligned}
 
 
 $$
@@ -486,7 +486,7 @@ Now, we apply the summations to the three terms we've just obtained. Notice that
 $$
 
 
-\begin{aligned}\underset{\underset{𝑘=1}{∑}}{\overset{}{𝐾}}\underset{\underset{𝑗=1}{∑}}{\overset{}{𝑛_{𝑘}}}(\overset{𝑥}{}_{𝑘}−\overset{𝑥}{})^{2} & =\underset{\underset{𝑘=1}{∑}}{\overset{}{𝐾}}𝑛_{𝑘}(\overset{𝑥}{}_{𝑘}−\overset{𝑥}{})^{2}\end{aligned}
+\begin{aligned}\sum_{k=1}^{K}\sum_{j=1}^{n_k}(\overline{x}_{𝑘}−\overline{x})^{2} & =\sum_{k=1}^{K}𝑛_{𝑘}(\overline{x}_{𝑘}−\overline{x})^{2}\end{aligned}
 
 
 $$
@@ -496,7 +496,7 @@ In the third term, we can move the constant $2$ outside the summations and the f
 $$
 
 
-\begin{aligned}2\underset{\underset{𝑘=1}{∑}}{\overset{}{𝐾}}\underset{\underset{𝑗=1}{∑}}{\overset{}{𝑛_{𝑘}}}(𝑥_{𝑗𝑘}−\overset{𝑥}{}_{𝑘})(\overset{𝑥}{}_{𝑘}−\overset{𝑥}{}) & =2\underset{\underset{𝑘=1}{∑}}{\overset{}{𝐾}}(\overset{𝑥}{}_{𝑘}−\overset{𝑥}{})\underset{\underset{𝑗=1}{∑}}{\overset{}{𝑛_{𝑘}}}(𝑥_{𝑗𝑘}−\overset{𝑥}{}_{𝑘})\end{aligned}
+\begin{aligned}2\sum_{k=1}^{K}\sum_{j=1}^{n_k}(𝑥_{𝑗𝑘}−\overline{x}_{𝑘})(\overline{x}_{𝑘}−\overline{x}) & =2\sum_{k=1}^{K}(\overline{x}_{𝑘}−\overline{x})\sum_{j=1}^{n_k}(𝑥_{𝑗𝑘}−\overline{x}_{𝑘})\end{aligned}
 
 
 $$
@@ -518,7 +518,7 @@ Finally, we have
 $$
 
 
-\begin{aligned}SST & =\underset{\underset{𝑘=1}{∑}}{\overset{}{𝐾}}\underset{\underset{𝑗=1}{∑}}{\overset{}{𝑛_{𝑘}}}(𝑥_{𝑗𝑘}−\overset{𝑥}{}_{𝑘})^{2}+\underset{\underset{𝑘=1}{∑}}{\overset{}{𝐾}}𝑛_{𝑘}(\overset{𝑥}{}_{𝑘}−\overset{𝑥}{})^{2} \\ SST & =SSW+SSB.\end{aligned}
+\begin{aligned}SST & =\sum_{k=1}^{K}\sum_{j=1}^{n_k}(𝑥_{𝑗𝑘}−\overline{x}_{𝑘})^{2}+\sum_{k=1}^{K}𝑛_{𝑘}(\overline{x}_{𝑘}−\overline{x})^{2} \\ SST & =SSW+SSB.\end{aligned}
 
 
 $$

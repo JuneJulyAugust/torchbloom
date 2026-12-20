@@ -196,7 +196,7 @@ Therefore, by expressing the double integral over $D$ as a repeated integral, we
 $$
 
 
-\begin{aligned}\underset{𝐷}{∬}[∫_{𝑧+𝑥𝑧0}𝑓(𝑥,𝑦,𝑧)\,d𝑦]d𝐴 & =∫_{3−3}∫_{2𝑥+2𝑥}[∫_{𝑧+𝑥𝑧0}𝑓(𝑥,𝑦,𝑧)\,d𝑦]d𝑧\,d𝑥 \\ & =∫_{3−3}∫_{2𝑥+2𝑥}∫_{𝑧+𝑥𝑧0}𝑓(𝑥,𝑦,𝑧)\,d𝑦\,d𝑧\,d𝑥.\end{aligned}
+\begin{aligned}\underset{𝐷}{∬}[\int_{0}^{z+xz}𝑓(𝑥,𝑦,𝑧)\,d𝑦]d𝐴 & =\int_{-3}^{3}\int_{x}^{2x+2}[\int_{0}^{z+xz}𝑓(𝑥,𝑦,𝑧)\,d𝑦]d𝑧\,d𝑥 \\ & =\int_{-3}^{3}\int_{x}^{2x+2}\int_{0}^{z+xz}𝑓(𝑥,𝑦,𝑧)\,d𝑦\,d𝑧\,d𝑥.\end{aligned}
 
 
 $$
@@ -224,7 +224,7 @@ First, we evaluate the inner integral with respect to $y,$ treating $x$ and $z$ 
 $$
 
 
-\begin{aligned}\underset{𝐷}{∬}[∫_{\sqrt{𝑥}0}^{}2𝑦\,d𝑦]d𝐴 & =\underset{𝐷}{∬}[𝑦^{2}]_{𝑦=\sqrt{𝑥}𝑦=0}^{}\,d𝐴 \\ & =\underset{𝐷}{∬}𝑥\,d𝐴\end{aligned}
+\begin{aligned}\underset{𝐷}{∬}[\int_{0}^{\sqrt{x}}2𝑦\,d𝑦]d𝐴 & =\underset{𝐷}{∬}[𝑦^{2}]_{y=0}^{y=\sqrt{x}}\,d𝐴 \\ & =\underset{𝐷}{∬}𝑥\,d𝐴\end{aligned}
 
 
 $$
@@ -238,7 +238,7 @@ Therefore, to evaluate our double integral as a repeated integral over this regi
 $$
 
 
-\begin{aligned}\underset{𝐷}{∬}𝑥\,d𝐴 & =∫_{10}∫_{𝑥0}𝑥\,d𝑧\,d𝑥 \\ & =∫_{10}𝑥[𝑧]_{𝑧=𝑥𝑧=0}\,d𝑥 \\ & =∫_{10}𝑥^{2}\,d𝑥 \\ & =[\frac{1}{3}𝑥^{3}]_{𝑥=1𝑥=0} \\ & =\frac{1}{3}−0 \\ & =\frac{1}{3}\end{aligned}
+\begin{aligned}\underset{𝐷}{∬}𝑥\,d𝐴 & =\int_{0}^{1}\int_{0}^{x}𝑥\,d𝑧\,d𝑥 \\ & =\int_{0}^{1}𝑥[𝑧]_{z=0}^{z=x}\,d𝑥 \\ & =\int_{0}^{1}𝑥^{2}\,d𝑥 \\ & =[\frac{1}{3}𝑥^{3}]_{x=0}^{x=1} \\ & =\frac{1}{3}−0 \\ & =\frac{1}{3}\end{aligned}
 
 
 $$
@@ -286,7 +286,7 @@ First, we evaluate the inner integral with respect to $y,$ treating $x$ and $z$ 
 $$
 
 
-\begin{aligned}\underset{𝐷}{∬}[∫_{\sqrt{𝑥}0}^{}8𝑥𝑦\,d𝑦]d𝐴 & =\underset{𝐷}{∬}4𝑥[𝑦^{2}]_{𝑦=\sqrt{𝑥}𝑦=0}^{}\,d𝐴 \\ & =\underset{𝐷}{∬}4𝑥(𝑥−0)\,d𝐴 \\ & =\underset{𝐷}{∬}4𝑥^{2}\,d𝐴\end{aligned}
+\begin{aligned}\underset{𝐷}{∬}[\int_{0}^{\sqrt{x}}8𝑥𝑦\,d𝑦]d𝐴 & =\underset{𝐷}{∬}4𝑥[𝑦^{2}]_{y=0}^{y=\sqrt{x}}\,d𝐴 \\ & =\underset{𝐷}{∬}4𝑥(𝑥−0)\,d𝐴 \\ & =\underset{𝐷}{∬}4𝑥^{2}\,d𝐴\end{aligned}
 
 
 $$
@@ -300,7 +300,7 @@ We can evaluate our double integral as follows:
 $$
 
 
-\begin{aligned}\underset{𝐷}{∬}4𝑥^{2}\,d𝐴 & =∫_{10}∫_{𝑥0}4𝑥^{2}\,d𝑧\,d𝑥 \\ & =∫_{10}4𝑥^{2}[𝑧]_{𝑧=𝑥𝑧=0}\,d𝑥 \\ & =∫_{10}4𝑥^{2}(𝑥−0)\,d𝑥 \\ & =∫_{10}4𝑥^{3}\,d𝑥 \\ & =[𝑥^{4}]_{𝑥=1𝑥=0} \\ & =1^{4}−0 \\ & =1\end{aligned}
+\begin{aligned}\underset{𝐷}{∬}4𝑥^{2}\,d𝐴 & =\int_{0}^{1}\int_{0}^{x}4𝑥^{2}\,d𝑧\,d𝑥 \\ & =\int_{0}^{1}4𝑥^{2}[𝑧]_{z=0}^{z=x}\,d𝑥 \\ & =\int_{0}^{1}4𝑥^{2}(𝑥−0)\,d𝑥 \\ & =\int_{0}^{1}4𝑥^{3}\,d𝑥 \\ & =[𝑥^{4}]_{x=0}^{x=1} \\ & =1^{4}−0 \\ & =1\end{aligned}
 
 
 $$
@@ -402,7 +402,7 @@ First, we evaluate the inner integral with respect to $y$, treating $x$ and $z$ 
 $$
 
 
-\begin{aligned}∫_{10}∫_{10}∫_{5−𝑥−𝑧0}36𝑧^{2}\,d𝑦\,d𝑧\,d𝑥 & =∫_{10}∫_{10}[∫_{5−𝑥−𝑧0}36𝑧^{2}\,d𝑦]d𝑧\,d𝑥 \\ & =∫_{10}∫_{10}36𝑧^{2}[𝑦]_{𝑦=5−𝑥−𝑧𝑦=0}\,d𝑧\,d𝑥 \\ & =∫_{10}∫_{10}36𝑧^{2}(5−𝑥−𝑧)\,d𝑧\,d𝑥 \\ & =∫_{10}∫_{10}(180𝑧^{2}−36𝑥𝑧^{2}−36𝑧^{3})\,d𝑧\,d𝑥\end{aligned}
+\begin{aligned}\int_{0}^{1}\int_{0}^{1}\int_{0}^{5-x-z}36𝑧^{2}\,d𝑦\,d𝑧\,d𝑥 & =\int_{0}^{1}\int_{0}^{1}[\int_{0}^{5-x-z}36𝑧^{2}\,d𝑦]d𝑧\,d𝑥 \\ & =\int_{0}^{1}\int_{0}^{1}36𝑧^{2}[𝑦]_{y=0}^{y=5-x-z}\,d𝑧\,d𝑥 \\ & =\int_{0}^{1}\int_{0}^{1}36𝑧^{2}(5−𝑥−𝑧)\,d𝑧\,d𝑥 \\ & =\int_{0}^{1}\int_{0}^{1}(180𝑧^{2}−36𝑥𝑧^{2}−36𝑧^{3})\,d𝑧\,d𝑥\end{aligned}
 
 
 $$
@@ -412,7 +412,7 @@ Next, we evaluate the inner integral with respect to $z$, treating $x$ as a cons
 $$
 
 
-\begin{aligned}∫_{10}∫_{10}(180𝑧^{2}−36𝑥𝑧^{2}−36𝑧^{3})\,d𝑧\,d𝑥 & =∫_{10}[∫_{10}(180𝑧^{2}−36𝑥𝑧^{2}−36𝑧^{3})\,d𝑧]d𝑥 \\ & =∫_{10}[60𝑧^{3}−12𝑥𝑧^{3}−9𝑧^{4}]_{𝑧=1𝑧=0}\,d𝑥 \\ & =∫_{10}(51−12𝑥)\,d𝑥\end{aligned}
+\begin{aligned}\int_{0}^{1}\int_{0}^{1}(180𝑧^{2}−36𝑥𝑧^{2}−36𝑧^{3})\,d𝑧\,d𝑥 & =\int_{0}^{1}[\int_{0}^{1}(180𝑧^{2}−36𝑥𝑧^{2}−36𝑧^{3})\,d𝑧]d𝑥 \\ & =\int_{0}^{1}[60𝑧^{3}−12𝑥𝑧^{3}−9𝑧^{4}]_{z=0}^{z=1}\,d𝑥 \\ & =\int_{0}^{1}(51−12𝑥)\,d𝑥\end{aligned}
 
 
 $$
@@ -422,7 +422,7 @@ Finally, we integrate with respect to $x{:}$
 $$
 
 
-\begin{aligned}∫_{10}(51−12𝑥)\,d𝑥 & =[51𝑥−6𝑥^{2}]_{𝑥=1𝑥=0} \\ & =(51(1)−6(1)^{2})−0 \\ & =45\end{aligned}
+\begin{aligned}\int_{0}^{1}(51−12𝑥)\,d𝑥 & =[51𝑥−6𝑥^{2}]_{x=0}^{x=1} \\ & =(51(1)−6(1)^{2})−0 \\ & =45\end{aligned}
 
 
 $$

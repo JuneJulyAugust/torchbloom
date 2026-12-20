@@ -38,7 +38,7 @@ $$
 
 
 
-3
+P(X=2)=\frac{\binom{4}{2}\binom{6}{1}}{\binom{10}{3}}
 
 
 
@@ -48,11 +48,11 @@ The denominator represents all possible ways to choose $3$ candies from $10,$ wh
 
 To calculate this probability, we proceed as follows:
 
-- **Step 1**: Determine the number of samples of size $3$ containing $2$ blue candies: The number of ways of selecting $2$ blue candies from a total of $4$ in the population is given by The number of ways of selecting $1$ orange candy from a total of $6$ in the population is So, by the *rule of product,* the number of samples of size $3$ with precisely $2$ blue candies is (Note. The symbol $\text{\#}$ is shorthand for "number").
+- **Step 1**. Choose two blue candies and one orange candy in $\binom{4}{2}\binom{6}{1}=36$ ways.
 
-- **Step 2**: Determine the total number of samples of size $3.$ This is simply the number of ways of selecting $3$ objects from a population of $10.$ This is given by
+- **Step 2**. There are $\binom{10}{3}=120$ samples of three candies.
 
-- **Step 3**: Divide the results. Therefore, we conclude that
+- **Step 3**. Divide to get $P(X=2)=\frac{36}{120}=0.3$.
 
 This same reasoning applies in more general situations where we sample without replacement. If we have a population of $N$ objects, where $K$ are "successes," and we randomly draw $n$ objects, then the number of successes follows a so-called **hypergeometric distribution,** and we write
 
@@ -94,7 +94,7 @@ $$
 
 
 
-9
+P(X=5)=\frac{\binom{18}{5}\binom{12}{4}}{\binom{30}{9}}
 
 
 
@@ -102,19 +102,19 @@ $$
 
 Let's calculate the numerator and denominator separately.
 
-- First, let's find the number of samples of size $9$ with precisely $5$ quarters. The number of ways of selecting $5$ quarters from a total of $18$ in the population is The other $9-5=4$ coins in the sample are dimes. The number of ways of selecting $4$ dimes from a total of $30-18=12$ in the population is So, by the rule of product, the number of samples of size $9$ with precisely $5$ quarters is
+- Choose $5$ successes from $18$ and $4$ failures from $12$.
 
 $$
 
 
 
-\begin{aligned}# of samples with precisely 5 quarters & =# of ways to select 5 quarters \\ & \,\,×\,# of ways to select 4 dimes \\ & =(\frac{18}{5})⋅(\frac{12}{4}).\end{aligned}
+\text{Number of qualifying samples}=\binom{18}{5}\binom{12}{4}.
 
 
 
 $$
 
-- Next, we find the number of samples of size $9$ from a population of size $30.$ This is given by
+- The total number of samples is $\binom{30}{9}$.
 
 Therefore,
 
@@ -122,7 +122,7 @@ $$
 
 
 
-\begin{aligned}𝑃(𝑋=5) & =\frac{\# of samples of size 9 with precisely 5 quarters}{# of samples of size 9} \\ & =\frac{(\frac{18}{5})⋅(\frac{12}{4})}{5}.\end{aligned}
+P(X=5)=\frac{\binom{18}{5}\binom{12}{4}}{\binom{30}{9}}.
 
 
 
@@ -144,7 +144,7 @@ $$
 
 
 
-5
+P(X=3)=\frac{\binom{7}{3}\binom{5}{2}}{\binom{12}{5}}
 
 
 
@@ -152,19 +152,19 @@ $$
 
 Let's calculate the numerator and denominator separately.
 
-- First, let's find the number of samples of size $5$ with precisely $3$ successes. The number of ways of selecting $3$ successes from a total of $7$ successes in the population is The other $5-3=2$ items in the sample are failures. The number of ways of selecting $2$ failures from a total of $12-7=5$ failures in the population is So, by the rule of product, the number of samples of size $5$ with precisely $3$ successes is
+- Choose $3$ successes from $7$ and $2$ failures from $5$.
 
 $$
 
 
 
-\begin{aligned}# of samples with precisely 3 successes & =# of ways to select 3 successes \\ & \,\,×\,# of ways to select 2 failures \\ & =(\frac{7}{3})⋅(\frac{5}{2}).\end{aligned}
+\text{Number of qualifying samples}=\binom{7}{3}\binom{5}{2}.
 
 
 
 $$
 
-- Next, we find the number of samples of size $5$ from a population of size $12.$ This is given by
+- The total number of samples is $\binom{12}{5}$.
 
 Therefore,
 
@@ -172,7 +172,7 @@ $$
 
 
 
-\begin{aligned}𝑃(𝑋=3) & =\frac{\# of samples of size 5 with precisely 3 successes}{# of samples of size 5} \\ & =\frac{(\frac{7}{3})⋅(\frac{5}{2})}{3} \\ & =\frac{35⋅10}{792} \\ & ≈0.442.\end{aligned}
+P(X=3)=\frac{\binom{7}{3}\binom{5}{2}}{\binom{12}{5}}=\frac{35\cdot10}{792}\approx0.442.
 
 
 
@@ -206,7 +206,7 @@ $$
 
 
 
-5
+P(X=x)=\frac{\binom{7}{x}\binom{9}{5-x}}{\binom{16}{5}}
 
 
 
@@ -214,13 +214,13 @@ $$
 
 Note that there are $16-7=9$ failures in the population. Now, let's compute each probability separately.
 
-- For $x = 0$ successes, there are $5-0=5$ failures in the sample. So, we have
+- For $x = 0$ successes, there are $5-0=5$ failures in the sample.
 
 $$
 
 
 
-\begin{aligned}𝑃(𝑋=0) & =\frac{\# of samples of size 5 with precisely 0 successes}{# of samples of size 5} \\ & =\frac{\# of ways to select 0 successes×# of ways to select 5 failures}{# of samples of size 5} \\ & =\frac{(\frac{7}{0})⋅(\frac{9}{5})}{0}.\end{aligned}
+P(X=0)=\frac{\binom{7}{0}\binom{9}{5}}{\binom{16}{5}}.
 
 
 
@@ -232,7 +232,7 @@ $$
 
 
 
-\begin{aligned}𝑃(𝑋=1) & =\frac{\# of samples of size 5 with precisely 1 success}{# of samples of size 5} \\ & =\frac{\# of ways to select 1 success×# of ways to select 4 failures}{# of samples of size 5} \\ & =\frac{(\frac{7}{1})⋅(\frac{9}{4})}{1}.\end{aligned}
+P(X=1)=\frac{\binom{7}{1}\binom{9}{4}}{\binom{16}{5}}.
 
 
 
@@ -244,7 +244,7 @@ $$
 
 
 
-\begin{aligned}𝑃(𝑋<2) & =𝑃(𝑋=0)+𝑃(𝑋=1) \\ & =\frac{(\frac{7}{0})⋅(\frac{9}{5})}{0}+\frac{(\frac{7}{1})⋅(\frac{9}{4})}{1} \\ & =\frac{1⋅126}{4368}+\frac{7⋅126}{4368} \\ & ≈0.231,\end{aligned}
+P(X<2)=\frac{\binom{7}{0}\binom{9}{5}}{\binom{16}{5}}+\frac{\binom{7}{1}\binom{9}{4}}{\binom{16}{5}}=\frac{126+882}{4368}\approx0.231.
 
 
 

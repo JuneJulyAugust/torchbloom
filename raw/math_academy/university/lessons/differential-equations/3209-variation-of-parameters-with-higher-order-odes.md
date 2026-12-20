@@ -290,7 +290,7 @@ Notice that, since $\mathbf{g}$ has zeroes in all components except for the fina
 $$
 
 
-\begin{aligned}\overset{𝑊}{ˆ}_{𝑖}(𝑥) & =(−1)^{𝑛+𝑖}𝑔(𝑥)𝑊_{𝑖}(𝑥) \\ & =(−1)^{𝑛−𝑖}𝑔(𝑥)𝑊_{𝑖}(𝑥).\end{aligned}
+\begin{aligned}\hat{W}_{𝑖}(𝑥) & =(−1)^{𝑛+𝑖}𝑔(𝑥)𝑊_{𝑖}(𝑥) \\ & =(−1)^{𝑛−𝑖}𝑔(𝑥)𝑊_{𝑖}(𝑥).\end{aligned}
 
 
 $$

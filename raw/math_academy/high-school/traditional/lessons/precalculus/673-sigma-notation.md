@@ -57,7 +57,7 @@ $$
 
 
 
-\begin{aligned}𝑆=\underset{\underset{𝑛\,=\,1}{∑}}{\overset{}{5}}(𝑎_{𝑛})=\underset{\underset{𝑛\,=\,1}{∑}}{\overset{}{5}}(2𝑛)\end{aligned}
+\begin{aligned}𝑆=\sum_{n\,=\,1}^{5}(𝑎_{𝑛})=\sum_{n\,=\,1}^{5}(2𝑛)\end{aligned}
 
 
 
@@ -71,7 +71,7 @@ $$
 
 
 
-\begin{aligned}\underset{\underset{𝑛=1}{∑}}{\overset{}{5}}(2𝑛) & =2(1)+2(2)+2(3)+2(4)+2(5) \\ & =2+4+6+8+10\end{aligned}
+\begin{aligned}\sum_{n=1}^{5}(2𝑛) & =2(1)+2(2)+2(3)+2(4)+2(5) \\ & =2+4+6+8+10\end{aligned}
 
 
 
@@ -125,7 +125,7 @@ $$
 
 
 
-\begin{aligned}\underset{\underset{𝑛=1}{∑}}{\overset{}{3}}5^{𝑛} & =5^{1}+5^{2}+5^{3} \\ & =5+25+125 \\ & =155.\end{aligned}
+\begin{aligned}\sum_{n=1}^{3}5^{𝑛} & =5^{1}+5^{2}+5^{3} \\ & =5+25+125 \\ & =155.\end{aligned}
 
 
 
@@ -195,7 +195,7 @@ $$
 
 
 
-\begin{aligned}𝑆=\underset{\underset{𝑛=1}{∑}}{\overset{}{20}}\frac{𝑛}{𝑛+1}.\end{aligned}
+\begin{aligned}𝑆=\sum_{n=1}^{20}\frac{𝑛}{𝑛+1}.\end{aligned}
 
 
 
@@ -207,7 +207,7 @@ $$
 
 
 
-\begin{aligned}\underset{\underset{𝑛=1}{∑}}{\overset{}{20}}\frac{𝑛}{𝑛+1} & =\frac{1}{1+1}+\frac{2}{2+1}+⋯+\frac{19}{19+1}+\frac{20}{20+1} \\ & =\frac{1}{2}+\frac{2}{3}+⋯+\frac{19}{20}+\frac{20}{21}\,✓\end{aligned}
+\begin{aligned}\sum_{n=1}^{20}\frac{𝑛}{𝑛+1} & =\frac{1}{1+1}+\frac{2}{2+1}+⋯+\frac{19}{19+1}+\frac{20}{20+1} \\ & =\frac{1}{2}+\frac{2}{3}+⋯+\frac{19}{20}+\frac{20}{21}\,✓\end{aligned}
 
 
 

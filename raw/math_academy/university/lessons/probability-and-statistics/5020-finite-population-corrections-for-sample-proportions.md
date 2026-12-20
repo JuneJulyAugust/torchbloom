@@ -205,7 +205,7 @@ The sampling distribution of the sample proportion, in this case, can be approxi
 $$
 
 
-\begin{aligned}\overset{\,𝑝}{ˆ} & ∼𝑁(𝑝,\,\frac{𝑝(1−𝑝)}{𝑛}⋅\frac{𝑁−𝑛}{𝑁−1}) \\ & ∼𝑁(0.25,\,\frac{0.25(1−0.25)}{30}⋅\frac{70}{99}) \\ & ∼𝑁(0.25,\frac{7}{1\,584}).\end{aligned}
+\begin{aligned}\hat{\,p} & ∼𝑁(𝑝,\,\frac{𝑝(1−𝑝)}{𝑛}⋅\frac{𝑁−𝑛}{𝑁−1}) \\ & ∼𝑁(0.25,\,\frac{0.25(1−0.25)}{30}⋅\frac{70}{99}) \\ & ∼𝑁(0.25,\frac{7}{1\,584}).\end{aligned}
 
 
 $$
@@ -215,7 +215,7 @@ The probability we wish to find is $P\left(0.35 \lt \widehat{\,p} \lt 0.5\right)
 $$
 
 
-\begin{aligned}𝑃(0.35<\overset{\,𝑝}{ˆ}<0.5) & =𝑃\frac{0.35−0.25}{\sqrt{\frac{7}{1\,584}}}<𝑍<\frac{0.5−0.25}{\sqrt{\frac{7}{1\,584}}} \\ & ≈𝑃(1.50<𝑍<3.76) \\ & =𝑃(𝑍<3.76)−𝑃(𝑍<1.50) \\ & =Φ(3.76)−Φ(1.50)\end{aligned}
+\begin{aligned}𝑃(0.35<\hat{\,p}<0.5) & =𝑃\frac{0.35−0.25}{\sqrt{\frac{7}{1\,584}}}<𝑍<\frac{0.5−0.25}{\sqrt{\frac{7}{1\,584}}} \\ & ≈𝑃(1.50<𝑍<3.76) \\ & =𝑃(𝑍<3.76)−𝑃(𝑍<1.50) \\ & =Φ(3.76)−Φ(1.50)\end{aligned}
 
 
 $$
@@ -303,7 +303,7 @@ The sampling distribution of the sample proportion, in this case, can be approxi
 $$
 
 
-\begin{aligned}\overset{\,𝑝}{ˆ} & ∼𝑁(𝑝,\,\frac{𝑝(1−𝑝)}{𝑛}⋅\frac{𝑁−𝑛}{𝑁−1}) \\ & ∼𝑁(0.8,\,\frac{0.8(1−0.8)}{32}⋅\frac{150}{181}) \\ & ∼𝑁(0.8,\frac{3}{724}).\end{aligned}
+\begin{aligned}\hat{\,p} & ∼𝑁(𝑝,\,\frac{𝑝(1−𝑝)}{𝑛}⋅\frac{𝑁−𝑛}{𝑁−1}) \\ & ∼𝑁(0.8,\,\frac{0.8(1−0.8)}{32}⋅\frac{150}{181}) \\ & ∼𝑁(0.8,\frac{3}{724}).\end{aligned}
 
 
 $$
@@ -313,7 +313,7 @@ The probability we wish to find is $P\left(\widehat{\,p} \geq \dfrac{24}{32}\rig
 $$
 
 
-\begin{aligned}𝑃(\overset{\,𝑝}{ˆ}≥0.75) & =𝑃𝑍≥\frac{0.75−0.8}{\sqrt{\frac{3}{724}}} \\ & =𝑃(𝑍≥−0.78) \\ & =1−𝑃(𝑍<−0.78) \\ & =1−Φ(−0.78)\end{aligned}
+\begin{aligned}𝑃(\hat{\,p}≥0.75) & =𝑃𝑍≥\frac{0.75−0.8}{\sqrt{\frac{3}{724}}} \\ & =𝑃(𝑍≥−0.78) \\ & =1−𝑃(𝑍<−0.78) \\ & =1−Φ(−0.78)\end{aligned}
 
 
 $$
@@ -333,7 +333,7 @@ Therefore,
 $$
 
 
-\begin{aligned}𝑃(\overset{\,𝑝}{ˆ}≥0.75) & =1−Φ(−0.78) \\ & =1−0.2177 \\ & =0.7823.\end{aligned}
+\begin{aligned}𝑃(\hat{\,p}≥0.75) & =1−Φ(−0.78) \\ & =1−0.2177 \\ & =0.7823.\end{aligned}
 
 
 $$

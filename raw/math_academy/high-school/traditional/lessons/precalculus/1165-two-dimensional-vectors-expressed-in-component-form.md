@@ -36,7 +36,7 @@ $$
 
 
 
-\begin{aligned} & \overset{𝑂𝑋}{}=2𝐢, \\ & \overset{𝑋𝐴}{}=\overset{𝑂𝑌}{}=3𝐣.\end{aligned}
+\begin{aligned} & \overrightarrow{OX}=2𝐢, \\ & \overrightarrow{XA}=\overrightarrow{OY}=3𝐣.\end{aligned}
 
 
 
@@ -48,7 +48,7 @@ $$
 
 
 
-\begin{aligned}\overset{𝑂𝐴}{} & =\overset{𝑂𝑋}{}+\overset{𝑋𝐴}{} \\ & =2𝐢+3𝐣.\end{aligned}
+\begin{aligned}\overrightarrow{OA} & =\overrightarrow{OX}+\overrightarrow{XA} \\ & =2𝐢+3𝐣.\end{aligned}
 
 
 
@@ -60,7 +60,7 @@ $$
 
 
 
-\begin{aligned}\overset{𝑂𝐴}{} & =2𝐢+3𝐣.\end{aligned}
+\begin{aligned}\overrightarrow{OA} & =2𝐢+3𝐣.\end{aligned}
 
 
 
@@ -108,7 +108,7 @@ $$
 
 
 
-\begin{aligned}\overset{𝑂𝐴}{} & =(−1)⋅𝐢+2⋅𝐣 \\ & =−𝐢+2𝐣.\end{aligned}
+\begin{aligned}\overrightarrow{OA} & =(−1)⋅𝐢+2⋅𝐣 \\ & =−𝐢+2𝐣.\end{aligned}
 
 
 
@@ -194,7 +194,7 @@ $$
 
 
 
-\begin{aligned} & \overset{𝑂𝐴}{}=𝐚=−2𝐢+𝐣, \\ & \overset{𝑂𝐵}{}=𝐛=2𝐢+3𝐣.\end{aligned}
+\begin{aligned} & \overrightarrow{OA}=𝐚=−2𝐢+𝐣, \\ & \overrightarrow{OB}=𝐛=2𝐢+3𝐣.\end{aligned}
 
 
 
@@ -206,7 +206,7 @@ $$
 
 
 
-\begin{aligned}\overset{𝐴𝐵}{} & =\overset{𝐴𝑂}{}+\overset{𝑂𝐵}{} \\ & =−\overset{𝑂𝐴}{}+\overset{𝑂𝐵}{} \\ & =𝐛−𝐚 \\ & =(2𝐢+3𝐣)−(−2𝐢+𝐣) \\ & =4𝐢+2𝐣.\end{aligned}
+\begin{aligned}\overrightarrow{AB} & =\overrightarrow{AO}+\overrightarrow{OB} \\ & =−\overrightarrow{OA}+\overrightarrow{OB} \\ & =𝐛−𝐚 \\ & =(2𝐢+3𝐣)−(−2𝐢+𝐣) \\ & =4𝐢+2𝐣.\end{aligned}
 
 
 
@@ -232,7 +232,7 @@ $$
 
 
 
-\begin{aligned}\overset{𝐴𝐵}{} & =\overset{𝐴𝑂}{}+\overset{𝑂𝐵}{} \\ & =−\overset{𝑂𝐴}{}+\overset{𝑂𝐵}{} \\ & =−𝐚+𝐛 \\ & =𝐛−𝐚.\end{aligned}
+\begin{aligned}\overrightarrow{AB} & =\overrightarrow{AO}+\overrightarrow{OB} \\ & =−\overrightarrow{OA}+\overrightarrow{OB} \\ & =−𝐚+𝐛 \\ & =𝐛−𝐚.\end{aligned}
 
 
 
@@ -244,7 +244,7 @@ $$
 
 
 
-\begin{aligned} & \overset{𝑂𝐴}{}=𝐚=5𝐢+13𝐣, \\ & \overset{𝑂𝐵}{}=𝐛=−2𝐢−35𝐣.\end{aligned}
+\begin{aligned} & \overrightarrow{OA}=𝐚=5𝐢+13𝐣, \\ & \overrightarrow{OB}=𝐛=−2𝐢−35𝐣.\end{aligned}
 
 
 
@@ -256,7 +256,7 @@ $$
 
 
 
-\begin{aligned}\overset{𝐴𝐵}{} & =𝐛−𝐚 \\ & =(−2𝐢−35𝐣)−(5𝐢+13𝐣) \\ & =−7𝐢−48𝐣.\end{aligned}
+\begin{aligned}\overrightarrow{AB} & =𝐛−𝐚 \\ & =(−2𝐢−35𝐣)−(5𝐢+13𝐣) \\ & =−7𝐢−48𝐣.\end{aligned}
 
 
 

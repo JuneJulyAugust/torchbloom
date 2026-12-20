@@ -246,7 +246,7 @@ Finally, we evaluate our definite integral, as follows:
 $$
 
 
-\begin{aligned}∫_{𝜋/20}𝑒^{𝑥}sin⁡(2𝑥)\,d𝑥 & =(\frac{𝑒^{𝑥}(sin⁡(2𝑥)−2cos⁡(2𝑥))}{5})_{𝜋/20} \\ & =\frac{𝑒^{𝜋/2}(sin⁡(2⋅\frac{𝜋}{2})−2cos⁡(2⋅\frac{𝜋}{2}))}{2}−\frac{𝑒^{0}(sin⁡(2⋅0)−2cos⁡(2⋅0))}{5} \\ & =\frac{2𝑒^{𝜋/2}}{5}+\frac{2}{5} \\ & =\frac{2}{5}(𝑒^{𝜋/2}+1)\end{aligned}
+\begin{aligned}\int_{0}^{\pi /2}𝑒^{𝑥}sin⁡(2𝑥)\,d𝑥 & =(\frac{𝑒^{𝑥}(sin⁡(2𝑥)−2cos⁡(2𝑥))}{5})\big|_{0}^{\pi /2} \\ & =\frac{𝑒^{𝜋/2}(sin⁡(2⋅\frac{𝜋}{2})−2cos⁡(2⋅\frac{𝜋}{2}))}{2}−\frac{𝑒^{0}(sin⁡(2⋅0)−2cos⁡(2⋅0))}{5} \\ & =\frac{2𝑒^{𝜋/2}}{5}+\frac{2}{5} \\ & =\frac{2}{5}(𝑒^{𝜋/2}+1)\end{aligned}
 
 
 $$

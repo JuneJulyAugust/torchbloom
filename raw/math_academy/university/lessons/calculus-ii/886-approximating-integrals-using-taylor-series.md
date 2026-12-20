@@ -157,7 +157,7 @@ Finally, we calculate the definite integral, as follows:
 $$
 
 
-\begin{aligned}∫_{1/20}ln⁡(1−𝑥^{2})d𝑥 & =∫(−𝑥^{2}−\frac{1}{2}𝑥^{4}−\frac{1}{3}𝑥^{6}+⋯)d𝑥 \\ & =(−\frac{𝑥^{3}}{3}−\frac{1}{2}⋅\frac{𝑥^{5}}{5}−\frac{1}{3}⋅\frac{𝑥^{7}}{7}+⋯)_{1/20} \\ & =−\frac{1}{3⋅2^{3}}−\frac{1}{2⋅5⋅2^{5}}−\frac{1}{3⋅7⋅2^{7}} \\ & =−\frac{1}{24}−\frac{1}{320}−\frac{1}{2688}+⋯\,\end{aligned}
+\begin{aligned}\int_{0}^{1/2}ln⁡(1−𝑥^{2})d𝑥 & =∫(−𝑥^{2}−\frac{1}{2}𝑥^{4}−\frac{1}{3}𝑥^{6}+⋯)d𝑥 \\ & =(−\frac{𝑥^{3}}{3}−\frac{1}{2}⋅\frac{𝑥^{5}}{5}−\frac{1}{3}⋅\frac{𝑥^{7}}{7}+⋯)\big|_{0}^{1/2} \\ & =−\frac{1}{3⋅2^{3}}−\frac{1}{2⋅5⋅2^{5}}−\frac{1}{3⋅7⋅2^{7}} \\ & =−\frac{1}{24}−\frac{1}{320}−\frac{1}{2688}+⋯\,\end{aligned}
 
 
 $$
@@ -167,7 +167,7 @@ $$
 $$
 
 
-\begin{aligned}∫_{1/20}ln⁡(1−𝑥^{2})d𝑥 & ≈−\frac{1}{24}−\frac{1}{320}−\frac{1}{2688}=−0.04516\end{aligned}
+\begin{aligned}\int_{0}^{1/2}ln⁡(1−𝑥^{2})d𝑥 & ≈−\frac{1}{24}−\frac{1}{320}−\frac{1}{2688}=−0.04516\end{aligned}
 
 
 $$
@@ -179,7 +179,7 @@ The exact value of the integral, rounded to five decimal places, is
 $$
 
 
-\begin{aligned}∫_{1/20}ln⁡(1−𝑥^{2})d𝑥 & =−0.04523\,.\end{aligned}
+\begin{aligned}\int_{0}^{1/2}ln⁡(1−𝑥^{2})d𝑥 & =−0.04523\,.\end{aligned}
 
 
 $$

@@ -150,7 +150,7 @@ Thus, using the fact that $A\subseteq B$ and $B\subseteq A$ if and only if $A=B,
 $$
 
 
-\begin{aligned}\underset{𝑖∈ℕ}{⋃}𝑋_{𝑖} & =\overset{{−1,0,1}}{}}{𝑋_{1}}∪\overset{{−2,0,2}}{}}{𝑋_{2}}∪\overset{{−3,0,3}}{}}{𝑋_{3}}∪⋯=ℤ\end{aligned}
+\begin{aligned}\underset{𝑖∈ℕ}{⋃}𝑋_{𝑖} & =\overset{\lbrace −1,0,1\rbrace}{𝑋_{1}}∪\overset{\lbrace −2,0,2\rbrace}{𝑋_{2}}∪\overset{\lbrace −3,0,3\rbrace}{𝑋_{3}}∪⋯=ℤ\end{aligned}
 
 
 $$
@@ -160,7 +160,7 @@ Finally, since our index set $I = \mathbb N$ in this example, we can also use th
 $$
 
 
-\begin{aligned}\underset{\underset{𝑖=1}{⋃}}{\overset{}{∞}}𝑋_{𝑖}=ℤ\end{aligned}
+\begin{aligned}\bigcup_{i=1}^{∞}𝑋_{𝑖}=ℤ\end{aligned}
 
 
 $$
@@ -232,7 +232,7 @@ Finally, since our index set $I = \mathbb N$ in this example, we can also use th
 $$
 
 
-\begin{aligned}\underset{\underset{𝑖=1}{⋂}}{\overset{}{∞}}𝑆_{𝑖}={0}\end{aligned}
+\begin{aligned}\bigcap_{i=1}^{∞}𝑆_{𝑖}={0}\end{aligned}
 
 
 $$

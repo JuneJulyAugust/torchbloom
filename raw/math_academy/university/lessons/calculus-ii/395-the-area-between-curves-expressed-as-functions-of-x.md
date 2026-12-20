@@ -40,7 +40,7 @@ Now that the integral has been written down correctly, we can evaluate it using 
 $$
 
 
-\begin{aligned}𝐴 & =∫_{1−1}(1−𝑥^{2})\,d𝑥 \\ & =[𝑥−\frac{𝑥^{3}}{3}]_{1−1} \\ & =[1−\frac{1}{3}]−[−1−\frac{(−1)^{3}}{3}] \\ & =\frac{2}{3}−[−\frac{2}{3}] \\ & =\frac{4}{3}\end{aligned}
+\begin{aligned}𝐴 & =\int_{-1}^{1}(1−𝑥^{2})\,d𝑥 \\ & =[𝑥−\frac{𝑥^{3}}{3}]_{-1}^{1} \\ & =[1−\frac{1}{3}]−[−1−\frac{(−1)^{3}}{3}] \\ & =\frac{2}{3}−[−\frac{2}{3}] \\ & =\frac{4}{3}\end{aligned}
 
 
 $$
@@ -79,16 +79,16 @@ To determine which is the lower function and which is the upper, let's draw our 
 
 The vertical line
 
-- ** the region through the lower function $y=x^2,$ and
+- **enters** the region through the lower function $y=x^2,$ and
 
-- ** through the upper function $y=\sqrt x.$
+- **exits** through the upper function $y=\sqrt x.$
 
 Therefore, the integral that gives our area is
 
 $$
 
 
-\begin{aligned}𝐴 & =∫_{10}[\,(upper function)−(lower function)\,]\,d𝑥 \\ & =∫_{10}[\,(\sqrt{𝑥})−(𝑥^{2})\,]\,d𝑥 \\ & =∫_{10}(\sqrt{𝑥}−𝑥^{2})\,d𝑥.\end{aligned}
+\begin{aligned}𝐴 & =\int_{0}^{1}[\,(upper function)−(lower function)\,]\,d𝑥 \\ & =\int_{0}^{1}[\,(\sqrt{𝑥})−(𝑥^{2})\,]\,d𝑥 \\ & =\int_{0}^{1}(\sqrt{𝑥}−𝑥^{2})\,d𝑥.\end{aligned}
 
 
 $$
@@ -125,16 +125,16 @@ To determine which is the lower function and which is the upper, let's draw our 
 
 The vertical line
 
-- ** the region through the lower function $y=x^2+x+5,$ and
+- **enters** the region through the lower function $y=x^2+x+5,$ and
 
-- ** through the upper function $y=x+9.$
+- **exits** through the upper function $y=x+9.$
 
 Therefore, the integral that gives our area is
 
 $$
 
 
-\begin{aligned}𝐴 & =∫_{2−2}[\,(upper function)−(lower function)\,]\,d𝑥 \\ & =∫_{2−2}[\,(𝑥+9)−(𝑥^{2}+𝑥+5)\,]\,d𝑥 \\ & =∫_{2−2}(4−𝑥^{2})\,d𝑥.\end{aligned}
+\begin{aligned}𝐴 & =\int_{-2}^{2}[\,(upper function)−(lower function)\,]\,d𝑥 \\ & =\int_{-2}^{2}[\,(𝑥+9)−(𝑥^{2}+𝑥+5)\,]\,d𝑥 \\ & =\int_{-2}^{2}(4−𝑥^{2})\,d𝑥.\end{aligned}
 
 
 $$
@@ -167,16 +167,16 @@ To determine which is the lower function and which is the upper, we draw our ver
 
 The vertical line
 
-- ** the region through the lower function $y=x^2-2x+2,$ and
+- **enters** the region through the lower function $y=x^2-2x+2,$ and
 
-- ** through the upper function $y=2.$
+- **exits** through the upper function $y=2.$
 
 Therefore, we can find the area as follows:
 
 $$
 
 
-\begin{aligned}𝐴 & =∫_{20}[\,(upper function)−(lower function)\,]\,d𝑥 \\ & =∫_{20}[\,(2)−(𝑥^{2}−2𝑥+2)\,]\,d𝑥 \\ & =∫_{20}(−𝑥^{2}+2𝑥)\,d𝑥 \\ & =∫_{20}(2𝑥−𝑥^{2})\,d𝑥 \\ & =(𝑥^{2}−\frac{1}{3}𝑥^{3})_{20} \\ & =(2^{2}−\frac{1}{3}⋅2^{3})−(0−0) \\ & =(4−\frac{8}{3})−0 \\ & =\frac{4}{3}\end{aligned}
+\begin{aligned}𝐴 & =\int_{0}^{2}[\,(upper function)−(lower function)\,]\,d𝑥 \\ & =\int_{0}^{2}[\,(2)−(𝑥^{2}−2𝑥+2)\,]\,d𝑥 \\ & =\int_{0}^{2}(−𝑥^{2}+2𝑥)\,d𝑥 \\ & =\int_{0}^{2}(2𝑥−𝑥^{2})\,d𝑥 \\ & =(𝑥^{2}−\frac{1}{3}𝑥^{3})\big|_{0}^{2} \\ & =(2^{2}−\frac{1}{3}⋅2^{3})−(0−0) \\ & =(4−\frac{8}{3})−0 \\ & =\frac{4}{3}\end{aligned}
 
 
 $$
@@ -216,7 +216,7 @@ The sum over all the rectangles will approximate the total area $A$ that we want
 $$
 
 
-\begin{aligned}𝐴=∫_{𝑏𝑎}(𝑓(𝑥)−𝑔(𝑥))\,d𝑥\end{aligned}
+\begin{aligned}𝐴=\int_{a}^{b}(𝑓(𝑥)−𝑔(𝑥))\,d𝑥\end{aligned}
 
 
 $$

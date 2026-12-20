@@ -146,7 +146,7 @@ To see why the formula works, let's compute the quotient manually:
 $$
 
 
-\begin{aligned}\frac{𝑧_{1}}{𝑧_{2}} & =\frac{𝑟_{1}[cos⁡(𝜃_{1})+isin⁡(𝜃_{1})]}{𝑟_{2}[cos⁡(𝜃_{2})+isin⁡(𝜃_{2})]} \\ & =\frac{𝑟_{1}}{𝑟_{2}}⋅\frac{cos⁡(𝜃_{1})+isin⁡(𝜃_{1})}{cos⁡(𝜃_{2})+isin⁡(𝜃_{2})}⋅\frac{cos⁡(𝜃_{2})−isin⁡(𝜃_{2})}{cos⁡(𝜃_{2})−isin⁡(𝜃_{2})} \\ & =\frac{𝑟_{1}}{𝑟_{2}}⋅\frac{\overset{[cos⁡(𝜃_{1})cos⁡(𝜃_{2})+sin⁡(𝜃_{1})sin⁡(𝜃_{2})]}{}}{cos⁡(𝜃_{1}−𝜃_{2})}+i\overset{[sin⁡(𝜃_{1})cos⁡(𝜃_{2})−cos⁡(𝜃_{1})sin⁡(𝜃_{2})]}{}}{sin⁡(𝜃_{1}−𝜃_{2})}}{cos^{2}⁡(𝜃_{2})+sin^{2}⁡(𝜃_{2})} \\ & =\frac{𝑟_{1}}{𝑟_{2}}⋅\frac{cos⁡(𝜃_{1}−𝜃_{2})+isin⁡(𝜃_{1}−𝜃_{2})}{1} \\ & =\frac{𝑟_{1}}{𝑟_{2}}[cos⁡(𝜃_{1}−𝜃_{2})+isin⁡(𝜃_{1}−𝜃_{2})]\end{aligned}
+\begin{aligned}\frac{𝑧_{1}}{𝑧_{2}} & =\frac{𝑟_{1}[cos⁡(𝜃_{1})+isin⁡(𝜃_{1})]}{𝑟_{2}[cos⁡(𝜃_{2})+isin⁡(𝜃_{2})]} \\ & =\frac{𝑟_{1}}{𝑟_{2}}⋅\frac{cos⁡(𝜃_{1})+isin⁡(𝜃_{1})}{cos⁡(𝜃_{2})+isin⁡(𝜃_{2})}⋅\frac{cos⁡(𝜃_{2})−isin⁡(𝜃_{2})}{cos⁡(𝜃_{2})−isin⁡(𝜃_{2})} \\ & =\frac{𝑟_{1}}{𝑟_{2}}⋅\frac{\overset{[cos⁡(𝜃_{1})cos⁡(𝜃_{2})+sin⁡(𝜃_{1})sin⁡(𝜃_{2})]}{cos⁡(𝜃_{1}−𝜃_{2})}+i\overset{[sin⁡(𝜃_{1})cos⁡(𝜃_{2})−cos⁡(𝜃_{1})sin⁡(𝜃_{2})]}{sin⁡(𝜃_{1}−𝜃_{2})}}{cos^{2}⁡(𝜃_{2})+sin^{2}⁡(𝜃_{2})} \\ & =\frac{𝑟_{1}}{𝑟_{2}}⋅\frac{cos⁡(𝜃_{1}−𝜃_{2})+isin⁡(𝜃_{1}−𝜃_{2})}{1} \\ & =\frac{𝑟_{1}}{𝑟_{2}}[cos⁡(𝜃_{1}−𝜃_{2})+isin⁡(𝜃_{1}−𝜃_{2})]\end{aligned}
 
 
 $$

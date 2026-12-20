@@ -196,7 +196,7 @@ Substituting the values of $x_1$ and $x_2$ into the regression equation and equa
 $$
 
 
-\begin{aligned}\overset{\begin{matrix}1 & 2 \\ 2 & 3 \\ 3 & 4 \\ 4 & 6\end{matrix}}{𝑋}\overset{[\begin{matrix}𝛽_{1} \\ 𝛽_{2}\end{matrix}]}{}}{𝜷} & =\overset{\begin{matrix}6 \\ 15 \\ 18 \\ 24\end{matrix}}{𝐲}\end{aligned}
+\begin{aligned}\overset{\begin{matrix}1 & 2 \\ 2 & 3 \\ 3 & 4 \\ 4 & 6\end{matrix}}{𝑋}\overset{[\begin{matrix}𝛽_{1} \\ 𝛽_{2}\end{matrix}]}{𝜷} & =\overset{\begin{matrix}6 \\ 15 \\ 18 \\ 24\end{matrix}}{𝐲}\end{aligned}
 
 
 $$

@@ -132,7 +132,7 @@ Therefore, we can write the integral as
 $$
 
 
-\begin{aligned}\underset{𝐶}{∫}𝑥𝑦^{3}\,d𝑠 & =∫_{𝑏𝑎}𝑓(𝐫(𝑡))\,‖𝐫^{′}(𝑡)‖\,d𝑡 \\ & =∫_{𝜋/20}sin^{3}⁡𝑡cos⁡𝑡⋅1\,d𝑡 \\ & =∫_{𝜋/20}sin^{3}⁡𝑡cos⁡𝑡\,d𝑡.\end{aligned}
+\begin{aligned}\underset{𝐶}{∫}𝑥𝑦^{3}\,d𝑠 & =\int_{a}^{b}𝑓(𝐫(𝑡))\,‖𝐫^{′}(𝑡)‖\,d𝑡 \\ & =\int_{0}^{\pi /2}sin^{3}⁡𝑡cos⁡𝑡⋅1\,d𝑡 \\ & =\int_{0}^{\pi /2}sin^{3}⁡𝑡cos⁡𝑡\,d𝑡.\end{aligned}
 
 
 $$
@@ -192,7 +192,7 @@ Therefore, we can write the integral as
 $$
 
 
-\begin{aligned}\underset{𝐶}{∫}𝑥𝑦\,d𝑠 & =∫_{10}𝑓(𝐫(𝑡))\,‖𝐫^{′}(𝑡)‖\,d𝑡 \\ & =∫_{10}12𝑡^{2}⋅5\,d𝑡 \\ & =60∫_{10}𝑡^{2}\,d𝑡 \\ & =60[\frac{𝑡^{3}}{3}]_{10} \\ & =20[𝑡^{3}]_{10} \\ & =20.\end{aligned}
+\begin{aligned}\underset{𝐶}{∫}𝑥𝑦\,d𝑠 & =\int_{0}^{1}𝑓(𝐫(𝑡))\,‖𝐫^{′}(𝑡)‖\,d𝑡 \\ & =\int_{0}^{1}12𝑡^{2}⋅5\,d𝑡 \\ & =60\int_{0}^{1}𝑡^{2}\,d𝑡 \\ & =60[\frac{𝑡^{3}}{3}]_{0}^{1} \\ & =20[𝑡^{3}]_{0}^{1} \\ & =20.\end{aligned}
 
 
 $$
@@ -242,7 +242,7 @@ Therefore, we can write the integral as
 $$
 
 
-\begin{aligned}\underset{𝐶}{∫}𝑓(𝑥,𝑦)\,d𝑠 & =∫_{\sqrt{2}0}^{}𝑓(𝐫(𝑡))\,‖𝐫^{′}(𝑡)‖\,d𝑡 \\ & =∫_{\sqrt{2}0}^{}𝑡\sqrt{4𝑡^{2}+1}\,d𝑡.\end{aligned}
+\begin{aligned}\underset{𝐶}{∫}𝑓(𝑥,𝑦)\,d𝑠 & =\int_{0}^{\sqrt{2}}𝑓(𝐫(𝑡))\,‖𝐫^{′}(𝑡)‖\,d𝑡 \\ & =\int_{0}^{\sqrt{2}}𝑡\sqrt{4𝑡^{2}+1}\,d𝑡.\end{aligned}
 
 
 $$
@@ -252,7 +252,7 @@ We can solve this using the substitution $u= 4t^2+1,$ $\textrm d u=8t\,\textrm d
 $$
 
 
-\begin{aligned}∫_{\sqrt{2}0}^{}𝑡\sqrt{4𝑡^{2}+1}\,d𝑡 & =∫_{91}\frac{1}{8}𝑢^{1/2}d𝑢 \\ & =\frac{1}{8}⋅\frac{2}{3}𝑢^{3/2}_{91} \\ & =\frac{1}{12}[9^{3/2}−1^{3/2}] \\ & =\frac{1}{12}[27−1] \\ & =\frac{1}{12}⋅26 \\ & =\frac{13}{6}\end{aligned}
+\begin{aligned}\int_{0}^{\sqrt{2}}𝑡\sqrt{4𝑡^{2}+1}\,d𝑡 & =\int_{1}^{9}\frac{1}{8}𝑢^{1/2}d𝑢 \\ & =\frac{1}{8}⋅\frac{2}{3}𝑢^{3/2}\big|_{1}^{9} \\ & =\frac{1}{12}[9^{3/2}−1^{3/2}] \\ & =\frac{1}{12}[27−1] \\ & =\frac{1}{12}⋅26 \\ & =\frac{13}{6}\end{aligned}
 
 
 $$
@@ -304,7 +304,7 @@ If $P_k$ is at the tip of $\mathbf r(t_k),$ then by the mean value theorem,
 $$
 
 
-\begin{aligned}\overset{𝑃_{𝑘−1}𝑃_{𝑘}}{} & =‖𝐫^{′}(𝑐_{𝑘})‖(𝑡_{𝑘}−𝑡_{𝑘−1}) \\ & =‖𝐫^{′}(𝑐_{𝑘})‖Δ𝑡_{𝑘}\end{aligned}
+\begin{aligned}\overline{P_{k-1}P_{k}} & =‖𝐫^{′}(𝑐_{𝑘})‖(𝑡_{𝑘}−𝑡_{𝑘−1}) \\ & =‖𝐫^{′}(𝑐_{𝑘})‖Δ𝑡_{𝑘}\end{aligned}
 
 
 $$

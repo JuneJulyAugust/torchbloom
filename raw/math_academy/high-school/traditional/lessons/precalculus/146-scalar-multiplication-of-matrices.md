@@ -55,7 +55,7 @@ $$
 
 #### Question
 
-Calculate $-2A$, if $A=\left\lbrack \begin{matrix}2 & -1 \ 4 & 7\end{matrix} \right\rbrack.$
+Calculate $-2A$, if $A=\left\lbrack \begin{matrix}2 & -1 \\ 4 & 7\end{matrix} \right\rbrack.$
 
 #### Explanation
 
@@ -75,7 +75,7 @@ $$
 
 #### Question
 
-If $k {A} = \left\lbrack \begin{matrix}1 & 3 & 4 \ 6 & 0 & -2\end{matrix} \right\rbrack,$ where ${A} = \left\lbrack \begin{matrix}2 & 6 & 8 \ 12 & 0 & -4\end{matrix} \right\rbrack$ and $k$ is a scalar, calculate the value of $k.$
+If $k {A} = \left\lbrack \begin{matrix}1 & 3 & 4 \\ 6 & 0 & -2\end{matrix} \right\rbrack,$ where ${A} = \left\lbrack \begin{matrix}2 & 6 & 8 \\ 12 & 0 & -4\end{matrix} \right\rbrack$ and $k$ is a scalar, calculate the value of $k.$
 
 #### Explanation
 
@@ -97,7 +97,7 @@ $$
 
 
 
-\left\lbrack \begin{matrix} 2k & 6k & 8k \ 12k & 0 & -4k \end{matrix} \right\rbrack = \left\lbrack \begin{matrix} 1 & 3 & 4 \ 6 & 0 & -2 \end{matrix} \right\rbrack
+\left\lbrack \begin{matrix} 2k & 6k & 8k \\ 12k & 0 & -4k \end{matrix} \right\rbrack = \left\lbrack \begin{matrix} 1 & 3 & 4 \\ 6 & 0 & -2 \end{matrix} \right\rbrack
 
 
 
@@ -161,7 +161,7 @@ $$
 
 #### Question
 
-Calculate $2 {A} + \dfrac{1}{2} {B}$, where $[\begin{aligned}1 & 5 \\ 1 & 2\end{aligned}]$ and ${B}= \left\lbrack \begin{matrix}0 & 2 \ 4 & 2\end{matrix} \right\rbrack.$
+Calculate $2 {A} + \dfrac{1}{2} {B}$, where $A=[\begin{aligned}1 & 5 \\ 1 & 2\end{aligned}]$ and ${B}= \left\lbrack \begin{matrix}0 & 2 \\ 4 & 2\end{matrix} \right\rbrack.$
 
 #### Explanation
 

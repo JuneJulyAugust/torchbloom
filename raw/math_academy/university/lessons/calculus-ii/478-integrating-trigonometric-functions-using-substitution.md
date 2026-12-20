@@ -208,7 +208,7 @@ We now substitute and evaluate, as follows:
 $$
 
 
-\begin{aligned}∫_{𝜋/40}\frac{tan⁡𝑥sec^{2}⁡𝑥}{1+tan^{2}⁡𝑥}\,d𝑥 & =∫_{𝜋/40}\frac{1}{1+tan^{2}⁡𝑥}⋅tan⁡𝑥sec^{2}⁡𝑥\,d𝑥 \\ & =∫_{21}\frac{1}{𝑢}⋅\frac{1}{2}\,d𝑢 \\ & =\frac{1}{2}∫_{21}\frac{1}{𝑢}\,d𝑢 \\ & =\frac{1}{2}(ln⁡2−ln⁡1) \\ & =\frac{1}{2}ln⁡2\end{aligned}
+\begin{aligned}\int_{0}^{\pi /4}\frac{tan⁡𝑥sec^{2}⁡𝑥}{1+tan^{2}⁡𝑥}\,d𝑥 & =\int_{0}^{\pi /4}\frac{1}{1+tan^{2}⁡𝑥}⋅tan⁡𝑥sec^{2}⁡𝑥\,d𝑥 \\ & =\int_{1}^{2}\frac{1}{𝑢}⋅\frac{1}{2}\,d𝑢 \\ & =\frac{1}{2}\int_{1}^{2}\frac{1}{𝑢}\,d𝑢 \\ & =\frac{1}{2}(ln⁡2−ln⁡1) \\ & =\frac{1}{2}ln⁡2\end{aligned}
 
 
 $$

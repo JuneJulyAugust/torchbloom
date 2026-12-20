@@ -452,7 +452,7 @@ First, we estimate the probability $\widehat{p}_{X}$ of a randomly selected vote
 $$
 
 
-\begin{aligned}\overset{𝑝}{ˆ}_{𝑋} & =\frac{110+70}{300}=0.6\end{aligned}
+\begin{aligned}\hat{p}_{𝑋} & =\frac{110+70}{300}=0.6\end{aligned}
 
 
 $$
@@ -462,7 +462,7 @@ Then, the probability $\widehat{p}_{Y}$ of that a randomly selected voter choose
 $$
 
 
-\begin{aligned}\overset{𝑝}{ˆ}_{𝑌} & =1−\overset{𝑝}{ˆ}_{𝑋}=1−0.6=0.4.\end{aligned}
+\begin{aligned}\hat{p}_{𝑌} & =1−\hat{p}_{𝑋}=1−0.6=0.4.\end{aligned}
 
 
 $$
@@ -472,7 +472,7 @@ Therefore, the expected frequencies for each cell under the assumption that the 
 $$
 
 
-\begin{aligned}𝐸_{11} & =\overset{𝑝}{ˆ}_{𝑋}⋅𝑁_{1}=0.6⋅180=108 \\ 𝐸_{12} & =\overset{𝑝}{ˆ}_{𝑌}⋅𝑁_{1}=0.4⋅180=72 \\ 𝐸_{21} & =\overset{𝑝}{ˆ}_{𝑋}⋅𝑁_{2}=0.6⋅120=72 \\ 𝐸_{22} & =\overset{𝑝}{ˆ}_{𝑌}⋅𝑁_{2}=0.4⋅120=48\end{aligned}
+\begin{aligned}𝐸_{11} & =\hat{p}_{𝑋}⋅𝑁_{1}=0.6⋅180=108 \\ 𝐸_{12} & =\hat{p}_{𝑌}⋅𝑁_{1}=0.4⋅180=72 \\ 𝐸_{21} & =\hat{p}_{𝑋}⋅𝑁_{2}=0.6⋅120=72 \\ 𝐸_{22} & =\hat{p}_{𝑌}⋅𝑁_{2}=0.4⋅120=48\end{aligned}
 
 
 $$

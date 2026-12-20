@@ -135,7 +135,7 @@ Therefore, we can write the integral as
 $$
 
 
-\begin{aligned}\underset{𝐶}{∫}𝑓(𝑥,𝑦)\,d𝑠 & =∫_{10}𝑓(𝐫(𝑡))\,‖𝐫^{′}(𝑡)‖\,d𝑡 \\ & =∫_{10}(1+sin⁡𝑡)⋅1⋅d𝑡 \\ & =∫_{10}(1+sin⁡𝑡)d𝑡.\end{aligned}
+\begin{aligned}\underset{𝐶}{∫}𝑓(𝑥,𝑦)\,d𝑠 & =\int_{0}^{1}𝑓(𝐫(𝑡))\,‖𝐫^{′}(𝑡)‖\,d𝑡 \\ & =\int_{0}^{1}(1+sin⁡𝑡)⋅1⋅d𝑡 \\ & =\int_{0}^{1}(1+sin⁡𝑡)d𝑡.\end{aligned}
 
 
 $$
@@ -197,7 +197,7 @@ Therefore, we can write the integral as
 $$
 
 
-\begin{aligned}\underset{𝐶}{∫}𝑒^{𝑥+𝑦}\,d𝑠 & =∫_{10}𝑓(𝐫(𝑡))\,‖𝐫^{′}(𝑡)‖\,d𝑡 \\ & =∫_{10}𝑒^{2𝑡+3}⋅2⋅d𝑡 \\ & =2∫_{10}𝑒^{2𝑡+3}\,d𝑡.\end{aligned}
+\begin{aligned}\underset{𝐶}{∫}𝑒^{𝑥+𝑦}\,d𝑠 & =\int_{0}^{1}𝑓(𝐫(𝑡))\,‖𝐫^{′}(𝑡)‖\,d𝑡 \\ & =\int_{0}^{1}𝑒^{2𝑡+3}⋅2⋅d𝑡 \\ & =2\int_{0}^{1}𝑒^{2𝑡+3}\,d𝑡.\end{aligned}
 
 
 $$
@@ -207,7 +207,7 @@ We can solve this using the substitution $u=2t+3,$ $\textrm d u=2\,\textrm d t$ 
 $$
 
 
-\begin{aligned}2∫_{10}𝑒^{2𝑡+3}\,d𝑡 & =∫_{53}𝑒^{𝑢}\,d𝑢 \\ & =𝑒^{𝑢}\,_{53} \\ & =𝑒^{5}−𝑒^{3} \\ & =𝑒^{3}(𝑒^{2}−1)\end{aligned}
+\begin{aligned}2\int_{0}^{1}𝑒^{2𝑡+3}\,d𝑡 & =\int_{3}^{5}𝑒^{𝑢}\,d𝑢 \\ & =𝑒^{𝑢}\,\big|_{3}^{5} \\ & =𝑒^{5}−𝑒^{3} \\ & =𝑒^{3}(𝑒^{2}−1)\end{aligned}
 
 
 $$
@@ -269,7 +269,7 @@ Therefore, we can write the integral as
 $$
 
 
-\begin{aligned}\underset{𝐶}{∫}𝑓(𝑥,𝑦)\,d𝑠 & =∫_{10}𝑓(𝐫(𝑡))\,‖𝐫^{′}(𝑡)‖\,d𝑡 \\ & =∫_{10}(𝑡^{2}+4)⋅\sqrt{3}⋅d𝑡 \\ & =\sqrt{3}∫_{10}(𝑡^{2}+4)\,d𝑡.\end{aligned}
+\begin{aligned}\underset{𝐶}{∫}𝑓(𝑥,𝑦)\,d𝑠 & =\int_{0}^{1}𝑓(𝐫(𝑡))\,‖𝐫^{′}(𝑡)‖\,d𝑡 \\ & =\int_{0}^{1}(𝑡^{2}+4)⋅\sqrt{3}⋅d𝑡 \\ & =\sqrt{3}\int_{0}^{1}(𝑡^{2}+4)\,d𝑡.\end{aligned}
 
 
 $$

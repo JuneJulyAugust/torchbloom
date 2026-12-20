@@ -230,7 +230,7 @@ The sampling distribution of the sample proportion, in this case, can be approxi
 $$
 
 
-\begin{aligned}\overset{\,𝑝}{ˆ} & ∼𝑁(𝑝,\frac{𝑝(1−𝑝)}{𝑛}) \\ & ∼𝑁(0.42,\frac{0.42(1−0.42)}{84}) \\ & ∼𝑁(0.42,0.0029).\end{aligned}
+\begin{aligned}\hat{\,p} & ∼𝑁(𝑝,\frac{𝑝(1−𝑝)}{𝑛}) \\ & ∼𝑁(0.42,\frac{0.42(1−0.42)}{84}) \\ & ∼𝑁(0.42,0.0029).\end{aligned}
 
 
 $$
@@ -240,7 +240,7 @@ The probability we wish to find is $P(\widehat{\,p} > 0.5).$ So, we convert $\wi
 $$
 
 
-\begin{aligned}𝑃(\overset{\,𝑝}{ˆ}>0.5) & =𝑃(𝑍>\frac{0.5−0.42}{\sqrt{0.0029}}) \\ & ≈𝑃(𝑍>1.49) \\ & =1−𝑃(𝑍<1.49) \\ & =1−Φ(1.49).\end{aligned}
+\begin{aligned}𝑃(\hat{\,p}>0.5) & =𝑃(𝑍>\frac{0.5−0.42}{\sqrt{0.0029}}) \\ & ≈𝑃(𝑍>1.49) \\ & =1−𝑃(𝑍<1.49) \\ & =1−Φ(1.49).\end{aligned}
 
 
 $$
@@ -260,7 +260,7 @@ Therefore,
 $$
 
 
-\begin{aligned}𝑃(\overset{\,𝑝}{ˆ}>0.5) & =1−Φ(1.49) \\ & =1−0.9319 \\ & =0.0681.\end{aligned}
+\begin{aligned}𝑃(\hat{\,p}>0.5) & =1−Φ(1.49) \\ & =1−0.9319 \\ & =0.0681.\end{aligned}
 
 
 $$
@@ -320,7 +320,7 @@ The sampling distribution of the sample proportion, in this case, can be approxi
 $$
 
 
-\begin{aligned}\overset{\,𝑝}{ˆ} & ∼𝑁(𝑝,\frac{𝑝(1−𝑝)}{𝑛}) \\ & ∼𝑁(0.64,\frac{0.64(1−0.64)}{128}) \\ & ∼𝑁(0.64,0.0018).\end{aligned}
+\begin{aligned}\hat{\,p} & ∼𝑁(𝑝,\frac{𝑝(1−𝑝)}{𝑛}) \\ & ∼𝑁(0.64,\frac{0.64(1−0.64)}{128}) \\ & ∼𝑁(0.64,0.0018).\end{aligned}
 
 
 $$
@@ -330,7 +330,7 @@ Next, we determine the probability we wish to find. If between $64$ and $96$ of 
 $$
 
 
-\begin{aligned}\frac{64}{128}≤\overset{\,𝑝}{ˆ} & ≤\frac{96}{128} \\ 0.5≤\overset{\,𝑝}{ˆ} & ≤0.75.\end{aligned}
+\begin{aligned}\frac{64}{128}≤\hat{\,p} & ≤\frac{96}{128} \\ 0.5≤\hat{\,p} & ≤0.75.\end{aligned}
 
 
 $$
@@ -340,7 +340,7 @@ Hence, the probability we wish to find is $P(0.5 \leq \widehat{\,p} \leq 0.75).$
 $$
 
 
-\begin{aligned}𝑃(0.5≤\overset{\,𝑝}{ˆ}≤0.75) & =𝑃(\frac{0.5−0.64}{\sqrt{0.0018}}≤𝑍≤\frac{0.75−0.64}{\sqrt{0.0018}}) \\ & ≈𝑃(−3.30≤𝑍≤2.59) \\ & =𝑃(𝑍≤2.59)−𝑃(𝑍≤−3.30) \\ & =Φ(2.59)−Φ(−3.30)\end{aligned}
+\begin{aligned}𝑃(0.5≤\hat{\,p}≤0.75) & =𝑃(\frac{0.5−0.64}{\sqrt{0.0018}}≤𝑍≤\frac{0.75−0.64}{\sqrt{0.0018}}) \\ & ≈𝑃(−3.30≤𝑍≤2.59) \\ & =𝑃(𝑍≤2.59)−𝑃(𝑍≤−3.30) \\ & =Φ(2.59)−Φ(−3.30)\end{aligned}
 
 
 $$
@@ -360,7 +360,7 @@ Therefore,
 $$
 
 
-\begin{aligned}𝑃(0.5≤\overset{\,𝑝}{ˆ}≤0.75) & =Φ(2.59)−Φ(−3.30) \\ & =0.9952−0.0005 \\ & =0.9947.\end{aligned}
+\begin{aligned}𝑃(0.5≤\hat{\,p}≤0.75) & =Φ(2.59)−Φ(−3.30) \\ & =0.9952−0.0005 \\ & =0.9947.\end{aligned}
 
 
 $$

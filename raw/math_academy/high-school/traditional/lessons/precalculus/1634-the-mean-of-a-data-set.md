@@ -56,7 +56,7 @@ $$
 
 
 
-\begin{aligned}\overset{𝑥}{} & =\frac{1}{𝑛}\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑥_{𝑖} \\ & =\frac{1}{4}⋅20 \\ & =5.\end{aligned}
+\begin{aligned}\overline{x} & =\frac{1}{𝑛}\sum_{i=1}^{n}𝑥_{𝑖} \\ & =\frac{1}{4}⋅20 \\ & =5.\end{aligned}
 
 
 
@@ -90,7 +90,7 @@ $$
 
 
 
-\begin{aligned}\overset{𝑥}{} & =\frac{1}{12}⋅96=8.\end{aligned}
+\begin{aligned}\overline{x} & =\frac{1}{12}⋅96=8.\end{aligned}
 
 
 
@@ -132,7 +132,7 @@ $$
 
 
 
-\begin{aligned}\underset{\underset{𝑖=1}{∑}}{\overset{}{5}}𝑥_{𝑖} & =9+10+8+11+12 \\ & =50.\end{aligned}
+\begin{aligned}\sum_{i=1}^{5}𝑥_{𝑖} & =9+10+8+11+12 \\ & =50.\end{aligned}
 
 
 
@@ -144,7 +144,7 @@ $$
 
 
 
-\begin{aligned}\overset{𝑥}{} & =\frac{1}{𝑛}\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑥_{𝑖} \\ & =\frac{1}{5}⋅50 \\ & =10.\end{aligned}
+\begin{aligned}\overline{x} & =\frac{1}{𝑛}\sum_{i=1}^{n}𝑥_{𝑖} \\ & =\frac{1}{5}⋅50 \\ & =10.\end{aligned}
 
 
 
@@ -186,7 +186,7 @@ $$
 
 
 
-\begin{aligned}\underset{\underset{𝑖=1}{∑}}{\overset{}{6}}𝑥_{𝑖} & =5+3+𝑎+𝑎+𝑎+7 \\ & =15+3𝑎.\end{aligned}
+\begin{aligned}\sum_{i=1}^{6}𝑥_{𝑖} & =5+3+𝑎+𝑎+𝑎+7 \\ & =15+3𝑎.\end{aligned}
 
 
 
@@ -198,7 +198,7 @@ $$
 
 
 
-\begin{aligned}\overset{𝑥}{} & =\frac{1}{𝑛}\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑥_{𝑖} \\ & =\frac{1}{6}⋅(15+3𝑎) \\ & =\frac{15+3𝑎}{6}.\end{aligned}
+\begin{aligned}\overline{x} & =\frac{1}{𝑛}\sum_{i=1}^{n}𝑥_{𝑖} \\ & =\frac{1}{6}⋅(15+3𝑎) \\ & =\frac{15+3𝑎}{6}.\end{aligned}
 
 
 

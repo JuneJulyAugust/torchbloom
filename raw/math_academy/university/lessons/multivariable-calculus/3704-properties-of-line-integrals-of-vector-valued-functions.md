@@ -41,7 +41,7 @@ Then, we can write the line integral of $\mathbf F$ along $C$ as
 $$
 
 
-\begin{aligned}\underset{𝐶}{∫}𝐅⋅d𝐫 & =∫_{𝑏𝑎}𝐅(𝐫(𝑡))⋅𝐫^{′}(𝑡)\,d𝑡 \\ & =∫_{𝑏𝑎}(𝑃(𝑥(𝑡),𝑦(𝑡))\,𝐢+𝑄(𝑥(𝑡),𝑦(𝑡))\,𝐣)⋅(\frac{d𝑥}{d𝑡}\,𝐢+\frac{d𝑦}{d𝑡}\,𝐣)d𝑡 \\ & =∫_{𝑏𝑎}(𝑃(𝑥(𝑡),𝑦(𝑡))\frac{d𝑥}{d𝑡}+𝑄(𝑥(𝑡),𝑦(𝑡))\frac{d𝑦}{d𝑡})\,d𝑡 \\ & =∫_{𝑏𝑎}𝑃(𝑥(𝑡),𝑦(𝑡))\frac{d𝑥}{d𝑡}\,d𝑡+𝑄(𝑥(𝑡),𝑦(𝑡))\frac{d𝑦}{d𝑡}\,d𝑡 \\ & =\underset{𝐶}{∫}𝑃(𝑥,𝑦)\,d𝑥+𝑄(𝑥,𝑦)\,d𝑦.\end{aligned}
+\begin{aligned}\underset{𝐶}{∫}𝐅⋅d𝐫 & =\int_{a}^{b}𝐅(𝐫(𝑡))⋅𝐫^{′}(𝑡)\,d𝑡 \\ & =\int_{a}^{b}(𝑃(𝑥(𝑡),𝑦(𝑡))\,𝐢+𝑄(𝑥(𝑡),𝑦(𝑡))\,𝐣)⋅(\frac{d𝑥}{d𝑡}\,𝐢+\frac{d𝑦}{d𝑡}\,𝐣)d𝑡 \\ & =\int_{a}^{b}(𝑃(𝑥(𝑡),𝑦(𝑡))\frac{d𝑥}{d𝑡}+𝑄(𝑥(𝑡),𝑦(𝑡))\frac{d𝑦}{d𝑡})\,d𝑡 \\ & =\int_{a}^{b}𝑃(𝑥(𝑡),𝑦(𝑡))\frac{d𝑥}{d𝑡}\,d𝑡+𝑄(𝑥(𝑡),𝑦(𝑡))\frac{d𝑦}{d𝑡}\,d𝑡 \\ & =\underset{𝐶}{∫}𝑃(𝑥,𝑦)\,d𝑥+𝑄(𝑥,𝑦)\,d𝑦.\end{aligned}
 
 
 $$
@@ -263,7 +263,7 @@ Finally, we can evaluate the integral, as follows:
 $$
 
 
-\begin{aligned}\underset{𝐶}{∫}𝐅⋅d𝐫 & =\underset{𝐶_{1}}{∫}𝐅⋅d𝐫+\underset{𝐶_{2}}{∫}𝐅⋅d𝐫 \\ & =−4+∫_{10}𝐅(𝐫_{𝟐}(𝑡))⋅𝐫_{′2}(𝑡)\,d𝑡 \\ & =−4+∫_{10}(−4𝑡)\,d𝑡 \\ & =−4+[−2𝑡^{2}]_{10} \\ & =−4+[−2+0] \\ & =−6\end{aligned}
+\begin{aligned}\underset{𝐶}{∫}𝐅⋅d𝐫 & =\underset{𝐶_{1}}{∫}𝐅⋅d𝐫+\underset{𝐶_{2}}{∫}𝐅⋅d𝐫 \\ & =−4+\int_{0}^{1}𝐅(𝐫_{𝟐}(𝑡))⋅𝐫_{′2}(𝑡)\,d𝑡 \\ & =−4+\int_{0}^{1}(−4𝑡)\,d𝑡 \\ & =−4+[−2𝑡^{2}]_{0}^{1} \\ & =−4+[−2+0] \\ & =−6\end{aligned}
 
 
 $$

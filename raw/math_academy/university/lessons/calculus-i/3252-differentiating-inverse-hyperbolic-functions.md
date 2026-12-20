@@ -13,7 +13,7 @@ Topic ID: 3252
 
 ### Introduction
 
-The derivatives of the base inverse hyperbolic functions are shown below: $$
+The derivatives of the base inverse hyperbolic functions are shown below:
 
 $$
 
@@ -49,13 +49,9 @@ $$
 
 #### Question
 
-$$
-
 If $y = 2\operatorname{arsinh}{x^2},$ then find $\dfrac {\text{d}y}{\text{d}x}.$
 
 #### Explanation
-
-$$
 
 The formula for the derivative of the inverse hyperbolic sine function is
 
@@ -81,13 +77,9 @@ $$
 
 #### Question
 
-$$
-
 If $y =\operatorname{arcosh}(x+1),$ then find $\dfrac {\text{d}y}{\text{d}x}.$
 
 #### Explanation
-
-$$
 
 The formula for the derivative of the inverse hyperbolic cosine function is
 
@@ -113,13 +105,9 @@ $$
 
 #### Question
 
-$$
-
 If $y = \operatorname{artanh}{4x},$ then find $\dfrac {\text{d}y}{\text{d}x}.$
 
 #### Explanation
-
-$$
 
 The formula for the derivative of the inverse hyperbolic tangent function is
 
@@ -145,13 +133,9 @@ $$
 
 #### Question
 
-$$
-
 If $w(x) = e^{2x}\operatorname{artanh}{x},$ then $w'(x)=2e^{2x}\operatorname{artanh}{x} + y(x).$ What is $y(x)?$
 
 #### Explanation
-
-$$
 
 Here, we have the product of two functions $u(x) = e^{2x}$ and $v(x)=\operatorname{artanh}{x}.$ So, we apply the product rule:
 
@@ -167,7 +151,7 @@ Therefore, $y(x) = \dfrac{e^{2x}}{1 - x^2}.$
 
 ### Deriving the Derivatives of Inverse Hyperbolic Functions
 
-We derive formulas for the derivatives of the inverse hyperbolic functions from the functions' definitions. $$
+We derive formulas for the derivatives of the inverse hyperbolic functions from the functions' definitions.
 
 For instance, let's show that
 

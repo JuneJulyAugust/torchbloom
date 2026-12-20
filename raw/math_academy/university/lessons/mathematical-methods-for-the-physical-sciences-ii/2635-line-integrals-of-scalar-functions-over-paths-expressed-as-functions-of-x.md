@@ -74,7 +74,7 @@ Therefore, we can express the line integral in terms of $t$ as follows:
 $$
 
 
-\begin{aligned}\underset{𝐶}{∫}\frac{𝑦}{𝑥}\,d𝑠 & =∫_{𝑏𝑎}𝑓(𝐫(𝑡))\,‖𝐫^{′}(𝑡)‖\,d𝑡 \\ & =∫_{10}𝑡\,\sqrt{1+4𝑡^{2}}\,d𝑡\end{aligned}
+\begin{aligned}\underset{𝐶}{∫}\frac{𝑦}{𝑥}\,d𝑠 & =\int_{a}^{b}𝑓(𝐫(𝑡))\,‖𝐫^{′}(𝑡)‖\,d𝑡 \\ & =\int_{0}^{1}𝑡\,\sqrt{1+4𝑡^{2}}\,d𝑡\end{aligned}
 
 
 $$
@@ -140,7 +140,7 @@ Therefore, we can write the integral as
 $$
 
 
-\begin{aligned}\underset{𝐶}{∫}𝑓(𝑥,𝑦)\,d𝑠 & =∫_{30}𝑓(𝐫(𝑡))\,‖𝐫^{′}(𝑡)‖\,d𝑡 \\ & =∫_{30}\frac{1}{9}𝑡^{5}⋅\sqrt{1+𝑡^{4}}⋅d𝑡 \\ & =\frac{1}{9}∫_{30}𝑡^{5}\sqrt{1+𝑡^{4}}\,d𝑡.\end{aligned}
+\begin{aligned}\underset{𝐶}{∫}𝑓(𝑥,𝑦)\,d𝑠 & =\int_{0}^{3}𝑓(𝐫(𝑡))\,‖𝐫^{′}(𝑡)‖\,d𝑡 \\ & =\int_{0}^{3}\frac{1}{9}𝑡^{5}⋅\sqrt{1+𝑡^{4}}⋅d𝑡 \\ & =\frac{1}{9}\int_{0}^{3}𝑡^{5}\sqrt{1+𝑡^{4}}\,d𝑡.\end{aligned}
 
 
 $$
@@ -188,7 +188,7 @@ Therefore, we can write the integral as
 $$
 
 
-\begin{aligned}\underset{𝐶}{∫}\frac{𝑦^{3}}{𝑥^{2}}\,d𝑠 & =∫_{40}𝑓(𝐫(𝑡))\,‖𝐫^{′}(𝑡)‖\,d𝑡 \\ & =∫_{40}𝑡⋅\sqrt{2}⋅d𝑡 \\ & =\sqrt{2}∫_{40}𝑡\,d𝑡 \\ & =\frac{\sqrt{2}}{2}𝑡^{2}_{40} \\ & =\frac{\sqrt{2}}{2}(4^{2}−0^{2}) \\ & =8\sqrt{2}.\end{aligned}
+\begin{aligned}\underset{𝐶}{∫}\frac{𝑦^{3}}{𝑥^{2}}\,d𝑠 & =\int_{0}^{4}𝑓(𝐫(𝑡))\,‖𝐫^{′}(𝑡)‖\,d𝑡 \\ & =\int_{0}^{4}𝑡⋅\sqrt{2}⋅d𝑡 \\ & =\sqrt{2}\int_{0}^{4}𝑡\,d𝑡 \\ & =\frac{\sqrt{2}}{2}𝑡^{2}\big|_{0}^{4} \\ & =\frac{\sqrt{2}}{2}(4^{2}−0^{2}) \\ & =8\sqrt{2}.\end{aligned}
 
 
 $$

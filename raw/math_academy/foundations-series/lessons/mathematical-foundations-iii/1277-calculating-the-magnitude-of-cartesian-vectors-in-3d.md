@@ -64,7 +64,7 @@ Using the formula, we have
 $$
 
 
-\begin{aligned}|\,𝐚\,| & =\sqrt{𝑎_{2𝑥}+𝑎_{2𝑦}+𝑎_{2𝑧}} \\ & =\sqrt{2^{2}+(−3)^{2}+(−7)^{2}} \\ & =\sqrt{4+9+49} \\ & =\sqrt{62}.\end{aligned}
+\begin{aligned}|\,𝐚\,| & =\sqrt{a_{x}^{2}+a_{y}^{2}+a_{z}^{2}} \\ & =\sqrt{2^{2}+(−3)^{2}+(−7)^{2}} \\ & =\sqrt{4+9+49} \\ & =\sqrt{62}.\end{aligned}
 
 
 $$
@@ -92,7 +92,7 @@ Using the formula for the magnitude of a vector, we get
 $$
 
 
-\begin{aligned}|\,𝐚\,| & =\sqrt{𝑎_{2𝑥}+𝑎_{2𝑦}+𝑎_{2𝑧}} \\ & =\sqrt{4^{2}+(−5)^{2}+1^{2}} \\ & =\sqrt{16+25+1} \\ & =\sqrt{42}.\end{aligned}
+\begin{aligned}|\,𝐚\,| & =\sqrt{a_{x}^{2}+a_{y}^{2}+a_{z}^{2}} \\ & =\sqrt{4^{2}+(−5)^{2}+1^{2}} \\ & =\sqrt{16+25+1} \\ & =\sqrt{42}.\end{aligned}
 
 
 $$
@@ -120,7 +120,7 @@ We have
 $$
 
 
-\begin{aligned} & \overset{𝑂𝐴}{}=𝐚=𝐢+𝐣+2𝐤, \\ & \overset{𝑂𝐵}{}=𝐛=2𝐢−2𝐣+3𝐤.\end{aligned}
+\begin{aligned} & \overrightarrow{OA}=𝐚=𝐢+𝐣+2𝐤, \\ & \overrightarrow{OB}=𝐛=2𝐢−2𝐣+3𝐤.\end{aligned}
 
 
 $$
@@ -130,7 +130,7 @@ Expressing $\overrightarrow{AB}$ as the difference of position vectors, we obtai
 $$
 
 
-\begin{aligned}\overset{𝐴𝐵}{} & =\overset{𝑂𝐵}{}−\overset{𝑂𝐴}{} \\ & =𝐛−𝐚 \\ & =(2𝐢−2𝐣+3𝐤)−(𝐢+𝐣+2𝐤) \\ & =𝐢−3𝐣+𝐤.\end{aligned}
+\begin{aligned}\overrightarrow{AB} & =\overrightarrow{OB}−\overrightarrow{OA} \\ & =𝐛−𝐚 \\ & =(2𝐢−2𝐣+3𝐤)−(𝐢+𝐣+2𝐤) \\ & =𝐢−3𝐣+𝐤.\end{aligned}
 
 
 $$
@@ -140,7 +140,7 @@ Now, using the formula for the magnitude of a vector, we get
 $$
 
 
-\begin{aligned}|\overset{𝐴𝐵}{}| & =\sqrt{1^{2}+(−3)^{2}+1^{2}} \\ & =\sqrt{1+9+1} \\ & =\sqrt{11}.\end{aligned}
+\begin{aligned}|\overrightarrow{AB}| & =\sqrt{1^{2}+(−3)^{2}+1^{2}} \\ & =\sqrt{1+9+1} \\ & =\sqrt{11}.\end{aligned}
 
 
 $$

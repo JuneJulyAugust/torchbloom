@@ -147,7 +147,7 @@ Similar to the case where $\sigma^2$ was known, we find the appropriate confiden
 $$
 
 
-\begin{aligned}−2.306 & <𝑇<2.306 \\ −2.306 & <\frac{\overset{𝑥}{}−𝜇}{𝑠/\sqrt{𝑛}}<2.306 \\ −2.306⋅\frac{𝑠}{\sqrt{𝑛}} & <\overset{𝑥}{}−𝜇<2.306⋅\frac{𝑠}{\sqrt{𝑛}} \\ −\overset{𝑥}{}−2.306⋅\frac{𝑠}{\sqrt{𝑛}} & <−𝜇<−\overset{𝑥}{}+2.306⋅\frac{𝑠}{\sqrt{𝑛}} \\ \overset{𝑥}{}+2.306⋅\frac{𝑠}{\sqrt{𝑛}} & >𝜇>\overset{𝑥}{}−2.306⋅\frac{𝑠}{\sqrt{𝑛}} \\ \overset{𝑥}{}−2.306⋅\frac{𝑠}{\sqrt{𝑛}} & <𝜇<\overset{𝑥}{}+2.306⋅\frac{𝑠}{\sqrt{𝑛}}\end{aligned}
+\begin{aligned}−2.306 & <𝑇<2.306 \\ −2.306 & <\frac{\overline{x}−𝜇}{𝑠/\sqrt{𝑛}}<2.306 \\ −2.306⋅\frac{𝑠}{\sqrt{𝑛}} & <\overline{x}−𝜇<2.306⋅\frac{𝑠}{\sqrt{𝑛}} \\ −\overline{x}−2.306⋅\frac{𝑠}{\sqrt{𝑛}} & <−𝜇<−\overline{x}+2.306⋅\frac{𝑠}{\sqrt{𝑛}} \\ \overline{x}+2.306⋅\frac{𝑠}{\sqrt{𝑛}} & >𝜇>\overline{x}−2.306⋅\frac{𝑠}{\sqrt{𝑛}} \\ \overline{x}−2.306⋅\frac{𝑠}{\sqrt{𝑛}} & <𝜇<\overline{x}+2.306⋅\frac{𝑠}{\sqrt{𝑛}}\end{aligned}
 
 
 $$
@@ -241,7 +241,7 @@ So, our confidence interval can be written as follows:
 $$
 
 
-\begin{aligned}(\overset{𝑥}{}−[margin of error], & \,\overset{𝑥}{}+[margin of error]) \\ (\overset{𝑥}{}−[t-score]⋅[standard error], & \,\overset{𝑥}{}+[t-score]⋅[standard error]) \\ (\overset{𝑥}{}−𝑡_{𝑛−1,𝛼/2}⋅\frac{𝑠}{\sqrt{𝑛}}, & \,\overset{𝑥}{}+𝑡_{𝑛−1,𝛼/2}⋅\frac{𝑠}{\sqrt{𝑛}})\end{aligned}
+\begin{aligned}(\overline{x}−[margin of error], & \,\overline{x}+[margin of error]) \\ (\overline{x}−[t-score]⋅[standard error], & \,\overline{x}+[t-score]⋅[standard error]) \\ (\overline{x}−𝑡_{𝑛−1,𝛼/2}⋅\frac{𝑠}{\sqrt{𝑛}}, & \,\overline{x}+𝑡_{𝑛−1,𝛼/2}⋅\frac{𝑠}{\sqrt{𝑛}})\end{aligned}
 
 
 $$

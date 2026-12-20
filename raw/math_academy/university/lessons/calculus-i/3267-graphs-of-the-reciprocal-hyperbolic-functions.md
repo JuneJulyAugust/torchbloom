@@ -12,7 +12,7 @@ Topic ID: 3267
 
 ### Introduction
 
-The **hyperbolic secant** is the reciprocal of the hyperbolic cosine: $$
+The **hyperbolic secant** is the reciprocal of the hyperbolic cosine:
 
 $$
 
@@ -70,7 +70,7 @@ Therefore, none of the statements are true.
 
 ### The Hyperbolic Cosecant Function
 
-The **hyperbolic cosecant** is the reciprocal of the hyperbolic sine: $$
+The **hyperbolic cosecant** is the reciprocal of the hyperbolic sine:
 
 $$
 

@@ -115,7 +115,7 @@ Assuming the null hypothesis is true, i.e., $\mu=69,$ and that $\sigma=14,$ we c
 $$
 
 
-\begin{aligned}𝑧 & =\frac{\overset{𝑥}{}−𝜇}{𝜎/\sqrt{𝑛}} \\ & =\frac{75−69}{14/\sqrt{30}} \\ & =2.347\end{aligned}
+\begin{aligned}𝑧 & =\frac{\overline{x}−𝜇}{𝜎/\sqrt{𝑛}} \\ & =\frac{75−69}{14/\sqrt{30}} \\ & =2.347\end{aligned}
 
 
 $$
@@ -207,7 +207,7 @@ Assuming the null hypothesis, i.e., $\mu=18,$ we compute the test statistic:
 $$
 
 
-\begin{aligned}𝑧 & =\frac{\overset{𝑥}{}−𝜇}{𝜎/\sqrt{𝑛}} \\ & =\frac{17−18}{7/\sqrt{45}} \\ & ≈−0.958\end{aligned}
+\begin{aligned}𝑧 & =\frac{\overline{x}−𝜇}{𝜎/\sqrt{𝑛}} \\ & =\frac{17−18}{7/\sqrt{45}} \\ & ≈−0.958\end{aligned}
 
 
 $$
@@ -291,7 +291,7 @@ Assuming the null hypothesis, i.e., $\mu=26,$ we compute the test statistic:
 $$
 
 
-\begin{aligned}𝑧 & =\frac{\overset{𝑥}{}−𝜇}{𝜎/\sqrt{𝑛}} \\ & =\frac{25−26}{12/\sqrt{50}} \\ & ≈−0.589\end{aligned}
+\begin{aligned}𝑧 & =\frac{\overline{x}−𝜇}{𝜎/\sqrt{𝑛}} \\ & =\frac{25−26}{12/\sqrt{50}} \\ & ≈−0.589\end{aligned}
 
 
 $$
@@ -387,7 +387,7 @@ Assuming the null hypothesis, i.e., $\mu = 10,$ we compute the test statistic:
 $$
 
 
-\begin{aligned}𝑧 & =\frac{\overset{𝑥}{}−𝜇}{𝜎/\sqrt{𝑛}} \\ & =\frac{9−10}{7/\sqrt{250}} \\ & ≈−2.259\end{aligned}
+\begin{aligned}𝑧 & =\frac{\overline{x}−𝜇}{𝜎/\sqrt{𝑛}} \\ & =\frac{9−10}{7/\sqrt{250}} \\ & ≈−2.259\end{aligned}
 
 
 $$
@@ -469,7 +469,7 @@ Assuming the null hypothesis, i.e., $\mu=50,$ we compute the test statistic:
 $$
 
 
-\begin{aligned}𝑧 & =\frac{\overset{𝑥}{}−𝜇}{𝜎/\sqrt{𝑛}} \\ & =\frac{49.3−50}{5/\sqrt{150}} \\ & =−1.715\end{aligned}
+\begin{aligned}𝑧 & =\frac{\overline{x}−𝜇}{𝜎/\sqrt{𝑛}} \\ & =\frac{49.3−50}{5/\sqrt{150}} \\ & =−1.715\end{aligned}
 
 
 $$

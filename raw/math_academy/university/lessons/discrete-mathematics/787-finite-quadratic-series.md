@@ -17,7 +17,7 @@ $$
 
 
 
-\begin{aligned}\underset{\underset{𝑛=1}{∑}}{\overset{}{𝑁}}𝑛^{2} & =1^{2}+2^{2}+3^{2}+⋯+(𝑁−1)^{2}+𝑁^{2} \\ & =1+4+9+⋯+(𝑁−1)^{2}+𝑁^{2} \\ & =\frac{1}{6}𝑁(𝑁+1)(2𝑁+1)\end{aligned}
+\begin{aligned}\sum_{n=1}^{N}𝑛^{2} & =1^{2}+2^{2}+3^{2}+⋯+(𝑁−1)^{2}+𝑁^{2} \\ & =1+4+9+⋯+(𝑁−1)^{2}+𝑁^{2} \\ & =\frac{1}{6}𝑁(𝑁+1)(2𝑁+1)\end{aligned}
 
 
 
@@ -29,7 +29,7 @@ $$
 
 
 
-\begin{aligned}\underset{\underset{𝑛=1}{∑}}{\overset{}{𝑁}}𝑛 & =1+2+3+⋯+(𝑁−1)+𝑁 \\ & =\frac{1}{2}𝑁(𝑁+1),\end{aligned}
+\begin{aligned}\sum_{n=1}^{N}𝑛 & =1+2+3+⋯+(𝑁−1)+𝑁 \\ & =\frac{1}{2}𝑁(𝑁+1),\end{aligned}
 
 
 
@@ -73,7 +73,7 @@ $$
 
 
 
-\begin{aligned}\underset{\underset{𝑛=1}{∑}}{\overset{}{100}}𝑛^{2} & =\frac{1}{6}⋅100(100+1)(2⋅100+1) \\ & =\frac{1}{6}⋅100⋅101⋅201 \\ & =338\,350.\end{aligned}
+\begin{aligned}\sum_{n=1}^{100}𝑛^{2} & =\frac{1}{6}⋅100(100+1)(2⋅100+1) \\ & =\frac{1}{6}⋅100⋅101⋅201 \\ & =338\,350.\end{aligned}
 
 
 
@@ -117,7 +117,7 @@ $$
 
 
 
-\begin{aligned}4\underset{\underset{𝑛=1}{∑}}{\overset{}{100}}𝑛^{2} & =4(\frac{1}{6}⋅100(100+1)(2⋅100+1)) \\ & =4⋅\frac{1}{6}⋅100⋅101⋅201 \\ & =4⋅338\,350 \\ & =1\,353\,400.\end{aligned}
+\begin{aligned}4\sum_{n=1}^{100}𝑛^{2} & =4(\frac{1}{6}⋅100(100+1)(2⋅100+1)) \\ & =4⋅\frac{1}{6}⋅100⋅101⋅201 \\ & =4⋅338\,350 \\ & =1\,353\,400.\end{aligned}
 
 
 
@@ -137,7 +137,7 @@ $$
 
 
 
-\begin{aligned}\underset{\underset{𝑛=1}{∑}}{\overset{}{50}}(3𝑛^{2}+2𝑛) & =\underset{\underset{𝑛=1}{∑}}{\overset{}{50}}3𝑛^{2}+\underset{\underset{𝑛=1}{∑}}{\overset{}{50}}2𝑛 \\ & =3\underset{\underset{𝑛=1}{∑}}{\overset{}{50}}𝑛^{2}+2\underset{\underset{𝑛=1}{∑}}{\overset{}{50}}𝑛\end{aligned}
+\begin{aligned}\sum_{n=1}^{50}(3𝑛^{2}+2𝑛) & =\sum_{n=1}^{50}3𝑛^{2}+\sum_{n=1}^{50}2𝑛 \\ & =3\sum_{n=1}^{50}𝑛^{2}+2\sum_{n=1}^{50}𝑛\end{aligned}
 
 
 
@@ -155,7 +155,7 @@ $$
 
 
 
-\begin{aligned}\underset{\underset{𝑛=1}{∑}}{\overset{}{50}}(3𝑛^{2}+2𝑛) & =128\,775+2\,550 \\ & =131\,325.\end{aligned}
+\begin{aligned}\sum_{n=1}^{50}(3𝑛^{2}+2𝑛) & =128\,775+2\,550 \\ & =131\,325.\end{aligned}
 
 
 

@@ -197,7 +197,7 @@ First, we rewrite the radicals as fractional exponents:
 $$
 
 
-\begin{aligned}\frac{\sqrt{𝑦}}{\sqrt[√𝑦]{3}}=\frac{𝑦^{1/2}}{𝑦^{1/3}}\end{aligned}
+\begin{aligned}\frac{\sqrt{𝑦}}{\sqrt[3]{𝑦}}=\frac{𝑦^{1/2}}{𝑦^{1/3}}\end{aligned}
 
 
 $$
@@ -217,7 +217,7 @@ Finally, we express the result as a radical:
 $$
 
 
-\begin{aligned}𝑦^{1/6}=\sqrt[√𝑦]{6}\end{aligned}
+\begin{aligned}𝑦^{1/6}=\sqrt[6]{𝑦}\end{aligned}
 
 
 $$

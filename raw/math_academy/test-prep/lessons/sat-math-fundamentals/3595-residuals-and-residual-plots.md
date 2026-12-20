@@ -16,7 +16,7 @@ Given a dataset of paired numerical observations $(x,y)$ and the corresponding l
 $$
 
 
-\begin{aligned}Residual & =Actual−Estimated \\ & =𝑦−𝑓(𝑥) \\ & =𝑦−\overset{𝑦}{ˆ}.\end{aligned}
+\begin{aligned}Residual & =Actual−Estimated \\ & =𝑦−𝑓(𝑥) \\ & =𝑦−\hat{y}.\end{aligned}
 
 
 $$
@@ -48,7 +48,7 @@ Next, we compute the predicted value using our linear regression model:
 $$
 
 
-\begin{aligned}\overset{𝑦}{ˆ} & =2.5𝑥+165 \\ & =2.5(82)+165 \\ & =370\end{aligned}
+\begin{aligned}\hat{y} & =2.5𝑥+165 \\ & =2.5(82)+165 \\ & =370\end{aligned}
 
 
 $$
@@ -60,7 +60,7 @@ Finally, we compute the residual:
 $$
 
 
-\begin{aligned}Residual & =Actual−Estimated \\ & =𝑦−\overset{𝑦}{ˆ} \\ & =360−370 \\ & =−10.\end{aligned}
+\begin{aligned}Residual & =Actual−Estimated \\ & =𝑦−\hat{y} \\ & =360−370 \\ & =−10.\end{aligned}
 
 
 $$
@@ -100,7 +100,7 @@ First, we compute the predicted value using our linear regression model:
 $$
 
 
-\begin{aligned}\overset{𝑦}{ˆ} & =0.5𝑥+7 \\ & =0.5(6)+7 \\ & =10\end{aligned}
+\begin{aligned}\hat{y} & =0.5𝑥+7 \\ & =0.5(6)+7 \\ & =10\end{aligned}
 
 
 $$
@@ -110,7 +110,7 @@ Therefore, the residual is
 $$
 
 
-\begin{aligned}Residual & =Actual−Estimated \\ & =𝑦−\overset{𝑦}{ˆ} \\ & =12−10 \\ & =2.\end{aligned}
+\begin{aligned}Residual & =Actual−Estimated \\ & =𝑦−\hat{y} \\ & =12−10 \\ & =2.\end{aligned}
 
 
 $$
@@ -146,7 +146,7 @@ As a result,
 $$
 
 
-\begin{aligned}Residual & =Actual−Estimated \\ & =𝑦−\overset{𝑦}{ˆ} \\ & =70−65 \\ & =5.\end{aligned}
+\begin{aligned}Residual & =Actual−Estimated \\ & =𝑦−\hat{y} \\ & =70−65 \\ & =5.\end{aligned}
 
 
 $$

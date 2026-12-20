@@ -66,7 +66,7 @@ So, the value of the original integral is
 $$
 
 
-\begin{aligned}∫_{40}𝑓^{′}(𝑥)\,d𝑥 & =𝐴_{1}+𝐴_{2} \\ & =3+4 \\ & =7.\end{aligned}
+\begin{aligned}\int_{0}^{4}𝑓^{′}(𝑥)\,d𝑥 & =𝐴_{1}+𝐴_{2} \\ & =3+4 \\ & =7.\end{aligned}
 
 
 $$
@@ -76,7 +76,7 @@ Finally, using the value above and the fact that $f(0)=2,$ we get
 $$
 
 
-\begin{aligned}∫_{40}𝑓^{′}(𝑥)\,d𝑥 & =𝑓(4)−𝑓(0) \\ 7 & =𝑓(4)−2 \\ 𝑓(4) & =9.\end{aligned}
+\begin{aligned}\int_{0}^{4}𝑓^{′}(𝑥)\,d𝑥 & =𝑓(4)−𝑓(0) \\ 7 & =𝑓(4)−2 \\ 𝑓(4) & =9.\end{aligned}
 
 
 $$
@@ -96,7 +96,7 @@ From the fundamental theorem of calculus, we find that
 $$
 
 
-\begin{aligned}∫_{5−1}𝑓^{′}(𝑥)\,d𝑥 & =𝑓(5)−𝑓(−1) \\ ∫_{5−1}𝑓^{′}(𝑥)\,d𝑥 & =−2−𝑓(−1) \\ 𝑓(−1) & =−2−∫_{5−1}𝑓^{′}(𝑥)\,d𝑥.\end{aligned}
+\begin{aligned}\int_{-1}^{5}𝑓^{′}(𝑥)\,d𝑥 & =𝑓(5)−𝑓(−1) \\ \int_{-1}^{5}𝑓^{′}(𝑥)\,d𝑥 & =−2−𝑓(−1) \\ 𝑓(−1) & =−2−\int_{-1}^{5}𝑓^{′}(𝑥)\,d𝑥.\end{aligned}
 
 
 $$
@@ -116,7 +116,7 @@ Finally, using the value of the integral, we can find $f(-1)\mathbin{:}$
 $$
 
 
-\begin{aligned}𝑓(−1) & =−2−∫_{5−1}𝑓^{′}(𝑥)\,d𝑥 \\ & =−2−2 \\ & =−4.\end{aligned}
+\begin{aligned}𝑓(−1) & =−2−\int_{-1}^{5}𝑓^{′}(𝑥)\,d𝑥 \\ & =−2−2 \\ & =−4.\end{aligned}
 
 
 $$
@@ -178,7 +178,7 @@ So, the value of the original integral is
 $$
 
 
-\begin{aligned}∫_{20}𝑓^{′}(𝑥)\,d𝑥 & =𝐴_{1}+𝐴_{2} \\ & =\frac{3}{2}+\frac{3}{2} \\ & =3.\end{aligned}
+\begin{aligned}\int_{0}^{2}𝑓^{′}(𝑥)\,d𝑥 & =𝐴_{1}+𝐴_{2} \\ & =\frac{3}{2}+\frac{3}{2} \\ & =3.\end{aligned}
 
 
 $$

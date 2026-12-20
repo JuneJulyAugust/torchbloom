@@ -13,11 +13,6 @@ Topic ID: 1831
 
 ### Introduction
 
-$$
-
-
-$$
-
 Suppose we want to plot the graph of the function $y= \sinh x.$ To do this, we start with the definition:
 
 $$

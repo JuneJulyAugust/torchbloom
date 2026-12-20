@@ -400,7 +400,7 @@ Adding up the approximations for all patches, we get
 $$
 
 
-\begin{aligned}𝐴(𝑆) & ≈\underset{\underset{𝑖=0}{∑}}{\overset{}{𝑚}}\underset{\underset{𝑗=0}{∑}}{\overset{}{𝑛}}𝐴(𝑆_{𝑖𝑗}) \\ & =\underset{\underset{𝑖=0}{∑}}{\overset{}{𝑚}}\underset{\underset{𝑗=0}{∑}}{\overset{}{𝑛}}‖𝐫_{′𝑢}(𝑢_{𝑖},𝑣_{𝑗})×𝐫_{′𝑣}(𝑢_{𝑖},𝑣_{𝑗})‖\,Δ𝑢_{𝑖}Δ𝑣_{𝑗}.\end{aligned}
+\begin{aligned}𝐴(𝑆) & ≈\sum_{i=0}^{m}\sum_{j=0}^{n}𝐴(𝑆_{𝑖𝑗}) \\ & =\sum_{i=0}^{m}\sum_{j=0}^{n}‖𝐫_{′𝑢}(𝑢_{𝑖},𝑣_{𝑗})×𝐫_{′𝑣}(𝑢_{𝑖},𝑣_{𝑗})‖\,Δ𝑢_{𝑖}Δ𝑣_{𝑗}.\end{aligned}
 
 
 $$

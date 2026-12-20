@@ -37,7 +37,7 @@ $$
 
 
 
-\begin{aligned}((𝑥_{1}∧\overset{𝑥_{2}}{})∨\overset{𝑥_{3}}{})∧𝑥_{3} & ≡((𝑥_{1}∧\overset{𝑥_{2}}{})∧𝑥_{3})∨(\overset{𝑥_{3}}{}∧𝑥_{3}) \\ & ≡(𝑥_{1}∧\overset{𝑥_{2}}{}∧𝑥_{3})∨𝐜 \\ & ≡𝑥_{1}∧\overset{𝑥_{2}}{}∧𝑥_{3}\end{aligned}
+\begin{aligned}((𝑥_{1}∧\overline{x_{2}})∨\overline{x_{3}})∧𝑥_{3} & ≡((𝑥_{1}∧\overline{x_{2}})∧𝑥_{3})∨(\overline{x_{3}}∧𝑥_{3}) \\ & ≡(𝑥_{1}∧\overline{x_{2}}∧𝑥_{3})∨𝐜 \\ & ≡𝑥_{1}∧\overline{x_{2}}∧𝑥_{3}\end{aligned}
 
 
 
@@ -79,7 +79,7 @@ $$
 
 
 
-\begin{aligned}𝐴∧(𝐴∨\overset{𝐵}{})∧𝐵 & ≡(𝐴∧(𝐴∨\overset{𝐵}{}))∧𝐵 \\ & ≡𝐴∧𝐵\end{aligned}
+\begin{aligned}𝐴∧(𝐴∨\overline{B})∧𝐵 & ≡(𝐴∧(𝐴∨\overline{B}))∧𝐵 \\ & ≡𝐴∧𝐵\end{aligned}
 
 
 

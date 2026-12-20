@@ -174,7 +174,7 @@ Therefore, we get
 $$
 
 
-\begin{aligned}\underset{𝐷}{∬}\sqrt{1+4𝑥^{2}+4𝑦^{2}}\,d𝐴 & =\underset{Δ}{∬}\sqrt{1+4(𝑟cos⁡𝜃)^{2}+4(𝑟sin⁡𝜃)^{2}}\,𝑟\,d𝑟\,d𝜃 \\ & =\underset{Δ}{∬}𝑟\sqrt{1+4𝑟^{2}(cos^{2}⁡𝜃+sin^{2}⁡𝜃)}\,d𝑟\,d𝜃 \\ & =\underset{Δ}{∬}𝑟\sqrt{1+4𝑟^{2}}\,d𝑟\,d𝜃 \\ & =∫_{2𝜋0}∫_{30}𝑟\sqrt{1+4𝑟^{2}\,}\,d𝑟\,d𝜃 \\ & =∫_{2𝜋0}\,d𝜃\,∫_{30}𝑟\sqrt{1+4𝑟^{2}\,}\,d𝑟 \\ & =2𝜋∫_{30}𝑟\sqrt{1+4𝑟^{2}\,}\,d𝑟 \\ & =2𝜋[\frac{1}{12}(1+4𝑟^{2})^{3/2}]_{30} \\ & =\frac{𝜋}{6}[(1+4𝑟^{2})^{3/2}]_{30} \\ & =\frac{𝜋}{6}(37\sqrt{37}−1).\end{aligned}
+\begin{aligned}\underset{𝐷}{∬}\sqrt{1+4𝑥^{2}+4𝑦^{2}}\,d𝐴 & =\underset{Δ}{∬}\sqrt{1+4(𝑟cos⁡𝜃)^{2}+4(𝑟sin⁡𝜃)^{2}}\,𝑟\,d𝑟\,d𝜃 \\ & =\underset{Δ}{∬}𝑟\sqrt{1+4𝑟^{2}(cos^{2}⁡𝜃+sin^{2}⁡𝜃)}\,d𝑟\,d𝜃 \\ & =\underset{Δ}{∬}𝑟\sqrt{1+4𝑟^{2}}\,d𝑟\,d𝜃 \\ & =\int_{0}^{2\pi}\int_{0}^{3}𝑟\sqrt{1+4𝑟^{2}\,}\,d𝑟\,d𝜃 \\ & =\int_{0}^{2\pi}\,d𝜃\,\int_{0}^{3}𝑟\sqrt{1+4𝑟^{2}\,}\,d𝑟 \\ & =2𝜋\int_{0}^{3}𝑟\sqrt{1+4𝑟^{2}\,}\,d𝑟 \\ & =2𝜋[\frac{1}{12}(1+4𝑟^{2})^{3/2}]_{0}^{3} \\ & =\frac{𝜋}{6}[(1+4𝑟^{2})^{3/2}]_{0}^{3} \\ & =\frac{𝜋}{6}(37\sqrt{37}−1).\end{aligned}
 
 
 $$
@@ -294,7 +294,7 @@ the surface area is given by
 $$
 
 
-\begin{aligned}\underset{𝑆}{∬}\,d𝑆 & =\underset{𝐷}{∬}\sqrt{1+(\frac{𝜕𝑧}{𝜕𝑥})^{2}+(\frac{𝜕𝑧}{𝜕𝑦})^{2}}\,d𝐴 \\ & =\underset{𝐷}{∬}\sqrt{1+(2)^{2}+(2)^{2}}\,d𝐴 \\ & =\underset{𝐷}{∬}3\,d𝐴 \\ & =3∫_{𝜋/20}∫_{cos⁡𝑥0}\,d𝑦\,d𝑥 \\ & =3∫_{𝜋/20}𝑦\,_{cos⁡𝑥0}\,d𝑥 \\ & =3∫_{𝜋/20}cos⁡𝑥\,d𝑥 \\ & =3sin⁡𝑥\,_{𝜋/20} \\ & =3(1−0) \\ & =3.\end{aligned}
+\begin{aligned}\underset{𝑆}{∬}\,d𝑆 & =\underset{𝐷}{∬}\sqrt{1+(\frac{𝜕𝑧}{𝜕𝑥})^{2}+(\frac{𝜕𝑧}{𝜕𝑦})^{2}}\,d𝐴 \\ & =\underset{𝐷}{∬}\sqrt{1+(2)^{2}+(2)^{2}}\,d𝐴 \\ & =\underset{𝐷}{∬}3\,d𝐴 \\ & =3\int_{0}^{\pi /2}\int_{0}^{\cos x}\,d𝑦\,d𝑥 \\ & =3\int_{0}^{\pi /2}𝑦\,\big|_{0}^{\cos x}\,d𝑥 \\ & =3\int_{0}^{\pi /2}cos⁡𝑥\,d𝑥 \\ & =3sin⁡𝑥\,\big|_{0}^{\pi /2} \\ & =3(1−0) \\ & =3.\end{aligned}
 
 
 $$
@@ -448,7 +448,7 @@ Therefore, using the change of variables formula for polar coordinates, we obtai
 $$
 
 
-\begin{aligned}\underset{𝐷}{∬}\sqrt{2}\,d𝐴 & =\underset{Δ}{∬}\sqrt{2}\,𝑟\,d𝑟\,d𝜃 \\ & =∫_{𝜋/20}∫_{20}𝑟\sqrt{2}\,d𝑟\,d𝜃 \\ & =\sqrt{2}∫_{𝜋/20}\,d𝜃∫_{20}𝑟\,d𝑟 \\ & =\sqrt{2}⋅[𝜃]_{𝜋/20}⋅[\frac{𝑟^{2}}{2}]_{20} \\ & =\sqrt{2}⋅\frac{𝜋}{2}⋅2 \\ & =𝜋\sqrt{2}.\end{aligned}
+\begin{aligned}\underset{𝐷}{∬}\sqrt{2}\,d𝐴 & =\underset{Δ}{∬}\sqrt{2}\,𝑟\,d𝑟\,d𝜃 \\ & =\int_{0}^{\pi /2}\int_{0}^{2}𝑟\sqrt{2}\,d𝑟\,d𝜃 \\ & =\sqrt{2}\int_{0}^{\pi /2}\,d𝜃\int_{0}^{2}𝑟\,d𝑟 \\ & =\sqrt{2}⋅[𝜃]_{0}^{\pi /2}⋅[\frac{𝑟^{2}}{2}]_{0}^{2} \\ & =\sqrt{2}⋅\frac{𝜋}{2}⋅2 \\ & =𝜋\sqrt{2}.\end{aligned}
 
 
 $$

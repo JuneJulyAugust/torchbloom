@@ -57,7 +57,7 @@ The likelihood function contains lots of products, which can be cumbersome to wo
 $$
 
 
-\begin{aligned}𝑙(𝜃) & =ln⁡(𝐿(𝜃)) \\ & =ln⁡(\underset{\underset{𝑖=1}{∏}}{\overset{}{𝑛}}𝑓(𝑥_{𝑖};\,𝜃)) \\ & =ln⁡(𝑓(𝑥_{1};\,𝜃)⋅𝑓(𝑥_{2};\,𝜃)⋯𝑓(𝑥_{𝑛};\,𝜃)) \\ & =ln⁡(𝑓(𝑥_{1};\,𝜃))+ln⁡(𝑓(𝑥_{2};\,𝜃))+⋯+ln⁡(𝑓(𝑥_{𝑛};\,𝜃)) \\ & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}ln⁡(𝑓(𝑥_{𝑖};\,𝜃))\end{aligned}
+\begin{aligned}𝑙(𝜃) & =ln⁡(𝐿(𝜃)) \\ & =ln⁡(\prod_{i=1}^{n}𝑓(𝑥_{𝑖};\,𝜃)) \\ & =ln⁡(𝑓(𝑥_{1};\,𝜃)⋅𝑓(𝑥_{2};\,𝜃)⋯𝑓(𝑥_{𝑛};\,𝜃)) \\ & =ln⁡(𝑓(𝑥_{1};\,𝜃))+ln⁡(𝑓(𝑥_{2};\,𝜃))+⋯+ln⁡(𝑓(𝑥_{𝑛};\,𝜃)) \\ & =\sum_{i=1}^{n}ln⁡(𝑓(𝑥_{𝑖};\,𝜃))\end{aligned}
 
 
 $$
@@ -121,7 +121,7 @@ Recall that if $X_1, X_2, \ldots, X_{n}$ are independent and identically distrib
 $$
 
 
-\begin{aligned}𝑙(𝜃) & =ln⁡𝐿(𝜃) \\ & =ln⁡(\underset{\underset{𝑖=1}{∏}}{\overset{}{𝑛}}𝑓(𝑥_{𝑖};𝜃)) \\ & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}ln⁡(𝑓(𝑥_{𝑖};𝜃)).\end{aligned}
+\begin{aligned}𝑙(𝜃) & =ln⁡𝐿(𝜃) \\ & =ln⁡(\prod_{i=1}^{n}𝑓(𝑥_{𝑖};𝜃)) \\ & =\sum_{i=1}^{n}ln⁡(𝑓(𝑥_{𝑖};𝜃)).\end{aligned}
 
 
 $$
@@ -141,7 +141,7 @@ We can calculate the log-likelihood function as follows:
 $$
 
 
-\begin{aligned}𝑙(𝜃) & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}ln⁡(𝜃^{𝑥_{𝑖}}(1−𝜃)^{1−𝑥_{𝑖}}) \\ & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}ln⁡(𝜃^{𝑥_{𝑖}})+ln⁡((1−𝜃)^{1−𝑥_{𝑖}}) \\ & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑥_{𝑖}ln⁡𝜃+(1−𝑥_{𝑖})ln⁡(1−𝜃) \\ & =ln⁡𝜃\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑥_{𝑖}+ln⁡(1−𝜃)\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}(1−𝑥_{𝑖}) \\ & =𝑆ln⁡𝜃+(𝑛−𝑆)ln⁡(1−𝜃)\end{aligned}
+\begin{aligned}𝑙(𝜃) & =\sum_{i=1}^{n}ln⁡(𝜃^{𝑥_{𝑖}}(1−𝜃)^{1−𝑥_{𝑖}}) \\ & =\sum_{i=1}^{n}ln⁡(𝜃^{𝑥_{𝑖}})+ln⁡((1−𝜃)^{1−𝑥_{𝑖}}) \\ & =\sum_{i=1}^{n}𝑥_{𝑖}ln⁡𝜃+(1−𝑥_{𝑖})ln⁡(1−𝜃) \\ & =ln⁡𝜃\sum_{i=1}^{n}𝑥_{𝑖}+ln⁡(1−𝜃)\sum_{i=1}^{n}(1−𝑥_{𝑖}) \\ & =𝑆ln⁡𝜃+(𝑛−𝑆)ln⁡(1−𝜃)\end{aligned}
 
 
 $$
@@ -191,7 +191,7 @@ Recall that if $X_1, X_2, \ldots, X_{n}$ are independent and identically distrib
 $$
 
 
-\begin{aligned}𝑙(𝜃) & =ln⁡𝐿(𝜃) \\ & =ln⁡(\underset{\underset{𝑖=1}{∏}}{\overset{}{𝑛}}𝑓(𝑥_{𝑖},𝜃)) \\ & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}ln⁡(𝑓(𝑥_{𝑖},𝜃)).\end{aligned}
+\begin{aligned}𝑙(𝜃) & =ln⁡𝐿(𝜃) \\ & =ln⁡(\prod_{i=1}^{n}𝑓(𝑥_{𝑖},𝜃)) \\ & =\sum_{i=1}^{n}ln⁡(𝑓(𝑥_{𝑖},𝜃)).\end{aligned}
 
 
 $$
@@ -211,7 +211,7 @@ We can calculate the log-likelihood function as follows:
 $$
 
 
-\begin{aligned}𝑙(𝜃) & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}ln⁡((\frac{5}{𝑥_{𝑖}})𝜃^{𝑥_{𝑖}}(1−𝜃)^{5−𝑥_{𝑖}}) \\ & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}(ln⁡(\frac{5}{𝑥_{𝑖}})+ln⁡(𝜃^{𝑥_{𝑖}})+ln⁡((1−𝜃)^{5−𝑥_{𝑖}})) \\ & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}ln⁡(\frac{5}{𝑥_{𝑖}})+\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑥_{𝑖}ln⁡𝜃+\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}(5−𝑥_{𝑖})ln⁡(1−𝜃) \\ & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}ln⁡(\frac{5}{𝑥_{𝑖}})+ln⁡𝜃\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑥_{𝑖}+ln⁡(1−𝜃)\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}(5−𝑥_{𝑖}) \\ & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}ln⁡(\frac{5}{𝑥_{𝑖}})+𝑆ln⁡𝜃+(5𝑛−𝑆)ln⁡(1−𝜃)\end{aligned}
+\begin{aligned}𝑙(𝜃) & =\sum_{i=1}^{n}ln⁡((\frac{5}{𝑥_{𝑖}})𝜃^{𝑥_{𝑖}}(1−𝜃)^{5−𝑥_{𝑖}}) \\ & =\sum_{i=1}^{n}(ln⁡(\frac{5}{𝑥_{𝑖}})+ln⁡(𝜃^{𝑥_{𝑖}})+ln⁡((1−𝜃)^{5−𝑥_{𝑖}})) \\ & =\sum_{i=1}^{n}ln⁡(\frac{5}{𝑥_{𝑖}})+\sum_{i=1}^{n}𝑥_{𝑖}ln⁡𝜃+\sum_{i=1}^{n}(5−𝑥_{𝑖})ln⁡(1−𝜃) \\ & =\sum_{i=1}^{n}ln⁡(\frac{5}{𝑥_{𝑖}})+ln⁡𝜃\sum_{i=1}^{n}𝑥_{𝑖}+ln⁡(1−𝜃)\sum_{i=1}^{n}(5−𝑥_{𝑖}) \\ & =\sum_{i=1}^{n}ln⁡(\frac{5}{𝑥_{𝑖}})+𝑆ln⁡𝜃+(5𝑛−𝑆)ln⁡(1−𝜃)\end{aligned}
 
 
 $$
@@ -223,7 +223,7 @@ Now, note that
 $$
 
 
-\begin{aligned}\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}ln⁡(\frac{5}{𝑥_{𝑖}}) & =ln⁡(\frac{5}{𝑥_{1}})+ln⁡(\frac{5}{𝑥_{2}})+ln⁡(\frac{5}{𝑥_{3}}) \\ & =ln⁡(\underset{\underset{𝑖=1}{∏}}{\overset{}{𝑛}}(\frac{5}{𝑥_{𝑖}})).\end{aligned}
+\begin{aligned}\sum_{i=1}^{n}ln⁡(\frac{5}{𝑥_{𝑖}}) & =ln⁡(\frac{5}{𝑥_{1}})+ln⁡(\frac{5}{𝑥_{2}})+ln⁡(\frac{5}{𝑥_{3}}) \\ & =ln⁡(\prod_{i=1}^{n}(\frac{5}{𝑥_{𝑖}})).\end{aligned}
 
 
 $$
@@ -243,7 +243,7 @@ Now, using the sample data with $n=3,$ we have
 $$
 
 
-\begin{aligned}\underset{\underset{𝑖=1}{∏}}{\overset{}{𝑛}}(\frac{5}{𝑥_{𝑖}}) & =(\frac{5}{4})⋅(\frac{5}{1})⋅(\frac{5}{1}) \\ & =5⋅5⋅5 \\ & =125,\end{aligned}
+\begin{aligned}\prod_{i=1}^{n}(\frac{5}{𝑥_{𝑖}}) & =(\frac{5}{4})⋅(\frac{5}{1})⋅(\frac{5}{1}) \\ & =5⋅5⋅5 \\ & =125,\end{aligned}
 
 
 $$
@@ -291,7 +291,7 @@ Recall that if $X_1, X_2, \ldots, X_{n}$ are independent and identically distrib
 $$
 
 
-\begin{aligned}𝑙(𝜃) & =ln⁡𝐿(𝜃) \\ & =ln⁡(\underset{\underset{𝑖=1}{∏}}{\overset{}{𝑛}}𝑓(𝑥_{𝑖},𝜃)) \\ & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}ln⁡(𝑓(𝑥_{𝑖},𝜃)).\end{aligned}
+\begin{aligned}𝑙(𝜃) & =ln⁡𝐿(𝜃) \\ & =ln⁡(\prod_{i=1}^{n}𝑓(𝑥_{𝑖},𝜃)) \\ & =\sum_{i=1}^{n}ln⁡(𝑓(𝑥_{𝑖},𝜃)).\end{aligned}
 
 
 $$
@@ -311,7 +311,7 @@ We can calculate the log-likelihood function as follows:
 $$
 
 
-\begin{aligned}𝑙(𝜃) & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}ln⁡(𝑒^{−𝜃}⋅\frac{𝜃^{𝑥_{𝑖}}}{𝑥_{𝑖}!}) \\ & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}ln⁡(𝑒^{−𝜃})+ln⁡(𝜃^{𝑥_{𝑖}})−ln⁡(𝑥_{𝑖}!) \\ & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}(−𝜃)+\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}ln⁡(𝜃^{𝑥_{𝑖}})−\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}ln⁡(𝑥_{𝑖}!) \\ & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}(−𝜃)+\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑥_{𝑖}ln⁡(𝜃)−\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}ln⁡(𝑥_{𝑖}!) \\ & =−𝜃\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}1+ln⁡𝜃\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑥_{𝑖}−\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}ln⁡(𝑥_{𝑖}!) \\ & =−𝑛𝜃+ln⁡𝜃\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑥_{𝑖}−ln⁡(\underset{\underset{𝑖=1}{∏}}{\overset{}{𝑛}}𝑥_{𝑖}!)\end{aligned}
+\begin{aligned}𝑙(𝜃) & =\sum_{i=1}^{n}ln⁡(𝑒^{−𝜃}⋅\frac{𝜃^{𝑥_{𝑖}}}{𝑥_{𝑖}!}) \\ & =\sum_{i=1}^{n}ln⁡(𝑒^{−𝜃})+ln⁡(𝜃^{𝑥_{𝑖}})−ln⁡(𝑥_{𝑖}!) \\ & =\sum_{i=1}^{n}(−𝜃)+\sum_{i=1}^{n}ln⁡(𝜃^{𝑥_{𝑖}})−\sum_{i=1}^{n}ln⁡(𝑥_{𝑖}!) \\ & =\sum_{i=1}^{n}(−𝜃)+\sum_{i=1}^{n}𝑥_{𝑖}ln⁡(𝜃)−\sum_{i=1}^{n}ln⁡(𝑥_{𝑖}!) \\ & =−𝜃\sum_{i=1}^{n}1+ln⁡𝜃\sum_{i=1}^{n}𝑥_{𝑖}−\sum_{i=1}^{n}ln⁡(𝑥_{𝑖}!) \\ & =−𝑛𝜃+ln⁡𝜃\sum_{i=1}^{n}𝑥_{𝑖}−ln⁡(\prod_{i=1}^{n}𝑥_{𝑖}!)\end{aligned}
 
 
 $$
@@ -321,7 +321,7 @@ Now, using the sample data with $n=3,$ we have
 $$
 
 
-\begin{aligned}\underset{\underset{𝑖=1}{∏}}{\overset{}{𝑛}}𝑥_{𝑖}! & =3!⋅4!⋅1!=6⋅24⋅1=144, \\ \underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑥_{𝑖} & =3+4+1=8.\end{aligned}
+\begin{aligned}\prod_{i=1}^{n}𝑥_{𝑖}! & =3!⋅4!⋅1!=6⋅24⋅1=144, \\ \sum_{i=1}^{n}𝑥_{𝑖} & =3+4+1=8.\end{aligned}
 
 
 $$

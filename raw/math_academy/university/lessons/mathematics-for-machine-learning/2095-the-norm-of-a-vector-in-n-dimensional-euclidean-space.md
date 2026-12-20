@@ -28,7 +28,7 @@ For example, consider the vector $[\begin{aligned}−5 \\ 12\end{aligned}]$ The 
 $$
 
 
-\begin{aligned}‖𝐱‖ & =\sqrt{𝑥_{21}+𝑥_{22}} \\ & =\sqrt{(−5)^{2}+(12)^{2}} \\ & =\sqrt{25+144} \\ & =\sqrt{169} \\ & =13.\end{aligned}
+\begin{aligned}‖𝐱‖ & =\sqrt{x_{1}^{2}+x_{2}^{2}} \\ & =\sqrt{(−5)^{2}+(12)^{2}} \\ & =\sqrt{25+144} \\ & =\sqrt{169} \\ & =13.\end{aligned}
 
 
 $$
@@ -48,7 +48,7 @@ Using the formula for the norm, we have
 $$
 
 
-\begin{aligned}‖𝐱‖ & =\sqrt{𝑥_{21}+𝑥_{22}+𝑥_{23}} \\ & =\sqrt{3^{2}+(−4)^{2}+(−5)^{2}} \\ & =\sqrt{9+16+25} \\ & =\sqrt{50} \\ & =5\sqrt{2}.\end{aligned}
+\begin{aligned}‖𝐱‖ & =\sqrt{x_{1}^{2}+x_{2}^{2}+x_{3}^{2}} \\ & =\sqrt{3^{2}+(−4)^{2}+(−5)^{2}} \\ & =\sqrt{9+16+25} \\ & =\sqrt{50} \\ & =5\sqrt{2}.\end{aligned}
 
 
 $$
@@ -130,7 +130,7 @@ For example, consider the vector $[\begin{aligned}3 \\ 4\end{aligned}]$ To compu
 $$
 
 
-\begin{aligned}‖−2𝐱‖ & =|−2|⋅‖𝐱‖ \\ & =2⋅\sqrt{𝑥_{21}+𝑥_{22}} \\ & =2⋅\sqrt{3^{2}+4^{2}} \\ & =2⋅\sqrt{9+16} \\ & =2⋅\sqrt{25} \\ & =2⋅5 \\ & =10.\end{aligned}
+\begin{aligned}‖−2𝐱‖ & =|−2|⋅‖𝐱‖ \\ & =2⋅\sqrt{x_{1}^{2}+x_{2}^{2}} \\ & =2⋅\sqrt{3^{2}+4^{2}} \\ & =2⋅\sqrt{9+16} \\ & =2⋅\sqrt{25} \\ & =2⋅5 \\ & =10.\end{aligned}
 
 
 $$
@@ -150,7 +150,7 @@ Then, computing the norm, we get
 $$
 
 
-\begin{aligned}‖−2𝐱‖ & =\sqrt{𝑥_{21}+𝑥_{22}} \\ & =\sqrt{(−6)^{2}+(−8)^{2}} \\ & =\sqrt{36+64} \\ & =\sqrt{100} \\ & =10.\,✓\end{aligned}
+\begin{aligned}‖−2𝐱‖ & =\sqrt{x_{1}^{2}+x_{2}^{2}} \\ & =\sqrt{(−6)^{2}+(−8)^{2}} \\ & =\sqrt{36+64} \\ & =\sqrt{100} \\ & =10.\,✓\end{aligned}
 
 
 $$
@@ -220,7 +220,7 @@ To normalize a vector $\mathbf{x},$ we have to divide the vector by its norm: $\
 $$
 
 
-\begin{aligned}‖𝐱‖ & =\sqrt{𝑥_{21}+𝑥_{22}} \\ & =\sqrt{(−8)^{2}+6^{2}} \\ & =\sqrt{64+36} \\ & =\sqrt{100} \\ & =10\end{aligned}
+\begin{aligned}‖𝐱‖ & =\sqrt{x_{1}^{2}+x_{2}^{2}} \\ & =\sqrt{(−8)^{2}+6^{2}} \\ & =\sqrt{64+36} \\ & =\sqrt{100} \\ & =10\end{aligned}
 
 
 $$

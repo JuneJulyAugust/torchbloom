@@ -122,7 +122,7 @@ Finally, we obtain
 $$
 
 
-\begin{aligned}𝑆 & =2𝜋∫_{𝑦_{2}𝑦_{1}}^{}𝑥\sqrt{1+(\frac{d𝑥}{d𝑦})^{2}}\,d𝑦 \\ & =2𝜋∫_{20}(𝑦^{2})\sqrt{1+(2𝑦)^{2}}\,d𝑦 \\ & =2𝜋∫_{20}𝑦^{2}\sqrt{1+4𝑦^{2}}\,d𝑦.\end{aligned}
+\begin{aligned}𝑆 & =2𝜋\int_{y_{1}}^{y_{2}}𝑥\sqrt{1+(\frac{d𝑥}{d𝑦})^{2}}\,d𝑦 \\ & =2𝜋\int_{0}^{2}(𝑦^{2})\sqrt{1+(2𝑦)^{2}}\,d𝑦 \\ & =2𝜋\int_{0}^{2}𝑦^{2}\sqrt{1+4𝑦^{2}}\,d𝑦.\end{aligned}
 
 
 $$
@@ -228,7 +228,7 @@ Finally, we obtain
 $$
 
 
-\begin{aligned}𝑆 & =2𝜋∫_{𝑥_{2}𝑥_{1}}^{}𝑥\sqrt{1+(\frac{d𝑦}{d𝑥})^{2}}\,d𝑥 \\ & =2𝜋∫_{\sqrt{3}0}^{}𝑥\sqrt{1+(3𝑥^{2}−3)^{2}}\,d𝑥 \\ & =2𝜋∫_{\sqrt{3}0}^{}𝑥\sqrt{9𝑥^{4}−18𝑥^{2}+10}\,d𝑥.\end{aligned}
+\begin{aligned}𝑆 & =2𝜋\int_{x_{1}}^{x_{2}}𝑥\sqrt{1+(\frac{d𝑦}{d𝑥})^{2}}\,d𝑥 \\ & =2𝜋\int_{0}^{\sqrt{3}}𝑥\sqrt{1+(3𝑥^{2}−3)^{2}}\,d𝑥 \\ & =2𝜋\int_{0}^{\sqrt{3}}𝑥\sqrt{9𝑥^{4}−18𝑥^{2}+10}\,d𝑥.\end{aligned}
 
 
 $$
@@ -296,7 +296,7 @@ Finally, we obtain
 $$
 
 
-\begin{aligned}𝑆 & =2𝜋∫_{𝑥_{2}𝑥_{1}}^{}𝑥\sqrt{1+(\frac{d𝑦}{d𝑥})^{2}}\,d𝑥 \\ & =2𝜋∫_{20}𝑥\sqrt{1+4}\,d𝑥 \\ & =2𝜋\sqrt{5}∫_{20}𝑥\,d𝑥 \\ & =2𝜋\sqrt{5}[\frac{𝑥^{2}}{2}]_{20} \\ & =2𝜋\sqrt{5}[\frac{2^{2}}{2}−\frac{0^{2}}{2}] \\ & =4𝜋\sqrt{5}.\end{aligned}
+\begin{aligned}𝑆 & =2𝜋\int_{x_{1}}^{x_{2}}𝑥\sqrt{1+(\frac{d𝑦}{d𝑥})^{2}}\,d𝑥 \\ & =2𝜋\int_{0}^{2}𝑥\sqrt{1+4}\,d𝑥 \\ & =2𝜋\sqrt{5}\int_{0}^{2}𝑥\,d𝑥 \\ & =2𝜋\sqrt{5}[\frac{𝑥^{2}}{2}]_{0}^{2} \\ & =2𝜋\sqrt{5}[\frac{2^{2}}{2}−\frac{0^{2}}{2}] \\ & =4𝜋\sqrt{5}.\end{aligned}
 
 
 $$

@@ -89,7 +89,7 @@ Therefore, using the change of variables formula, we obtain
 $$
 
 
-\begin{aligned}\underset{𝑅}{∭}𝑥^{2}+𝑦^{2}\,d𝑉 & =\underset{Δ}{∭}((𝑟cos⁡𝜃)^{2}+(𝑟sin⁡𝜃)^{2})⋅𝑟\,d𝑧\,d𝑟\,d𝜃 \\ & =\underset{Δ}{∭}𝑟^{2}(cos^{2}⁡𝜃+sin^{2}⁡𝜃)⋅𝑟\,d𝑧\,d𝑟\,d𝜃 \\ & =∫_{2𝜋0}∫_{10}∫_{1−𝑟^{2}0}^{}𝑟^{3}\,d𝑧\,d𝑟\,d𝜃.\end{aligned}
+\begin{aligned}\underset{𝑅}{∭}𝑥^{2}+𝑦^{2}\,d𝑉 & =\underset{Δ}{∭}((𝑟cos⁡𝜃)^{2}+(𝑟sin⁡𝜃)^{2})⋅𝑟\,d𝑧\,d𝑟\,d𝜃 \\ & =\underset{Δ}{∭}𝑟^{2}(cos^{2}⁡𝜃+sin^{2}⁡𝜃)⋅𝑟\,d𝑧\,d𝑟\,d𝜃 \\ & =\int_{0}^{2\pi}\int_{0}^{1}\int_{0}^{1-r^{2}}𝑟^{3}\,d𝑧\,d𝑟\,d𝜃.\end{aligned}
 
 
 $$
@@ -175,7 +175,7 @@ Therefore, using the change of variables formula, we obtain
 $$
 
 
-\begin{aligned}\underset{𝑅}{∭}𝑦\,d𝑉 & =\underset{Δ}{∭}(𝑟sin⁡𝜃)⋅𝑟\,d𝑧\,d𝑟\,d𝜃 \\ & =∫_{𝜋0}∫_{20}∫_{10−𝑟cos⁡𝜃0}𝑟^{2}sin⁡𝜃\,d𝑧\,d𝑟\,d𝜃.\end{aligned}
+\begin{aligned}\underset{𝑅}{∭}𝑦\,d𝑉 & =\underset{Δ}{∭}(𝑟sin⁡𝜃)⋅𝑟\,d𝑧\,d𝑟\,d𝜃 \\ & =\int_{0}^{\pi}\int_{0}^{2}\int_{0}^{10-r\cos \theta}𝑟^{2}sin⁡𝜃\,d𝑧\,d𝑟\,d𝜃.\end{aligned}
 
 
 $$
@@ -265,7 +265,7 @@ Therefore, using the change of variables formula, we obtain
 $$
 
 
-\begin{aligned}\underset{𝑅}{∭}\sqrt{𝑥^{2}+𝑦^{2}}\,d𝑉 & =\underset{Δ}{∭}\sqrt{(𝑟cos⁡𝜃)^{2}+(𝑟sin⁡𝜃)^{2}}\,𝑟\,d𝑧\,d𝑟\,d𝜃 \\ & =\underset{Δ}{∭}\sqrt{𝑟^{2}(cos^{2}⁡𝜃+sin^{2}⁡𝜃)}\,𝑟\,d𝑧\,d𝑟\,d𝜃 \\ & =∫_{𝜋/2−𝜋/2}∫_{2cos⁡𝜃0}∫_{4−𝑟sin⁡𝜃−2}𝑟^{2}\,d𝑧\,d𝑟\,d𝜃.\end{aligned}
+\begin{aligned}\underset{𝑅}{∭}\sqrt{𝑥^{2}+𝑦^{2}}\,d𝑉 & =\underset{Δ}{∭}\sqrt{(𝑟cos⁡𝜃)^{2}+(𝑟sin⁡𝜃)^{2}}\,𝑟\,d𝑧\,d𝑟\,d𝜃 \\ & =\underset{Δ}{∭}\sqrt{𝑟^{2}(cos^{2}⁡𝜃+sin^{2}⁡𝜃)}\,𝑟\,d𝑧\,d𝑟\,d𝜃 \\ & =\int_{-\pi /2}^{\pi /2}\int_{0}^{2\cos \theta}\int_{-2}^{4-r\sin \theta}𝑟^{2}\,d𝑧\,d𝑟\,d𝜃.\end{aligned}
 
 
 $$
@@ -333,7 +333,7 @@ Therefore, using the change of variables formula, we obtain
 $$
 
 
-\begin{aligned}\underset{𝑅}{∭}𝑥+2𝑦\,d𝑉 & =\underset{Δ}{∭}(𝑟cos⁡𝜃+2𝑟sin⁡𝜃)\,𝑟\,d𝑧\,d𝑟\,d𝜃 \\ & =∫_{𝜋/20}∫_{\sqrt{5}0}^{}∫_{𝑟sin⁡𝜃+3𝑟sin⁡𝜃}𝑟^{2}(cos⁡𝜃+2sin⁡𝜃)\,d𝑧\,d𝑟\,d𝜃 \\ & =∫_{𝜋/20}∫_{\sqrt{5}0}^{}𝑟^{2}(cos⁡𝜃+2sin⁡𝜃)[𝑧]_{𝑧=𝑟sin⁡𝜃+3𝑧=𝑟sin⁡𝜃}\,d𝑟\,d𝜃 \\ & =∫_{𝜋/20}∫_{\sqrt{5}0}^{}𝑟^{2}(cos⁡𝜃+2sin⁡𝜃)(𝑟sin⁡𝜃+3−𝑟sin⁡𝜃)\,d𝑟\,d𝜃 \\ & =∫_{𝜋/20}∫_{\sqrt{5}0}^{}3𝑟^{2}(cos⁡𝜃+2sin⁡𝜃)\,d𝑟\,d𝜃 \\ & =∫_{𝜋/20}[𝑟^{3}(cos⁡𝜃+2sin⁡𝜃)]_{𝑟=\sqrt{5}𝑟=0}^{}\,d𝜃 \\ & =∫_{𝜋/20}(\sqrt{5})^{3}(cos⁡𝜃+2sin⁡𝜃)\,d𝜃 \\ & =∫_{𝜋/20}5\sqrt{5}(cos⁡𝜃+2sin⁡𝜃)\,d𝜃 \\ & =5\sqrt{5}[sin⁡𝜃−2cos⁡𝜃]_{𝜃=𝜋/2𝜃=0} \\ & =5\sqrt{5}(1−0)−10\sqrt{5}(0−1) \\ & =15\sqrt{5}.\end{aligned}
+\begin{aligned}\underset{𝑅}{∭}𝑥+2𝑦\,d𝑉 & =\underset{Δ}{∭}(𝑟cos⁡𝜃+2𝑟sin⁡𝜃)\,𝑟\,d𝑧\,d𝑟\,d𝜃 \\ & =\int_{0}^{\pi /2}\int_{0}^{\sqrt{5}}\int_{r\sin \theta}^{r\sin \theta +3}𝑟^{2}(cos⁡𝜃+2sin⁡𝜃)\,d𝑧\,d𝑟\,d𝜃 \\ & =\int_{0}^{\pi /2}\int_{0}^{\sqrt{5}}𝑟^{2}(cos⁡𝜃+2sin⁡𝜃)[𝑧]_{z=r\sin \theta}^{z=r\sin \theta +3}\,d𝑟\,d𝜃 \\ & =\int_{0}^{\pi /2}\int_{0}^{\sqrt{5}}𝑟^{2}(cos⁡𝜃+2sin⁡𝜃)(𝑟sin⁡𝜃+3−𝑟sin⁡𝜃)\,d𝑟\,d𝜃 \\ & =\int_{0}^{\pi /2}\int_{0}^{\sqrt{5}}3𝑟^{2}(cos⁡𝜃+2sin⁡𝜃)\,d𝑟\,d𝜃 \\ & =\int_{0}^{\pi /2}[𝑟^{3}(cos⁡𝜃+2sin⁡𝜃)]_{r=0}^{r=\sqrt{5}}\,d𝜃 \\ & =\int_{0}^{\pi /2}(\sqrt{5})^{3}(cos⁡𝜃+2sin⁡𝜃)\,d𝜃 \\ & =\int_{0}^{\pi /2}5\sqrt{5}(cos⁡𝜃+2sin⁡𝜃)\,d𝜃 \\ & =5\sqrt{5}[sin⁡𝜃−2cos⁡𝜃]_{\theta =0}^{\theta =\pi /2} \\ & =5\sqrt{5}(1−0)−10\sqrt{5}(0−1) \\ & =15\sqrt{5}.\end{aligned}
 
 
 $$

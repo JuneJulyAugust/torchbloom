@@ -29,7 +29,7 @@ Similar to the case of discrete random variables, the **log-likelihood function*
 $$
 
 
-\begin{aligned}𝑙(𝜃) & =ln⁡(𝐿(𝜃)) \\ & =ln⁡(\underset{\underset{𝑖=1}{∏}}{\overset{}{𝑛}}𝑓(𝑥_{𝑖};\,𝜃)) \\ & =ln⁡(𝑓(𝑥_{1};\,𝜃)⋅𝑓(𝑥_{2};\,𝜃)⋯𝑓(𝑥_{𝑛};\,𝜃)) \\ & =ln⁡(𝑓(𝑥_{1};\,𝜃))+ln⁡(𝑓(𝑥_{2};\,𝜃))+⋯+ln⁡(𝑓(𝑥_{𝑛};\,𝜃)) \\ & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}ln⁡(𝑓(𝑥_{𝑖};\,𝜃)).\end{aligned}
+\begin{aligned}𝑙(𝜃) & =ln⁡(𝐿(𝜃)) \\ & =ln⁡(\prod_{i=1}^{n}𝑓(𝑥_{𝑖};\,𝜃)) \\ & =ln⁡(𝑓(𝑥_{1};\,𝜃)⋅𝑓(𝑥_{2};\,𝜃)⋯𝑓(𝑥_{𝑛};\,𝜃)) \\ & =ln⁡(𝑓(𝑥_{1};\,𝜃))+ln⁡(𝑓(𝑥_{2};\,𝜃))+⋯+ln⁡(𝑓(𝑥_{𝑛};\,𝜃)) \\ & =\sum_{i=1}^{n}ln⁡(𝑓(𝑥_{𝑖};\,𝜃)).\end{aligned}
 
 
 $$
@@ -59,7 +59,7 @@ Recall that if $X_1, X_2, \ldots, X_{n}$ are independent and identically distrib
 $$
 
 
-\begin{aligned}𝑙(𝜃) & =ln⁡𝐿(𝜃) \\ & =ln⁡(\underset{\underset{𝑖=1}{∏}}{\overset{}{𝑛}}𝑓(𝑥_{𝑖};𝜃)) \\ & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}ln⁡(𝑓(𝑥_{𝑖};𝜃)).\end{aligned}
+\begin{aligned}𝑙(𝜃) & =ln⁡𝐿(𝜃) \\ & =ln⁡(\prod_{i=1}^{n}𝑓(𝑥_{𝑖};𝜃)) \\ & =\sum_{i=1}^{n}ln⁡(𝑓(𝑥_{𝑖};𝜃)).\end{aligned}
 
 
 $$
@@ -89,7 +89,7 @@ Now, we can calculate the log-likelihood function as follows:
 $$
 
 
-\begin{aligned}𝑙(𝜃) & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}(ln⁡𝜃−(𝜃+1)ln⁡𝑥_{𝑖}) \\ & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}ln⁡𝜃−\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}(𝜃+1)ln⁡𝑥_{𝑖} \\ & =ln⁡𝜃\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}1−(𝜃+1)\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}ln⁡𝑥_{𝑖} \\ & =𝑛ln⁡𝜃−(𝜃+1)\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}ln⁡𝑥_{𝑖}\end{aligned}
+\begin{aligned}𝑙(𝜃) & =\sum_{i=1}^{n}(ln⁡𝜃−(𝜃+1)ln⁡𝑥_{𝑖}) \\ & =\sum_{i=1}^{n}ln⁡𝜃−\sum_{i=1}^{n}(𝜃+1)ln⁡𝑥_{𝑖} \\ & =ln⁡𝜃\sum_{i=1}^{n}1−(𝜃+1)\sum_{i=1}^{n}ln⁡𝑥_{𝑖} \\ & =𝑛ln⁡𝜃−(𝜃+1)\sum_{i=1}^{n}ln⁡𝑥_{𝑖}\end{aligned}
 
 
 $$
@@ -99,7 +99,7 @@ For our sample, we have that $n=4,$ and
 $$
 
 
-\begin{aligned}\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}ln⁡𝑥_{𝑖} & =ln⁡1.3+ln⁡2.4+ln⁡1.0+ln⁡1.7≈1.67.\end{aligned}
+\begin{aligned}\sum_{i=1}^{n}ln⁡𝑥_{𝑖} & =ln⁡1.3+ln⁡2.4+ln⁡1.0+ln⁡1.7≈1.67.\end{aligned}
 
 
 $$
@@ -127,7 +127,7 @@ Recall that if $X_1, X_2, \ldots, X_{n}$ are independent and identically distrib
 $$
 
 
-\begin{aligned}𝑙(𝜃) & =ln⁡𝐿(𝜃) \\ & =ln⁡(\underset{\underset{𝑖=1}{∏}}{\overset{}{𝑛}}𝑓(𝑥_{𝑖};𝜃)) \\ & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}ln⁡(𝑓(𝑥_{𝑖};𝜃)).\end{aligned}
+\begin{aligned}𝑙(𝜃) & =ln⁡𝐿(𝜃) \\ & =ln⁡(\prod_{i=1}^{n}𝑓(𝑥_{𝑖};𝜃)) \\ & =\sum_{i=1}^{n}ln⁡(𝑓(𝑥_{𝑖};𝜃)).\end{aligned}
 
 
 $$
@@ -157,7 +157,7 @@ Now, we can calculate the log-likelihood function as follows:
 $$
 
 
-\begin{aligned}𝑙(𝜃) & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}(ln⁡𝜃−𝜃𝑥_{𝑖}) \\ & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}ln⁡𝜃−𝜃\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑥_{𝑖} \\ & =𝑛ln⁡𝜃−𝜃\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑥_{𝑖}\end{aligned}
+\begin{aligned}𝑙(𝜃) & =\sum_{i=1}^{n}(ln⁡𝜃−𝜃𝑥_{𝑖}) \\ & =\sum_{i=1}^{n}ln⁡𝜃−𝜃\sum_{i=1}^{n}𝑥_{𝑖} \\ & =𝑛ln⁡𝜃−𝜃\sum_{i=1}^{n}𝑥_{𝑖}\end{aligned}
 
 
 $$
@@ -167,7 +167,7 @@ For our sample, we have that
 $$
 
 
-\begin{aligned}\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑥_{𝑖} & =2+4+1+3+7=17\end{aligned}
+\begin{aligned}\sum_{i=1}^{n}𝑥_{𝑖} & =2+4+1+3+7=17\end{aligned}
 
 
 $$
@@ -215,7 +215,7 @@ Recall that if $X_1, X_2, \ldots, X_{n}$ are independent and identically distrib
 $$
 
 
-\begin{aligned}𝑙(𝜃) & =ln⁡𝐿(𝜃) \\ & =ln⁡(\underset{\underset{𝑖=1}{∏}}{\overset{}{𝑛}}𝑓(𝑥_{𝑖};𝜃)) \\ & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}ln⁡(𝑓(𝑥_{𝑖};𝜃)).\end{aligned}
+\begin{aligned}𝑙(𝜃) & =ln⁡𝐿(𝜃) \\ & =ln⁡(\prod_{i=1}^{n}𝑓(𝑥_{𝑖};𝜃)) \\ & =\sum_{i=1}^{n}ln⁡(𝑓(𝑥_{𝑖};𝜃)).\end{aligned}
 
 
 $$
@@ -245,7 +245,7 @@ Now, we can calculate the log-likelihood function as follows:
 $$
 
 
-\begin{aligned}𝑙(𝜃) & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}(−\frac{1}{2}ln⁡(2𝜋)−\frac{(𝑥_{𝑖}−𝜃)^{2}}{2}) \\ & =−\frac{𝑛}{2}ln⁡(2𝜋)−\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}\frac{(𝑥_{𝑖}−𝜃)^{2}}{2} \\ & =−\frac{𝑛}{2}ln⁡(2𝜋)−\frac{1}{2}(\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑥_{2𝑖}−2𝜃\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑥_{𝑖}+𝑛𝜃^{2})\end{aligned}
+\begin{aligned}𝑙(𝜃) & =\sum_{i=1}^{n}(−\frac{1}{2}ln⁡(2𝜋)−\frac{(𝑥_{𝑖}−𝜃)^{2}}{2}) \\ & =−\frac{𝑛}{2}ln⁡(2𝜋)−\sum_{i=1}^{n}\frac{(𝑥_{𝑖}−𝜃)^{2}}{2} \\ & =−\frac{𝑛}{2}ln⁡(2𝜋)−\frac{1}{2}(\sum_{i=1}^{n}x_{i}^{2}−2𝜃\sum_{i=1}^{n}𝑥_{𝑖}+𝑛𝜃^{2})\end{aligned}
 
 
 $$

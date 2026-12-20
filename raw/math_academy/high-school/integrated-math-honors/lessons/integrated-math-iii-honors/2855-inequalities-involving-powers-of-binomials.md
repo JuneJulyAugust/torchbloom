@@ -30,7 +30,7 @@ we can apply the cube root and get
 $$
 
 
-\begin{aligned}\sqrt[√(𝑥−2)^{3}]{3} & ≤\sqrt[√4]{3} \\ 𝑥−2 & ≤\sqrt[√4]{3} \\ 𝑥 & ≤2+\sqrt[√4]{3}\end{aligned}
+\begin{aligned}\sqrt[3]{(𝑥−2)^{3}} & ≤\sqrt[3]{4} \\ 𝑥−2 & ≤\sqrt[3]{4} \\ 𝑥 & ≤2+\sqrt[3]{4}\end{aligned}
 
 
 $$
@@ -82,7 +82,7 @@ Then, we take the cube root of both sides and get
 $$
 
 
-\begin{aligned}\sqrt[√(𝑥−2)^{3}]{3} & >\sqrt[√8]{3} \\ 𝑥−2 & >2 \\ 𝑥 & >4.\end{aligned}
+\begin{aligned}\sqrt[3]{(𝑥−2)^{3}} & >\sqrt[3]{8} \\ 𝑥−2 & >2 \\ 𝑥 & >4.\end{aligned}
 
 
 $$
@@ -168,7 +168,7 @@ Now, we take the fourth root of both sides and get
 $$
 
 
-\begin{aligned}\sqrt[√(5𝑥+2)^{4}]{4} & >\sqrt[√81]{4} \\ |5𝑥+2| & >3.\end{aligned}
+\begin{aligned}\sqrt[4]{(5𝑥+2)^{4}} & >\sqrt[4]{81} \\ |5𝑥+2| & >3.\end{aligned}
 
 
 $$

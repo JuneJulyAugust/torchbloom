@@ -164,7 +164,7 @@ Finally, we simplify the expression:
 
 - Drop the $\land$-sign as we do with multiplication in algebraic expression to make the expressions shorter:
 
-- Using logical equivalences $(A \oplus B)C \equiv C(A \oplus B) \equiv A C \oplus B C\$ and $1 \land A \equiv A \land 1 \equiv A,$ we expand the parentheses:
+- Using logical equivalences $(A \oplus B)C \equiv C(A \oplus B) \equiv A C \oplus B C$ and $1 \land A \equiv A \land 1 \equiv A,$ we expand the parentheses:
 
 - Using the fact that $A \oplus B \equiv B \oplus A,$ we rearrange to pair up identical terms:
 
@@ -220,7 +220,7 @@ Finally, we simplify the expression:
 
 - Drop the $\land$-sign as we do with multiplication in algebraic expression to make the expressions shorter:
 
-- Using logical equivalences $(A \oplus B)C \equiv C(A \oplus B) \equiv A C \oplus B C\$ and $1 \land A \equiv A \land 1 \equiv A,$ we expand the parentheses:
+- Using logical equivalences $(A \oplus B)C \equiv C(A \oplus B) \equiv A C \oplus B C$ and $1 \land A \equiv A \land 1 \equiv A,$ we expand the parentheses:
 
 - Using the fact that $A \oplus B \equiv B \oplus A,$ we rearrange to pair up identical terms:
 

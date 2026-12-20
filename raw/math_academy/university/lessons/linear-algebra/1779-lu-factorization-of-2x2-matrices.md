@@ -83,7 +83,7 @@ To find the matrices $L$ and $U,$ we reduce the matrix $A$ to row echelon form. 
 $$
 
 
-\begin{aligned}𝐴 & =[\begin{matrix}−2 & 1 \\ 6 & −6\end{matrix}] & 𝑅_{2} & :=𝑅_{2}+3𝑅_{1}\,⟺\,\overset{[\begin{matrix}1 & 0 \\ 3 & 1\end{matrix}]}{}}{𝐸_{1}}⋅𝐴 \\ & ∼[\begin{matrix}−2 & 1 \\ 0 & −3\end{matrix}] & & \\ & =𝑈 & & \end{aligned}
+\begin{aligned}𝐴 & =[\begin{matrix}−2 & 1 \\ 6 & −6\end{matrix}] & 𝑅_{2} & :=𝑅_{2}+3𝑅_{1}\,⟺\,\overset{[\begin{matrix}1 & 0 \\ 3 & 1\end{matrix}]}{𝐸_{1}}⋅𝐴 \\ & ∼[\begin{matrix}−2 & 1 \\ 0 & −3\end{matrix}] & & \\ & =𝑈 & & \end{aligned}
 
 
 $$
@@ -117,7 +117,7 @@ To find the matrices $L$ and $U,$ we reduce the matrix $A$ to row echelon form. 
 $$
 
 
-\begin{aligned}𝐴 & =[\begin{matrix}7 & 9 \\ −7 & −6\end{matrix}] & 𝑅_{2} & :=𝑅_{2}+1⋅𝑅_{1}\,⟺\,\overset{[\begin{matrix}1 & 0 \\ 1 & 1\end{matrix}]}{}}{𝐸_{1}}⋅𝐴 \\ & ∼[\begin{matrix}7 & 9 \\ 0 & 3\end{matrix}] & & \\ & =𝑈 & & \end{aligned}
+\begin{aligned}𝐴 & =[\begin{matrix}7 & 9 \\ −7 & −6\end{matrix}] & 𝑅_{2} & :=𝑅_{2}+1⋅𝑅_{1}\,⟺\,\overset{[\begin{matrix}1 & 0 \\ 1 & 1\end{matrix}]}{𝐸_{1}}⋅𝐴 \\ & ∼[\begin{matrix}7 & 9 \\ 0 & 3\end{matrix}] & & \\ & =𝑈 & & \end{aligned}
 
 
 $$
@@ -145,7 +145,7 @@ To find the matrices $L$ and $U,$ we reduce the matrix $A$ to row echelon form. 
 $$
 
 
-\begin{aligned}𝐴 & =[\begin{matrix}4 & 3 \\ 12 & 9\end{matrix}] & 𝑅_{2} & :=𝑅_{2}+(−3)𝑅_{1}\,⟺\,\overset{[\begin{matrix}1 & 0 \\ −3 & 1\end{matrix}]}{}}{𝐸_{1}}⋅𝐴 \\ & ∼[\begin{matrix}4 & 3 \\ 0 & 0\end{matrix}] & & \\ & =𝑈. & & \end{aligned}
+\begin{aligned}𝐴 & =[\begin{matrix}4 & 3 \\ 12 & 9\end{matrix}] & 𝑅_{2} & :=𝑅_{2}+(−3)𝑅_{1}\,⟺\,\overset{[\begin{matrix}1 & 0 \\ −3 & 1\end{matrix}]}{𝐸_{1}}⋅𝐴 \\ & ∼[\begin{matrix}4 & 3 \\ 0 & 0\end{matrix}] & & \\ & =𝑈. & & \end{aligned}
 
 
 $$

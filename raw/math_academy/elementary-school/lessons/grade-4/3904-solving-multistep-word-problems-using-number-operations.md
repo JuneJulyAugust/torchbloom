@@ -99,9 +99,9 @@ Let's start by writing down the important information:
 
 Let $W$ be the weight of the donuts Nicholas ate on Tuesday, which is the number we want to find.
 
-- The number of donuts Nicholas ate on Tuesday is $4$ ** than the number of donuts he ate on Monday $(3).$ Therefore, the number of donuts Nicholas ate on Tuesday is
+- Nicholas ate $4$ more donuts on Tuesday than he ate on Monday. That gives $3+4=7$ donuts.
 
-- Nicholas ate ${\color{blue}7}$ donuts on Tuesday, and each donut weighs $28\,\text{g}.$ Therefore, the weight of the donuts Nicholas ate on Tuesday (in grams) is
+- Each donut weighs $28$ grams, so $W=7\times28=196$ grams.
 
 Therefore, on Tuesday, Nicholas ate $196\,\text{g}$ of donuts.
 

@@ -79,7 +79,7 @@ Multiplying the above inequality by $-3$ and then subtracting $2,$ we get
 $$
 
 
-\begin{aligned}\sqrt[√2𝑥−1]{4} & ≥0 \\ −3\sqrt[√2𝑥−1]{4} & ≤0 \\ −3\sqrt[√2𝑥−1]{4}−2 & ≤−2 \\ 𝑔(𝑥) & ≤−2.\end{aligned}
+\begin{aligned}\sqrt[4]{2𝑥−1} & ≥0 \\ −3\sqrt[4]{2𝑥−1} & ≤0 \\ −3\sqrt[4]{2𝑥−1}−2 & ≤−2 \\ 𝑔(𝑥) & ≤−2.\end{aligned}
 
 
 $$
@@ -123,7 +123,7 @@ Multiplying the above inequality by $-2$ and then adding $1,$ we get
 $$
 
 
-\begin{aligned}\sqrt[√1−2𝑥]{4} & ≥0 \\ −2\sqrt[√1−2𝑥]{4} & ≤0 \\ −2\sqrt[√1−2𝑥]{4}+1 & ≤1 \\ 𝑓(𝑥) & ≤1.\end{aligned}
+\begin{aligned}\sqrt[4]{1−2𝑥} & ≥0 \\ −2\sqrt[4]{1−2𝑥} & ≤0 \\ −2\sqrt[4]{1−2𝑥}+1 & ≤1 \\ 𝑓(𝑥) & ≤1.\end{aligned}
 
 
 $$

@@ -77,7 +77,7 @@ $$
 $$
 
 
-\begin{aligned}∫_{21}(𝑥−1)^{5}\,d𝑥 & =∫_{10}𝑢^{5}\,d𝑢 \\ & =\frac{1}{6}𝑢^{6}_{10} \\ & =\frac{1}{6}(1)^{6}−\frac{1}{6}(0)^{6} \\ & =\frac{1}{6}.\end{aligned}
+\begin{aligned}\int_{1}^{2}(𝑥−1)^{5}\,d𝑥 & =\int_{0}^{1}𝑢^{5}\,d𝑢 \\ & =\frac{1}{6}𝑢^{6}\big|_{0}^{1} \\ & =\frac{1}{6}(1)^{6}−\frac{1}{6}(0)^{6} \\ & =\frac{1}{6}.\end{aligned}
 
 
 $$
@@ -127,7 +127,7 @@ Finally, we can solve it and get
 $$
 
 
-\begin{aligned}∫_{12}𝑢^{3}\,⋅\frac{1}{2}d𝑢 & =\frac{1}{2}∫_{12}𝑢^{3}\,d𝑢 \\ & =\frac{1}{2}⋅\frac{𝑢^{4}}{4}_{12} \\ & =\frac{1}{2}⋅\frac{1^{4}−2^{4}}{4} \\ & =\frac{1}{2}⋅\frac{1−16}{4} \\ & =−\frac{15}{8}.\end{aligned}
+\begin{aligned}\int_{2}^{1}𝑢^{3}\,⋅\frac{1}{2}d𝑢 & =\frac{1}{2}\int_{2}^{1}𝑢^{3}\,d𝑢 \\ & =\frac{1}{2}⋅\frac{𝑢^{4}}{4}\big|_{2}^{1} \\ & =\frac{1}{2}⋅\frac{1^{4}−2^{4}}{4} \\ & =\frac{1}{2}⋅\frac{1−16}{4} \\ & =−\frac{15}{8}.\end{aligned}
 
 
 $$
@@ -177,7 +177,7 @@ Finally, we can solve it and get
 $$
 
 
-\begin{aligned}∫_{101}\frac{1}{𝑢}\,⋅\frac{1}{3}d𝑢 & =\frac{1}{3}∫_{101}\frac{1}{𝑢}\,d𝑢 \\ & =\frac{1}{3}ln⁡(𝑢)_{101} \\ & =\frac{1}{3}(ln⁡(10)−ln⁡(1)) \\ & =\frac{1}{3}ln⁡(10).\end{aligned}
+\begin{aligned}\int_{1}^{10}\frac{1}{𝑢}\,⋅\frac{1}{3}d𝑢 & =\frac{1}{3}\int_{1}^{10}\frac{1}{𝑢}\,d𝑢 \\ & =\frac{1}{3}ln⁡(𝑢)\big|_{1}^{10} \\ & =\frac{1}{3}(ln⁡(10)−ln⁡(1)) \\ & =\frac{1}{3}ln⁡(10).\end{aligned}
 
 
 $$

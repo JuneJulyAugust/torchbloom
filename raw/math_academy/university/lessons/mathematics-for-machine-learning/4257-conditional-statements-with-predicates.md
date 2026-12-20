@@ -42,7 +42,7 @@ Therefore, the truth set of $P \Rightarrow Q$ is given by
 $$
 
 
-\begin{aligned}𝑇_{𝑃⇒𝑄} & =𝑇_{¬𝑃∨𝑄} \\ & =𝑇_{¬𝑃}∪𝑇_{𝑄} \\ & =\overset{𝑇}{}_{𝑃}∪𝑇_{𝑄}.\end{aligned}
+\begin{aligned}𝑇_{𝑃⇒𝑄} & =𝑇_{¬𝑃∨𝑄} \\ & =𝑇_{¬𝑃}∪𝑇_{𝑄} \\ & =\overline{T}_{𝑃}∪𝑇_{𝑄}.\end{aligned}
 
 
 $$
@@ -74,7 +74,7 @@ Therefore, we have
 $$
 
 
-\begin{aligned}𝑇_{𝑃⇒𝑄} & =\overset{𝑇}{}_{𝑃}∪𝑇_{𝑄} \\ & ={1,4,6,8,9}∪{1,3,9} \\ & ={1,3,4,6,8,9}.\end{aligned}
+\begin{aligned}𝑇_{𝑃⇒𝑄} & =\overline{T}_{𝑃}∪𝑇_{𝑄} \\ & ={1,4,6,8,9}∪{1,3,9} \\ & ={1,3,4,6,8,9}.\end{aligned}
 
 
 $$
@@ -94,7 +94,7 @@ Since $P(x) \Rightarrow Q(x) \equiv \neg P(x) \lor Q(x),$ the corresponding trut
 $$
 
 
-\begin{aligned}𝑇_{𝑃⇒𝑄} & =𝑇_{¬𝑃∨𝑄} \\ & =𝑇_{¬𝑃}∪𝑇_{𝑄} \\ & =\overset{𝑇}{}_{𝑃}∪𝑇_{𝑄}\end{aligned}
+\begin{aligned}𝑇_{𝑃⇒𝑄} & =𝑇_{¬𝑃∨𝑄} \\ & =𝑇_{¬𝑃}∪𝑇_{𝑄} \\ & =\overline{T}_{𝑃}∪𝑇_{𝑄}\end{aligned}
 
 
 $$
@@ -158,7 +158,7 @@ It follows that the truth set of $P \Leftrightarrow Q$ can be found using
 $$
 
 
-\begin{aligned}𝑇_{𝑃⇔𝑄}=(𝑇_{𝑃}∩𝑇_{𝑄})∪(\overset{𝑇}{}_{𝑃}∩\overset{𝑇}{}_{𝑄}).\end{aligned}
+\begin{aligned}𝑇_{𝑃⇔𝑄}=(𝑇_{𝑃}∩𝑇_{𝑄})∪(\overline{T}_{𝑃}∩\overline{T}_{𝑄}).\end{aligned}
 
 
 $$
@@ -180,7 +180,7 @@ Therefore, we have
 $$
 
 
-\begin{aligned}𝑇_{𝑃}∩𝑇_{𝑄} & =(−2,∞)∩[−1,∞) \\ & =[−1,∞) \\ \overset{𝑇}{}_{𝑃}∩\overset{𝑇}{}_{𝑄} & =(−∞,−2]∩(−∞,−1) \\ & =(−∞,−2] \\ 𝑇_{𝑃⇔𝑄} & =(𝑇_{𝑃}∩𝑇_{𝑄})∪(\overset{𝑇}{}_{𝑃}∩\overset{𝑇}{}_{𝑄}) \\ & =[−1,∞)∪(−∞,−2] \\ & =(−∞,−2]∪[−1,∞).\end{aligned}
+\begin{aligned}𝑇_{𝑃}∩𝑇_{𝑄} & =(−2,∞)∩[−1,∞) \\ & =[−1,∞) \\ \overline{T}_{𝑃}∩\overline{T}_{𝑄} & =(−∞,−2]∩(−∞,−1) \\ & =(−∞,−2] \\ 𝑇_{𝑃⇔𝑄} & =(𝑇_{𝑃}∩𝑇_{𝑄})∪(\overline{T}_{𝑃}∩\overline{T}_{𝑄}) \\ & =[−1,∞)∪(−∞,−2] \\ & =(−∞,−2]∪[−1,∞).\end{aligned}
 
 
 $$
@@ -224,7 +224,7 @@ the corresponding truth set can be found as follows:
 $$
 
 
-\begin{aligned}𝑇_{𝑃⇔𝑄}=(𝑇_{𝑃}∩𝑇_{𝑄})∪(\overset{𝑇}{}_{𝑃}∩\overset{𝑇}{}_{𝑄})\end{aligned}
+\begin{aligned}𝑇_{𝑃⇔𝑄}=(𝑇_{𝑃}∩𝑇_{𝑄})∪(\overline{T}_{𝑃}∩\overline{T}_{𝑄})\end{aligned}
 
 
 $$
@@ -240,7 +240,7 @@ Therefore, we have
 $$
 
 
-\begin{aligned}𝑇_{𝑃}∩𝑇_{𝑄} & ={2,4,6,8,10}∩{1,2,3,4,6} \\ & ={2,4,6} \\ \overset{𝑇}{}_{𝑃}∩\overset{𝑇}{}_{𝑄} & ={1,3,5,7,9}∩{5,7,8,9,10} \\ & ={5,7,9} \\ 𝑇_{𝑃⇔𝑄} & =(𝑇_{𝑃}∩𝑇_{𝑄})∪(\overset{𝑇}{}_{𝑃}∩\overset{𝑇}{}_{𝑄}) \\ & ={2,4,6}∪{5,7,9} \\ & ={2,4,5,6,7,9}.\end{aligned}
+\begin{aligned}𝑇_{𝑃}∩𝑇_{𝑄} & ={2,4,6,8,10}∩{1,2,3,4,6} \\ & ={2,4,6} \\ \overline{T}_{𝑃}∩\overline{T}_{𝑄} & ={1,3,5,7,9}∩{5,7,8,9,10} \\ & ={5,7,9} \\ 𝑇_{𝑃⇔𝑄} & =(𝑇_{𝑃}∩𝑇_{𝑄})∪(\overline{T}_{𝑃}∩\overline{T}_{𝑄}) \\ & ={2,4,6}∪{5,7,9} \\ & ={2,4,5,6,7,9}.\end{aligned}
 
 
 $$

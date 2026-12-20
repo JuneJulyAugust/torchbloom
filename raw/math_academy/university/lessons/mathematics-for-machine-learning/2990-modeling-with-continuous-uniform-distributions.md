@@ -52,7 +52,7 @@ For example, the probability that a randomly selected patient waits longer than 
 $$
 
 
-\begin{aligned}𝑃(𝑋≥9) & =∫_{149}\frac{1}{8}\,d𝑥 \\ & =\frac{1}{8}∫_{149}\,d𝑥 \\ & =\frac{1}{8}[𝑥]_{149} \\ & =\frac{1}{8}[14−9] \\ & =\frac{5}{8}.\end{aligned}
+\begin{aligned}𝑃(𝑋≥9) & =\int_{9}^{14}\frac{1}{8}\,d𝑥 \\ & =\frac{1}{8}\int_{9}^{14}\,d𝑥 \\ & =\frac{1}{8}[𝑥]_{9}^{14} \\ & =\frac{1}{8}[14−9] \\ & =\frac{5}{8}.\end{aligned}
 
 
 $$
@@ -104,7 +104,7 @@ Therefore,
 $$
 
 
-\begin{aligned}𝑃(𝑋<30) & =∫_{3027}𝑓(𝑥)\,d𝑥 \\ & =∫_{3027}\frac{1}{7}\,d𝑥 \\ & =\frac{𝑥}{7}_{3027} \\ & =\frac{30}{7}−\frac{27}{7} \\ & =\frac{3}{7}.\end{aligned}
+\begin{aligned}𝑃(𝑋<30) & =\int_{27}^{30}𝑓(𝑥)\,d𝑥 \\ & =\int_{27}^{30}\frac{1}{7}\,d𝑥 \\ & =\frac{𝑥}{7}\big|_{27}^{30} \\ & =\frac{30}{7}−\frac{27}{7} \\ & =\frac{3}{7}.\end{aligned}
 
 
 $$

@@ -19,7 +19,7 @@ More precisely, let $f(x)$ and $g(x)$ be $2\pi$-periodic functions with Fourier 
 $$
 
 
-\begin{aligned}𝑓(𝑥) & ∼\frac{𝑎_{0}}{2}+\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}(𝑎_{𝑛}cos⁡(𝑛𝑥)+𝑏_{𝑛}sin⁡(𝑛𝑥)), \\ 𝑔(𝑥) & ∼\frac{𝑐_{0}}{2}+\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}(𝑐_{𝑛}cos⁡(𝑛𝑥)+𝑑_{𝑛}sin⁡(𝑛𝑥)).\end{aligned}
+\begin{aligned}𝑓(𝑥) & ∼\frac{𝑎_{0}}{2}+\sum_{n=1}^{∞}(𝑎_{𝑛}cos⁡(𝑛𝑥)+𝑏_{𝑛}sin⁡(𝑛𝑥)), \\ 𝑔(𝑥) & ∼\frac{𝑐_{0}}{2}+\sum_{n=1}^{∞}(𝑐_{𝑛}cos⁡(𝑛𝑥)+𝑑_{𝑛}sin⁡(𝑛𝑥)).\end{aligned}
 
 
 $$
@@ -77,7 +77,7 @@ Let's see a concrete example below.
 $$
 
 
-\begin{aligned}𝑓(𝑥) & ∼\frac{𝑎_{0}}{2}+\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}𝑎_{𝑛}cos⁡(𝑛𝑥)+𝑏_{𝑛}sin⁡(𝑛𝑥) \\ 𝑔(𝑥) & ∼\frac{𝑐_{0}}{2}+\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}𝑐_{𝑛}cos⁡(𝑛𝑥)+𝑑_{𝑛}sin⁡(𝑛𝑥)\end{aligned}
+\begin{aligned}𝑓(𝑥) & ∼\frac{𝑎_{0}}{2}+\sum_{n=1}^{∞}𝑎_{𝑛}cos⁡(𝑛𝑥)+𝑏_{𝑛}sin⁡(𝑛𝑥) \\ 𝑔(𝑥) & ∼\frac{𝑐_{0}}{2}+\sum_{n=1}^{∞}𝑐_{𝑛}cos⁡(𝑛𝑥)+𝑑_{𝑛}sin⁡(𝑛𝑥)\end{aligned}
 
 
 $$
@@ -91,7 +91,7 @@ Let $f(x)$ and $g(x)$ be $2\pi$-periodic functions with Fourier series
 $$
 
 
-\begin{aligned}𝑓(𝑥) & ∼\frac{𝑎_{0}}{2}+\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}(𝑎_{𝑛}cos⁡(𝑛𝑥)+𝑏_{𝑛}sin⁡(𝑛𝑥)), \\ 𝑔(𝑥) & ∼\frac{𝑐_{0}}{2}+\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}(𝑐_{𝑛}cos⁡(𝑛𝑥)+𝑑_{𝑛}sin⁡(𝑛𝑥)).\end{aligned}
+\begin{aligned}𝑓(𝑥) & ∼\frac{𝑎_{0}}{2}+\sum_{n=1}^{∞}(𝑎_{𝑛}cos⁡(𝑛𝑥)+𝑏_{𝑛}sin⁡(𝑛𝑥)), \\ 𝑔(𝑥) & ∼\frac{𝑐_{0}}{2}+\sum_{n=1}^{∞}(𝑐_{𝑛}cos⁡(𝑛𝑥)+𝑑_{𝑛}sin⁡(𝑛𝑥)).\end{aligned}
 
 
 $$

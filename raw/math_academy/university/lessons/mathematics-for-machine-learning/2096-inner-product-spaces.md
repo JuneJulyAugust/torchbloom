@@ -190,7 +190,7 @@ We can evaluate this integral using the identity $\sin2t =2\sin t\cos t,$ as fol
 $$
 
 
-\begin{aligned}∫_{2𝜋0}sin⁡𝑡cos⁡𝑡\,d𝑡 & =\frac{1}{2}∫_{2𝜋0}sin⁡2𝑡\,d𝑡 \\ & =−\frac{1}{4}cos⁡2𝑡_{2𝜋0} \\ & =−\frac{1}{4}(cos⁡4𝜋−cos⁡0) \\ & =−\frac{1}{4}(1−1) \\ & =0\end{aligned}
+\begin{aligned}\int_{0}^{2\pi}sin⁡𝑡cos⁡𝑡\,d𝑡 & =\frac{1}{2}\int_{0}^{2\pi}sin⁡2𝑡\,d𝑡 \\ & =−\frac{1}{4}cos⁡2𝑡\big|_{0}^{2\pi} \\ & =−\frac{1}{4}(cos⁡4𝜋−cos⁡0) \\ & =−\frac{1}{4}(1−1) \\ & =0\end{aligned}
 
 
 $$

@@ -66,6 +66,8 @@ We cancel out the row $v_4$ and add $\boxed{\color{blue}v_1-v_4}$ of length $\bo
 
 #### Question
 
+> Incomplete capture. The question and distance matrix are missing. The explanation gives the total weight of a minimum spanning tree.
+
 #### Explanation
 
 The pseudocode for Prim's algorithm on a distance matrix is the following:

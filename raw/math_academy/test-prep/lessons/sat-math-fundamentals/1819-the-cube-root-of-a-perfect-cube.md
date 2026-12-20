@@ -31,7 +31,7 @@ Some basic cube roots are as follows:
 $$
 
 
-\begin{aligned}\sqrt[√0]{3} & = & \sqrt[√0^{3}]{3} & = & 0 \\ \sqrt[√1]{3} & = & \sqrt[√1^{3}]{3} & = & 1 \\ \sqrt[√8]{3} & = & \sqrt[√2^{3}]{3} & = & 2 \\ \sqrt[√27]{3} & = & \sqrt[√3^{3}]{3} & = & 3 \\ \sqrt[√64]{3} & = & \sqrt[√4^{3}]{3} & = & 4 \\ \sqrt[√125]{3} & = & \sqrt[√5^{3}]{3} & = & 5 \\ \sqrt[√1\,000]{3} & = & \sqrt[√10^{3}]{3} & = & 10\end{aligned}
+\begin{aligned}\sqrt[3]{0} & = & \sqrt[3]{0^{3}} & = & 0 \\ \sqrt[3]{1} & = & \sqrt[3]{1^{3}} & = & 1 \\ \sqrt[3]{8} & = & \sqrt[3]{2^{3}} & = & 2 \\ \sqrt[3]{27} & = & \sqrt[3]{3^{3}} & = & 3 \\ \sqrt[3]{64} & = & \sqrt[3]{4^{3}} & = & 4 \\ \sqrt[3]{125} & = & \sqrt[3]{5^{3}} & = & 5 \\ \sqrt[3]{1\,000} & = & \sqrt[3]{10^{3}} & = & 10\end{aligned}
 
 
 $$
@@ -81,7 +81,7 @@ So, to determine the value of $\sqrt[3]{\dfrac{1}{64}},$ we express $\dfrac{1}{6
 $$
 
 
-\begin{aligned}\sqrt[√\frac{1}{64}]{3} & = \\ \sqrt[√\frac{1^{3}}{4^{3}}]{3} & = \\ \sqrt[√\frac{1⋅1⋅1}{4⋅4⋅4}]{3} & = \\ \sqrt[√\frac{1}{4}⋅\frac{1}{4}⋅\frac{1}{4}]{3} & = \\ \sqrt[√(\frac{1}{4})^{3}]{3} & = \\ \frac{1}{4} & \end{aligned}
+\begin{aligned}\sqrt[3]{\frac{1}{64}} & = \\ \sqrt[3]{\frac{1^{3}}{4^{3}}} & = \\ \sqrt[3]{\frac{1⋅1⋅1}{4⋅4⋅4}} & = \\ \sqrt[3]{\frac{1}{4}⋅\frac{1}{4}⋅\frac{1}{4}} & = \\ \sqrt[3]{(\frac{1}{4})^{3}} & = \\ \frac{1}{4} & \end{aligned}
 
 
 $$
@@ -105,7 +105,7 @@ Some basic cube roots of negative numbers are as follows:
 $$
 
 
-\begin{aligned}\sqrt[√−1]{3} & = & \sqrt[√(−1)^{3}]{3} & = & −1 \\ \sqrt[√−8]{3} & = & \sqrt[√(−2)^{3}]{3} & = & −2 \\ \sqrt[√−27]{3} & = & \sqrt[√(−3)^{3}]{3} & = & −3 \\ \sqrt[√−64]{3} & = & \sqrt[√(−4)^{3}]{3} & = & −4 \\ \sqrt[√−125]{3} & = & \sqrt[√(−5)^{3}]{3} & = & −5 \\ \sqrt[√−1\,000]{3} & = & \sqrt[√(−10)^{3}]{3} & = & −10\end{aligned}
+\begin{aligned}\sqrt[3]{−1} & = & \sqrt[3]{(−1)^{3}} & = & −1 \\ \sqrt[3]{−8} & = & \sqrt[3]{(−2)^{3}} & = & −2 \\ \sqrt[3]{−27} & = & \sqrt[3]{(−3)^{3}} & = & −3 \\ \sqrt[3]{−64} & = & \sqrt[3]{(−4)^{3}} & = & −4 \\ \sqrt[3]{−125} & = & \sqrt[3]{(−5)^{3}} & = & −5 \\ \sqrt[3]{−1\,000} & = & \sqrt[3]{(−10)^{3}} & = & −10\end{aligned}
 
 
 $$
@@ -137,7 +137,7 @@ So, to determine the value of $\sqrt[3]{-125},$ we express $-125$ as a perfect c
 $$
 
 
-\begin{aligned}\sqrt[√−125]{3} & = \\ \sqrt[√(−5)⋅(−5)⋅(−5)]{3} & = \\ \sqrt[√(−5)^{3}]{3} & = \\ −5 & \end{aligned}
+\begin{aligned}\sqrt[3]{−125} & = \\ \sqrt[3]{(−5)⋅(−5)⋅(−5)} & = \\ \sqrt[3]{(−5)^{3}} & = \\ −5 & \end{aligned}
 
 
 $$

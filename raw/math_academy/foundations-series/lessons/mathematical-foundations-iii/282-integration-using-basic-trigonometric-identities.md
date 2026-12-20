@@ -95,7 +95,7 @@ which is a standard trigonometric integral. Therefore,
 $$
 
 
-\begin{aligned}∫_{𝜋/30}\frac{sin⁡𝑥}{cos^{2}⁡𝑥}\,d𝑥 & =∫_{𝜋/30}sec⁡𝑥tan⁡𝑥\,d𝑥 \\ & =sec⁡𝑥_{𝜋/30} \\ & =sec⁡(\frac{𝜋}{3})−sec⁡(0) \\ & =2−1 \\ & =1.\end{aligned}
+\begin{aligned}\int_{0}^{\pi /3}\frac{sin⁡𝑥}{cos^{2}⁡𝑥}\,d𝑥 & =\int_{0}^{\pi /3}sec⁡𝑥tan⁡𝑥\,d𝑥 \\ & =sec⁡𝑥\big|_{0}^{\pi /3} \\ & =sec⁡(\frac{𝜋}{3})−sec⁡(0) \\ & =2−1 \\ & =1.\end{aligned}
 
 
 $$

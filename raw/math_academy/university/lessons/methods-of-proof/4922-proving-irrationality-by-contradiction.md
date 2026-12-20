@@ -275,7 +275,7 @@ This implies that
 $$
 
 
-\begin{aligned}\sqrt[√5]{3} & =\frac{𝑎}{𝑏} \\ (\sqrt[√5]{3})^{3} & =(\frac{𝑎}{𝑏})^{3} \\ 5 & =\frac{𝑎^{3}}{𝑏^{3}} \\ 5𝑏^{3} & =𝑎^{3},\end{aligned}
+\begin{aligned}\sqrt[3]{5} & =\frac{𝑎}{𝑏} \\ (\sqrt[3]{5})^{3} & =(\frac{𝑎}{𝑏})^{3} \\ 5 & =\frac{𝑎^{3}}{𝑏^{3}} \\ 5𝑏^{3} & =𝑎^{3},\end{aligned}
 
 
 $$
@@ -381,7 +381,7 @@ This implies that
 $$
 
 
-\begin{aligned}\sqrt[√15]{3} & =\frac{𝑎}{𝑏} \\ (\sqrt[√15]{3})^{3} & =(\frac{𝑎}{𝑏})^{3} \\ 15 & =\frac{𝑎^{3}}{𝑏^{3}} \\ 15𝑏^{3} & =𝑎^{3},\end{aligned}
+\begin{aligned}\sqrt[3]{15} & =\frac{𝑎}{𝑏} \\ (\sqrt[3]{15})^{3} & =(\frac{𝑎}{𝑏})^{3} \\ 15 & =\frac{𝑎^{3}}{𝑏^{3}} \\ 15𝑏^{3} & =𝑎^{3},\end{aligned}
 
 
 $$

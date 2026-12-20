@@ -147,7 +147,7 @@ We can carry out the matrix operations using the matrix form, as follows:
 $$
 
 
-\begin{aligned}[\begin{matrix}𝑥 \\ 𝑦\end{matrix}] & =\overset{[\begin{matrix}3 & −1 \\ 1 & −5\end{matrix}]}{}}{𝐴}⋅\overset{[\begin{matrix}𝑢 \\ 𝑣\end{matrix}]}{}}{𝐮}+\overset{[\begin{matrix}1 \\ 0\end{matrix}]}{}}{𝐛} \\ & =[\begin{matrix}3𝑢−𝑣 \\ 𝑢−5𝑣\end{matrix}]+[\begin{matrix}1 \\ 0\end{matrix}] \\ & =[\begin{matrix}3𝑢−𝑣+1 \\ 𝑢−5𝑣\end{matrix}]\end{aligned}
+\begin{aligned}[\begin{matrix}𝑥 \\ 𝑦\end{matrix}] & =\overset{[\begin{matrix}3 & −1 \\ 1 & −5\end{matrix}]}{𝐴}⋅\overset{[\begin{matrix}𝑢 \\ 𝑣\end{matrix}]}{𝐮}+\overset{[\begin{matrix}1 \\ 0\end{matrix}]}{𝐛} \\ & =[\begin{matrix}3𝑢−𝑣 \\ 𝑢−5𝑣\end{matrix}]+[\begin{matrix}1 \\ 0\end{matrix}] \\ & =[\begin{matrix}3𝑢−𝑣+1 \\ 𝑢−5𝑣\end{matrix}]\end{aligned}
 
 
 $$

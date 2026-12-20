@@ -182,7 +182,7 @@ $$
 
 
 
-\begin{aligned}𝐦 & =\overset{𝑂𝑁}{}+\overset{𝑁𝑀}{} \\ & =2𝐧+2𝐤.\end{aligned}
+\begin{aligned}𝐦 & =\overrightarrow{ON}+\overrightarrow{NM} \\ & =2𝐧+2𝐤.\end{aligned}
 
 
 
@@ -224,7 +224,7 @@ $$
 
 
 
-\begin{aligned}\overset{𝐴𝐵}{} & =\overset{𝐴𝑂}{}+\overset{𝑂𝐵}{} \\ & =−\overset{𝑂𝐴}{}+\overset{𝑂𝐵}{} \\ & =−𝐚+𝐛 \\ & =𝐛−𝐚.\end{aligned}
+\begin{aligned}\overrightarrow{AB} & =\overrightarrow{AO}+\overrightarrow{OB} \\ & =−\overrightarrow{OA}+\overrightarrow{OB} \\ & =−𝐚+𝐛 \\ & =𝐛−𝐚.\end{aligned}
 
 
 
@@ -248,7 +248,7 @@ $$
 
 
 
-\begin{aligned}\overset{𝑂𝑋}{} & =\overset{𝑂𝐴}{}+\overset{𝐴𝑋}{} \\ & =𝐚+\frac{3}{4}(𝐛−𝐚) \\ & =\frac{1}{4}𝐚+\frac{3}{4}𝐛.\end{aligned}
+\begin{aligned}\overrightarrow{OX} & =\overrightarrow{OA}+\overrightarrow{AX} \\ & =𝐚+\frac{3}{4}(𝐛−𝐚) \\ & =\frac{1}{4}𝐚+\frac{3}{4}𝐛.\end{aligned}
 
 
 

@@ -82,7 +82,7 @@ This means that the indicator function of $A$ and its complement are related as 
 $$
 
 
-\begin{aligned}𝟏_{\overset{𝐴}{}}\,(𝑥) & =1−𝟏_{𝐴}(𝑥)\end{aligned}
+\begin{aligned}𝟏_{\overline{A}}\,(𝑥) & =1−𝟏_{𝐴}(𝑥)\end{aligned}
 
 
 $$
@@ -122,7 +122,7 @@ Recall that the indicator functions of $\overline{A},$ $A \cap B,$ and $A \cup B
 $$
 
 
-\begin{aligned}𝟏_{\overset{𝐴}{}}\,(𝑥) & =1−𝟏_{𝐴}(𝑥) \\ 𝟏_{𝐴\,∩\,𝐵}\,(𝑥) & =min{𝟏_{𝐴}(𝑥),𝟏_{𝐵}(𝑥)} \\ 𝟏_{𝐴\,∪\,𝐵}\,(𝑥) & =max{𝟏_{𝐴}(𝑥),𝟏_{𝐵}(𝑥)}\end{aligned}
+\begin{aligned}𝟏_{\overline{A}}\,(𝑥) & =1−𝟏_{𝐴}(𝑥) \\ 𝟏_{𝐴\,∩\,𝐵}\,(𝑥) & =min{𝟏_{𝐴}(𝑥),𝟏_{𝐵}(𝑥)} \\ 𝟏_{𝐴\,∪\,𝐵}\,(𝑥) & =max{𝟏_{𝐴}(𝑥),𝟏_{𝐵}(𝑥)}\end{aligned}
 
 
 $$

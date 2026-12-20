@@ -111,7 +111,7 @@ Applying the average value formula, we find that the average value of the functi
 $$
 
 
-\begin{aligned}𝑓_{avg} & =\frac{1}{𝑏−𝑎}\,∫_{𝑏𝑎}𝑓(𝑥)\,d𝑥 \\ & =\frac{1}{4−(−2)}∫_{4−2}𝑥−2\,d𝑥 \\ & =\frac{1}{6}(\frac{𝑥^{2}}{2}−2𝑥)_{4−2} \\ & =\frac{1}{6}[(\frac{4^{2}}{2}−2(4))−(\frac{(−2)^{2}}{2}−2(−2))] \\ & =\frac{1}{6}[(8−8)−(2+4)] \\ & =\frac{1}{6}(0−6) \\ & =−1.\end{aligned}
+\begin{aligned}𝑓_{avg} & =\frac{1}{𝑏−𝑎}\,\int_{a}^{b}𝑓(𝑥)\,d𝑥 \\ & =\frac{1}{4−(−2)}\int_{-2}^{4}𝑥−2\,d𝑥 \\ & =\frac{1}{6}(\frac{𝑥^{2}}{2}−2𝑥)\big|_{-2}^{4} \\ & =\frac{1}{6}[(\frac{4^{2}}{2}−2(4))−(\frac{(−2)^{2}}{2}−2(−2))] \\ & =\frac{1}{6}[(8−8)−(2+4)] \\ & =\frac{1}{6}(0−6) \\ & =−1.\end{aligned}
 
 
 $$
@@ -129,7 +129,7 @@ To solve for $c,$ we apply the average value formula:
 $$
 
 
-\begin{aligned}𝑔_{avg} & =\frac{1}{𝑏−𝑎}\,∫_{𝑏𝑎}𝑔(𝑥)\,d𝑥 \\ 3 & =\frac{1}{𝑐−0}\,∫_{𝑐0}3𝑥\,d𝑥 \\ 3 & =\frac{1}{𝑐}(\frac{3𝑥^{2}}{2})_{𝑐0} \\ 3 & =\frac{1}{𝑐}(\frac{3𝑐^{2}}{2}−0) \\ 3 & =\frac{3𝑐}{2} \\ 𝑐 & =2\end{aligned}
+\begin{aligned}𝑔_{avg} & =\frac{1}{𝑏−𝑎}\,\int_{a}^{b}𝑔(𝑥)\,d𝑥 \\ 3 & =\frac{1}{𝑐−0}\,\int_{0}^{c}3𝑥\,d𝑥 \\ 3 & =\frac{1}{𝑐}(\frac{3𝑥^{2}}{2})\big|_{0}^{c} \\ 3 & =\frac{1}{𝑐}(\frac{3𝑐^{2}}{2}−0) \\ 3 & =\frac{3𝑐}{2} \\ 𝑐 & =2\end{aligned}
 
 
 $$
@@ -169,7 +169,7 @@ So, applying the average value formula, we find that the average value is
 $$
 
 
-\begin{aligned}𝑓_{avg} & =\frac{1}{𝑏−𝑎}∫_{𝑏𝑎}𝑓(𝑥)\,d𝑥 \\ & =\frac{1}{6−1}⋅(−3) \\ & =−\frac{3}{5}.\end{aligned}
+\begin{aligned}𝑓_{avg} & =\frac{1}{𝑏−𝑎}\int_{a}^{b}𝑓(𝑥)\,d𝑥 \\ & =\frac{1}{6−1}⋅(−3) \\ & =−\frac{3}{5}.\end{aligned}
 
 
 $$

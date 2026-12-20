@@ -47,7 +47,7 @@ Therefore, the probability that the time between two consecutive calls is less t
 $$
 
 
-\begin{aligned}𝑃(𝑋<1) & =∫_{10}3𝑒^{−3𝑥}\,d𝑥 \\ & =−𝑒^{−3𝑥}_{10} \\ & =[−𝑒^{−3}]−[−𝑒^{0}] \\ & =[−𝑒^{−3}]+[1] \\ & =1−𝑒^{−3} \\ & ≈0.9502.\end{aligned}
+\begin{aligned}𝑃(𝑋<1) & =\int_{0}^{1}3𝑒^{−3𝑥}\,d𝑥 \\ & =−𝑒^{−3𝑥}\big|_{0}^{1} \\ & =[−𝑒^{−3}]−[−𝑒^{0}] \\ & =[−𝑒^{−3}]+[1] \\ & =1−𝑒^{−3} \\ & ≈0.9502.\end{aligned}
 
 
 $$
@@ -127,7 +127,7 @@ Therefore, the probability that a customer will purchase a smartphone within the
 $$
 
 
-\begin{aligned}𝑃(𝑋<5) & =∫_{50}𝑓(𝑥)\,d𝑥 \\ & =∫_{50}\frac{1}{20}𝑒^{−𝑥/20}\,d𝑥 \\ & =−𝑒^{−𝑥/20}_{50} \\ & =−𝑒^{−1/4}+𝑒^{0} \\ & =1−𝑒^{−1/4} \\ & ≈0.2212\,.\end{aligned}
+\begin{aligned}𝑃(𝑋<5) & =\int_{0}^{5}𝑓(𝑥)\,d𝑥 \\ & =\int_{0}^{5}\frac{1}{20}𝑒^{−𝑥/20}\,d𝑥 \\ & =−𝑒^{−𝑥/20}\big|_{0}^{5} \\ & =−𝑒^{−1/4}+𝑒^{0} \\ & =1−𝑒^{−1/4} \\ & ≈0.2212\,.\end{aligned}
 
 
 $$
@@ -179,7 +179,7 @@ Therefore, the probability that it takes more than $60$ minutes to sell the next
 $$
 
 
-\begin{aligned}𝑃(𝑋≥60) & =∫_{∞60}𝑓(𝑥)\,d𝑥 \\ & =∫_{∞60}\frac{1}{30}𝑒^{−𝑥/30}\,d𝑥 \\ & =−𝑒^{−𝑥/30}_{∞60} \\ & =−𝑒^{−∞}+𝑒^{−2} \\ & =0+𝑒^{−2} \\ & =𝑒^{−2} \\ & ≈0.1353.\end{aligned}
+\begin{aligned}𝑃(𝑋≥60) & =\int_{60}^{\infty}𝑓(𝑥)\,d𝑥 \\ & =\int_{60}^{\infty}\frac{1}{30}𝑒^{−𝑥/30}\,d𝑥 \\ & =−𝑒^{−𝑥/30}\big|_{60}^{\infty} \\ & =−𝑒^{−∞}+𝑒^{−2} \\ & =0+𝑒^{−2} \\ & =𝑒^{−2} \\ & ≈0.1353.\end{aligned}
 
 
 $$
@@ -205,7 +205,7 @@ Then, the probability that the particle will decay in the first minute is
 $$
 
 
-\begin{aligned}𝑃(𝑋<1) & =∫_{10}𝑓(𝑥)\,d𝑥 \\ & =∫_{10}0.8𝑒^{−0.8𝑥}\,d𝑥 \\ & =−𝑒^{−0.8𝑥}_{10} \\ & =−𝑒^{−0.8}+𝑒^{0} \\ & =1−𝑒^{−0.8} \\ & ≈0.5507.\end{aligned}
+\begin{aligned}𝑃(𝑋<1) & =\int_{0}^{1}𝑓(𝑥)\,d𝑥 \\ & =\int_{0}^{1}0.8𝑒^{−0.8𝑥}\,d𝑥 \\ & =−𝑒^{−0.8𝑥}\big|_{0}^{1} \\ & =−𝑒^{−0.8}+𝑒^{0} \\ & =1−𝑒^{−0.8} \\ & ≈0.5507.\end{aligned}
 
 
 $$

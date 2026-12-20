@@ -143,7 +143,7 @@ So, we get
 $$
 
 
-\begin{aligned}𝑣_{avg} & =\frac{1}{1−0}\,∫_{10}2𝜋sin⁡(𝜋𝑡)\,d𝑡 \\ & =2𝜋(−\frac{1}{𝜋}cos⁡(𝜋𝑡))_{10} \\ & =−2(cos⁡𝜋−cos⁡0) \\ & =−2(−1−1) \\ & =4.\end{aligned}
+\begin{aligned}𝑣_{avg} & =\frac{1}{1−0}\,\int_{0}^{1}2𝜋sin⁡(𝜋𝑡)\,d𝑡 \\ & =2𝜋(−\frac{1}{𝜋}cos⁡(𝜋𝑡))\big|_{0}^{1} \\ & =−2(cos⁡𝜋−cos⁡0) \\ & =−2(−1−1) \\ & =4.\end{aligned}
 
 
 $$
@@ -157,7 +157,7 @@ We can also calculate the average position $x_{\text{avg}}$ and average accelera
 $$
 
 
-\begin{aligned}𝑥_{avg}=\frac{1}{𝑡_{2}−𝑡_{1}}∫_{𝑡_{2}𝑡_{1}}^{}𝑥(𝑡)\,d𝑡 \\ 𝑎_{avg}=\frac{1}{𝑡_{2}−𝑡_{1}}∫_{𝑡_{2}𝑡_{1}}^{}𝑎(𝑡)\,d𝑡\end{aligned}
+\begin{aligned}𝑥_{avg}=\frac{1}{𝑡_{2}−𝑡_{1}}\int_{t_{1}}^{t_{2}}𝑥(𝑡)\,d𝑡 \\ 𝑎_{avg}=\frac{1}{𝑡_{2}−𝑡_{1}}\int_{t_{1}}^{t_{2}}𝑎(𝑡)\,d𝑡\end{aligned}
 
 
 $$
@@ -185,7 +185,7 @@ So, we get
 $$
 
 
-\begin{aligned}𝑥_{avg} & =\frac{1}{2−1}\,∫_{21}(\frac{3}{𝑡}+2𝑡)d𝑡 \\ & =(3ln⁡|𝑡|+𝑡^{2})_{21} \\ & =(3ln⁡|2|+2^{2})−(3ln⁡|1|+1^{2}) \\ & =(3ln⁡2+4)−(0+1) \\ & =3+3ln⁡2.\end{aligned}
+\begin{aligned}𝑥_{avg} & =\frac{1}{2−1}\,\int_{1}^{2}(\frac{3}{𝑡}+2𝑡)d𝑡 \\ & =(3ln⁡|𝑡|+𝑡^{2})\big|_{1}^{2} \\ & =(3ln⁡|2|+2^{2})−(3ln⁡|1|+1^{2}) \\ & =(3ln⁡2+4)−(0+1) \\ & =3+3ln⁡2.\end{aligned}
 
 
 $$

@@ -295,7 +295,7 @@ Our estimate $\widehat{\mu}$ for the mean $\mu$ is
 $$
 
 
-\begin{aligned}\overset{𝜇}{ˆ} & =\frac{1}{𝑁}∑𝑂_{𝑖}⋅𝑦_{mid𝑖} \\ & =\frac{1}{40}(8⋅2+12⋅4+11⋅6+9⋅8) \\ & =5.05.\end{aligned}
+\begin{aligned}\hat{𝜇} & =\frac{1}{𝑁}∑𝑂_{𝑖}⋅𝑦_{mid𝑖} \\ & =\frac{1}{40}(8⋅2+12⋅4+11⋅6+9⋅8) \\ & =5.05.\end{aligned}
 
 
 $$
@@ -305,7 +305,7 @@ Finally, our estimate $\widehat{\sigma}^2$ for the variance $\sigma^2$ is
 $$
 
 
-\begin{aligned}\overset{𝜎}{ˆ}^{2} & =\frac{1}{𝑁−1}∑𝑂_{𝑖}⋅(𝑦_{mid𝑖}−\overset{𝜇}{ˆ})^{2} \\ & =\frac{1}{40−1}(8⋅(2−5.05)^{2}+12⋅(4−5.05)^{2} \\ & =\,\,+11⋅(6−5.05)^{2}+9⋅(8−5.05)^{2}) \\ & =4.51025… \\ & ≈4.5.\end{aligned}
+\begin{aligned}\hat{𝜎}^{2} & =\frac{1}{𝑁−1}∑𝑂_{𝑖}⋅(𝑦_{mid𝑖}−\hat{𝜇})^{2} \\ & =\frac{1}{40−1}(8⋅(2−5.05)^{2}+12⋅(4−5.05)^{2} \\ & =\,\,+11⋅(6−5.05)^{2}+9⋅(8−5.05)^{2}) \\ & =4.51025… \\ & ≈4.5.\end{aligned}
 
 
 $$
@@ -373,7 +373,7 @@ We can find an estimate $\widehat{\mu}$ for the mean $\mu$ as follows:
 $$
 
 
-\begin{aligned}\overset{𝜇}{ˆ} & =\frac{1}{𝑁}∑𝑂_{𝑖}⋅𝑦_{mid𝑖} \\ & =\frac{1}{80}(11⋅3+12⋅7+25⋅11+19⋅15+13⋅19) \\ & =11.55 \\ & ≈11.6\end{aligned}
+\begin{aligned}\hat{𝜇} & =\frac{1}{𝑁}∑𝑂_{𝑖}⋅𝑦_{mid𝑖} \\ & =\frac{1}{80}(11⋅3+12⋅7+25⋅11+19⋅15+13⋅19) \\ & =11.55 \\ & ≈11.6\end{aligned}
 
 
 $$
@@ -383,7 +383,7 @@ We can find an estimate $\widehat{\sigma}^2$ for the variance $\sigma^2$ as foll
 $$
 
 
-\begin{aligned}\overset{𝜎}{ˆ}^{2} & =\frac{1}{𝑁−1}∑𝑂_{𝑖}⋅(𝑦_{mid𝑖}−\overset{𝜇}{ˆ})^{2} \\ & =\frac{1}{80−1}(11⋅(3−11.55)^{2}+12⋅(7−11.55)^{2} \\ & +25⋅(11−11.55)^{2}+19⋅(15−11.55)^{2}+13⋅(19−11.55)^{2}) \\ & =25.4151… \\ & ≈25.4\end{aligned}
+\begin{aligned}\hat{𝜎}^{2} & =\frac{1}{𝑁−1}∑𝑂_{𝑖}⋅(𝑦_{mid𝑖}−\hat{𝜇})^{2} \\ & =\frac{1}{80−1}(11⋅(3−11.55)^{2}+12⋅(7−11.55)^{2} \\ & +25⋅(11−11.55)^{2}+19⋅(15−11.55)^{2}+13⋅(19−11.55)^{2}) \\ & =25.4151… \\ & ≈25.4\end{aligned}
 
 
 $$

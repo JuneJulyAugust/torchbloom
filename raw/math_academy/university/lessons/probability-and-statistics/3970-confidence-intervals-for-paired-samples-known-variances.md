@@ -218,7 +218,7 @@ Consider the random variable
 $$
 
 
-\begin{aligned}𝑍 & =\frac{(\overset{𝑋}{}−\overset{𝑌}{})−𝜇}{\frac{𝜎}{\sqrt{𝑛}}} \\ & =\frac{(\overset{𝑋}{}−\overset{𝑌}{})−𝜇}{(\frac{\sqrt{3}}{\sqrt{27}})} \\ & =\frac{(\overset{𝑋}{}−\overset{𝑌}{})−𝜇}{(\frac{1}{3})},\end{aligned}
+\begin{aligned}𝑍 & =\frac{(\overline{X}−\overline{Y})−𝜇}{\frac{𝜎}{\sqrt{𝑛}}} \\ & =\frac{(\overline{X}−\overline{Y})−𝜇}{(\frac{\sqrt{3}}{\sqrt{27}})} \\ & =\frac{(\overline{X}−\overline{Y})−𝜇}{(\frac{1}{3})},\end{aligned}
 
 
 $$
@@ -270,7 +270,7 @@ Now, we find the appropriate confidence interval by solving the inequality insid
 $$
 
 
-\begin{aligned}−𝑧_{0.025} & <𝑍<𝑧_{0.025} \\ −𝑧_{0.025} & <\frac{(\overset{𝑥}{}−\overset{𝑦}{–})−𝜇}{(\frac{1}{3})}<𝑧_{0.025}\end{aligned}
+\begin{aligned}−𝑧_{0.025} & <𝑍<𝑧_{0.025} \\ −𝑧_{0.025} & <\frac{(\overline{x}−\overline{y})−𝜇}{(\frac{1}{3})}<𝑧_{0.025}\end{aligned}
 
 
 $$
@@ -282,7 +282,7 @@ We solve the inequality as follows:
 $$
 
 
-\begin{aligned}−\frac{𝑧_{0.025}}{3} & <(\overset{𝑥}{}−\overset{𝑦}{–})−𝜇<\frac{𝑧_{0.025}}{3}\end{aligned}
+\begin{aligned}−\frac{𝑧_{0.025}}{3} & <(\overline{x}−\overline{y})−𝜇<\frac{𝑧_{0.025}}{3}\end{aligned}
 
 
 $$
@@ -292,7 +292,7 @@ Then, we multiply all sides by $-1:$
 $$
 
 
-\begin{aligned}\frac{𝑧_{0.025}}{3} & >𝜇−(\overset{𝑥}{}−\overset{𝑦}{–})>−\frac{𝑧_{0.025}}{3}\end{aligned}
+\begin{aligned}\frac{𝑧_{0.025}}{3} & >𝜇−(\overline{x}−\overline{y})>−\frac{𝑧_{0.025}}{3}\end{aligned}
 
 
 $$
@@ -302,7 +302,7 @@ Next, we add $\overline{x} - \overline{y}:$
 $$
 
 
-\begin{aligned}\frac{𝑧_{0.025}}{3}+\overset{𝑥}{}−\overset{𝑦}{–} & >𝜇>−\frac{𝑧_{0.025}}{3}+\overset{𝑥}{}−\overset{𝑦}{–}\end{aligned}
+\begin{aligned}\frac{𝑧_{0.025}}{3}+\overline{x}−\overline{y} & >𝜇>−\frac{𝑧_{0.025}}{3}+\overline{x}−\overline{y}\end{aligned}
 
 
 $$
@@ -312,7 +312,7 @@ Next, we rewrite our inequality so that the smaller terms are on the left-hand s
 $$
 
 
-\begin{aligned}\overset{𝑥}{}−\overset{𝑦}{–}−\frac{𝑧_{0.025}}{3} & <𝜇<\overset{𝑥}{}−\overset{𝑦}{–}+\frac{𝑧_{0.025}}{3}\end{aligned}
+\begin{aligned}\overline{x}−\overline{y}−\frac{𝑧_{0.025}}{3} & <𝜇<\overline{x}−\overline{y}+\frac{𝑧_{0.025}}{3}\end{aligned}
 
 
 $$
@@ -324,7 +324,7 @@ Finally, we can write our interval as follows:
 $$
 
 
-\begin{aligned}(\overset{𝑥}{}−\overset{𝑦}{–})±𝑧_{0.025}⋅\frac{1}{3}\end{aligned}
+\begin{aligned}(\overline{x}−\overline{y})±𝑧_{0.025}⋅\frac{1}{3}\end{aligned}
 
 
 $$
@@ -336,7 +336,7 @@ Consider the random variable
 $$
 
 
-\begin{aligned}𝑍 & =\frac{(\overset{𝑋}{}−\overset{𝑌}{})−𝜇}{\frac{𝜎}{\sqrt{𝑛}}} \\ & =\frac{(\overset{𝑋}{}−\overset{𝑌}{})−𝜇}{(\frac{\sqrt{3}}{\sqrt{27}})} \\ & =\frac{(\overset{𝑋}{}−\overset{𝑌}{})−𝜇}{(\frac{1}{3})},\end{aligned}
+\begin{aligned}𝑍 & =\frac{(\overline{X}−\overline{Y})−𝜇}{\frac{𝜎}{\sqrt{𝑛}}} \\ & =\frac{(\overline{X}−\overline{Y})−𝜇}{(\frac{\sqrt{3}}{\sqrt{27}})} \\ & =\frac{(\overline{X}−\overline{Y})−𝜇}{(\frac{1}{3})},\end{aligned}
 
 
 $$
@@ -380,7 +380,7 @@ Now, we find the appropriate confidence interval by solving the inequality insid
 $$
 
 
-\begin{aligned}−𝑧_{0.025} & <𝑍<𝑧_{0.025} \\ −𝑧_{0.025} & <\frac{(\overset{𝑥}{}−\overset{𝑦}{–})−𝜇}{(\frac{1}{3})}<𝑧_{0.025}\end{aligned}
+\begin{aligned}−𝑧_{0.025} & <𝑍<𝑧_{0.025} \\ −𝑧_{0.025} & <\frac{(\overline{x}−\overline{y})−𝜇}{(\frac{1}{3})}<𝑧_{0.025}\end{aligned}
 
 
 $$
@@ -390,7 +390,7 @@ We solve the inequality as follows:
 $$
 
 
-\begin{aligned}−\frac{𝑧_{0.025}}{3} & <(\overset{𝑥}{}−\overset{𝑦}{–})−𝜇<\frac{𝑧_{0.025}}{3}\end{aligned}
+\begin{aligned}−\frac{𝑧_{0.025}}{3} & <(\overline{x}−\overline{y})−𝜇<\frac{𝑧_{0.025}}{3}\end{aligned}
 
 
 $$
@@ -398,7 +398,7 @@ $$
 $$
 
 
-\begin{aligned}\frac{𝑧_{0.025}}{3} & >𝜇−(\overset{𝑥}{}−\overset{𝑦}{–})>−\frac{𝑧_{0.025}}{3}\end{aligned}
+\begin{aligned}\frac{𝑧_{0.025}}{3} & >𝜇−(\overline{x}−\overline{y})>−\frac{𝑧_{0.025}}{3}\end{aligned}
 
 
 $$
@@ -406,7 +406,7 @@ $$
 $$
 
 
-\begin{aligned}\frac{𝑧_{0.025}}{3}+\overset{𝑥}{}−\overset{𝑦}{–} & >𝜇>−\frac{𝑧_{0.025}}{3}+\overset{𝑥}{}−\overset{𝑦}{–}\end{aligned}
+\begin{aligned}\frac{𝑧_{0.025}}{3}+\overline{x}−\overline{y} & >𝜇>−\frac{𝑧_{0.025}}{3}+\overline{x}−\overline{y}\end{aligned}
 
 
 $$
@@ -414,7 +414,7 @@ $$
 $$
 
 
-\begin{aligned}\overset{𝑥}{}−\overset{𝑦}{–}−\frac{𝑧_{0.025}}{3} & <𝜇<\overset{𝑥}{}−\overset{𝑦}{–}+\frac{𝑧_{0.025}}{3}\end{aligned}
+\begin{aligned}\overline{x}−\overline{y}−\frac{𝑧_{0.025}}{3} & <𝜇<\overline{x}−\overline{y}+\frac{𝑧_{0.025}}{3}\end{aligned}
 
 
 $$
@@ -424,7 +424,7 @@ Finally, we can write our interval as follows:
 $$
 
 
-\begin{aligned}(\overset{𝑥}{}−\overset{𝑦}{–})±𝑧_{0.025}⋅\frac{1}{3}\end{aligned}
+\begin{aligned}(\overline{x}−\overline{y})±𝑧_{0.025}⋅\frac{1}{3}\end{aligned}
 
 
 $$

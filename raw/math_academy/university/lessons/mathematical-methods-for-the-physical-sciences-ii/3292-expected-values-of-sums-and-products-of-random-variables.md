@@ -121,7 +121,7 @@ Using the properties of expected value, we have
 $$
 
 
-\begin{aligned}E[\underset{\underset{𝑖=1}{∑}}{\overset{}{2}}𝑋_{𝑖}+\underset{\underset{𝑗=1}{∑}}{\overset{}{4}}𝑌_{𝑗}] & =\underset{\underset{𝑖=1}{∑}}{\overset{}{2}}E[𝑋_{𝑖}]+\underset{\underset{𝑗=1}{∑}}{\overset{}{4}}E[𝑌_{𝑗}] \\ & =2E[𝑋]+4E[𝑌],\end{aligned}
+\begin{aligned}E[\sum_{i=1}^{2}𝑋_{𝑖}+\sum_{j=1}^{4}𝑌_{𝑗}] & =\sum_{i=1}^{2}E[𝑋_{𝑖}]+\sum_{j=1}^{4}E[𝑌_{𝑗}] \\ & =2E[𝑋]+4E[𝑌],\end{aligned}
 
 
 $$

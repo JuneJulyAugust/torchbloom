@@ -168,7 +168,7 @@ Note that $\dfrac{\partial (x, y, z)}{\partial (u, v, w)} \neq 0$ everywhere ins
 $$
 
 
-\begin{aligned}\underset{𝑅}{∭}3𝑥𝑦^{2}+6𝑦𝑧\,d𝑉 & =\underset{Δ}{∭}(3𝑢𝑣+3𝑣𝑤)⋅\frac{𝜕(𝑥,𝑦,𝑧)}{𝜕(𝑢,𝑣,𝑤)}\,d𝑢d𝑣d𝑤 \\ & =\underset{Δ}{∭}3𝑣(𝑢+𝑤)⋅\frac{1}{2𝑣}\,d𝑢d𝑣d𝑤 \\ & =∫_{21}∫_{21}∫_{20}\frac{3}{2}(𝑢+𝑤)\,d𝑤\,d𝑣\,d𝑢\end{aligned}
+\begin{aligned}\underset{𝑅}{∭}3𝑥𝑦^{2}+6𝑦𝑧\,d𝑉 & =\underset{Δ}{∭}(3𝑢𝑣+3𝑣𝑤)⋅\frac{𝜕(𝑥,𝑦,𝑧)}{𝜕(𝑢,𝑣,𝑤)}\,d𝑢d𝑣d𝑤 \\ & =\underset{Δ}{∭}3𝑣(𝑢+𝑤)⋅\frac{1}{2𝑣}\,d𝑢d𝑣d𝑤 \\ & =\int_{1}^{2}\int_{1}^{2}\int_{0}^{2}\frac{3}{2}(𝑢+𝑤)\,d𝑤\,d𝑣\,d𝑢\end{aligned}
 
 
 $$
@@ -298,7 +298,7 @@ Note that $\dfrac{\partial (x, y, z)}{\partial (u, v, w)} \neq 0$ everywhere ins
 $$
 
 
-\begin{aligned}\underset{𝑅}{∭}(𝑥+𝑦^{2})^{15}𝑧\,d𝑉 & =\underset{Δ}{∭}𝑢^{15}⋅\frac{𝑤}{2}⋅\frac{1}{2}\,d𝑢d𝑣d𝑤 \\ & =\frac{1}{4}\underset{Δ}{∭}𝑢^{15}𝑤\,d𝑢d𝑣d𝑤 \\ & =\frac{1}{4}∫_{10}∫_{40}∫_{40}𝑢^{15}𝑤\,d𝑤\,d𝑣\,d𝑢 \\ & =\frac{1}{4}∫_{10}𝑢^{15}\,d𝑢⋅∫_{40}d𝑣⋅∫_{40}𝑤\,d𝑤 \\ & =\frac{1}{4}⋅[\frac{𝑢^{16}}{16}]_{𝑢=1𝑢=0}⋅[𝑣]_{𝑣=4𝑣=0}⋅[\frac{𝑤^{2}}{2}]_{𝑤=4𝑤=0} \\ & =\frac{1}{4}⋅(\frac{1}{16}−0)⋅(4−0)⋅(8−0) \\ & =\frac{1}{2}\end{aligned}
+\begin{aligned}\underset{𝑅}{∭}(𝑥+𝑦^{2})^{15}𝑧\,d𝑉 & =\underset{Δ}{∭}𝑢^{15}⋅\frac{𝑤}{2}⋅\frac{1}{2}\,d𝑢d𝑣d𝑤 \\ & =\frac{1}{4}\underset{Δ}{∭}𝑢^{15}𝑤\,d𝑢d𝑣d𝑤 \\ & =\frac{1}{4}\int_{0}^{1}\int_{0}^{4}\int_{0}^{4}𝑢^{15}𝑤\,d𝑤\,d𝑣\,d𝑢 \\ & =\frac{1}{4}\int_{0}^{1}𝑢^{15}\,d𝑢⋅\int_{0}^{4}d𝑣⋅\int_{0}^{4}𝑤\,d𝑤 \\ & =\frac{1}{4}⋅[\frac{𝑢^{16}}{16}]_{u=0}^{u=1}⋅[𝑣]_{v=0}^{v=4}⋅[\frac{𝑤^{2}}{2}]_{w=0}^{w=4} \\ & =\frac{1}{4}⋅(\frac{1}{16}−0)⋅(4−0)⋅(8−0) \\ & =\frac{1}{2}\end{aligned}
 
 
 $$
@@ -428,7 +428,7 @@ Note that $\dfrac{\partial (x, y, z)}{\partial (u, v, w)} \neq 0$ everywhere ins
 $$
 
 
-\begin{aligned}\underset{𝑅}{∭}d𝑉 & =\underset{Δ}{∭}1⋅\frac{1}{9}𝑤^{−2/3}\,d𝑢d𝑣d𝑤 \\ & =∫_{10}∫_{2−2}∫_{81}\frac{1}{9}𝑤^{−2/3}\,d𝑤\,d𝑣\,d𝑢 \\ & =\frac{1}{9}∫_{10}d𝑢⋅∫_{2−2}d𝑣⋅∫_{81}𝑤^{−2/3}d𝑤 \\ & =\frac{1}{9}[𝑢]_{10}⋅[𝑣]_{2−2}⋅[3𝑤^{1/3}]_{81} \\ & =\frac{1}{9}⋅(1−0)⋅(2−(−2))⋅3(8^{1/3}−1^{1/3}) \\ & =\frac{4}{3}.\end{aligned}
+\begin{aligned}\underset{𝑅}{∭}d𝑉 & =\underset{Δ}{∭}1⋅\frac{1}{9}𝑤^{−2/3}\,d𝑢d𝑣d𝑤 \\ & =\int_{0}^{1}\int_{-2}^{2}\int_{1}^{8}\frac{1}{9}𝑤^{−2/3}\,d𝑤\,d𝑣\,d𝑢 \\ & =\frac{1}{9}\int_{0}^{1}d𝑢⋅\int_{-2}^{2}d𝑣⋅\int_{1}^{8}𝑤^{−2/3}d𝑤 \\ & =\frac{1}{9}[𝑢]_{0}^{1}⋅[𝑣]_{-2}^{2}⋅[3𝑤^{1/3}]_{1}^{8} \\ & =\frac{1}{9}⋅(1−0)⋅(2−(−2))⋅3(8^{1/3}−1^{1/3}) \\ & =\frac{4}{3}.\end{aligned}
 
 
 $$

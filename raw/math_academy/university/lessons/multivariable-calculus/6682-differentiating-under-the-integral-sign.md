@@ -63,7 +63,7 @@ then
 $$
 
 
-\begin{aligned}𝐼^{′}(𝑡) & =\frac{d}{d𝑡}∫_{10}𝑒^{−𝑡𝑥}\,d𝑥 \\ & =∫_{10}\frac{𝜕}{𝜕𝑡}(𝑒^{−𝑡𝑥})\,d𝑥 \\ & =∫_{10}−𝑥𝑒^{−𝑡𝑥}\,d𝑥.\end{aligned}
+\begin{aligned}𝐼^{′}(𝑡) & =\frac{d}{d𝑡}\int_{0}^{1}𝑒^{−𝑡𝑥}\,d𝑥 \\ & =\int_{0}^{1}\frac{𝜕}{𝜕𝑡}(𝑒^{−𝑡𝑥})\,d𝑥 \\ & =\int_{0}^{1}−𝑥𝑒^{−𝑡𝑥}\,d𝑥.\end{aligned}
 
 
 $$
@@ -139,7 +139,7 @@ Substituting this back into our integral, we get
 $$
 
 
-\begin{aligned}𝐼^{′}(𝑡) & =∫_{1−1}−4𝑡(3𝑥−𝑡^{2})\,d𝑥 \\ & =−4𝑡∫_{1−1}(3𝑥−𝑡^{2})\,d𝑥.\end{aligned}
+\begin{aligned}𝐼^{′}(𝑡) & =\int_{-1}^{1}−4𝑡(3𝑥−𝑡^{2})\,d𝑥 \\ & =−4𝑡\int_{-1}^{1}(3𝑥−𝑡^{2})\,d𝑥.\end{aligned}
 
 
 $$
@@ -149,7 +149,7 @@ Finally, let's evaluate the remaining integral:
 $$
 
 
-\begin{aligned}∫_{1−1}(3𝑥−𝑡^{2})\,d𝑥 & =∫_{1−1}3𝑥\,d𝑥−∫_{1−1}𝑡^{2}\,d𝑥 \\ & =\frac{3𝑥^{2}}{2}_{1−1}−𝑡^{2}𝑥_{1−1} \\ & =0−2𝑡^{2} \\ & =−2𝑡^{2}.\end{aligned}
+\begin{aligned}\int_{-1}^{1}(3𝑥−𝑡^{2})\,d𝑥 & =\int_{-1}^{1}3𝑥\,d𝑥−\int_{-1}^{1}𝑡^{2}\,d𝑥 \\ & =\frac{3𝑥^{2}}{2}\big|_{-1}^{1}−𝑡^{2}𝑥\big|_{-1}^{1} \\ & =0−2𝑡^{2} \\ & =−2𝑡^{2}.\end{aligned}
 
 
 $$
@@ -229,7 +229,7 @@ Substituting this back into our integral, we get
 $$
 
 
-\begin{aligned}𝐽^{′}(𝑡) & =∫_{10}−2(cos⁡𝑡+2𝑥)sin⁡𝑡\,d𝑥 \\ & =−2sin⁡𝑡∫_{10}(cos⁡𝑡+2𝑥)\,d𝑥.\end{aligned}
+\begin{aligned}𝐽^{′}(𝑡) & =\int_{0}^{1}−2(cos⁡𝑡+2𝑥)sin⁡𝑡\,d𝑥 \\ & =−2sin⁡𝑡\int_{0}^{1}(cos⁡𝑡+2𝑥)\,d𝑥.\end{aligned}
 
 
 $$
@@ -239,7 +239,7 @@ Finally, let's evaluate the remaining integral:
 $$
 
 
-\begin{aligned}∫_{10}(cos⁡𝑡+2𝑥)\,d𝑥 & =cos⁡𝑡⋅𝑥_{10}+𝑥^{2}_{10} \\ & =cos⁡𝑡+1\end{aligned}
+\begin{aligned}\int_{0}^{1}(cos⁡𝑡+2𝑥)\,d𝑥 & =cos⁡𝑡⋅𝑥\big|_{0}^{1}+𝑥^{2}\big|_{0}^{1} \\ & =cos⁡𝑡+1\end{aligned}
 
 
 $$

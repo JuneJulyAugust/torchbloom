@@ -67,7 +67,7 @@ For the function $f(t)=2,$ we have
 $$
 
 
-\begin{aligned}𝐹(𝑠)=∫_{∞0}2𝑒^{−𝑠𝑡}d𝑡.\end{aligned}
+\begin{aligned}𝐹(𝑠)=\int_{0}^{\infty}2𝑒^{−𝑠𝑡}d𝑡.\end{aligned}
 
 
 $$
@@ -77,7 +77,7 @@ We calculate our integral as follows:
 $$
 
 
-\begin{aligned}𝐹(𝑠) & =∫_{∞0}2𝑒^{−𝑠𝑡}d𝑡 \\ & =2\underset{𝑎→∞}{lim}∫_{𝑎0}𝑒^{−𝑠𝑡}d𝑡\end{aligned}
+\begin{aligned}𝐹(𝑠) & =\int_{0}^{\infty}2𝑒^{−𝑠𝑡}d𝑡 \\ & =2\underset{𝑎→∞}{lim}\int_{0}^{a}𝑒^{−𝑠𝑡}d𝑡\end{aligned}
 
 
 $$
@@ -217,7 +217,7 @@ For the function $f(t)=e^{-2t},$ we have
 $$
 
 
-\begin{aligned}𝐹(𝑠) & =∫_{∞0}𝑒^{−𝑠𝑡}⋅𝑒^{−2𝑡}d𝑡 \\ & =∫_{∞0}𝑒^{−𝑠𝑡−2𝑡}d𝑡 \\ & =∫_{∞0}𝑒^{(−2−𝑠)𝑡}d𝑡.\end{aligned}
+\begin{aligned}𝐹(𝑠) & =\int_{0}^{\infty}𝑒^{−𝑠𝑡}⋅𝑒^{−2𝑡}d𝑡 \\ & =\int_{0}^{\infty}𝑒^{−𝑠𝑡−2𝑡}d𝑡 \\ & =\int_{0}^{\infty}𝑒^{(−2−𝑠)𝑡}d𝑡.\end{aligned}
 
 
 $$
@@ -227,7 +227,7 @@ We calculate our integral as follows:
 $$
 
 
-\begin{aligned}𝐹(𝑠) & =∫_{∞0}𝑒^{(−2−𝑠)𝑡}d𝑡 \\ & =\underset{𝑎→∞}{lim}∫_{𝑎0}𝑒^{(−2−𝑠)𝑡}d𝑡\end{aligned}
+\begin{aligned}𝐹(𝑠) & =\int_{0}^{\infty}𝑒^{(−2−𝑠)𝑡}d𝑡 \\ & =\underset{𝑎→∞}{lim}\int_{0}^{a}𝑒^{(−2−𝑠)𝑡}d𝑡\end{aligned}
 
 
 $$
@@ -313,7 +313,7 @@ We apply the definition of the Laplace transform:
 $$
 
 
-\begin{aligned}L{𝑓(𝑡)} & =𝐹(𝑠)=∫_{∞0}𝑒^{−𝑠𝑡}𝑓(𝑡)d𝑡\end{aligned}
+\begin{aligned}L{𝑓(𝑡)} & =𝐹(𝑠)=\int_{0}^{\infty}𝑒^{−𝑠𝑡}𝑓(𝑡)d𝑡\end{aligned}
 
 
 $$
@@ -323,7 +323,7 @@ For the function $f(t)=e^{2\textrm i t},$ we have
 $$
 
 
-\begin{aligned}𝐹(𝑠) & =∫_{∞0}𝑒^{−𝑠𝑡}𝑒^{2i𝑡}d𝑡=∫_{∞0}𝑒^{(2i−𝑠)𝑡}d𝑡.\end{aligned}
+\begin{aligned}𝐹(𝑠) & =\int_{0}^{\infty}𝑒^{−𝑠𝑡}𝑒^{2i𝑡}d𝑡=\int_{0}^{\infty}𝑒^{(2i−𝑠)𝑡}d𝑡.\end{aligned}
 
 
 $$
@@ -333,7 +333,7 @@ Evaluating in the usual way, we have
 $$
 
 
-\begin{aligned}𝐹(𝑠) & =∫_{∞0}𝑒^{(2i−𝑠)𝑡}d𝑡 \\ & =\underset{𝑎→∞}{lim}∫_{𝑎0}𝑒^{(2i−𝑠)𝑡}d𝑡 \\ & =\underset{𝑎→∞}{lim}(\frac{1}{2i−𝑠}𝑒^{(2i−𝑠)𝑡})_{𝑎0} \\ & =\frac{1}{2i−𝑠}(\underset{𝑎→∞}{lim}𝑒^{(2i−𝑠)𝑎}−1) \\ & =\frac{1}{𝑠−2i}(1−\underset{𝑎→∞}{lim}𝑒^{(2i−𝑠)𝑎}) \\ & =\frac{1}{𝑠−2i}−\frac{1}{𝑠−2i}(\underset{𝑎→∞}{lim}𝑒^{−𝑠𝑎}⋅𝑒^{2i𝑎}).\end{aligned}
+\begin{aligned}𝐹(𝑠) & =\int_{0}^{\infty}𝑒^{(2i−𝑠)𝑡}d𝑡 \\ & =\underset{𝑎→∞}{lim}\int_{0}^{a}𝑒^{(2i−𝑠)𝑡}d𝑡 \\ & =\underset{𝑎→∞}{lim}(\frac{1}{2i−𝑠}𝑒^{(2i−𝑠)𝑡})\big|_{0}^{a} \\ & =\frac{1}{2i−𝑠}(\underset{𝑎→∞}{lim}𝑒^{(2i−𝑠)𝑎}−1) \\ & =\frac{1}{𝑠−2i}(1−\underset{𝑎→∞}{lim}𝑒^{(2i−𝑠)𝑎}) \\ & =\frac{1}{𝑠−2i}−\frac{1}{𝑠−2i}(\underset{𝑎→∞}{lim}𝑒^{−𝑠𝑎}⋅𝑒^{2i𝑎}).\end{aligned}
 
 
 $$

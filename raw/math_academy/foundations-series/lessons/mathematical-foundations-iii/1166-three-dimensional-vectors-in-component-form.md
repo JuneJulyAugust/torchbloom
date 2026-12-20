@@ -30,7 +30,7 @@ Now, we can uniquely describe our position vector using $\mathbf{i}, \mathbf{j},
 $$
 
 
-\begin{aligned}𝐚 & =\overset{𝑂𝐴}{}=2𝐢+2𝐣+3𝐤.\end{aligned}
+\begin{aligned}𝐚 & =\overrightarrow{OA}=2𝐢+2𝐣+3𝐤.\end{aligned}
 
 
 $$
@@ -60,7 +60,7 @@ Here, the point $A$ has the coordinates $(1,-2,2),$ so its position vector is gi
 $$
 
 
-\begin{aligned}\overset{𝑂𝐴}{} & =𝐢−2𝐣+2𝐤.\end{aligned}
+\begin{aligned}\overrightarrow{OA} & =𝐢−2𝐣+2𝐤.\end{aligned}
 
 
 $$
@@ -136,7 +136,7 @@ We have
 $$
 
 
-\begin{aligned} & \overset{𝑂𝐴}{}=𝐚=−𝐢+4𝐣−5𝐤, \\ & \overset{𝑂𝐵}{}=𝐛=2𝐢+3𝐣+5𝐤.\end{aligned}
+\begin{aligned} & \overrightarrow{OA}=𝐚=−𝐢+4𝐣−5𝐤, \\ & \overrightarrow{OB}=𝐛=2𝐢+3𝐣+5𝐤.\end{aligned}
 
 
 $$
@@ -146,7 +146,7 @@ Now, we can express $\overrightarrow{AB}$ as the difference of position vectors,
 $$
 
 
-\begin{aligned}\overset{𝐴𝐵}{} & =𝐛−𝐚 \\ & =(2𝐢+3𝐣+5𝐤)−(−𝐢+4𝐣−5𝐤) \\ & =3𝐢−𝐣+10𝐤 \\ & =\begin{matrix}3 \\ −1 \\ 10\end{matrix}\end{aligned}
+\begin{aligned}\overrightarrow{AB} & =𝐛−𝐚 \\ & =(2𝐢+3𝐣+5𝐤)−(−𝐢+4𝐣−5𝐤) \\ & =3𝐢−𝐣+10𝐤 \\ & =\begin{matrix}3 \\ −1 \\ 10\end{matrix}\end{aligned}
 
 
 $$

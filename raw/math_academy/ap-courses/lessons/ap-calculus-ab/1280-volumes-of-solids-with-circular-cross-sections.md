@@ -64,7 +64,7 @@ We can now calculate the volume of the solid, as follows:
 $$
 
 
-\begin{aligned}𝑉 & =∫_{𝑏𝑎}𝐴(𝑥)\,d𝑥 \\ & =∫_{10}\frac{𝜋}{2}(1−2𝑥+𝑥^{2})d𝑥 \\ & =\frac{𝜋}{2}∫_{10}(1−2𝑥+𝑥^{2})d𝑥 \\ & =\frac{𝜋}{2}(𝑥−𝑥^{2}+\frac{𝑥^{3}}{3})_{10} \\ & =\frac{𝜋}{2}[(1−1+\frac{1}{3})−0] \\ & =\frac{𝜋}{2}⋅\frac{1}{3} \\ & =\frac{𝜋}{6}\end{aligned}
+\begin{aligned}𝑉 & =\int_{a}^{b}𝐴(𝑥)\,d𝑥 \\ & =\int_{0}^{1}\frac{𝜋}{2}(1−2𝑥+𝑥^{2})d𝑥 \\ & =\frac{𝜋}{2}\int_{0}^{1}(1−2𝑥+𝑥^{2})d𝑥 \\ & =\frac{𝜋}{2}(𝑥−𝑥^{2}+\frac{𝑥^{3}}{3})\big|_{0}^{1} \\ & =\frac{𝜋}{2}[(1−1+\frac{1}{3})−0] \\ & =\frac{𝜋}{2}⋅\frac{1}{3} \\ & =\frac{𝜋}{6}\end{aligned}
 
 
 $$
@@ -118,7 +118,7 @@ We can now write the volume of the solid, as follows:
 $$
 
 
-\begin{aligned}𝑉 & =∫_{𝑏𝑎}𝐴(𝑥)\,d𝑥 \\ & =\frac{𝜋}{8}∫_{\sqrt{2}−\sqrt{2}}^{}(4−4𝑥^{2}+𝑥^{4})d𝑥\end{aligned}
+\begin{aligned}𝑉 & =\int_{a}^{b}𝐴(𝑥)\,d𝑥 \\ & =\frac{𝜋}{8}\int_{-\sqrt{2}}^{\sqrt{2}}(4−4𝑥^{2}+𝑥^{4})d𝑥\end{aligned}
 
 
 $$
@@ -186,7 +186,7 @@ We can now write the volume of the solid, as follows:
 $$
 
 
-\begin{aligned}𝑉 & =∫_{𝑏𝑎}𝐴(𝑥)\,d𝑥 \\ & =∫_{1−2}\frac{𝜋}{8}(−𝑥^{2}−𝑥+2)^{2}\,d𝑥 \\ & =\frac{𝜋}{8}∫_{1−2}(−𝑥^{2}−𝑥+2)^{2}\,d𝑥\end{aligned}
+\begin{aligned}𝑉 & =\int_{a}^{b}𝐴(𝑥)\,d𝑥 \\ & =\int_{-2}^{1}\frac{𝜋}{8}(−𝑥^{2}−𝑥+2)^{2}\,d𝑥 \\ & =\frac{𝜋}{8}\int_{-2}^{1}(−𝑥^{2}−𝑥+2)^{2}\,d𝑥\end{aligned}
 
 
 $$
@@ -244,7 +244,7 @@ We can now calculate the volume of the solid, as follows:
 $$
 
 
-\begin{aligned}𝑉 & =∫_{𝑑𝑐}𝐴(𝑦)\,d𝑦 \\ & =∫_{0−2}\frac{𝜋}{8}(𝑦^{2}+4𝑦+4)d𝑦 \\ & =\frac{𝜋}{8}∫_{0−2}(𝑦^{2}+4𝑦+4)d𝑦 \\ & =\frac{𝜋}{8}(\frac{𝑦^{3}}{3}+2𝑦^{2}+4𝑦)_{0−2} \\ & =\frac{𝜋}{8}[0−(−\frac{8}{3}+8−8)] \\ & =\frac{𝜋}{3}\end{aligned}
+\begin{aligned}𝑉 & =\int_{c}^{d}𝐴(𝑦)\,d𝑦 \\ & =\int_{-2}^{0}\frac{𝜋}{8}(𝑦^{2}+4𝑦+4)d𝑦 \\ & =\frac{𝜋}{8}\int_{-2}^{0}(𝑦^{2}+4𝑦+4)d𝑦 \\ & =\frac{𝜋}{8}(\frac{𝑦^{3}}{3}+2𝑦^{2}+4𝑦)\big|_{-2}^{0} \\ & =\frac{𝜋}{8}[0−(−\frac{8}{3}+8−8)] \\ & =\frac{𝜋}{3}\end{aligned}
 
 
 $$
@@ -298,7 +298,7 @@ We can now calculate the volume of the solid, as follows:
 $$
 
 
-\begin{aligned}𝑉 & =∫_{𝑑𝑐}𝐴(𝑦)\,d𝑦 \\ & =\frac{9𝜋}{8}∫_{10}𝑦^{2}d𝑦 \\ & =\frac{3𝜋}{8}⋅(𝑦^{3})_{10} \\ & =\frac{3𝜋}{8}(1−0) \\ & =\frac{3𝜋}{8}\end{aligned}
+\begin{aligned}𝑉 & =\int_{c}^{d}𝐴(𝑦)\,d𝑦 \\ & =\frac{9𝜋}{8}\int_{0}^{1}𝑦^{2}d𝑦 \\ & =\frac{3𝜋}{8}⋅(𝑦^{3})\big|_{0}^{1} \\ & =\frac{3𝜋}{8}(1−0) \\ & =\frac{3𝜋}{8}\end{aligned}
 
 
 $$
@@ -366,7 +366,7 @@ We can now calculate the volume of the solid, as follows:
 $$
 
 
-\begin{aligned}𝑉 & =∫_{𝑑𝑐}𝐴(𝑦)\,d𝑦 \\ & =∫_{1−1}𝜋(𝑦^{4}−2𝑦^{2}+1)d𝑦 \\ & =𝜋∫_{1−1}(𝑦^{4}−2𝑦^{2}+1)d𝑦 \\ & =2𝜋∫_{10}(𝑦^{4}−2𝑦^{2}+1)d𝑦 \\ & =2𝜋(\frac{𝑦^{5}}{5}−\frac{2}{3}𝑦^{3}+𝑦)_{10} \\ & =2𝜋[(\frac{1}{5}−\frac{2}{3}+1)−0] \\ & =2𝜋⋅\frac{8}{15} \\ & =\frac{16𝜋}{15}\end{aligned}
+\begin{aligned}𝑉 & =\int_{c}^{d}𝐴(𝑦)\,d𝑦 \\ & =\int_{-1}^{1}𝜋(𝑦^{4}−2𝑦^{2}+1)d𝑦 \\ & =𝜋\int_{-1}^{1}(𝑦^{4}−2𝑦^{2}+1)d𝑦 \\ & =2𝜋\int_{0}^{1}(𝑦^{4}−2𝑦^{2}+1)d𝑦 \\ & =2𝜋(\frac{𝑦^{5}}{5}−\frac{2}{3}𝑦^{3}+𝑦)\big|_{0}^{1} \\ & =2𝜋[(\frac{1}{5}−\frac{2}{3}+1)−0] \\ & =2𝜋⋅\frac{8}{15} \\ & =\frac{16𝜋}{15}\end{aligned}
 
 
 $$

@@ -38,7 +38,7 @@ Now, let's write down an expression for the mean. Recall that the mean of a data
 $$
 
 
-\begin{aligned}\overset{𝑥}{} & =\frac{1}{6}(3.3+6.1+4.4+7.0+5.2+𝑥)\end{aligned}
+\begin{aligned}\overline{x} & =\frac{1}{6}(3.3+6.1+4.4+7.0+5.2+𝑥)\end{aligned}
 
 
 $$
@@ -48,7 +48,7 @@ Simplifying the expression in the parentheses by adding the numerical values giv
 $$
 
 
-\begin{aligned}\overset{𝑥}{} & =\frac{1}{6}(𝑥+26).\end{aligned}
+\begin{aligned}\overline{x} & =\frac{1}{6}(𝑥+26).\end{aligned}
 
 
 $$
@@ -58,7 +58,7 @@ Now, we equate it to $5.5$ and solve for $x{:}$
 $$
 
 
-\begin{aligned}\overset{𝑥}{} & =5.5 \\ \frac{1}{6}(𝑥+26) & =5.5 \\ 6⋅\frac{1}{6}(𝑥+26) & =6⋅5.5 \\ 𝑥+26 & =33 \\ 𝑥 & =33−26 \\ 𝑥 & =7\end{aligned}
+\begin{aligned}\overline{x} & =5.5 \\ \frac{1}{6}(𝑥+26) & =5.5 \\ 6⋅\frac{1}{6}(𝑥+26) & =6⋅5.5 \\ 𝑥+26 & =33 \\ 𝑥 & =33−26 \\ 𝑥 & =7\end{aligned}
 
 
 $$

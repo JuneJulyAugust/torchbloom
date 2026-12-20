@@ -170,7 +170,7 @@ $$
 
 
 
-\begin{aligned}5^{𝑦} & =\sqrt[√25]{3} \\ 5^{𝑦} & =\sqrt[√5^{2}]{3}\end{aligned}
+\begin{aligned}5^{𝑦} & =\sqrt[3]{25} \\ 5^{𝑦} & =\sqrt[3]{5^{2}}\end{aligned}
 
 
 
@@ -216,7 +216,7 @@ $$
 
 
 
-\begin{aligned}6^{𝑥} & =\frac{1}{\sqrt[√6^{2}]{4}}\end{aligned}
+\begin{aligned}6^{𝑥} & =\frac{1}{\sqrt[4]{6^{2}}}\end{aligned}
 
 
 

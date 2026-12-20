@@ -379,7 +379,7 @@ Therefore, the surface area is
 $$
 
 
-\begin{aligned}𝐴 & =\underset{𝑆}{∬}\,d𝑆 \\ & =\underset{𝐷}{∬}𝐫_{′𝑧}×𝐫_{′𝜃}d𝑧\,d𝜃 \\ & =\underset{𝐷}{∬}𝑓\sqrt{1+(𝑓^{′})^{2}}\,d𝑧\,d𝜃 \\ & =∫_{𝜋0}𝑓\sqrt{1+(𝑓^{′})^{2}}∫_{2𝜋0}\,d𝜃\,d𝑧 \\ & =∫_{𝜋0}𝑓\sqrt{1+(𝑓^{′})^{2}}⋅𝜃\,_{2𝜋0}\,d𝑧 \\ & =2𝜋∫_{𝜋0}𝑓\sqrt{1+(𝑓^{′})^{2}}\,d𝑧.\end{aligned}
+\begin{aligned}𝐴 & =\underset{𝑆}{∬}\,d𝑆 \\ & =\underset{𝐷}{∬}𝐫_{′𝑧}×𝐫_{′𝜃}d𝑧\,d𝜃 \\ & =\underset{𝐷}{∬}𝑓\sqrt{1+(𝑓^{′})^{2}}\,d𝑧\,d𝜃 \\ & =\int_{0}^{\pi}𝑓\sqrt{1+(𝑓^{′})^{2}}\int_{0}^{2\pi}\,d𝜃\,d𝑧 \\ & =\int_{0}^{\pi}𝑓\sqrt{1+(𝑓^{′})^{2}}⋅𝜃\,\big|_{0}^{2\pi}\,d𝑧 \\ & =2𝜋\int_{0}^{\pi}𝑓\sqrt{1+(𝑓^{′})^{2}}\,d𝑧.\end{aligned}
 
 
 $$
@@ -389,7 +389,7 @@ Since $f(z)=\sin z,$ we obtain $f'(z) = \cos z.$ So, finally, we conclude that o
 $$
 
 
-\begin{aligned}2𝜋∫_{𝜋0}𝑓\sqrt{1+(𝑓^{′})^{2}}\,d𝑧 & =2𝜋∫_{𝜋0}sin⁡𝑧\sqrt{1+(cos⁡𝑧)^{2}}\,d𝑧 \\ & =2𝜋∫_{𝜋0}sin⁡𝑧\sqrt{1+cos^{2}⁡𝑧}\,d𝑧.\end{aligned}
+\begin{aligned}2𝜋\int_{0}^{\pi}𝑓\sqrt{1+(𝑓^{′})^{2}}\,d𝑧 & =2𝜋\int_{0}^{\pi}sin⁡𝑧\sqrt{1+(cos⁡𝑧)^{2}}\,d𝑧 \\ & =2𝜋\int_{0}^{\pi}sin⁡𝑧\sqrt{1+cos^{2}⁡𝑧}\,d𝑧.\end{aligned}
 
 
 $$

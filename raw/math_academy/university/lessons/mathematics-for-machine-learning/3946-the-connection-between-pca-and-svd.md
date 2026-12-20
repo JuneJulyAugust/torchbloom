@@ -235,7 +235,7 @@ The total variance over all features is proportional to the sum of the squared s
 $$
 
 
-\begin{aligned}Total & ∝\underset{\underset{𝑖=1}{∑}}{\overset{}{3}}𝜎_{2𝑖} \\ & =(12)^{2}+(5)^{2}+(4)^{2} \\ & =185.\end{aligned}
+\begin{aligned}Total & ∝\sum_{i=1}^{3}\sigma_{i}^{2} \\ & =(12)^{2}+(5)^{2}+(4)^{2} \\ & =185.\end{aligned}
 
 
 $$
@@ -245,7 +245,7 @@ Since the nutritionist used only the first principal component, the preserved va
 $$
 
 
-\begin{aligned}Preserved & ∝\underset{\underset{𝑖=1}{∑}}{\overset{}{1}}𝜎_{2𝑖} \\ & =(12)^{2} \\ & =144.\end{aligned}
+\begin{aligned}Preserved & ∝\sum_{i=1}^{1}\sigma_{i}^{2} \\ & =(12)^{2} \\ & =144.\end{aligned}
 
 
 $$
@@ -309,7 +309,7 @@ Now, the total variance over all features is proportional to the sum of the squa
 $$
 
 
-\begin{aligned}Total & ∝\underset{\underset{𝑖=1}{∑}}{\overset{}{5}}𝜎_{2𝑖} \\ & =(7)^{2}+(5)^{2}+(3)^{2}+(2)^{2}+(1)^{2} \\ & =88\end{aligned}
+\begin{aligned}Total & ∝\sum_{i=1}^{5}\sigma_{i}^{2} \\ & =(7)^{2}+(5)^{2}+(3)^{2}+(2)^{2}+(1)^{2} \\ & =88\end{aligned}
 
 
 $$
@@ -319,7 +319,7 @@ Since the analyst used only the first two principal components, the remaining va
 $$
 
 
-\begin{aligned}Remaining & ∝\underset{\underset{𝑖=1}{∑}}{\overset{}{2}}𝜎_{2𝑖} \\ & =(7)^{2}+(5)^{2} \\ & =74.\end{aligned}
+\begin{aligned}Remaining & ∝\sum_{i=1}^{2}\sigma_{i}^{2} \\ & =(7)^{2}+(5)^{2} \\ & =74.\end{aligned}
 
 
 $$

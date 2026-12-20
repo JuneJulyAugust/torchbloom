@@ -29,7 +29,7 @@ Given a twice-differentiable function $f(x,y),$ the **quadratic Taylor polynomia
 $$
 
 
-\begin{aligned}𝑓(𝑥,𝑦) & ≈\overset{𝑓(𝑎,𝑏)+𝑓_{𝑥}(𝑎,𝑏)⋅(𝑥−𝑎)+𝑓_{𝑦}(𝑎,𝑏)⋅(𝑦−𝑏)}{}}{Linear approximation} \\ & ≈\,\,+\underset{Quadratic part}{\underset{}{\frac{1}{2}(𝑓_{𝑥𝑥}(𝑎,𝑏)⋅(𝑥−𝑎)^{2}+2𝑓_{𝑥𝑦}(𝑎,𝑏)⋅(𝑥−𝑎)(𝑦−𝑏)+𝑓_{𝑦𝑦}(𝑎,𝑏)⋅(𝑦−𝑏)^{2})}}.\end{aligned}
+\begin{aligned}𝑓(𝑥,𝑦) & ≈\underbrace{𝑓(𝑎,𝑏)+𝑓_{𝑥}(𝑎,𝑏)⋅(𝑥−𝑎)+𝑓_{𝑦}(𝑎,𝑏)⋅(𝑦−𝑏)}_{\text{Linear approximation}} \\ & ≈\,\,+\underset{Quadratic part}{\underset{}{\frac{1}{2}(𝑓_{𝑥𝑥}(𝑎,𝑏)⋅(𝑥−𝑎)^{2}+2𝑓_{𝑥𝑦}(𝑎,𝑏)⋅(𝑥−𝑎)(𝑦−𝑏)+𝑓_{𝑦𝑦}(𝑎,𝑏)⋅(𝑦−𝑏)^{2})}}.\end{aligned}
 
 
 $$
@@ -59,7 +59,7 @@ If the function $f(x,y)$ is twice differentiable at $(x,y) = (0,0),$ then the qu
 $$
 
 
-\begin{aligned}𝑓(𝑥,𝑦) & ≈\overset{𝑓(0,0)+𝑓_{𝑥}(0,0)⋅𝑥+𝑓_{𝑦}(0,0)⋅𝑦}{}}{Linear approximation} \\ & ≈\,\,+\underset{Quadratic part}{\underset{}{\frac{1}{2}(𝑓_{𝑥𝑥}(0,0)⋅𝑥^{2}+2𝑓_{𝑥𝑦}(0,0)⋅𝑥𝑦+𝑓_{𝑦𝑦}(0,0)⋅𝑦^{2})}}.\end{aligned}
+\begin{aligned}𝑓(𝑥,𝑦) & ≈\underbrace{𝑓(0,0)+𝑓_{𝑥}(0,0)⋅𝑥+𝑓_{𝑦}(0,0)⋅𝑦}_{\text{Linear approximation}} \\ & ≈\,\,+\underset{Quadratic part}{\underset{}{\frac{1}{2}(𝑓_{𝑥𝑥}(0,0)⋅𝑥^{2}+2𝑓_{𝑥𝑦}(0,0)⋅𝑥𝑦+𝑓_{𝑦𝑦}(0,0)⋅𝑦^{2})}}.\end{aligned}
 
 
 $$
@@ -93,7 +93,7 @@ To see how, let's consider the quadratic Taylor polynomial of $f(x,y)$ about $(a
 $$
 
 
-\begin{aligned}𝑓(𝑥,𝑦) & ≈\overset{𝑓(𝑎,𝑏)+𝑓_{𝑥}(𝑎,𝑏)⋅(𝑥−𝑎)+𝑓_{𝑦}(𝑎,𝑏)⋅(𝑦−𝑏)}{}}{Linear approximation} \\ & ≈\,\,+\underset{Quadratic part}{\underset{}{\frac{1}{2}(𝑓_{𝑥𝑥}(𝑎,𝑏)⋅(𝑥−𝑎)^{2}+2𝑓_{𝑥𝑦}(𝑎,𝑏)⋅(𝑥−𝑎)(𝑦−𝑏)+𝑓_{𝑦𝑦}(𝑎,𝑏)⋅(𝑦−𝑏)^{2})}}.\end{aligned}
+\begin{aligned}𝑓(𝑥,𝑦) & ≈\underbrace{𝑓(𝑎,𝑏)+𝑓_{𝑥}(𝑎,𝑏)⋅(𝑥−𝑎)+𝑓_{𝑦}(𝑎,𝑏)⋅(𝑦−𝑏)}_{\text{Linear approximation}} \\ & ≈\,\,+\underset{Quadratic part}{\underset{}{\frac{1}{2}(𝑓_{𝑥𝑥}(𝑎,𝑏)⋅(𝑥−𝑎)^{2}+2𝑓_{𝑥𝑦}(𝑎,𝑏)⋅(𝑥−𝑎)(𝑦−𝑏)+𝑓_{𝑦𝑦}(𝑎,𝑏)⋅(𝑦−𝑏)^{2})}}.\end{aligned}
 
 
 $$
@@ -145,7 +145,7 @@ Therefore, our quadratic Taylor polynomial can be written as
 $$
 
 
-\begin{aligned}𝑓(𝐱) & ≈\overset{𝑓(𝐚)+𝒇^{′}(𝐚)(𝐱−𝐚)}{}}{Linear approximation}+\underset{Quadratic part}{\underset{}{\frac{1}{2}(𝐱−𝐚)^{𝑇}𝒇^{″}(𝐚)(𝐱−𝐚)}}.\end{aligned}
+\begin{aligned}𝑓(𝐱) & ≈\underbrace{𝑓(𝐚)+𝒇^{′}(𝐚)(𝐱−𝐚)}_{\text{Linear approximation}}+\underset{Quadratic part}{\underset{}{\frac{1}{2}(𝐱−𝐚)^{𝑇}𝒇^{″}(𝐚)(𝐱−𝐚)}}.\end{aligned}
 
 
 $$
@@ -199,7 +199,7 @@ and the second derivative is
 $$
 
 
-\begin{aligned}\frac{𝜕^{2}𝑓}{𝜕𝑥_{21}} & \frac{𝜕^{2}𝑓}{𝜕𝑥_{1}𝜕𝑥_{2}} & ⋯ & \frac{𝜕^{2}𝑓}{𝜕𝑥_{1}𝜕𝑥_{𝑛}} \\ \frac{𝜕^{2}𝑓}{𝜕𝑥_{2}𝜕𝑥_{1}} & \frac{𝜕^{2}𝑓}{𝜕𝑥_{22}} & ⋯ & \frac{𝜕^{2}𝑓}{𝜕𝑥_{2}𝜕𝑥_{𝑛}} \\ ⋮ & ⋮ & ⋮ & ⋮ \\ \frac{𝜕^{2}𝑓}{𝜕𝑥_{𝑛}𝜕𝑥_{1}} & \frac{𝜕^{2}𝑓}{𝜕𝑥_{𝑛}𝜕𝑥_{2}} & ⋯ & \frac{𝜕^{2}𝑓}{𝜕𝑥_{2𝑛}}\end{aligned}
+\begin{aligned}\frac{𝜕^{2}𝑓}{𝜕x_{1}^{2}} & \frac{𝜕^{2}𝑓}{𝜕𝑥_{1}𝜕𝑥_{2}} & ⋯ & \frac{𝜕^{2}𝑓}{𝜕𝑥_{1}𝜕𝑥_{𝑛}} \\ \frac{𝜕^{2}𝑓}{𝜕𝑥_{2}𝜕𝑥_{1}} & \frac{𝜕^{2}𝑓}{𝜕x_{2}^{2}} & ⋯ & \frac{𝜕^{2}𝑓}{𝜕𝑥_{2}𝜕𝑥_{𝑛}} \\ ⋮ & ⋮ & ⋮ & ⋮ \\ \frac{𝜕^{2}𝑓}{𝜕𝑥_{𝑛}𝜕𝑥_{1}} & \frac{𝜕^{2}𝑓}{𝜕𝑥_{𝑛}𝜕𝑥_{2}} & ⋯ & \frac{𝜕^{2}𝑓}{𝜕x_{n}^{2}}\end{aligned}
 
 
 $$
@@ -257,7 +257,7 @@ and
 $$
 
 
-\begin{aligned}\frac{𝜕^{2}𝑓}{𝜕𝑥_{21}} & \frac{𝜕^{2}𝑓}{𝜕𝑥_{1}𝜕𝑥_{2}} & ⋯ & \frac{𝜕^{2}𝑓}{𝜕𝑥_{1}𝜕𝑥_{𝑛}} \\ \frac{𝜕^{2}𝑓}{𝜕𝑥_{2}𝜕𝑥_{1}} & \frac{𝜕^{2}𝑓}{𝜕𝑥_{22}} & ⋯ & \frac{𝜕^{2}𝑓}{𝜕𝑥_{2}𝜕𝑥_{𝑛}} \\ ⋮ & ⋮ & ⋮ & ⋮ \\ \frac{𝜕^{2}𝑓}{𝜕𝑥_{𝑛}𝜕𝑥_{1}} & \frac{𝜕^{2}𝑓}{𝜕𝑥_{𝑛}𝜕𝑥_{2}} & ⋯ & \frac{𝜕^{2}𝑓}{𝜕𝑥_{2𝑛}}\end{aligned}
+\begin{aligned}\frac{𝜕^{2}𝑓}{𝜕x_{1}^{2}} & \frac{𝜕^{2}𝑓}{𝜕𝑥_{1}𝜕𝑥_{2}} & ⋯ & \frac{𝜕^{2}𝑓}{𝜕𝑥_{1}𝜕𝑥_{𝑛}} \\ \frac{𝜕^{2}𝑓}{𝜕𝑥_{2}𝜕𝑥_{1}} & \frac{𝜕^{2}𝑓}{𝜕x_{2}^{2}} & ⋯ & \frac{𝜕^{2}𝑓}{𝜕𝑥_{2}𝜕𝑥_{𝑛}} \\ ⋮ & ⋮ & ⋮ & ⋮ \\ \frac{𝜕^{2}𝑓}{𝜕𝑥_{𝑛}𝜕𝑥_{1}} & \frac{𝜕^{2}𝑓}{𝜕𝑥_{𝑛}𝜕𝑥_{2}} & ⋯ & \frac{𝜕^{2}𝑓}{𝜕x_{n}^{2}}\end{aligned}
 
 
 $$
@@ -343,7 +343,7 @@ and
 $$
 
 
-\begin{aligned}\frac{𝜕^{2}𝑓}{𝜕𝑥_{21}} & \frac{𝜕^{2}𝑓}{𝜕𝑥_{1}𝜕𝑥_{2}} & ⋯ & \frac{𝜕^{2}𝑓}{𝜕𝑥_{1}𝜕𝑥_{𝑛}} \\ \frac{𝜕^{2}𝑓}{𝜕𝑥_{2}𝜕𝑥_{1}} & \frac{𝜕^{2}𝑓}{𝜕𝑥_{22}} & ⋯ & \frac{𝜕^{2}𝑓}{𝜕𝑥_{2}𝜕𝑥_{𝑛}} \\ ⋮ & ⋮ & ⋮ & ⋮ \\ \frac{𝜕^{2}𝑓}{𝜕𝑥_{𝑛}𝜕𝑥_{1}} & \frac{𝜕^{2}𝑓}{𝜕𝑥_{𝑛}𝜕𝑥_{2}} & ⋯ & \frac{𝜕^{2}𝑓}{𝜕𝑥_{2𝑛}}\end{aligned}
+\begin{aligned}\frac{𝜕^{2}𝑓}{𝜕x_{1}^{2}} & \frac{𝜕^{2}𝑓}{𝜕𝑥_{1}𝜕𝑥_{2}} & ⋯ & \frac{𝜕^{2}𝑓}{𝜕𝑥_{1}𝜕𝑥_{𝑛}} \\ \frac{𝜕^{2}𝑓}{𝜕𝑥_{2}𝜕𝑥_{1}} & \frac{𝜕^{2}𝑓}{𝜕x_{2}^{2}} & ⋯ & \frac{𝜕^{2}𝑓}{𝜕𝑥_{2}𝜕𝑥_{𝑛}} \\ ⋮ & ⋮ & ⋮ & ⋮ \\ \frac{𝜕^{2}𝑓}{𝜕𝑥_{𝑛}𝜕𝑥_{1}} & \frac{𝜕^{2}𝑓}{𝜕𝑥_{𝑛}𝜕𝑥_{2}} & ⋯ & \frac{𝜕^{2}𝑓}{𝜕x_{n}^{2}}\end{aligned}
 
 
 $$

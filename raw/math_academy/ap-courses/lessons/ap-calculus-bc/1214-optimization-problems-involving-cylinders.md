@@ -128,7 +128,7 @@ Setting the derivative equal to zero and solving for $r$ gives a stationary poin
 $$
 
 
-\begin{aligned}𝑆^{′}(𝑟) & =0 \\ −\frac{54𝜋}{𝑟^{2}}+2𝜋𝑟 & =0 \\ 2𝜋𝑟 & =\frac{54𝜋}{𝑟^{2}} \\ 2𝜋𝑟^{3} & =54𝜋 \\ 𝑟^{3} & =27 \\ 𝑟 & =\sqrt[√27]{3} \\ 𝑟 & =3\,in\end{aligned}
+\begin{aligned}𝑆^{′}(𝑟) & =0 \\ −\frac{54𝜋}{𝑟^{2}}+2𝜋𝑟 & =0 \\ 2𝜋𝑟 & =\frac{54𝜋}{𝑟^{2}} \\ 2𝜋𝑟^{3} & =54𝜋 \\ 𝑟^{3} & =27 \\ 𝑟 & =\sqrt[3]{27} \\ 𝑟 & =3\,in\end{aligned}
 
 
 $$
@@ -298,7 +298,7 @@ Setting the derivative equal to zero and solving for $r$ gives a stationary poin
 $$
 
 
-\begin{aligned}𝐶^{′}(𝑟) & =0 \\ −\frac{54𝜋}{𝑟^{2}}+2𝜋𝑟 & =0 \\ 2𝜋𝑟 & =\frac{54𝜋}{𝑟^{2}} \\ 2𝜋𝑟^{3} & =54𝜋 \\ 𝑟^{3} & =27 \\ 𝑟 & =\sqrt[√27]{3} \\ 𝑟 & =3\,m\end{aligned}
+\begin{aligned}𝐶^{′}(𝑟) & =0 \\ −\frac{54𝜋}{𝑟^{2}}+2𝜋𝑟 & =0 \\ 2𝜋𝑟 & =\frac{54𝜋}{𝑟^{2}} \\ 2𝜋𝑟^{3} & =54𝜋 \\ 𝑟^{3} & =27 \\ 𝑟 & =\sqrt[3]{27} \\ 𝑟 & =3\,m\end{aligned}
 
 
 $$

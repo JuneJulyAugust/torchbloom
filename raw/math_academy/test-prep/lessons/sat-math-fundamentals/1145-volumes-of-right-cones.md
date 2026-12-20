@@ -162,7 +162,7 @@ into the volume formula, we obtain the following:
 $$
 
 
-\begin{aligned}𝑉 & =\frac{1}{3}𝜋𝑟^{2}ℎ \\ 144𝜋 & =\frac{1}{3}𝜋(4ℎ)^{2}ℎ \\ 144𝜋 & =\frac{16𝜋⋅ℎ^{3}}{3} \\ ℎ^{3} & =\frac{144𝜋⋅3}{16𝜋} \\ ℎ^{3} & =27 \\ ℎ & =\sqrt[√27]{3} \\ ℎ & =3\,in\end{aligned}
+\begin{aligned}𝑉 & =\frac{1}{3}𝜋𝑟^{2}ℎ \\ 144𝜋 & =\frac{1}{3}𝜋(4ℎ)^{2}ℎ \\ 144𝜋 & =\frac{16𝜋⋅ℎ^{3}}{3} \\ ℎ^{3} & =\frac{144𝜋⋅3}{16𝜋} \\ ℎ^{3} & =27 \\ ℎ & =\sqrt[3]{27} \\ ℎ & =3\,in\end{aligned}
 
 
 $$

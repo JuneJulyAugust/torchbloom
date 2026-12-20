@@ -121,7 +121,7 @@ Taking the complex conjugate of both sides, we get
 $$
 
 
-\begin{aligned}\overset{𝐴𝐯}{} & =\overset{𝜆𝐯}{} \\ \overset{𝐴}{}\overset{𝐯}{} & =\overset{𝜆}{}\overset{𝐯}{}.\end{aligned}
+\begin{aligned}\overline{A𝐯} & =\overline{𝜆𝐯} \\ \overline{A}\overline{𝐯} & =\overline{𝜆}\overline{𝐯}.\end{aligned}
 
 
 $$

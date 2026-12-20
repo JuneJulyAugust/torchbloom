@@ -137,7 +137,7 @@ First, we convert the radical to a fractional exponent, and then we apply the po
 $$
 
 
-\begin{aligned}\sqrt[√𝑥^{−8}]{4} & = \\ (𝑥^{−8})^{1/4} & = \\ 𝑥^{(−8)⋅(1/4)} & = \\ 𝑥^{−2} & = \\ \frac{1}{𝑥^{2}} & \end{aligned}
+\begin{aligned}\sqrt[4]{𝑥^{−8}} & = \\ (𝑥^{−8})^{1/4} & = \\ 𝑥^{(−8)⋅(1/4)} & = \\ 𝑥^{−2} & = \\ \frac{1}{𝑥^{2}} & \end{aligned}
 
 
 $$
@@ -155,7 +155,7 @@ First, we convert the radical to a fractional exponent, and then we apply the po
 $$
 
 
-\begin{aligned}(\frac{1}{\sqrt[√𝑥]{3}})^{4}⋅𝑥 & = \\ (\frac{1}{𝑥^{1/3}})^{4}⋅𝑥 & = \\ (𝑥^{−1/3})^{4}⋅𝑥 & = \\ 𝑥^{(−1/3)⋅(4)}⋅𝑥 & = \\ 𝑥^{−4/3}⋅𝑥 & \end{aligned}
+\begin{aligned}(\frac{1}{\sqrt[3]{𝑥}})^{4}⋅𝑥 & = \\ (\frac{1}{𝑥^{1/3}})^{4}⋅𝑥 & = \\ (𝑥^{−1/3})^{4}⋅𝑥 & = \\ 𝑥^{(−1/3)⋅(4)}⋅𝑥 & = \\ 𝑥^{−4/3}⋅𝑥 & \end{aligned}
 
 
 $$

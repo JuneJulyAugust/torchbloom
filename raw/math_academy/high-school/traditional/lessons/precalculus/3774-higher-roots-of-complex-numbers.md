@@ -111,7 +111,7 @@ $$
 
 
 
-\begin{aligned}𝑧_{1/6𝑘} & =\sqrt[√1]{6}cos⁡\frac{\frac{3𝜋}{2}+2𝜋𝑘}{2}+isin⁡\frac{\frac{3𝜋}{2}+2𝜋𝑘}{2} \\ & =cos⁡(\frac{𝜋}{4}+\frac{𝜋}{3}⋅𝑘)+isin⁡(\frac{𝜋}{4}+\frac{𝜋}{3}⋅𝑘).\end{aligned}
+\begin{aligned}𝑧_{1/6𝑘} & =\sqrt[6]{1}cos⁡\frac{\frac{3𝜋}{2}+2𝜋𝑘}{2}+isin⁡\frac{\frac{3𝜋}{2}+2𝜋𝑘}{2} \\ & =cos⁡(\frac{𝜋}{4}+\frac{𝜋}{3}⋅𝑘)+isin⁡(\frac{𝜋}{4}+\frac{𝜋}{3}⋅𝑘).\end{aligned}
 
 
 
@@ -181,7 +181,7 @@ $$
 
 
 
-\begin{aligned}𝑧_{1/4𝑘} & =\sqrt[√256]{4}cos⁡\frac{\frac{𝜋}{2}+2𝜋𝑘}{2}+isin⁡\frac{\frac{𝜋}{2}+2𝜋𝑘}{2} \\ & =4[cos⁡(\frac{𝜋}{8}+\frac{𝜋}{2}⋅𝑘)+isin⁡(\frac{𝜋}{8}+\frac{𝜋}{2}⋅𝑘)].\end{aligned}
+\begin{aligned}𝑧_{1/4𝑘} & =\sqrt[4]{256}cos⁡\frac{\frac{𝜋}{2}+2𝜋𝑘}{2}+isin⁡\frac{\frac{𝜋}{2}+2𝜋𝑘}{2} \\ & =4[cos⁡(\frac{𝜋}{8}+\frac{𝜋}{2}⋅𝑘)+isin⁡(\frac{𝜋}{8}+\frac{𝜋}{2}⋅𝑘)].\end{aligned}
 
 
 
@@ -251,7 +251,7 @@ $$
 
 
 
-\begin{aligned}𝑧_{1/4𝑘} & =\sqrt[√1]{3}cos⁡\frac{\frac{𝜋}{3}+2𝜋⋅𝑘}{3}+isin⁡\frac{\frac{𝜋}{3}+2𝜋⋅𝑘}{3} \\ & =[cos⁡(\frac{𝜋}{12}+\frac{2𝜋⋅𝑘}{4})+isin⁡(\frac{𝜋}{12}+\frac{2𝜋⋅𝑘}{4})] \\ & =[cos⁡(\frac{𝜋}{12}+\frac{𝜋⋅𝑘}{2})+isin⁡(\frac{𝜋}{12}+\frac{𝜋⋅𝑘}{2})].\end{aligned}
+\begin{aligned}𝑧_{1/4𝑘} & =\sqrt[3]{1}cos⁡\frac{\frac{𝜋}{3}+2𝜋⋅𝑘}{3}+isin⁡\frac{\frac{𝜋}{3}+2𝜋⋅𝑘}{3} \\ & =[cos⁡(\frac{𝜋}{12}+\frac{2𝜋⋅𝑘}{4})+isin⁡(\frac{𝜋}{12}+\frac{2𝜋⋅𝑘}{4})] \\ & =[cos⁡(\frac{𝜋}{12}+\frac{𝜋⋅𝑘}{2})+isin⁡(\frac{𝜋}{12}+\frac{𝜋⋅𝑘}{2})].\end{aligned}
 
 
 

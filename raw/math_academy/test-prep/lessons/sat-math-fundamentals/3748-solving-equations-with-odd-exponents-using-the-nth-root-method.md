@@ -29,7 +29,7 @@ Since $n=3$ is odd, there will be only one real solution:
 $$
 
 
-\begin{aligned}𝑥^{3} & =125 \\ \sqrt[√𝑥^{3}]{3} & =\sqrt[√125]{3} \\ 𝑥 & =\sqrt[√5^{3}]{3} \\ 𝑥 & =5\end{aligned}
+\begin{aligned}𝑥^{3} & =125 \\ \sqrt[3]{𝑥^{3}} & =\sqrt[3]{125} \\ 𝑥 & =\sqrt[3]{5^{3}} \\ 𝑥 & =5\end{aligned}
 
 
 $$
@@ -73,7 +73,7 @@ Now, we take the $5$th root of each side and solve for $x.$ Since $n=5$ is odd, 
 $$
 
 
-\begin{aligned}𝑥^{5} & =\frac{1}{32} \\ \sqrt[√𝑥^{5}]{5} & =\sqrt[√\frac{1}{32}]{5} \\ 𝑥 & =\sqrt[√(\frac{1}{2})^{5}]{5} \\ 𝑥 & =\frac{1}{2}\end{aligned}
+\begin{aligned}𝑥^{5} & =\frac{1}{32} \\ \sqrt[5]{𝑥^{5}} & =\sqrt[5]{\frac{1}{32}} \\ 𝑥 & =\sqrt[5]{(\frac{1}{2})^{5}} \\ 𝑥 & =\frac{1}{2}\end{aligned}
 
 
 $$
@@ -105,7 +105,7 @@ Now, we take the $7$th root of each side and solve for $x.$ Since $n=7$ is odd, 
 $$
 
 
-\begin{aligned}(𝑥−6)^{7} & =128 \\ \sqrt[√(𝑥−6)^{7}]{7} & =\sqrt[√128]{7} \\ 𝑥−6 & =\sqrt[√2^{7}]{7} \\ 𝑥−6 & =2 \\ 𝑥 & =8\end{aligned}
+\begin{aligned}(𝑥−6)^{7} & =128 \\ \sqrt[7]{(𝑥−6)^{7}} & =\sqrt[7]{128} \\ 𝑥−6 & =\sqrt[7]{2^{7}} \\ 𝑥−6 & =2 \\ 𝑥 & =8\end{aligned}
 
 
 $$

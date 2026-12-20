@@ -287,7 +287,7 @@ Therefore, we can calculate the flux of $\mathbf F$ across $S$ as follows:
 $$
 
 
-\begin{aligned}\underset{𝑆}{∬}𝐅⋅d𝐒 & =\underset{𝑆}{∬}𝐅⋅𝐧\,d𝑆 \\ & =\underset{𝑆}{∬}(−4𝑥𝑦)\,d𝑆 \\ & =\underset{𝐷}{∬}(−4𝑥𝑦)\,d𝐴 \\ & =∫_{10}∫_{10}(−4𝑥𝑦)\,d𝑥\,d𝑦 \\ & =−∫_{10}2𝑦\,d𝑦∫_{10}2𝑥\,d𝑥 \\ & =−[𝑦^{2}]_{10}⋅[𝑥^{2}]_{10} \\ & =−1\end{aligned}
+\begin{aligned}\underset{𝑆}{∬}𝐅⋅d𝐒 & =\underset{𝑆}{∬}𝐅⋅𝐧\,d𝑆 \\ & =\underset{𝑆}{∬}(−4𝑥𝑦)\,d𝑆 \\ & =\underset{𝐷}{∬}(−4𝑥𝑦)\,d𝐴 \\ & =\int_{0}^{1}\int_{0}^{1}(−4𝑥𝑦)\,d𝑥\,d𝑦 \\ & =−\int_{0}^{1}2𝑦\,d𝑦\int_{0}^{1}2𝑥\,d𝑥 \\ & =−[𝑦^{2}]_{0}^{1}⋅[𝑥^{2}]_{0}^{1} \\ & =−1\end{aligned}
 
 
 $$
@@ -423,7 +423,7 @@ Therefore, we can calculate the flux of $\mathbf F$ across $S$ as follows:
 $$
 
 
-\begin{aligned}\underset{𝑆}{∬}𝐅⋅d𝐒 & =\underset{𝑆}{∬}𝐅⋅𝐧\,d𝑆 \\ & =\underset{𝑆}{∬}\frac{2}{3}𝑥\,d𝑆 \\ & =\underset{𝐷}{∬}\frac{2}{3}𝑥⋅||𝐫_{𝑥}×𝐫_{𝑦}||\,d𝐴 \\ & =\underset{𝐷}{∬}\frac{2}{3}𝑥⋅3\,d𝐴 \\ & =\underset{𝐷}{∬}\frac{2}{3}𝑥⋅3\,d𝐴 \\ & =\underset{𝐷}{∬}2𝑥\,d𝐴 \\ & =∫_{10}∫_{20}2𝑥\,d𝑥\,d𝑦 \\ & =∫_{10}\,d𝑦⋅∫_{20}2𝑥\,d𝑥 \\ & =[𝑦]_{10}⋅[𝑥^{2}]_{20} \\ & =1⋅4 \\ & =4\end{aligned}
+\begin{aligned}\underset{𝑆}{∬}𝐅⋅d𝐒 & =\underset{𝑆}{∬}𝐅⋅𝐧\,d𝑆 \\ & =\underset{𝑆}{∬}\frac{2}{3}𝑥\,d𝑆 \\ & =\underset{𝐷}{∬}\frac{2}{3}𝑥⋅||𝐫_{𝑥}×𝐫_{𝑦}||\,d𝐴 \\ & =\underset{𝐷}{∬}\frac{2}{3}𝑥⋅3\,d𝐴 \\ & =\underset{𝐷}{∬}\frac{2}{3}𝑥⋅3\,d𝐴 \\ & =\underset{𝐷}{∬}2𝑥\,d𝐴 \\ & =\int_{0}^{1}\int_{0}^{2}2𝑥\,d𝑥\,d𝑦 \\ & =\int_{0}^{1}\,d𝑦⋅\int_{0}^{2}2𝑥\,d𝑥 \\ & =[𝑦]_{0}^{1}⋅[𝑥^{2}]_{0}^{2} \\ & =1⋅4 \\ & =4\end{aligned}
 
 
 $$

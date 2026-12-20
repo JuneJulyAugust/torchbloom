@@ -153,7 +153,7 @@ Using the formula for the marginal density function for $Y,$ we have
 $$
 
 
-\begin{aligned}𝑓_{𝑌}(𝑦) & =∫_{∞−∞}𝑓(𝑥,𝑦)\,d𝑥 \\ & =∫_{10}(𝑥+𝑦)\,d𝑥 \\ & =[\frac{𝑥^{2}}{2}+𝑥𝑦]_{𝑥=1𝑥=0} \\ & =\frac{1}{2}+𝑦−0 \\ & =\frac{2𝑦+1}{2}.\end{aligned}
+\begin{aligned}𝑓_{𝑌}(𝑦) & =\int_{-\infty}^{\infty}𝑓(𝑥,𝑦)\,d𝑥 \\ & =\int_{0}^{1}(𝑥+𝑦)\,d𝑥 \\ & =[\frac{𝑥^{2}}{2}+𝑥𝑦]_{x=0}^{x=1} \\ & =\frac{1}{2}+𝑦−0 \\ & =\frac{2𝑦+1}{2}.\end{aligned}
 
 
 $$
@@ -241,7 +241,7 @@ Using the formula for the marginal density function for $X,$ we have
 $$
 
 
-\begin{aligned}𝑓_{𝑋}(𝑥) & =∫_{∞−∞}𝑓(𝑥,𝑦)\,d𝑦 \\ & =∫_{\sqrt{𝑥}0}^{}8𝑥^{2}𝑦\,d𝑦 \\ & =8𝑥^{2}∫_{\sqrt{𝑥}0}^{}𝑦\,d𝑦 \\ & =8𝑥^{2}[\frac{1}{2}𝑦^{2}]_{\sqrt{𝑥}0}^{} \\ & =4𝑥^{2}(\sqrt{𝑥})^{2}−0 \\ & =4𝑥^{3}.\end{aligned}
+\begin{aligned}𝑓_{𝑋}(𝑥) & =\int_{-\infty}^{\infty}𝑓(𝑥,𝑦)\,d𝑦 \\ & =\int_{0}^{\sqrt{x}}8𝑥^{2}𝑦\,d𝑦 \\ & =8𝑥^{2}\int_{0}^{\sqrt{x}}𝑦\,d𝑦 \\ & =8𝑥^{2}[\frac{1}{2}𝑦^{2}]_{0}^{\sqrt{x}} \\ & =4𝑥^{2}(\sqrt{𝑥})^{2}−0 \\ & =4𝑥^{3}.\end{aligned}
 
 
 $$
@@ -299,7 +299,7 @@ Finally, we compute our probability:
 $$
 
 
-\begin{aligned}𝑃(𝑌<\frac{1}{2}\,\,𝑋=1) & =∫_{1/20}𝑓_{𝑌\,|\,𝑋}(𝑦\,\,𝑥=1)d𝑦 \\ & =∫_{1/20}\frac{2𝑦}{1}d𝑦 \\ & =∫_{1/20}2𝑦\,d𝑦 \\ & =[𝑦^{2}]_{1/20} \\ & =\frac{1}{4}−0 \\ & =\frac{1}{4}.\end{aligned}
+\begin{aligned}𝑃(𝑌<\frac{1}{2}\,\,𝑋=1) & =\int_{0}^{1/2}𝑓_{𝑌\,|\,𝑋}(𝑦\,\,𝑥=1)d𝑦 \\ & =\int_{0}^{1/2}\frac{2𝑦}{1}d𝑦 \\ & =\int_{0}^{1/2}2𝑦\,d𝑦 \\ & =[𝑦^{2}]_{0}^{1/2} \\ & =\frac{1}{4}−0 \\ & =\frac{1}{4}.\end{aligned}
 
 
 $$

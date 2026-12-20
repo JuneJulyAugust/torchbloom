@@ -314,7 +314,7 @@ So, our confidence interval can be written as follows:
 $$
 
 
-\begin{aligned}((\overset{𝑥}{}−\overset{𝑦}{–})−[margin of error], & \,(\overset{𝑥}{}−\overset{𝑦}{–})+[margin of error]) \\ ((\overset{𝑥}{}−\overset{𝑦}{–})−[z-score]⋅[standard error], & \,(\overset{𝑥}{}−\overset{𝑦}{–})+[z-score]⋅[standard error]) \\ ((\overset{𝑥}{}−\overset{𝑦}{–})−𝑧_{𝛼/2}⋅\sqrt{\frac{𝜎_{2𝑥}}{𝑛_{𝑥}}+\frac{𝜎_{2𝑦}}{𝑛_{𝑦}}}, & \,(\overset{𝑥}{}−\overset{𝑦}{–})+𝑧_{𝛼/2}⋅\sqrt{\frac{𝜎_{2𝑥}}{𝑛_{𝑥}}+\frac{𝜎_{2𝑦}}{𝑛_{𝑦}}}\,)\end{aligned}
+\begin{aligned}((\overline{x}−\overline{y})−[margin of error], & \,(\overline{x}−\overline{y})+[margin of error]) \\ ((\overline{x}−\overline{y})−[z-score]⋅[standard error], & \,(\overline{x}−\overline{y})+[z-score]⋅[standard error]) \\ ((\overline{x}−\overline{y})−𝑧_{𝛼/2}⋅\sqrt{\frac{\sigma_{x}^{2}}{𝑛_{𝑥}}+\frac{\sigma_{y}^{2}}{𝑛_{𝑦}}}, & \,(\overline{x}−\overline{y})+𝑧_{𝛼/2}⋅\sqrt{\frac{\sigma_{x}^{2}}{𝑛_{𝑥}}+\frac{\sigma_{y}^{2}}{𝑛_{𝑦}}}\,)\end{aligned}
 
 
 $$

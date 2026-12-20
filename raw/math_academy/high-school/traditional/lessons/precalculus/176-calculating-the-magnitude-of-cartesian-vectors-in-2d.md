@@ -25,7 +25,7 @@ $$
 
 
 
-\begin{aligned}|\overset{𝑂𝑋}{}| & =|−2|=2\end{aligned}
+\begin{aligned}|\overrightarrow{OX}| & =|−2|=2\end{aligned}
 
 
 
@@ -37,7 +37,7 @@ $$
 
 
 
-\begin{aligned}|\overset{𝑋𝐴}{}| & =|\,4\,|=4.\end{aligned}
+\begin{aligned}|\overrightarrow{XA}| & =|\,4\,|=4.\end{aligned}
 
 
 
@@ -49,7 +49,7 @@ $$
 
 
 
-\begin{aligned}|\,𝐚\,| & =\sqrt{|\overset{𝑂𝑋}{}|^{2}+|\overset{𝑋𝐴}{}|^{2}} \\ & =\sqrt{2^{2}+4^{2}} \\ & =2\sqrt{5}.\end{aligned}
+\begin{aligned}|\,𝐚\,| & =\sqrt{|\overrightarrow{OX}|^{2}+|\overrightarrow{XA}|^{2}} \\ & =\sqrt{2^{2}+4^{2}} \\ & =2\sqrt{5}.\end{aligned}
 
 
 
@@ -111,7 +111,7 @@ $$
 
 
 
-\begin{aligned}|\,𝐚\,| & =\sqrt{𝑎_{2𝑥}+𝑎_{2𝑦}} \\ & =\sqrt{(−4)^{2}+(6)^{2}} \\ & =\sqrt{16+36} \\ & =2\sqrt{13}.\end{aligned}
+\begin{aligned}|\,𝐚\,| & =\sqrt{a_{x}^{2}+a_{y}^{2}} \\ & =\sqrt{(−4)^{2}+(6)^{2}} \\ & =\sqrt{16+36} \\ & =2\sqrt{13}.\end{aligned}
 
 
 
@@ -133,7 +133,7 @@ $$
 
 
 
-\begin{aligned} & \overset{𝑂𝐴}{}=𝐚=𝐢+3𝐣, \\ & \overset{𝑂𝐵}{}=𝐛=2𝐢−2𝐣.\end{aligned}
+\begin{aligned} & \overrightarrow{OA}=𝐚=𝐢+3𝐣, \\ & \overrightarrow{OB}=𝐛=2𝐢−2𝐣.\end{aligned}
 
 
 
@@ -145,7 +145,7 @@ $$
 
 
 
-\begin{aligned}\overset{𝐴𝐵}{} & =\overset{𝑂𝐵}{}−\overset{𝑂𝐴}{} \\ & =𝐛−𝐚 \\ & =(2𝐢−2𝐣)−(𝐢+3𝐣) \\ & =𝐢−5𝐣\end{aligned}
+\begin{aligned}\overrightarrow{AB} & =\overrightarrow{OB}−\overrightarrow{OA} \\ & =𝐛−𝐚 \\ & =(2𝐢−2𝐣)−(𝐢+3𝐣) \\ & =𝐢−5𝐣\end{aligned}
 
 
 
@@ -157,7 +157,7 @@ $$
 
 
 
-\begin{aligned}|\overset{𝐴𝐵}{}| & =\sqrt{1^{2}+(−5)^{2}} \\ & =\sqrt{1+25} \\ & =\sqrt{26}.\end{aligned}
+\begin{aligned}|\overrightarrow{AB}| & =\sqrt{1^{2}+(−5)^{2}} \\ & =\sqrt{1+25} \\ & =\sqrt{26}.\end{aligned}
 
 
 

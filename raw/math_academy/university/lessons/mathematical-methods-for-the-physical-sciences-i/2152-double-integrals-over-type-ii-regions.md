@@ -46,7 +46,7 @@ Now, we can express the integral as follows:
 $$
 
 
-\begin{aligned}\underset{𝐷}{∬}(𝑥+2𝑦)\,d𝐴 & =\underset{\underset{(lower limit)}{∫}}{\overset{}{(upper limit)}}\underset{\underset{(left function)}{∫}}{\overset{}{(right function)}}(𝑥+2𝑦) d𝑥 d𝑦 \\ & =∫_{10}[∫_{𝑒^{𝑦}0}^{}(𝑥+2𝑦) d𝑥] d𝑦\end{aligned}
+\begin{aligned}\underset{𝐷}{∬}(𝑥+2𝑦)\,d𝐴 & =\int_{(lower limit)}^{(upper limit)}\int_{(left function)}^{(right function)}(𝑥+2𝑦) d𝑥 d𝑦 \\ & =\int_{0}^{1}[\int_{0}^{e^{y}}(𝑥+2𝑦) d𝑥] d𝑦\end{aligned}
 
 
 $$
@@ -96,7 +96,7 @@ Therefore, we can express the integral as follows:
 $$
 
 
-\begin{aligned}\underset{𝐷}{∬}(𝑥^{2}𝑦+𝑥𝑦^{2})\,d𝐴 & =∫_{10}∫_{𝑦^{2}+21−𝑦}^{}(𝑥^{2}𝑦+𝑥𝑦^{2})\,d𝑥\,d𝑦\end{aligned}
+\begin{aligned}\underset{𝐷}{∬}(𝑥^{2}𝑦+𝑥𝑦^{2})\,d𝐴 & =\int_{0}^{1}\int_{1-y}^{y^{2}+2}(𝑥^{2}𝑦+𝑥𝑦^{2})\,d𝑥\,d𝑦\end{aligned}
 
 
 $$
@@ -146,7 +146,7 @@ Therefore, we can express the integral as follows:
 $$
 
 
-\begin{aligned}\underset{𝐷}{∬}𝑓(𝑥,𝑦)\,d𝐴 & =∫_{31}∫_{\sqrt{𝑦}(3−𝑦)/2}^{}𝑓(𝑥,𝑦)\,d𝑥\,d𝑦\end{aligned}
+\begin{aligned}\underset{𝐷}{∬}𝑓(𝑥,𝑦)\,d𝐴 & =\int_{1}^{3}\int_{(3-y)/2}^{\sqrt{y}}𝑓(𝑥,𝑦)\,d𝑥\,d𝑦\end{aligned}
 
 
 $$
@@ -182,7 +182,7 @@ First, we evaluate the inner integral by integrating with respect to $x$, treati
 $$
 
 
-\begin{aligned}∫_{10}[∫_{𝑒^{𝑦}0}^{}(𝑥+2) d𝑥]d𝑦 & =∫_{10}[\frac{𝑥^{2}}{2}+2𝑥]_{𝑒^{𝑦}0}^{} d𝑦 \\ & =∫_{10}(\frac{𝑒^{2𝑦}}{2}+2𝑒^{𝑦}) d𝑦\end{aligned}
+\begin{aligned}\int_{0}^{1}[\int_{0}^{e^{y}}(𝑥+2) d𝑥]d𝑦 & =\int_{0}^{1}[\frac{𝑥^{2}}{2}+2𝑥]_{0}^{e^{y}} d𝑦 \\ & =\int_{0}^{1}(\frac{𝑒^{2𝑦}}{2}+2𝑒^{𝑦}) d𝑦\end{aligned}
 
 
 $$
@@ -192,7 +192,7 @@ Then, we integrate with respect to $y\mathbin{:}$
 $$
 
 
-\begin{aligned}∫_{10}(\frac{𝑒^{2𝑦}}{2}+2𝑒^{𝑦}) d𝑦 & =[\frac{𝑒^{2𝑦}}{4}+2𝑒^{𝑦}]_{10} \\ & =\frac{𝑒^{2}}{4}+2𝑒−(\frac{𝑒^{0}}{4}+2𝑒^{0}) \\ & =\frac{1}{4}(𝑒^{2}+8𝑒−9)\end{aligned}
+\begin{aligned}\int_{0}^{1}(\frac{𝑒^{2𝑦}}{2}+2𝑒^{𝑦}) d𝑦 & =[\frac{𝑒^{2𝑦}}{4}+2𝑒^{𝑦}]_{0}^{1} \\ & =\frac{𝑒^{2}}{4}+2𝑒−(\frac{𝑒^{0}}{4}+2𝑒^{0}) \\ & =\frac{1}{4}(𝑒^{2}+8𝑒−9)\end{aligned}
 
 
 $$
@@ -212,7 +212,7 @@ First, we evaluate the inner integral by integrating with respect to $x$, treati
 $$
 
 
-\begin{aligned}∫_{\sqrt{2𝜋}\sqrt{𝜋}}^{}∫_{𝑦^{2}0}^{}\frac{sin⁡𝑦^{2}}{𝑦}\,d𝑥\,d𝑦 & =∫_{\sqrt{2𝜋}\sqrt{𝜋}}^{}\frac{sin⁡𝑦^{2}}{𝑦}[∫_{𝑦^{2}0}^{}d𝑥]\,d𝑦 \\ & =∫_{\sqrt{2𝜋}\sqrt{𝜋}}^{}\frac{sin⁡𝑦^{2}}{𝑦}[𝑥]_{𝑦^{2}0}^{}\,d𝑦 \\ & =∫_{\sqrt{2𝜋}\sqrt{𝜋}}^{}\frac{sin⁡𝑦^{2}}{𝑦}(𝑦^{2}−0)\,d𝑦 \\ & =∫_{\sqrt{2𝜋}\sqrt{𝜋}}^{}𝑦\,sin⁡𝑦^{2}\,d𝑦\end{aligned}
+\begin{aligned}\int_{\sqrt{\pi }}^{\sqrt{2\pi }}\int_{0}^{y^{2}}\frac{sin⁡𝑦^{2}}{𝑦}\,d𝑥\,d𝑦 & =\int_{\sqrt{\pi }}^{\sqrt{2\pi }}\frac{sin⁡𝑦^{2}}{𝑦}[\int_{0}^{y^{2}}d𝑥]\,d𝑦 \\ & =\int_{\sqrt{\pi }}^{\sqrt{2\pi }}\frac{sin⁡𝑦^{2}}{𝑦}[𝑥]_{0}^{y^{2}}\,d𝑦 \\ & =\int_{\sqrt{\pi }}^{\sqrt{2\pi }}\frac{sin⁡𝑦^{2}}{𝑦}(𝑦^{2}−0)\,d𝑦 \\ & =\int_{\sqrt{\pi }}^{\sqrt{2\pi }}𝑦\,sin⁡𝑦^{2}\,d𝑦\end{aligned}
 
 
 $$
@@ -222,7 +222,7 @@ Then, we integrate with respect to $y\mathbin{:}$
 $$
 
 
-\begin{aligned}∫_{\sqrt{2𝜋}\sqrt{𝜋}}^{}𝑦sin⁡𝑦^{2}\,d𝑦 & =[−\frac{1}{2}cos⁡𝑦^{2}]_{\sqrt{2𝜋}\sqrt{𝜋}}^{} \\ & =−\frac{1}{2}(cos⁡2𝜋−cos⁡𝜋) \\ & =−1\end{aligned}
+\begin{aligned}\int_{\sqrt{\pi }}^{\sqrt{2\pi }}𝑦sin⁡𝑦^{2}\,d𝑦 & =[−\frac{1}{2}cos⁡𝑦^{2}]_{\sqrt{\pi }}^{\sqrt{2\pi }} \\ & =−\frac{1}{2}(cos⁡2𝜋−cos⁡𝜋) \\ & =−1\end{aligned}
 
 
 $$
@@ -280,7 +280,7 @@ First, we evaluate the inner integral by integrating with respect to $x$, treati
 $$
 
 
-\begin{aligned}∫_{2−1}∫_{\sqrt{4−𝑦^{2}}0}^{}\,𝑥𝑦^{2}\,d𝑥\,d𝑦 & =∫_{2−1}𝑦^{2}[∫_{\sqrt{4−𝑦^{2}}0}^{}𝑥\,d𝑥]\,d𝑦 \\ & =∫_{2−1}𝑦^{2}[\frac{𝑥^{2}}{2}]_{\sqrt{4−𝑦^{2}}0}^{}\,d𝑦 \\ & =∫_{2−1}\frac{𝑦^{2}}{2}(4−𝑦^{2}−0)\,d𝑦 \\ & =∫_{2−1}(2𝑦^{2}−\frac{𝑦^{4}}{2})\,d𝑦\end{aligned}
+\begin{aligned}\int_{-1}^{2}\int_{0}^{\sqrt{4-y^{2}}}\,𝑥𝑦^{2}\,d𝑥\,d𝑦 & =\int_{-1}^{2}𝑦^{2}[\int_{0}^{\sqrt{4-y^{2}}}𝑥\,d𝑥]\,d𝑦 \\ & =\int_{-1}^{2}𝑦^{2}[\frac{𝑥^{2}}{2}]_{0}^{\sqrt{4-y^{2}}}\,d𝑦 \\ & =\int_{-1}^{2}\frac{𝑦^{2}}{2}(4−𝑦^{2}−0)\,d𝑦 \\ & =\int_{-1}^{2}(2𝑦^{2}−\frac{𝑦^{4}}{2})\,d𝑦\end{aligned}
 
 
 $$
@@ -290,7 +290,7 @@ Then, we integrate with respect to $y\mathbin{:}$
 $$
 
 
-\begin{aligned}∫_{2−1}(2𝑦^{2}−\frac{𝑦^{4}}{2})\,d𝑦 & =[\frac{2}{3}𝑦^{3}−\frac{𝑦^{5}}{10}]_{2−1} \\ & =(\frac{16}{3}−\frac{32}{10})−(−\frac{2}{3}+\frac{1}{10}) \\ & =\frac{27}{10}\end{aligned}
+\begin{aligned}\int_{-1}^{2}(2𝑦^{2}−\frac{𝑦^{4}}{2})\,d𝑦 & =[\frac{2}{3}𝑦^{3}−\frac{𝑦^{5}}{10}]_{-1}^{2} \\ & =(\frac{16}{3}−\frac{32}{10})−(−\frac{2}{3}+\frac{1}{10}) \\ & =\frac{27}{10}\end{aligned}
 
 
 $$

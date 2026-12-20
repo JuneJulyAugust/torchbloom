@@ -79,9 +79,9 @@ $$
 
 With that in mind, let's examine our numbers in turn.
 
-- The number is ** written in expanded form because the first term ($3,010$) is a mix of "thousands" and "tens."
+- The number is **not** written in expanded form because the first term ($3,010$) is a mix of "thousands" and "tens."
 
-- The number is ** written in expanded form because the second term ($110$) is a mix of "hundreds" and "tens."
+- The number is **not** written in expanded form because the second term ($110$) is a mix of "hundreds" and "tens."
 
 - The number is written in expanded form because
 
@@ -113,7 +113,7 @@ With that in mind, let's examine our numbers in turn.
 
 - The number is written in expanded form because
 
-- The number is ** written in expanded form because the first term ($110$) is a mix of "hundreds" and "tens."
+- The number is **not** written in expanded form because the first term ($110$) is a mix of "hundreds" and "tens."
 
 - The number is written in expanded form because
 

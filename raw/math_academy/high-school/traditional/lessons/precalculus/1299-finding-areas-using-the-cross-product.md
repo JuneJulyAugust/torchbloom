@@ -88,7 +88,7 @@ $$
 
 
 
-\begin{aligned}\overset{𝐴𝐵}{} & =𝐛−𝐚 \\ & =(−2𝐢+𝐤)−(𝐢−2𝐤) \\ & =−3𝐢+3𝐤 \\ & =⟨−3,0,3⟩ \\ \overset{𝐴𝐶}{} & =𝐜−𝐚 \\ & =(𝐢+𝐣−𝐤)−(𝐢−2𝐤) \\ & =𝐣+𝐤 \\ & =⟨0,1,1⟩\end{aligned}
+\begin{aligned}\overrightarrow{AB} & =𝐛−𝐚 \\ & =(−2𝐢+𝐤)−(𝐢−2𝐤) \\ & =−3𝐢+3𝐤 \\ & =⟨−3,0,3⟩ \\ \overrightarrow{AC} & =𝐜−𝐚 \\ & =(𝐢+𝐣−𝐤)−(𝐢−2𝐤) \\ & =𝐣+𝐤 \\ & =⟨0,1,1⟩\end{aligned}
 
 
 
@@ -100,7 +100,7 @@ $$
 
 
 
-\begin{aligned}\overset{𝐴𝐵}{}×\overset{𝐴𝐶}{} & =\begin{matrix}𝐢 & 𝐣 & 𝐤 \\ −3 & 0 & 3 \\ 0 & 1 & 1\end{matrix} \\ & =\begin{matrix}0 & 3 \\ 1 & 1\end{matrix}𝐢−\begin{matrix}−3 & 3 \\ 0 & 1\end{matrix}𝐣+\begin{matrix}−3 & 0 \\ 0 & 1\end{matrix}𝐤 \\ & =(0⋅1−3⋅1)𝐢−(−3⋅1−3⋅0)𝐣+(−3⋅1−0⋅0)𝐤 \\ & =−3𝐢+3𝐣−3𝐤 \\ & =⟨−3,3,−3⟩.\end{aligned}
+\begin{aligned}\overrightarrow{AB}×\overrightarrow{AC} & =\begin{matrix}𝐢 & 𝐣 & 𝐤 \\ −3 & 0 & 3 \\ 0 & 1 & 1\end{matrix} \\ & =\begin{matrix}0 & 3 \\ 1 & 1\end{matrix}𝐢−\begin{matrix}−3 & 3 \\ 0 & 1\end{matrix}𝐣+\begin{matrix}−3 & 0 \\ 0 & 1\end{matrix}𝐤 \\ & =(0⋅1−3⋅1)𝐢−(−3⋅1−3⋅0)𝐣+(−3⋅1−0⋅0)𝐤 \\ & =−3𝐢+3𝐣−3𝐤 \\ & =⟨−3,3,−3⟩.\end{aligned}
 
 
 
@@ -112,7 +112,7 @@ $$
 
 
 
-\begin{aligned}𝐴 & =|\overset{𝐴𝐵}{}×\overset{𝐴𝐶}{}| \\ & =\sqrt{(−3)^{2}+3^{2}+(−3)^{2}} \\ & =3\sqrt{3}.\end{aligned}
+\begin{aligned}𝐴 & =|\overrightarrow{AB}×\overrightarrow{AC}| \\ & =\sqrt{(−3)^{2}+3^{2}+(−3)^{2}} \\ & =3\sqrt{3}.\end{aligned}
 
 
 
@@ -170,7 +170,7 @@ $$
 
 
 
-\begin{aligned}\overset{𝐴𝐵}{} & =𝐛−𝐚 \\ & =(𝐢+𝐣+2𝐤)−(−𝐢+𝐣) \\ & =2𝐢+2𝐤 \\ & =⟨2,0,2⟩ \\ \overset{𝐴𝐶}{} & =𝐜−𝐚 \\ & =(𝐢−𝐣+𝐤)−(−𝐢+𝐣) \\ & =2𝐢−2𝐣+𝐤 \\ & =⟨2,−2,1⟩\end{aligned}
+\begin{aligned}\overrightarrow{AB} & =𝐛−𝐚 \\ & =(𝐢+𝐣+2𝐤)−(−𝐢+𝐣) \\ & =2𝐢+2𝐤 \\ & =⟨2,0,2⟩ \\ \overrightarrow{AC} & =𝐜−𝐚 \\ & =(𝐢−𝐣+𝐤)−(−𝐢+𝐣) \\ & =2𝐢−2𝐣+𝐤 \\ & =⟨2,−2,1⟩\end{aligned}
 
 
 
@@ -182,7 +182,7 @@ $$
 
 
 
-\begin{aligned}\overset{𝐴𝐵}{}×\overset{𝐴𝐶}{} & =\begin{matrix}𝐢 & 𝐣 & 𝐤 \\ 2 & 0 & 2 \\ 2 & −2 & 1\end{matrix} \\ & =\begin{matrix}0 & 2 \\ −2 & 1\end{matrix}𝐢−\begin{matrix}2 & 2 \\ 2 & 1\end{matrix}𝐣+\begin{matrix}2 & 0 \\ 2 & −2\end{matrix}𝐤 \\ & =(0⋅1−2⋅(−2))𝐢−(2⋅1−2⋅2)𝐣+(2⋅(−2)−0⋅2)𝐤 \\ & =4𝐢+2𝐣−4𝐤 \\ & =⟨4,2,−4⟩.\end{aligned}
+\begin{aligned}\overrightarrow{AB}×\overrightarrow{AC} & =\begin{matrix}𝐢 & 𝐣 & 𝐤 \\ 2 & 0 & 2 \\ 2 & −2 & 1\end{matrix} \\ & =\begin{matrix}0 & 2 \\ −2 & 1\end{matrix}𝐢−\begin{matrix}2 & 2 \\ 2 & 1\end{matrix}𝐣+\begin{matrix}2 & 0 \\ 2 & −2\end{matrix}𝐤 \\ & =(0⋅1−2⋅(−2))𝐢−(2⋅1−2⋅2)𝐣+(2⋅(−2)−0⋅2)𝐤 \\ & =4𝐢+2𝐣−4𝐤 \\ & =⟨4,2,−4⟩.\end{aligned}
 
 
 
@@ -194,7 +194,7 @@ $$
 
 
 
-\begin{aligned}𝐴 & =|\overset{𝐴𝐵}{}×\overset{𝐴𝐶}{}| \\ & =\sqrt{4^{2}+2^{2}+(−4)^{2}} \\ & =\sqrt{36} \\ & =6.\end{aligned}
+\begin{aligned}𝐴 & =|\overrightarrow{AB}×\overrightarrow{AC}| \\ & =\sqrt{4^{2}+2^{2}+(−4)^{2}} \\ & =\sqrt{36} \\ & =6.\end{aligned}
 
 
 
@@ -218,7 +218,7 @@ $$
 
 
 
-\begin{aligned}𝐴𝐵 & =|\overset{𝐴𝐵}{}| \\ & =\sqrt{2^{2}+0^{2}+2^{2}} \\ & =\sqrt{8} \\ & =2\sqrt{2}\end{aligned}
+\begin{aligned}𝐴𝐵 & =|\overrightarrow{AB}| \\ & =\sqrt{2^{2}+0^{2}+2^{2}} \\ & =\sqrt{8} \\ & =2\sqrt{2}\end{aligned}
 
 
 

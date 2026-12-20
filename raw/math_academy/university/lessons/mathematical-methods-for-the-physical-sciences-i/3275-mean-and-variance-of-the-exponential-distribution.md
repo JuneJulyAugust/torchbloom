@@ -88,7 +88,7 @@ Finally, applying the by-parts formula, we get
 $$
 
 
-\begin{aligned}E[𝑋] & =∫_{∞0}𝜆𝑥𝑒^{−𝜆𝑥}\,d𝑥 \\ & =[−𝑥𝑒^{−𝜆𝑥}]_{∞0}+∫_{∞0}𝑒^{−𝜆𝑥}\,d𝑥 \\ & =[−𝑥𝑒^{−𝜆𝑥}]_{∞0}−[\frac{𝑒^{−𝜆𝑥}}{𝜆}]_{∞0} \\ & =\frac{1}{𝜆}.\end{aligned}
+\begin{aligned}E[𝑋] & =\int_{0}^{\infty}𝜆𝑥𝑒^{−𝜆𝑥}\,d𝑥 \\ & =[−𝑥𝑒^{−𝜆𝑥}]_{0}^{\infty}+\int_{0}^{\infty}𝑒^{−𝜆𝑥}\,d𝑥 \\ & =[−𝑥𝑒^{−𝜆𝑥}]_{0}^{\infty}−[\frac{𝑒^{−𝜆𝑥}}{𝜆}]_{0}^{\infty} \\ & =\frac{1}{𝜆}.\end{aligned}
 
 
 $$
@@ -228,7 +228,7 @@ Applying the by-parts formula, we get
 $$
 
 
-\begin{aligned}E[𝑋^{2}] & =∫_{∞0}𝜆𝑥^{2}𝑒^{−𝜆𝑥}\,d𝑥 \\ & =[−𝑥^{2}𝑒^{−𝜆𝑥}]_{∞0}+2∫_{∞0}𝑥𝑒^{−𝜆𝑥} \\ & =0+2∫_{∞0}𝑥𝑒^{−𝜆𝑥} \\ & =2∫_{∞0}𝑥𝑒^{−𝜆𝑥}.\end{aligned}
+\begin{aligned}E[𝑋^{2}] & =\int_{0}^{\infty}𝜆𝑥^{2}𝑒^{−𝜆𝑥}\,d𝑥 \\ & =[−𝑥^{2}𝑒^{−𝜆𝑥}]_{0}^{\infty}+2\int_{0}^{\infty}𝑥𝑒^{−𝜆𝑥} \\ & =0+2\int_{0}^{\infty}𝑥𝑒^{−𝜆𝑥} \\ & =2\int_{0}^{\infty}𝑥𝑒^{−𝜆𝑥}.\end{aligned}
 
 
 $$
@@ -238,7 +238,7 @@ Notice that we can express this integral in terms of $\textrm E[X]$ (and therefo
 $$
 
 
-\begin{aligned}E[𝑋^{2}] & =2∫_{∞0}𝑥𝑒^{−𝜆𝑥} \\ & =\frac{2}{𝜆}∫_{∞0}𝜆𝑥𝑒^{−𝜆𝑥} \\ & =\frac{2}{𝜆}⋅E[𝑋] \\ & =\frac{2}{𝜆}⋅\frac{1}{𝜆} \\ & =\frac{2}{𝜆^{2}}\end{aligned}
+\begin{aligned}E[𝑋^{2}] & =2\int_{0}^{\infty}𝑥𝑒^{−𝜆𝑥} \\ & =\frac{2}{𝜆}\int_{0}^{\infty}𝜆𝑥𝑒^{−𝜆𝑥} \\ & =\frac{2}{𝜆}⋅E[𝑋] \\ & =\frac{2}{𝜆}⋅\frac{1}{𝜆} \\ & =\frac{2}{𝜆^{2}}\end{aligned}
 
 
 $$

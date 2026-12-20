@@ -70,7 +70,7 @@ Notice that the columns of $P$ form a basis of $\mathbb{R}^2$ that generates the
 $$
 
 
-\begin{aligned}𝐯_{2}\overset{}{𝐴−2𝐼\,}𝐯_{1}\overset{}{𝐴−2𝐼\,}𝟎\end{aligned}
+\begin{aligned}𝐯_{2}\xrightarrow{A-2I}𝐯_{1}\xrightarrow{A-2I}𝟎\end{aligned}
 
 
 $$
@@ -114,7 +114,7 @@ Therefore, the columns of $P$ form the following chain:
 $$
 
 
-\begin{aligned}𝐽_{2}(1) & : & 𝐯_{2}\overset{}{𝐴−1𝐼\,}𝐯_{1}\overset{}{𝐴−1𝐼\,}𝟎 & \end{aligned}
+\begin{aligned}𝐽_{2}(1) & : & 𝐯_{2}\xrightarrow{A-1I}𝐯_{1}\xrightarrow{A-1I}𝟎 & \end{aligned}
 
 
 $$
@@ -156,7 +156,7 @@ Therefore, we can write
 $$
 
 
-\begin{aligned}[\begin{matrix}1 \\ 0\end{matrix}]\overset{}{𝐴−1𝐼\,}[\begin{matrix}2 \\ 1\end{matrix}]\overset{}{𝐴−1𝐼\,}𝟎.\end{aligned}
+\begin{aligned}[\begin{matrix}1 \\ 0\end{matrix}]\xrightarrow{A-1I}[\begin{matrix}2 \\ 1\end{matrix}]\xrightarrow{A-1I}𝟎.\end{aligned}
 
 
 $$

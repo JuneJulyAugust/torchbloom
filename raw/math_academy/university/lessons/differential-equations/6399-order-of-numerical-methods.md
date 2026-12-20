@@ -475,7 +475,7 @@ With $\tau_n = \mathcal O\!\left((\Delta x)^{p+1}\right)$ for each $n=1,\ldots,N
 $$
 
 
-\begin{aligned}𝑒(Δ𝑥) & =\underset{\underset{𝑛=1}{∑}}{\overset{}{𝑁}}O\,((Δ𝑥)^{𝑝+1}) \\ & =𝑁⋅O\,((Δ𝑥)^{𝑝+1}) \\ & =O\,(\frac{1}{Δ𝑥})⋅O\,((Δ𝑥)^{𝑝+1}) \\ & =O\,((Δ𝑥)^{𝑝}).\end{aligned}
+\begin{aligned}𝑒(Δ𝑥) & =\sum_{n=1}^{N}O\,((Δ𝑥)^{𝑝+1}) \\ & =𝑁⋅O\,((Δ𝑥)^{𝑝+1}) \\ & =O\,(\frac{1}{Δ𝑥})⋅O\,((Δ𝑥)^{𝑝+1}) \\ & =O\,((Δ𝑥)^{𝑝}).\end{aligned}
 
 
 $$

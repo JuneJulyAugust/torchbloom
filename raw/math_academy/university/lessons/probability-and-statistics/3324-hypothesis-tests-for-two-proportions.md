@@ -99,7 +99,7 @@ which gives
 $$
 
 
-\begin{aligned}Var[\overset{\,𝑝}{ˆ}_{1}−\overset{\,𝑝}{ˆ}_{2}] & =\frac{𝑝(1−𝑝)}{𝑛_{1}}+\frac{𝑝(1−𝑝)}{𝑛_{2}}\end{aligned}
+\begin{aligned}Var[\hat{\,p}_{1}−\hat{\,p}_{2}] & =\frac{𝑝(1−𝑝)}{𝑛_{1}}+\frac{𝑝(1−𝑝)}{𝑛_{2}}\end{aligned}
 
 
 $$
@@ -109,7 +109,7 @@ which simplifies to
 $$
 
 
-\begin{aligned}Var[\overset{\,𝑝}{ˆ}_{1}−\overset{\,𝑝}{ˆ}_{2}] & =𝑝(1−𝑝)(\frac{1}{𝑛_{1}}+\frac{1}{𝑛_{2}}).\end{aligned}
+\begin{aligned}Var[\hat{\,p}_{1}−\hat{\,p}_{2}] & =𝑝(1−𝑝)(\frac{1}{𝑛_{1}}+\frac{1}{𝑛_{2}}).\end{aligned}
 
 
 $$
@@ -219,7 +219,7 @@ Assuming the null hypothesis, i.e., $p_1-p_2=0,$ we compute the test statistic:
 $$
 
 
-\begin{aligned}𝑧 & =\frac{(\overset{\,𝑝}{ˆ}_{1}−\overset{\,𝑝}{ˆ}_{2})−(𝑝_{1}−𝑝_{2})}{\sqrt{\overset{𝑝}{–}(1−\overset{𝑝}{–})(\frac{1}{𝑛_{1}}+\frac{1}{𝑛_{2}})}|} \\ & =\frac{(\frac{2}{5}−\frac{1}{5})−(0)}{5} \\ & ≈2.673\end{aligned}
+\begin{aligned}𝑧 & =\frac{(\hat{\,p}_{1}−\hat{\,p}_{2})−(𝑝_{1}−𝑝_{2})}{\sqrt{\overline{p}(1−\overline{p})(\frac{1}{𝑛_{1}}+\frac{1}{𝑛_{2}})}|} \\ & =\frac{(\frac{2}{5}−\frac{1}{5})−(0)}{5} \\ & ≈2.673\end{aligned}
 
 
 $$
@@ -315,7 +315,7 @@ Assuming the null hypothesis, i.e., $p_1-p_2=0,$ we compute the test statistic:
 $$
 
 
-\begin{aligned}𝑧 & =\frac{(\overset{\,𝑝}{ˆ}_{1}−\overset{\,𝑝}{ˆ}_{2})−(𝑝_{1}−𝑝_{2})}{\sqrt{\overset{𝑝}{–}(1−\overset{𝑝}{–})(\frac{1}{𝑛_{1}}+\frac{1}{𝑛_{2}})}|} \\ & =\frac{(\frac{1}{5}−\frac{2}{7})−(0)}{5} \\ & ≈−1.264\end{aligned}
+\begin{aligned}𝑧 & =\frac{(\hat{\,p}_{1}−\hat{\,p}_{2})−(𝑝_{1}−𝑝_{2})}{\sqrt{\overline{p}(1−\overline{p})(\frac{1}{𝑛_{1}}+\frac{1}{𝑛_{2}})}|} \\ & =\frac{(\frac{1}{5}−\frac{2}{7})−(0)}{5} \\ & ≈−1.264\end{aligned}
 
 
 $$
@@ -405,7 +405,7 @@ Assuming the null hypothesis, i.e., $p_1-p_2=0,$ we compute the test statistic:
 $$
 
 
-\begin{aligned}𝑧 & =\frac{(\overset{\,𝑝}{ˆ}_{1}−\overset{\,𝑝}{ˆ}_{2})−(𝑝_{1}−𝑝_{2})}{\sqrt{\overset{𝑝}{–}(1−\overset{𝑝}{–})(\frac{1}{𝑛_{1}}+\frac{1}{𝑛_{2}})}|} \\ & =\frac{(0.8−0.9)−(0)}{\sqrt{\frac{64}{75}(1−\frac{64}{75})(\frac{1}{70}+\frac{1}{80})}|} \\ & ≈−1.727\end{aligned}
+\begin{aligned}𝑧 & =\frac{(\hat{\,p}_{1}−\hat{\,p}_{2})−(𝑝_{1}−𝑝_{2})}{\sqrt{\overline{p}(1−\overline{p})(\frac{1}{𝑛_{1}}+\frac{1}{𝑛_{2}})}|} \\ & =\frac{(0.8−0.9)−(0)}{\sqrt{\frac{64}{75}(1−\frac{64}{75})(\frac{1}{70}+\frac{1}{80})}|} \\ & ≈−1.727\end{aligned}
 
 
 $$
@@ -501,7 +501,7 @@ Assuming the null hypothesis, i.e., $p_1-p_2=0,$ we compute the test statistic:
 $$
 
 
-\begin{aligned}𝑧 & =\frac{(\overset{\,𝑝}{ˆ}_{1}−\overset{\,𝑝}{ˆ}_{2})−(𝑝_{1}−𝑝_{2})}{\sqrt{\overset{𝑝}{–}(1−\overset{𝑝}{–})(\frac{1}{𝑛_{1}}+\frac{1}{𝑛_{2}})}|} \\ & =\frac{(\frac{2}{3}−\frac{3}{5})−(0)}{3} \\ & ≈2.289\end{aligned}
+\begin{aligned}𝑧 & =\frac{(\hat{\,p}_{1}−\hat{\,p}_{2})−(𝑝_{1}−𝑝_{2})}{\sqrt{\overline{p}(1−\overline{p})(\frac{1}{𝑛_{1}}+\frac{1}{𝑛_{2}})}|} \\ & =\frac{(\frac{2}{3}−\frac{3}{5})−(0)}{3} \\ & ≈2.289\end{aligned}
 
 
 $$

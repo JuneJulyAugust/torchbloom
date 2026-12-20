@@ -44,7 +44,7 @@ Let $\mathbf{v} \in V$ and $[\begin{aligned}2 \\ 2\end{aligned}]$ Then we can ea
 $$
 
 
-\begin{aligned}[\,𝐯\,]_{C} & =\overset{[\begin{matrix}−1 & 2 \\ 2 & 1\end{matrix}]}{}}{𝑃_{B→C}}⋅\overset{[\begin{matrix}2 \\ 2\end{matrix}]}{}}{[𝐯]_{B}} \\ & =[\begin{matrix}2 \\ 6\end{matrix}]\end{aligned}
+\begin{aligned}[\,𝐯\,]_{C} & =\overset{[\begin{matrix}−1 & 2 \\ 2 & 1\end{matrix}]}{𝑃_{B→C}}⋅\overset{[\begin{matrix}2 \\ 2\end{matrix}]}{[𝐯]_{B}} \\ & =[\begin{matrix}2 \\ 6\end{matrix}]\end{aligned}
 
 
 $$

@@ -53,7 +53,7 @@ Finally, we can express the volume as the following integral:
 $$
 
 
-\begin{aligned}𝑉 & =𝜋∫_{31}(\sqrt{𝑥}−1)^{2}\,d𝑥.\end{aligned}
+\begin{aligned}𝑉 & =𝜋\int_{1}^{3}(\sqrt{𝑥}−1)^{2}\,d𝑥.\end{aligned}
 
 
 $$
@@ -76,16 +76,16 @@ To determine which is the lower function and which is the upper, let's draw our 
 
 The vertical arrow
 
-- ** the region through the lower function $y=1,$ and
+- **enters** the region through the lower function $y=1,$ and
 
-- ** through the upper function $y=\dfrac 3 2x+\dfrac 1 2.$
+- **exits** through the upper function $y=\dfrac 3 2x+\dfrac 1 2.$
 
 Therefore, the integral that gives our volume is
 
 $$
 
 
-\begin{aligned}𝑉 & =𝜋∫_{31}[\,(upper function)−(lower function)\,]^{2}\,d𝑥 \\ & =𝜋∫_{31}[\,(\frac{3}{2}𝑥+\frac{1}{2})−(1)\,]^{2}\,d𝑥 \\ & =𝜋∫_{31}(\frac{3}{2}𝑥−\frac{1}{2})^{2}\,d𝑥.\end{aligned}
+\begin{aligned}𝑉 & =𝜋\int_{1}^{3}[\,(upper function)−(lower function)\,]^{2}\,d𝑥 \\ & =𝜋\int_{1}^{3}[\,(\frac{3}{2}𝑥+\frac{1}{2})−(1)\,]^{2}\,d𝑥 \\ & =𝜋\int_{1}^{3}(\frac{3}{2}𝑥−\frac{1}{2})^{2}\,d𝑥.\end{aligned}
 
 
 $$
@@ -108,9 +108,9 @@ To determine which is the lower function and which is the upper, let's draw our 
 
 The vertical arrow
 
-- ** the region through the lower function $y=-1,$ and
+- **enters** the region through the lower function $y=-1,$ and
 
-- ** through the upper function $y=x^2.$
+- **exits** through the upper function $y=x^2.$
 
 Therefore, the integral that gives our volume is
 
@@ -200,16 +200,16 @@ To determine which is the left and which is the right function, let's draw our h
 
 The horizontal arrow
 
-- ** the region through the left function $x=1,$ and
+- **enters** the region through the left function $x=1,$ and
 
-- ** through the right function $x=y^3+1.$
+- **exits** through the right function $x=y^3+1.$
 
 Therefore, the integral that gives our volume is
 
 $$
 
 
-\begin{aligned}𝑉 & =𝜋∫_{10}[\,(right function)−(left function)\,]^{2}\,d𝑦 \\ & =𝜋∫_{10}[\,(𝑦^{3}+1)−(1)\,]^{2}\,d𝑦 \\ & =𝜋∫_{10}(𝑦^{3})^{2}d𝑦 \\ & =𝜋∫_{10}𝑦^{6}d𝑦.\end{aligned}
+\begin{aligned}𝑉 & =𝜋\int_{0}^{1}[\,(right function)−(left function)\,]^{2}\,d𝑦 \\ & =𝜋\int_{0}^{1}[\,(𝑦^{3}+1)−(1)\,]^{2}\,d𝑦 \\ & =𝜋\int_{0}^{1}(𝑦^{3})^{2}d𝑦 \\ & =𝜋\int_{0}^{1}𝑦^{6}d𝑦.\end{aligned}
 
 
 $$
@@ -242,16 +242,16 @@ To determine which is the left and which is the right function, let's draw our h
 
 The horizontal arrow
 
-- ** the region through the left function $x=\sqrt{y},$ and
+- **enters** the region through the left function $x=\sqrt{y},$ and
 
-- ** through the right function $x=2.$
+- **exits** through the right function $x=2.$
 
 Therefore, the integral that gives our volume is
 
 $$
 
 
-\begin{aligned}𝑉 & =𝜋∫_{40}[\,(right function)−(left function)\,]^{2}\,d𝑦 \\ & =𝜋∫_{40}[\,(2)−(\sqrt{𝑦})\,]^{2}\,d𝑦 \\ & =𝜋∫_{40}[2−\sqrt{𝑦}]^{2}d𝑦 \\ & =𝜋∫_{40}(4−4\sqrt{𝑦}+𝑦)d𝑦 \\ & =𝜋[4𝑦−\frac{8}{3}𝑦^{3/2}+\frac{𝑦^{2}}{2}]_{40} \\ & =𝜋[(4(4)−\frac{8}{3}(4)^{3/2}+\frac{(4)^{2}}{2})−(0)] \\ & =𝜋[16−\frac{64}{3}+8] \\ & =\frac{8𝜋}{3}.\end{aligned}
+\begin{aligned}𝑉 & =𝜋\int_{0}^{4}[\,(right function)−(left function)\,]^{2}\,d𝑦 \\ & =𝜋\int_{0}^{4}[\,(2)−(\sqrt{𝑦})\,]^{2}\,d𝑦 \\ & =𝜋\int_{0}^{4}[2−\sqrt{𝑦}]^{2}d𝑦 \\ & =𝜋\int_{0}^{4}(4−4\sqrt{𝑦}+𝑦)d𝑦 \\ & =𝜋[4𝑦−\frac{8}{3}𝑦^{3/2}+\frac{𝑦^{2}}{2}]_{0}^{4} \\ & =𝜋[(4(4)−\frac{8}{3}(4)^{3/2}+\frac{(4)^{2}}{2})−(0)] \\ & =𝜋[16−\frac{64}{3}+8] \\ & =\frac{8𝜋}{3}.\end{aligned}
 
 
 $$

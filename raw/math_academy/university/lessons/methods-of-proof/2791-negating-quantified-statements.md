@@ -144,7 +144,7 @@ To negate the universal statement $\forall y \in \overline{S}, \, \neg P(y),$ we
 $$
 
 
-\begin{aligned}¬(∀𝑦∈\overset{𝑆}{},\,¬𝑃(𝑦)) & ≡∃𝑦∈\overset{𝑆}{},\,¬¬𝑃(𝑦) \\ & ≡∃𝑦∈\overset{𝑆}{},\,𝑃(𝑦)\end{aligned}
+\begin{aligned}¬(∀𝑦∈\overline{S},\,¬𝑃(𝑦)) & ≡∃𝑦∈\overline{S},\,¬¬𝑃(𝑦) \\ & ≡∃𝑦∈\overline{S},\,𝑃(𝑦)\end{aligned}
 
 
 $$

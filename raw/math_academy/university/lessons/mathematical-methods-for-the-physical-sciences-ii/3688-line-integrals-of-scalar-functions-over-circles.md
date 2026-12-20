@@ -87,7 +87,7 @@ Therefore, we can write the integral as
 $$
 
 
-\begin{aligned}\underset{𝐶}{∫}𝑓(𝑥,𝑦)\,d𝑠 & =∫_{2𝜋0}𝑓(𝐫(𝑡))\,‖𝐫^{′}(𝑡)‖\,d𝑡 \\ & =∫_{2𝜋0}(cos^{2}⁡𝑡−1)⋅1⋅d𝑡 \\ & =∫_{2𝜋0}cos^{2}⁡𝑡−1\,d𝑡.\end{aligned}
+\begin{aligned}\underset{𝐶}{∫}𝑓(𝑥,𝑦)\,d𝑠 & =\int_{0}^{2\pi}𝑓(𝐫(𝑡))\,‖𝐫^{′}(𝑡)‖\,d𝑡 \\ & =\int_{0}^{2\pi}(cos^{2}⁡𝑡−1)⋅1⋅d𝑡 \\ & =\int_{0}^{2\pi}cos^{2}⁡𝑡−1\,d𝑡.\end{aligned}
 
 
 $$
@@ -149,7 +149,7 @@ Therefore, we can write the integral as
 $$
 
 
-\begin{aligned}\underset{𝐶}{∫}(2𝑥+𝑦^{2})\,d𝑠 & =∫_{𝜋𝜋/2}𝑓(𝐫(𝑡))\,‖𝐫^{′}(𝑡)‖\,d𝑡 \\ & =∫_{𝜋𝜋/2}4(cos⁡𝑡+sin^{2}⁡𝑡)⋅2⋅d𝑡 \\ & =8∫_{𝜋𝜋/2}(cos⁡𝑡+sin^{2}⁡𝑡)\,d𝑡.\end{aligned}
+\begin{aligned}\underset{𝐶}{∫}(2𝑥+𝑦^{2})\,d𝑠 & =\int_{\pi /2}^{\pi}𝑓(𝐫(𝑡))\,‖𝐫^{′}(𝑡)‖\,d𝑡 \\ & =\int_{\pi /2}^{\pi}4(cos⁡𝑡+sin^{2}⁡𝑡)⋅2⋅d𝑡 \\ & =8\int_{\pi /2}^{\pi}(cos⁡𝑡+sin^{2}⁡𝑡)\,d𝑡.\end{aligned}
 
 
 $$
@@ -207,7 +207,7 @@ Therefore, we can write the integral as
 $$
 
 
-\begin{aligned}\underset{𝐶}{∫}𝑓(𝑥,𝑦)\,d𝑠 & =∫_{2𝜋0}𝑓(𝐫(𝑡))\,‖𝐫^{′}(𝑡)‖\,d𝑡 \\ & =∫_{2𝜋0}2cos⁡2𝑡⋅2⋅d𝑡 \\ & =4∫_{2𝜋0}cos⁡2𝑡\,d𝑡.\end{aligned}
+\begin{aligned}\underset{𝐶}{∫}𝑓(𝑥,𝑦)\,d𝑠 & =\int_{0}^{2\pi}𝑓(𝐫(𝑡))\,‖𝐫^{′}(𝑡)‖\,d𝑡 \\ & =\int_{0}^{2\pi}2cos⁡2𝑡⋅2⋅d𝑡 \\ & =4\int_{0}^{2\pi}cos⁡2𝑡\,d𝑡.\end{aligned}
 
 
 $$
@@ -217,7 +217,7 @@ We can solve this using the substitution $u=2t,$ $\textrm d u=2\,\textrm d t$ as
 $$
 
 
-\begin{aligned}4∫_{2𝜋0}cos⁡2𝑡\,d𝑡 & =2∫_{4𝜋0}cos⁡𝑢\,d𝑢 \\ & =2sin⁡𝑢_{4𝜋0} \\ & =2(0−0) \\ & =0\end{aligned}
+\begin{aligned}4\int_{0}^{2\pi}cos⁡2𝑡\,d𝑡 & =2\int_{0}^{4\pi}cos⁡𝑢\,d𝑢 \\ & =2sin⁡𝑢\big|_{0}^{4\pi} \\ & =2(0−0) \\ & =0\end{aligned}
 
 
 $$

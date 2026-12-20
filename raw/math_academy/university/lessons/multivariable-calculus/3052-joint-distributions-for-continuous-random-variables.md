@@ -140,7 +140,7 @@ Now, let's check our conditions:
 $$
 
 
-\begin{aligned}∫_{∞0}[∫_{∞𝑥}\frac{𝑐}{(1+𝑥+𝑦)^{3}}\,d𝑦]d𝑥 & =𝑐∫_{∞0}[∫_{∞𝑥}(1+𝑥+𝑦)^{−3}\,d𝑦]d𝑥 \\ & =𝑐∫_{∞0}[−\frac{1}{2}(1+𝑥+𝑦)^{−2}]_{𝑦=∞𝑦=𝑥}\,d𝑥 \\ & =−\frac{𝑐}{2}∫_{∞0}[(1+𝑥+𝑦)^{−2}]_{𝑦=∞𝑦=𝑥}\,d𝑥 \\ & =−\frac{𝑐}{2}∫_{∞0}0−(1+2𝑥)^{−2}\,d𝑥 \\ & =−\frac{𝑐}{2}∫_{∞0}−(1+2𝑥)^{−2}\,d𝑥 \\ & =\frac{𝑐}{2}∫_{∞0}(1+2𝑥)^{−2}\,d𝑥\end{aligned}
+\begin{aligned}\int_{0}^{\infty}[\int_{x}^{\infty}\frac{𝑐}{(1+𝑥+𝑦)^{3}}\,d𝑦]d𝑥 & =𝑐\int_{0}^{\infty}[\int_{x}^{\infty}(1+𝑥+𝑦)^{−3}\,d𝑦]d𝑥 \\ & =𝑐\int_{0}^{\infty}[−\frac{1}{2}(1+𝑥+𝑦)^{−2}]_{y=x}^{y=\infty}\,d𝑥 \\ & =−\frac{𝑐}{2}\int_{0}^{\infty}[(1+𝑥+𝑦)^{−2}]_{y=x}^{y=\infty}\,d𝑥 \\ & =−\frac{𝑐}{2}\int_{0}^{\infty}0−(1+2𝑥)^{−2}\,d𝑥 \\ & =−\frac{𝑐}{2}\int_{0}^{\infty}−(1+2𝑥)^{−2}\,d𝑥 \\ & =\frac{𝑐}{2}\int_{0}^{\infty}(1+2𝑥)^{−2}\,d𝑥\end{aligned}
 
 
 $$
@@ -150,7 +150,7 @@ Then, we integrate with respect to $x{:}$
 $$
 
 
-\begin{aligned}\frac{𝑐}{2}∫_{∞0}(1+2𝑥)^{−2}\,d𝑥 & =\frac{𝑐}{2}[−\frac{1}{2}(1+2𝑥)^{−1}]_{∞0} \\ & =−\frac{𝑐}{4}[\frac{1}{1+2𝑥}]_{∞0} \\ & =−\frac{𝑐}{4}[0−1] \\ & =\frac{𝑐}{4}\end{aligned}
+\begin{aligned}\frac{𝑐}{2}\int_{0}^{\infty}(1+2𝑥)^{−2}\,d𝑥 & =\frac{𝑐}{2}[−\frac{1}{2}(1+2𝑥)^{−1}]_{0}^{\infty} \\ & =−\frac{𝑐}{4}[\frac{1}{1+2𝑥}]_{0}^{\infty} \\ & =−\frac{𝑐}{4}[0−1] \\ & =\frac{𝑐}{4}\end{aligned}
 
 
 $$

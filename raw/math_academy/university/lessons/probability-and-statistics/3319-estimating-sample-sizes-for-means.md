@@ -53,7 +53,7 @@ We can solve this inequality for $n$ by first squaring both sides. This gives
 $$
 
 
-\begin{aligned}𝑧_{2𝛼/2}⋅\frac{𝜎^{2}}{𝑛} & ≤𝜀^{2}.\end{aligned}
+\begin{aligned}z_{\alpha/2}^{2}⋅\frac{𝜎^{2}}{𝑛} & ≤𝜀^{2}.\end{aligned}
 
 
 $$
@@ -149,7 +149,7 @@ into the inequality for $n,$ we obtain
 $$
 
 
-\begin{aligned}𝑛 & ≥\frac{𝑧_{2𝛼/2}\,𝜎^{2}}{𝜀^{2}} \\ & =\frac{(2.326)^{2}\,(1.2)^{2}}{(0.3)^{2}} \\ & ≈86.56.\end{aligned}
+\begin{aligned}𝑛 & ≥\frac{z_{\alpha/2}^{2}\,𝜎^{2}}{𝜀^{2}} \\ & =\frac{(2.326)^{2}\,(1.2)^{2}}{(0.3)^{2}} \\ & ≈86.56.\end{aligned}
 
 
 $$
@@ -301,7 +301,7 @@ into the inequality for $n,$ we obtain
 $$
 
 
-\begin{aligned}𝑛 & ≥\frac{𝑧_{2𝛼/2}\,𝑠^{2}}{𝜀^{2}} \\ & =\frac{(2.326)^{2}\,(0.5)^{2}}{(0.05)^{2}} \\ & ≈541.03.\end{aligned}
+\begin{aligned}𝑛 & ≥\frac{z_{\alpha/2}^{2}\,𝑠^{2}}{𝜀^{2}} \\ & =\frac{(2.326)^{2}\,(0.5)^{2}}{(0.05)^{2}} \\ & ≈541.03.\end{aligned}
 
 
 $$
@@ -405,7 +405,7 @@ into the inequality for $n,$ we obtain
 $$
 
 
-\begin{aligned}𝑛 & ≥\frac{𝑧_{2𝛼/2}\,\overset{𝜎}{ˆ}^{2}}{𝜀^{2}} \\ & =\frac{(1.96)^{2}\,(3)^{2}}{(0.5)^{2}} \\ & ≈138.30\end{aligned}
+\begin{aligned}𝑛 & ≥\frac{z_{\alpha/2}^{2}\,\hat{𝜎}^{2}}{𝜀^{2}} \\ & =\frac{(1.96)^{2}\,(3)^{2}}{(0.5)^{2}} \\ & ≈138.30\end{aligned}
 
 
 $$
@@ -477,7 +477,7 @@ Canceling $\sigma$ and solving for $\dfrac{n_2}{n_1},$ we get
 $$
 
 
-\begin{aligned}𝑧_{0.025}⋅\frac{1}{\sqrt{𝑛_{1}}} & =3⋅𝑧_{0.005}⋅\frac{1}{\sqrt{𝑛_{2}}} \\ \frac{\sqrt{𝑛_{2}}}{\sqrt{𝑛_{1}}} & =\frac{3⋅𝑧_{0.005}}{𝑧_{0.025}} \\ (\frac{\sqrt{𝑛_{2}}}{\sqrt{𝑛_{1}}})^{2} & =(\frac{3⋅𝑧_{0.005}}{𝑧_{0.025}})^{2} \\ \frac{𝑛_{2}}{𝑛_{1}} & =\frac{9⋅𝑧_{20.005}}{𝑧_{20.025}}\end{aligned}
+\begin{aligned}𝑧_{0.025}⋅\frac{1}{\sqrt{𝑛_{1}}} & =3⋅𝑧_{0.005}⋅\frac{1}{\sqrt{𝑛_{2}}} \\ \frac{\sqrt{𝑛_{2}}}{\sqrt{𝑛_{1}}} & =\frac{3⋅𝑧_{0.005}}{𝑧_{0.025}} \\ (\frac{\sqrt{𝑛_{2}}}{\sqrt{𝑛_{1}}})^{2} & =(\frac{3⋅𝑧_{0.005}}{𝑧_{0.025}})^{2} \\ \frac{𝑛_{2}}{𝑛_{1}} & =\frac{9⋅z_{0.005}^{2}}{z_{0.025}^{2}}\end{aligned}
 
 
 $$
@@ -487,7 +487,7 @@ Now, using the fact that $z_{0.005} = 2.576$ and $z_{0.025} = 1.960$, we have
 $$
 
 
-\begin{aligned}\frac{𝑛_{2}}{𝑛_{1}} & =\frac{9⋅𝑧_{20.005}}{𝑧_{20.025}} \\ & =\frac{9⋅2.576^{2}}{1.960^{2}} \\ & ≈15.54.\end{aligned}
+\begin{aligned}\frac{𝑛_{2}}{𝑛_{1}} & =\frac{9⋅z_{0.005}^{2}}{z_{0.025}^{2}} \\ & =\frac{9⋅2.576^{2}}{1.960^{2}} \\ & ≈15.54.\end{aligned}
 
 
 $$
@@ -563,7 +563,7 @@ Solving for $\dfrac{n_2}{n_1},$ we get
 $$
 
 
-\begin{aligned}\frac{\sqrt{𝑛_{2}}}{\sqrt{𝑛_{1}}} & =\frac{𝑧_{0.01}⋅𝑠_{2}}{𝑧_{0.025}⋅𝑠_{1}} \\ (\frac{\sqrt{𝑛_{2}}}{\sqrt{𝑛_{1}}})^{2} & =(\frac{𝑧_{0.01}⋅𝑠_{2}}{𝑧_{0.025}⋅𝑠_{1}})^{2} \\ \frac{𝑛_{2}}{𝑛_{1}} & =\frac{𝑧_{20.01}⋅𝑠_{22}}{𝑧_{20.025}⋅𝑠_{21}}\end{aligned}
+\begin{aligned}\frac{\sqrt{𝑛_{2}}}{\sqrt{𝑛_{1}}} & =\frac{𝑧_{0.01}⋅𝑠_{2}}{𝑧_{0.025}⋅𝑠_{1}} \\ (\frac{\sqrt{𝑛_{2}}}{\sqrt{𝑛_{1}}})^{2} & =(\frac{𝑧_{0.01}⋅𝑠_{2}}{𝑧_{0.025}⋅𝑠_{1}})^{2} \\ \frac{𝑛_{2}}{𝑛_{1}} & =\frac{z_{0.01}^{2}⋅s_{2}^{2}}{z_{0.025}^{2}⋅s_{1}^{2}}\end{aligned}
 
 
 $$

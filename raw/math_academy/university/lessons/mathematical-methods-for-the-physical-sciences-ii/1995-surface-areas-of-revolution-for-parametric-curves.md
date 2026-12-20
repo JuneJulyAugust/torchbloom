@@ -95,7 +95,7 @@ Therefore, the surface area of our surface of revolution can be computed as foll
 $$
 
 
-\begin{aligned}𝑆 & =2𝜋∫_{𝑡_{2}𝑡_{1}}^{}𝑦\sqrt{(\frac{d𝑥}{d𝑡})^{2}+(\frac{d𝑦}{d𝑡})^{2}}\,d𝑡 \\ & =2𝜋∫_{𝜋0}sin⁡𝑡\sqrt{(−sin⁡𝑡)^{2}+(cos⁡𝑡)^{2}}\,d𝑡 \\ & =2𝜋∫_{𝜋0}sin⁡𝑡\sqrt{sin^{2}⁡𝑡+cos^{2}⁡𝑡}\,d𝑡 \\ & =2𝜋∫_{𝜋0}sin⁡𝑡\,d𝑡 \\ & =2𝜋(−cos⁡𝑡)_{𝜋0} \\ & =−2𝜋(cos⁡𝜋−cos⁡0) \\ & =−2𝜋(−1−1) \\ & =4𝜋\end{aligned}
+\begin{aligned}𝑆 & =2𝜋\int_{t_{1}}^{t_{2}}𝑦\sqrt{(\frac{d𝑥}{d𝑡})^{2}+(\frac{d𝑦}{d𝑡})^{2}}\,d𝑡 \\ & =2𝜋\int_{0}^{\pi}sin⁡𝑡\sqrt{(−sin⁡𝑡)^{2}+(cos⁡𝑡)^{2}}\,d𝑡 \\ & =2𝜋\int_{0}^{\pi}sin⁡𝑡\sqrt{sin^{2}⁡𝑡+cos^{2}⁡𝑡}\,d𝑡 \\ & =2𝜋\int_{0}^{\pi}sin⁡𝑡\,d𝑡 \\ & =2𝜋(−cos⁡𝑡)\big|_{0}^{\pi} \\ & =−2𝜋(cos⁡𝜋−cos⁡0) \\ & =−2𝜋(−1−1) \\ & =4𝜋\end{aligned}
 
 
 $$
@@ -165,7 +165,7 @@ Therefore,
 $$
 
 
-\begin{aligned}𝑆 & =2𝜋∫_{𝑡_{2}𝑡_{1}}^{}𝑦\sqrt{(\frac{d𝑥}{d𝑡})^{2}+(\frac{d𝑦}{d𝑡})^{2}}\,d𝑡 \\ & =2𝜋∫_{𝜋0}(1−cos⁡𝑡)\sqrt{(1−cos⁡𝑡)^{2}+(sin⁡𝑡)^{2}}\,d𝑡 \\ & =2𝜋∫_{𝜋0}(1−cos⁡𝑡)\sqrt{1−2cos⁡𝑡+cos^{2}⁡𝑡+sin^{2}⁡𝑡}\,d𝑡.\end{aligned}
+\begin{aligned}𝑆 & =2𝜋\int_{t_{1}}^{t_{2}}𝑦\sqrt{(\frac{d𝑥}{d𝑡})^{2}+(\frac{d𝑦}{d𝑡})^{2}}\,d𝑡 \\ & =2𝜋\int_{0}^{\pi}(1−cos⁡𝑡)\sqrt{(1−cos⁡𝑡)^{2}+(sin⁡𝑡)^{2}}\,d𝑡 \\ & =2𝜋\int_{0}^{\pi}(1−cos⁡𝑡)\sqrt{1−2cos⁡𝑡+cos^{2}⁡𝑡+sin^{2}⁡𝑡}\,d𝑡.\end{aligned}
 
 
 $$
@@ -175,7 +175,7 @@ Now, using the identity $\sin^2 t +\cos^2 t= 1,$ we can rewrite our integral as 
 $$
 
 
-\begin{aligned}𝑆 & =2𝜋∫_{𝜋0}(1−cos⁡𝑡)\sqrt{1−2cos⁡𝑡+(sin^{2}⁡𝑡+cos^{2}⁡𝑡)}\,d𝑡 \\ & =2𝜋∫_{𝜋0}(1−cos⁡𝑡)\sqrt{1−2cos⁡𝑡+1}\,d𝑡 \\ & =2𝜋∫_{𝜋0}(1−cos⁡𝑡)\sqrt{2−2cos⁡𝑡}\,d𝑡 \\ & =2𝜋∫_{𝜋0}(1−cos⁡𝑡)\sqrt{2(1−cos⁡𝑡)}\,d𝑡 \\ & =2𝜋∫_{𝜋0}(1−cos⁡𝑡)⋅\sqrt{2}⋅\sqrt{1−cos⁡𝑡}\,d𝑡 \\ & =2\sqrt{2}𝜋∫_{𝜋0}\sqrt{(1−cos⁡𝑡)^{3}}\,d𝑡\end{aligned}
+\begin{aligned}𝑆 & =2𝜋\int_{0}^{\pi}(1−cos⁡𝑡)\sqrt{1−2cos⁡𝑡+(sin^{2}⁡𝑡+cos^{2}⁡𝑡)}\,d𝑡 \\ & =2𝜋\int_{0}^{\pi}(1−cos⁡𝑡)\sqrt{1−2cos⁡𝑡+1}\,d𝑡 \\ & =2𝜋\int_{0}^{\pi}(1−cos⁡𝑡)\sqrt{2−2cos⁡𝑡}\,d𝑡 \\ & =2𝜋\int_{0}^{\pi}(1−cos⁡𝑡)\sqrt{2(1−cos⁡𝑡)}\,d𝑡 \\ & =2𝜋\int_{0}^{\pi}(1−cos⁡𝑡)⋅\sqrt{2}⋅\sqrt{1−cos⁡𝑡}\,d𝑡 \\ & =2\sqrt{2}𝜋\int_{0}^{\pi}\sqrt{(1−cos⁡𝑡)^{3}}\,d𝑡\end{aligned}
 
 
 $$
@@ -277,7 +277,7 @@ Therefore,
 $$
 
 
-\begin{aligned}𝑆 & =2𝜋∫_{𝑡_{2}𝑡_{1}}^{}𝑥\sqrt{(\frac{d𝑥}{d𝑡})^{2}+(\frac{d𝑦}{d𝑡})^{2}}\,d𝑡 \\ & =2𝜋∫_{10}sin⁡𝑡\sqrt{(cos⁡𝑡)^{2}+(𝑒^{𝑡})^{2}}\,d𝑡 \\ & =2𝜋∫_{10}sin⁡𝑡\sqrt{cos^{2}⁡𝑡+𝑒^{2𝑡}}\,d𝑡.\end{aligned}
+\begin{aligned}𝑆 & =2𝜋\int_{t_{1}}^{t_{2}}𝑥\sqrt{(\frac{d𝑥}{d𝑡})^{2}+(\frac{d𝑦}{d𝑡})^{2}}\,d𝑡 \\ & =2𝜋\int_{0}^{1}sin⁡𝑡\sqrt{(cos⁡𝑡)^{2}+(𝑒^{𝑡})^{2}}\,d𝑡 \\ & =2𝜋\int_{0}^{1}sin⁡𝑡\sqrt{cos^{2}⁡𝑡+𝑒^{2𝑡}}\,d𝑡.\end{aligned}
 
 
 $$
@@ -347,7 +347,7 @@ Therefore,
 $$
 
 
-\begin{aligned}𝑆 & =2𝜋∫_{𝑡_{2}𝑡_{1}}^{}𝑥\sqrt{(\frac{d𝑥}{d𝑡})^{2}+(\frac{d𝑦}{d𝑡})^{2}}\,d𝑡 \\ & =2𝜋∫_{10}(1+3𝑡)\sqrt{(3)^{2}+(3𝑡^{1/2})^{2}}\,d𝑡 \\ & =2𝜋∫_{10}(1+3𝑡)\sqrt{9+9𝑡}\,d𝑡 \\ & =2𝜋∫_{10}(1+3𝑡)\sqrt{9(1+𝑡)}\,d𝑡 \\ & =2𝜋∫_{10}(1+3𝑡)⋅3\sqrt{1+𝑡}\,d𝑡 \\ & =6𝜋∫_{10}(1+3𝑡)\sqrt{1+𝑡}\,d𝑡.\end{aligned}
+\begin{aligned}𝑆 & =2𝜋\int_{t_{1}}^{t_{2}}𝑥\sqrt{(\frac{d𝑥}{d𝑡})^{2}+(\frac{d𝑦}{d𝑡})^{2}}\,d𝑡 \\ & =2𝜋\int_{0}^{1}(1+3𝑡)\sqrt{(3)^{2}+(3𝑡^{1/2})^{2}}\,d𝑡 \\ & =2𝜋\int_{0}^{1}(1+3𝑡)\sqrt{9+9𝑡}\,d𝑡 \\ & =2𝜋\int_{0}^{1}(1+3𝑡)\sqrt{9(1+𝑡)}\,d𝑡 \\ & =2𝜋\int_{0}^{1}(1+3𝑡)⋅3\sqrt{1+𝑡}\,d𝑡 \\ & =6𝜋\int_{0}^{1}(1+3𝑡)\sqrt{1+𝑡}\,d𝑡.\end{aligned}
 
 
 $$
@@ -359,7 +359,7 @@ Therefore, we get
 $$
 
 
-\begin{aligned}𝑆 & =6𝜋∫_{10}(1+3𝑡)\sqrt{1+𝑡}\,d𝑡 \\ & =6𝜋∫_{21}(3𝑢−2)\sqrt{𝑢}\,d𝑢 \\ & =6𝜋∫_{21}(3𝑢^{3/2}−2𝑢^{1/2})\,d𝑢 \\ & =6𝜋⋅[\frac{6𝑢^{5/2}}{5}−\frac{4𝑢^{3/2}}{3}]_{21} \\ & =6𝜋[(\frac{6(2^{5/2})}{5}−\frac{4(2^{3/2})}{3})−(\frac{6}{5}−\frac{4}{3})] \\ & =6𝜋[(\frac{24\sqrt{2}}{5}−\frac{8\sqrt{2}}{3})−(\frac{6}{5}−\frac{4}{3})] \\ & =6𝜋[\frac{32\sqrt{2}}{15}+\frac{2}{15}] \\ & =\frac{4𝜋}{5}(16\sqrt{2}+1).\end{aligned}
+\begin{aligned}𝑆 & =6𝜋\int_{0}^{1}(1+3𝑡)\sqrt{1+𝑡}\,d𝑡 \\ & =6𝜋\int_{1}^{2}(3𝑢−2)\sqrt{𝑢}\,d𝑢 \\ & =6𝜋\int_{1}^{2}(3𝑢^{3/2}−2𝑢^{1/2})\,d𝑢 \\ & =6𝜋⋅[\frac{6𝑢^{5/2}}{5}−\frac{4𝑢^{3/2}}{3}]_{1}^{2} \\ & =6𝜋[(\frac{6(2^{5/2})}{5}−\frac{4(2^{3/2})}{3})−(\frac{6}{5}−\frac{4}{3})] \\ & =6𝜋[(\frac{24\sqrt{2}}{5}−\frac{8\sqrt{2}}{3})−(\frac{6}{5}−\frac{4}{3})] \\ & =6𝜋[\frac{32\sqrt{2}}{15}+\frac{2}{15}] \\ & =\frac{4𝜋}{5}(16\sqrt{2}+1).\end{aligned}
 
 
 $$

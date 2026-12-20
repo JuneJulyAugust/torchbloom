@@ -137,7 +137,7 @@ Therefore, we have
 $$
 
 
-\begin{aligned}𝑇_{¬𝑃} & =\overset{𝑇}{}_{𝑃} \\ & =\overset{[−1,∞)}{} \\ & =(−∞,−1).\end{aligned}
+\begin{aligned}𝑇_{¬𝑃} & =\overline{T}_{𝑃} \\ & =\overline{[-1,∞)} \\ & =(−∞,−1).\end{aligned}
 
 
 $$

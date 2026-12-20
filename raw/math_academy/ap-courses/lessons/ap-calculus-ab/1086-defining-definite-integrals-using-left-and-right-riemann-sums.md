@@ -27,7 +27,7 @@ Let's write down that limit. First, we need to express the left Riemann sum usin
 $$
 
 
-\begin{aligned}A & ≈\underset{\underset{𝑘=0}{∑}}{\overset{}{𝑛−1}}𝑓(𝑥_{𝑘})Δ𝑥 \\ & =\underset{\underset{𝑘=0}{∑}}{\overset{}{𝑛−1}}𝑓(0+𝑘⋅Δ𝑥)Δ𝑥 \\ & =\underset{\underset{𝑘=0}{∑}}{\overset{}{𝑛−1}}𝑓(𝑘⋅Δ𝑥)Δ𝑥 \\ & =\underset{\underset{𝑘=0}{∑}}{\overset{}{𝑛−1}}((𝑘⋅Δ𝑥)^{2}+1)Δ𝑥 \\ & =\underset{\underset{𝑘=0}{∑}}{\overset{}{𝑛−1}}(𝑘^{2}⋅\frac{1}{𝑛^{2}}+1)⋅\frac{1}{𝑛} \\ & =\underset{\underset{𝑘=0}{∑}}{\overset{}{𝑛−1}}(\frac{𝑘^{2}}{𝑛^{2}}+1)⋅\frac{1}{𝑛}.\end{aligned}
+\begin{aligned}A & ≈\sum_{k=0}^{n-1}𝑓(𝑥_{𝑘})Δ𝑥 \\ & =\sum_{k=0}^{n-1}𝑓(0+𝑘⋅Δ𝑥)Δ𝑥 \\ & =\sum_{k=0}^{n-1}𝑓(𝑘⋅Δ𝑥)Δ𝑥 \\ & =\sum_{k=0}^{n-1}((𝑘⋅Δ𝑥)^{2}+1)Δ𝑥 \\ & =\sum_{k=0}^{n-1}(𝑘^{2}⋅\frac{1}{𝑛^{2}}+1)⋅\frac{1}{𝑛} \\ & =\sum_{k=0}^{n-1}(\frac{𝑘^{2}}{𝑛^{2}}+1)⋅\frac{1}{𝑛}.\end{aligned}
 
 
 $$
@@ -149,7 +149,7 @@ and therefore
 $$
 
 
-\begin{aligned}∫_{31}(4−𝑥)\,d𝑥 & =\underset{𝑛→∞}{lim}\underset{\underset{𝑘=0}{∑}}{\overset{}{𝑛−1}}𝑓(𝑥_{𝑘})\,Δ𝑥 \\ & =\underset{𝑛→∞}{lim}\underset{\underset{𝑘=0}{∑}}{\overset{}{𝑛−1}}[𝑓(1+𝑘⋅\frac{2}{𝑛})\,⋅\frac{2}{𝑛}] \\ & =\underset{𝑛→∞}{lim}\underset{\underset{𝑘=0}{∑}}{\overset{}{𝑛−1}}[𝑓(1+\frac{2𝑘}{𝑛})\,⋅\frac{2}{𝑛}] \\ & =\underset{𝑛→∞}{lim}\underset{\underset{𝑘=0}{∑}}{\overset{}{𝑛−1}}[(4−(1+\frac{2𝑘}{𝑛}))\,⋅\frac{2}{𝑛}] \\ & =\underset{𝑛→∞}{lim}\underset{\underset{𝑘=0}{∑}}{\overset{}{𝑛−1}}[(3−\frac{2𝑘}{𝑛})\,⋅\frac{2}{𝑛}].\end{aligned}
+\begin{aligned}\int_{1}^{3}(4−𝑥)\,d𝑥 & =\underset{𝑛→∞}{lim}\sum_{k=0}^{n-1}𝑓(𝑥_{𝑘})\,Δ𝑥 \\ & =\underset{𝑛→∞}{lim}\sum_{k=0}^{n-1}[𝑓(1+𝑘⋅\frac{2}{𝑛})\,⋅\frac{2}{𝑛}] \\ & =\underset{𝑛→∞}{lim}\sum_{k=0}^{n-1}[𝑓(1+\frac{2𝑘}{𝑛})\,⋅\frac{2}{𝑛}] \\ & =\underset{𝑛→∞}{lim}\sum_{k=0}^{n-1}[(4−(1+\frac{2𝑘}{𝑛}))\,⋅\frac{2}{𝑛}] \\ & =\underset{𝑛→∞}{lim}\sum_{k=0}^{n-1}[(3−\frac{2𝑘}{𝑛})\,⋅\frac{2}{𝑛}].\end{aligned}
 
 
 $$
@@ -263,7 +263,7 @@ Therefore,
 $$
 
 
-\begin{aligned}∫_{21}𝑥^{2}\,d𝑥 & =\underset{𝑛→∞}{lim}\underset{\underset{𝑘=1}{∑}}{\overset{}{𝑛}}𝑓(𝑥_{𝑘})\,Δ𝑥 \\ & =\underset{𝑛→∞}{lim}\underset{\underset{𝑘=1}{∑}}{\overset{}{𝑛}}[𝑓(1+𝑘⋅\frac{1}{𝑛})⋅\frac{1}{𝑛}] \\ & =\underset{𝑛→∞}{lim}\underset{\underset{𝑘=1}{∑}}{\overset{}{𝑛}}[𝑓(1+\frac{𝑘}{𝑛})⋅\frac{1}{𝑛}] \\ & =\underset{𝑛→∞}{lim}\underset{\underset{𝑘=1}{∑}}{\overset{}{𝑛}}[(1+\frac{𝑘}{𝑛})^{2}\,⋅\frac{1}{𝑛}].\end{aligned}
+\begin{aligned}\int_{1}^{2}𝑥^{2}\,d𝑥 & =\underset{𝑛→∞}{lim}\sum_{k=1}^{n}𝑓(𝑥_{𝑘})\,Δ𝑥 \\ & =\underset{𝑛→∞}{lim}\sum_{k=1}^{n}[𝑓(1+𝑘⋅\frac{1}{𝑛})⋅\frac{1}{𝑛}] \\ & =\underset{𝑛→∞}{lim}\sum_{k=1}^{n}[𝑓(1+\frac{𝑘}{𝑛})⋅\frac{1}{𝑛}] \\ & =\underset{𝑛→∞}{lim}\sum_{k=1}^{n}[(1+\frac{𝑘}{𝑛})^{2}\,⋅\frac{1}{𝑛}].\end{aligned}
 
 
 $$

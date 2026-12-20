@@ -321,7 +321,7 @@ $$
 
 
 
-\begin{aligned}𝑎_{𝑛} & =𝑎_{1}+𝑔(2)+𝑔(3)+…+𝑔(𝑛−2)+𝑔(𝑛−1)+𝑔(𝑛) \\ & =𝑎_{1}+\underset{\underset{𝑘=2}{∑}}{\overset{}{𝑛}}𝑔(𝑘)\end{aligned}
+\begin{aligned}𝑎_{𝑛} & =𝑎_{1}+𝑔(2)+𝑔(3)+…+𝑔(𝑛−2)+𝑔(𝑛−1)+𝑔(𝑛) \\ & =𝑎_{1}+\sum_{k=2}^{n}𝑔(𝑘)\end{aligned}
 
 
 
@@ -377,7 +377,7 @@ $$
 
 
 
-\begin{aligned}𝑎_{𝑛} & =𝑎_{1}+\underset{\underset{𝑘=2}{∑}}{\overset{}{𝑛}}𝑔(𝑘) \\ & =8+\underset{\underset{𝑘=2}{∑}}{\overset{}{𝑛}}(6⋅7^{𝑘}) \\ & =8+6\underset{\underset{𝑘=2}{∑}}{\overset{}{𝑛}}7^{𝑘} \\ & =8+6[(\underset{\underset{𝑘=1}{∑}}{\overset{}{𝑛}}7^{𝑘})−7^{1}] \\ & =8+6(\frac{7(7^{𝑛}−1)}{7−1}−7) \\ & =8+7(7^{𝑛}−1)−42 \\ & =7⋅7^{𝑛}−41.\end{aligned}
+\begin{aligned}𝑎_{𝑛} & =𝑎_{1}+\sum_{k=2}^{n}𝑔(𝑘) \\ & =8+\sum_{k=2}^{n}(6⋅7^{𝑘}) \\ & =8+6\sum_{k=2}^{n}7^{𝑘} \\ & =8+6[(\sum_{k=1}^{n}7^{𝑘})−7^{1}] \\ & =8+6(\frac{7(7^{𝑛}−1)}{7−1}−7) \\ & =8+7(7^{𝑛}−1)−42 \\ & =7⋅7^{𝑛}−41.\end{aligned}
 
 
 
@@ -443,7 +443,7 @@ $$
 
 
 
-\begin{aligned}𝑎_{𝑛} & =𝑎_{1}+\underset{\underset{𝑘=2}{∑}}{\overset{}{𝑛}}𝑔(𝑘) \\ & =3+\underset{\underset{𝑘=2}{∑}}{\overset{}{𝑛}}(3𝑘^{2}−𝑘+1) \\ & =3+3\underset{\underset{𝑘=2}{∑}}{\overset{}{𝑛}}𝑘^{2}−\underset{\underset{𝑘=2}{∑}}{\overset{}{𝑛}}𝑘+\underset{\underset{𝑘=2}{∑}}{\overset{}{𝑛}}1 \\ & =3+3(\underset{\underset{𝑘=1}{∑}}{\overset{}{𝑛}}𝑘^{2}−1^{2})−(\underset{\underset{𝑘=1}{∑}}{\overset{}{𝑛}}𝑘−1)+(𝑛−1) \\ & =3+3⋅\frac{1}{6}(2𝑛^{3}+3𝑛^{2}+𝑛)−3−\frac{1}{2}(𝑛^{2}+𝑛)+1+𝑛−1 \\ & =𝑛^{3}+𝑛^{2}+𝑛.\end{aligned}
+\begin{aligned}𝑎_{𝑛} & =𝑎_{1}+\sum_{k=2}^{n}𝑔(𝑘) \\ & =3+\sum_{k=2}^{n}(3𝑘^{2}−𝑘+1) \\ & =3+3\sum_{k=2}^{n}𝑘^{2}−\sum_{k=2}^{n}𝑘+\sum_{k=2}^{n}1 \\ & =3+3(\sum_{k=1}^{n}𝑘^{2}−1^{2})−(\sum_{k=1}^{n}𝑘−1)+(𝑛−1) \\ & =3+3⋅\frac{1}{6}(2𝑛^{3}+3𝑛^{2}+𝑛)−3−\frac{1}{2}(𝑛^{2}+𝑛)+1+𝑛−1 \\ & =𝑛^{3}+𝑛^{2}+𝑛.\end{aligned}
 
 
 

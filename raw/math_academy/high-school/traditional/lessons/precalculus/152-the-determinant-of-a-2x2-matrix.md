@@ -115,7 +115,7 @@ $$
 
 #### Question
 
-If ${A} = \left\lbrack \begin{matrix}2 & -1 \ -3 & k\end{matrix} \right\rbrack$ and $\det({A}) = 5$, what is the value of $k?$
+If ${A} = \left\lbrack \begin{matrix}2 & -1 \\ -3 & k\end{matrix} \right\rbrack$ and $\det({A}) = 5$, what is the value of $k?$
 
 #### Explanation
 

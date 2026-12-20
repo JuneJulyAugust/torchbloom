@@ -131,7 +131,7 @@ Assuming the null hypothesis, i.e., $\mu=10\,\text{min},$ we can compute the tes
 $$
 
 
-\begin{aligned}𝑡 & =\frac{\overset{𝑥}{}−𝜇}{𝑠/\sqrt{𝑛}} \\ & =\frac{11−10}{1.5/\sqrt{18}} \\ & ≈2.828\end{aligned}
+\begin{aligned}𝑡 & =\frac{\overline{x}−𝜇}{𝑠/\sqrt{𝑛}} \\ & =\frac{11−10}{1.5/\sqrt{18}} \\ & ≈2.828\end{aligned}
 
 
 $$
@@ -201,7 +201,7 @@ Assuming the null hypothesis, i.e., $\mu=2,$ we compute the test statistic:
 $$
 
 
-\begin{aligned}𝑡 & =\frac{\overset{𝑥}{}−𝜇}{𝑠/\sqrt{𝑛}} \\ & =\frac{0−2}{4/\sqrt{6}} \\ & ≈−1.225\end{aligned}
+\begin{aligned}𝑡 & =\frac{\overline{x}−𝜇}{𝑠/\sqrt{𝑛}} \\ & =\frac{0−2}{4/\sqrt{6}} \\ & ≈−1.225\end{aligned}
 
 
 $$
@@ -277,7 +277,7 @@ Assuming the null hypothesis, i.e., $\mu=5,$ we compute the test statistic:
 $$
 
 
-\begin{aligned}𝑡 & =\frac{\overset{𝑥}{}−𝜇}{𝑠/\sqrt{𝑛}} \\ & =\frac{7−5}{5/\sqrt{17}} \\ & ≈1.649\end{aligned}
+\begin{aligned}𝑡 & =\frac{\overline{x}−𝜇}{𝑠/\sqrt{𝑛}} \\ & =\frac{7−5}{5/\sqrt{17}} \\ & ≈1.649\end{aligned}
 
 
 $$
@@ -375,7 +375,7 @@ Assuming the null hypothesis, i.e., $\mu=24,$ we compute the test statistic:
 $$
 
 
-\begin{aligned}𝑡 & =\frac{\overset{𝑥}{}−𝜇}{𝑠/\sqrt{𝑛}} \\ & =\frac{23−24}{5/\sqrt{70}} \\ & ≈−1.673\end{aligned}
+\begin{aligned}𝑡 & =\frac{\overline{x}−𝜇}{𝑠/\sqrt{𝑛}} \\ & =\frac{23−24}{5/\sqrt{70}} \\ & ≈−1.673\end{aligned}
 
 
 $$
@@ -451,7 +451,7 @@ Assuming the null hypothesis, i.e., $\mu=189,$ we compute the test statistic:
 $$
 
 
-\begin{aligned}𝑡 & =\frac{\overset{𝑥}{}−𝜇}{𝑠/\sqrt{𝑛}} \\ & =\frac{187−189}{12/\sqrt{40}} \\ & ≈−1.054\end{aligned}
+\begin{aligned}𝑡 & =\frac{\overline{x}−𝜇}{𝑠/\sqrt{𝑛}} \\ & =\frac{187−189}{12/\sqrt{40}} \\ & ≈−1.054\end{aligned}
 
 
 $$

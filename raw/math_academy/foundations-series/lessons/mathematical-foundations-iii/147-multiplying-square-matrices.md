@@ -14,7 +14,7 @@ Topic ID: 147
 
 If we want to multiply one square matrix by another (which has the same dimensions), we multiply each row in the first matrix by each column in the second.
 
-For example, suppose we want to multiply two matrices $A = \left\lbrack \begin{matrix}1 & 6 \ 4 & 3\end{matrix} \right\rbrack$ and $B = \left\lbrack \begin{matrix}-3 & 0 \ 2 & -5\end{matrix} \right\rbrack.$
+For example, suppose we want to multiply two matrices $A = \left\lbrack \begin{matrix}1 & 6 \\ 4 & 3\end{matrix} \right\rbrack$ and $B = \left\lbrack \begin{matrix}-3 & 0 \\ 2 & -5\end{matrix} \right\rbrack.$
 
 The matrices $A$ and $B$ are both $2 \times 2$ matrices, and their product will be another $2 \times 2$ matrix $C,$ as follows:
 

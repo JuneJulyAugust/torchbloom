@@ -178,7 +178,7 @@ First, we rewrite the series so that it's in the form $\displaystyle\sum_{n=1}^\
 $$
 
 
-\begin{aligned}\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}\frac{3(2)^{𝑘𝑛}}{4^{𝑛}} & =\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}\frac{3(2^{𝑘})^{𝑛}}{4^{𝑛}} \\ & =\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}3\frac{(2^{𝑘})^{𝑛}}{4^{𝑛}} \\ & =\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}3(\frac{2^{𝑘}}{4})^{𝑛}.\end{aligned}
+\begin{aligned}\sum_{n=1}^{∞}\frac{3(2)^{𝑘𝑛}}{4^{𝑛}} & =\sum_{n=1}^{∞}\frac{3(2^{𝑘})^{𝑛}}{4^{𝑛}} \\ & =\sum_{n=1}^{∞}3\frac{(2^{𝑘})^{𝑛}}{4^{𝑛}} \\ & =\sum_{n=1}^{∞}3(\frac{2^{𝑘}}{4})^{𝑛}.\end{aligned}
 
 
 $$

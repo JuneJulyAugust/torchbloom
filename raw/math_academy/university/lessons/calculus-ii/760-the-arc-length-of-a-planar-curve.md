@@ -64,7 +64,7 @@ Substituting $f'(x) = -\dfrac{1}{\sqrt{1-x^2}}$ into the arc length formula, we 
 $$
 
 
-\begin{aligned}𝐿 & =∫_{1/20}\sqrt{1+[𝑓^{′}(𝑥)]^{2}}\,d𝑥 \\ & =∫_{1/20}\sqrt{1+\frac{1}{1−𝑥^{2}}}\,d𝑥 \\ & =∫_{1/20}\sqrt{\frac{1−𝑥^{2}+1}{1−𝑥^{2}}}\,d𝑥 \\ & =∫_{1/20}\sqrt{\frac{2−𝑥^{2}}{1−𝑥^{2}}}\,d𝑥\,.\end{aligned}
+\begin{aligned}𝐿 & =\int_{0}^{1/2}\sqrt{1+[𝑓^{′}(𝑥)]^{2}}\,d𝑥 \\ & =\int_{0}^{1/2}\sqrt{1+\frac{1}{1−𝑥^{2}}}\,d𝑥 \\ & =\int_{0}^{1/2}\sqrt{\frac{1−𝑥^{2}+1}{1−𝑥^{2}}}\,d𝑥 \\ & =\int_{0}^{1/2}\sqrt{\frac{2−𝑥^{2}}{1−𝑥^{2}}}\,d𝑥\,.\end{aligned}
 
 
 $$
@@ -116,7 +116,7 @@ Substituting $\sqrt {1 + [f'(x)]^2} = \dfrac{1}{2}\sqrt{4 + 9x}$ to the formula 
 $$
 
 
-\begin{aligned}𝐿 & =∫_{𝑏𝑎}\sqrt{1+[𝑓^{′}(𝑥)]^{2}}\,d𝑥 \\ & =\frac{1}{2}∫_{\frac{4}{3}0}^{}\sqrt{4+9𝑥}\,d𝑥.\end{aligned}
+\begin{aligned}𝐿 & =\int_{a}^{b}\sqrt{1+[𝑓^{′}(𝑥)]^{2}}\,d𝑥 \\ & =\frac{1}{2}\int_{0}^{\frac{4}{3}}\sqrt{4+9𝑥}\,d𝑥.\end{aligned}
 
 
 $$
@@ -138,7 +138,7 @@ Therefore, we get
 $$
 
 
-\begin{aligned}𝐿 & =\frac{1}{2}∫_{\frac{4}{3}0}^{}\sqrt{4+9𝑥}\,d𝑥 \\ & =\frac{1}{2}∫_{164}\sqrt{𝑢}⋅\frac{1}{9}\,d𝑢 \\ & =\frac{1}{18}∫_{164}𝑢^{\frac{1}{2}}\,d𝑢 \\ & =\frac{1}{18}[\frac{2}{3}𝑢^{\frac{3}{2}}]_{164} \\ & =\frac{1}{18}⋅\frac{2}{3}[𝑢^{\frac{3}{2}}]_{164} \\ & =\frac{1}{27}([(16)^{\frac{3}{2}}]−[(4)^{\frac{3}{2}}]) \\ & =\frac{1}{27}([64]−[8]) \\ & =\frac{56}{27}.\end{aligned}
+\begin{aligned}𝐿 & =\frac{1}{2}\int_{0}^{\frac{4}{3}}\sqrt{4+9𝑥}\,d𝑥 \\ & =\frac{1}{2}\int_{4}^{16}\sqrt{𝑢}⋅\frac{1}{9}\,d𝑢 \\ & =\frac{1}{18}\int_{4}^{16}𝑢^{\frac{1}{2}}\,d𝑢 \\ & =\frac{1}{18}[\frac{2}{3}𝑢^{\frac{3}{2}}]_{4}^{16} \\ & =\frac{1}{18}⋅\frac{2}{3}[𝑢^{\frac{3}{2}}]_{4}^{16} \\ & =\frac{1}{27}([(16)^{\frac{3}{2}}]−[(4)^{\frac{3}{2}}]) \\ & =\frac{1}{27}([64]−[8]) \\ & =\frac{56}{27}.\end{aligned}
 
 
 $$
@@ -256,7 +256,7 @@ the sum becomes a definite integral, and our approximation approaches the exact 
 $$
 
 
-\begin{aligned}𝐿 & =∫d𝑠 \\ & =∫_{𝑏𝑎}\sqrt{1+(\frac{d𝑦}{d𝑥})^{2}}\,d𝑥 \\ & =∫_{𝑏𝑎}\sqrt{1+[𝑓^{′}(𝑥)]^{2}}\,d𝑥\end{aligned}
+\begin{aligned}𝐿 & =∫d𝑠 \\ & =\int_{a}^{b}\sqrt{1+(\frac{d𝑦}{d𝑥})^{2}}\,d𝑥 \\ & =\int_{a}^{b}\sqrt{1+[𝑓^{′}(𝑥)]^{2}}\,d𝑥\end{aligned}
 
 
 $$

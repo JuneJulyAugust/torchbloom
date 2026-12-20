@@ -17,7 +17,7 @@ $$
 
 
 
-\begin{aligned}\underset{\underset{𝑛=1}{∑}}{\overset{}{𝑁}}𝑛^{3} & =1^{3}+2^{3}+3^{3}+⋯+(𝑁−1)^{3}+𝑁^{3} \\ & =\frac{1}{4}𝑁^{2}(𝑁+1)^{2}\end{aligned}
+\begin{aligned}\sum_{n=1}^{N}𝑛^{3} & =1^{3}+2^{3}+3^{3}+⋯+(𝑁−1)^{3}+𝑁^{3} \\ & =\frac{1}{4}𝑁^{2}(𝑁+1)^{2}\end{aligned}
 
 
 
@@ -29,7 +29,7 @@ $$
 
 
 
-\begin{aligned}\underset{\underset{𝑛=1}{∑}}{\overset{}{𝑁}}𝑛^{2} & =1^{2}+2^{2}+3^{2}+⋯+(𝑁−1)^{2}+𝑁^{2} \\ & =\frac{1}{6}𝑁(𝑁+1)(2𝑁+1)\end{aligned}
+\begin{aligned}\sum_{n=1}^{N}𝑛^{2} & =1^{2}+2^{2}+3^{2}+⋯+(𝑁−1)^{2}+𝑁^{2} \\ & =\frac{1}{6}𝑁(𝑁+1)(2𝑁+1)\end{aligned}
 
 
 
@@ -41,7 +41,7 @@ $$
 
 
 
-\begin{aligned}\underset{\underset{𝑛=1}{∑}}{\overset{}{𝑁}}𝑛 & =1+2+3+⋯+(𝑁−1)+𝑁 \\ & =\frac{1}{2}𝑁(𝑁+1),\end{aligned}
+\begin{aligned}\sum_{n=1}^{N}𝑛 & =1+2+3+⋯+(𝑁−1)+𝑁 \\ & =\frac{1}{2}𝑁(𝑁+1),\end{aligned}
 
 
 
@@ -99,7 +99,7 @@ $$
 
 
 
-\begin{aligned}\underset{\underset{𝑛=1}{∑}}{\overset{}{100}}𝑛^{3} & =\frac{1}{4}⋅100^{2}(100+1)^{2} \\ & =\frac{1}{4}⋅100^{2}⋅101^{2} \\ & =\frac{1}{4}⋅10\,000⋅10\,201 \\ & =25\,502\,500.\end{aligned}
+\begin{aligned}\sum_{n=1}^{100}𝑛^{3} & =\frac{1}{4}⋅100^{2}(100+1)^{2} \\ & =\frac{1}{4}⋅100^{2}⋅101^{2} \\ & =\frac{1}{4}⋅10\,000⋅10\,201 \\ & =25\,502\,500.\end{aligned}
 
 
 
@@ -143,7 +143,7 @@ $$
 
 
 
-\begin{aligned}4\underset{\underset{𝑛=1}{∑}}{\overset{}{100}}𝑛^{3} & =4(\frac{1}{4}⋅100^{2}(100+1)^{2}) \\ & =4(\frac{1}{4}⋅100^{2}⋅101^{2}) \\ & =4(\frac{1}{4}⋅10\,000⋅10\,201) \\ & =4⋅25\,502\,500 \\ & =102\,010\,000.\end{aligned}
+\begin{aligned}4\sum_{n=1}^{100}𝑛^{3} & =4(\frac{1}{4}⋅100^{2}(100+1)^{2}) \\ & =4(\frac{1}{4}⋅100^{2}⋅101^{2}) \\ & =4(\frac{1}{4}⋅10\,000⋅10\,201) \\ & =4⋅25\,502\,500 \\ & =102\,010\,000.\end{aligned}
 
 
 
@@ -163,7 +163,7 @@ $$
 
 
 
-\begin{aligned}\underset{\underset{𝑛=1}{∑}}{\overset{}{50}}(3𝑛^{3}+2𝑛) & =\underset{\underset{𝑛=1}{∑}}{\overset{}{50}}3𝑛^{3}+\underset{\underset{𝑛=1}{∑}}{\overset{}{50}}2𝑛 \\ & =3\underset{\underset{𝑛=1}{∑}}{\overset{}{50}}𝑛^{3}+2\underset{\underset{𝑛=1}{∑}}{\overset{}{50}}𝑛\end{aligned}
+\begin{aligned}\sum_{n=1}^{50}(3𝑛^{3}+2𝑛) & =\sum_{n=1}^{50}3𝑛^{3}+\sum_{n=1}^{50}2𝑛 \\ & =3\sum_{n=1}^{50}𝑛^{3}+2\sum_{n=1}^{50}𝑛\end{aligned}
 
 
 
@@ -181,7 +181,7 @@ $$
 
 
 
-\begin{aligned}\underset{\underset{𝑛=1}{∑}}{\overset{}{50}}(3𝑛^{3}+2𝑛) & =4\,876\,875+2\,550 \\ & =4\,879\,425.\end{aligned}
+\begin{aligned}\sum_{n=1}^{50}(3𝑛^{3}+2𝑛) & =4\,876\,875+2\,550 \\ & =4\,879\,425.\end{aligned}
 
 
 

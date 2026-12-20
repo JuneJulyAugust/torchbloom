@@ -415,7 +415,7 @@ We calculate the required area by performing the change of variables:
 $$
 
 
-\begin{aligned}\underset{𝐷}{∬}d𝑥d𝑦 & =\underset{Δ}{∬}\frac{𝜕(𝑥,𝑦)}{𝜕(𝑢,𝑣)}\,d𝑢d𝑣 \\ & =\underset{Δ}{∬}−\frac{1}{3𝑢}\,d𝑢d𝑣 \\ & =\frac{1}{3}∫_{31}∫_{42}\frac{1}{𝑢}\,d𝑢\,d𝑣 \\ & =\frac{1}{3}∫_{31}\frac{1}{𝑢}\,d𝑢∫_{42}\,d𝑣 \\ & =\frac{1}{3}⋅(ln⁡3−ln⁡1)⋅(4−2) \\ & =\frac{2}{3}ln⁡3.\end{aligned}
+\begin{aligned}\underset{𝐷}{∬}d𝑥d𝑦 & =\underset{Δ}{∬}\frac{𝜕(𝑥,𝑦)}{𝜕(𝑢,𝑣)}\,d𝑢d𝑣 \\ & =\underset{Δ}{∬}−\frac{1}{3𝑢}\,d𝑢d𝑣 \\ & =\frac{1}{3}\int_{1}^{3}\int_{2}^{4}\frac{1}{𝑢}\,d𝑢\,d𝑣 \\ & =\frac{1}{3}\int_{1}^{3}\frac{1}{𝑢}\,d𝑢\int_{2}^{4}\,d𝑣 \\ & =\frac{1}{3}⋅(ln⁡3−ln⁡1)⋅(4−2) \\ & =\frac{2}{3}ln⁡3.\end{aligned}
 
 
 $$
@@ -571,7 +571,7 @@ We calculate the required area by performing the change of variables:
 $$
 
 
-\begin{aligned}\underset{𝐷}{∬}d𝑥d𝑦 & =\underset{Δ}{∬}\frac{𝜕(𝑥,𝑦)}{𝜕(𝑢,𝑣)}\,d𝑢d𝑣 \\ & =\underset{Δ}{∬}−\frac{1}{2𝑢𝑣}\,d𝑢d𝑣 \\ & =\frac{1}{2}\underset{Δ}{∬}\frac{1}{𝑢𝑣}\,d𝑢d𝑣 \\ & =\frac{1}{2}∫_{105}\frac{1}{𝑢}\,d𝑢∫_{21}\frac{1}{𝑣}\,d𝑣 \\ & =\frac{1}{2}⋅(ln⁡10−ln⁡5)⋅(ln⁡2−ln⁡1) \\ & =\frac{1}{2}(ln⁡2)^{2}\end{aligned}
+\begin{aligned}\underset{𝐷}{∬}d𝑥d𝑦 & =\underset{Δ}{∬}\frac{𝜕(𝑥,𝑦)}{𝜕(𝑢,𝑣)}\,d𝑢d𝑣 \\ & =\underset{Δ}{∬}−\frac{1}{2𝑢𝑣}\,d𝑢d𝑣 \\ & =\frac{1}{2}\underset{Δ}{∬}\frac{1}{𝑢𝑣}\,d𝑢d𝑣 \\ & =\frac{1}{2}\int_{5}^{10}\frac{1}{𝑢}\,d𝑢\int_{1}^{2}\frac{1}{𝑣}\,d𝑣 \\ & =\frac{1}{2}⋅(ln⁡10−ln⁡5)⋅(ln⁡2−ln⁡1) \\ & =\frac{1}{2}(ln⁡2)^{2}\end{aligned}
 
 
 $$
@@ -731,7 +731,7 @@ We calculate the required area by performing the change of variables:
 $$
 
 
-\begin{aligned}\underset{𝐷}{∬}d𝑥d𝑦 & =\underset{Δ}{∬}\frac{𝜕(𝑥,𝑦)}{𝜕(𝑢,𝑣)}\,d𝑢d𝑣 \\ & =\underset{Δ}{∬}\frac{1}{5}d𝑢d𝑣 \\ & =\frac{1}{5}∫_{2−2}[∫_{4𝑢^{2}}^{}\,d𝑣]d𝑢 \\ & =\frac{1}{5}∫_{2−2}[𝑣]_{4𝑢^{2}}^{}\,d𝑢 \\ & =\frac{1}{5}∫_{2−2}(4−𝑢^{2})\,d𝑢 \\ & =\frac{1}{5}⋅2∫_{20}(4−𝑢^{2})\,d𝑢 \\ & =\frac{2}{5}[4𝑢−\frac{𝑢^{3}}{3}]_{20} \\ & =\frac{2}{5}(8−\frac{8}{3}) \\ & =\frac{2}{5}(\frac{16}{3}) \\ & =\frac{32}{15}\end{aligned}
+\begin{aligned}\underset{𝐷}{∬}d𝑥d𝑦 & =\underset{Δ}{∬}\frac{𝜕(𝑥,𝑦)}{𝜕(𝑢,𝑣)}\,d𝑢d𝑣 \\ & =\underset{Δ}{∬}\frac{1}{5}d𝑢d𝑣 \\ & =\frac{1}{5}\int_{-2}^{2}[\int_{u^{2}}^{4}\,d𝑣]d𝑢 \\ & =\frac{1}{5}\int_{-2}^{2}[𝑣]_{u^{2}}^{4}\,d𝑢 \\ & =\frac{1}{5}\int_{-2}^{2}(4−𝑢^{2})\,d𝑢 \\ & =\frac{1}{5}⋅2\int_{0}^{2}(4−𝑢^{2})\,d𝑢 \\ & =\frac{2}{5}[4𝑢−\frac{𝑢^{3}}{3}]_{0}^{2} \\ & =\frac{2}{5}(8−\frac{8}{3}) \\ & =\frac{2}{5}(\frac{16}{3}) \\ & =\frac{32}{15}\end{aligned}
 
 
 $$

@@ -22,7 +22,7 @@ First, let's compute the means of each group:
 $$
 
 
-\begin{aligned}\overset{𝑥}{}_{1} & =\frac{15+17+16+14}{4}=15.5 \\ \overset{𝑥}{}_{2} & =\frac{12.5+11.5+13+11}{4}=12 \\ \overset{𝑥}{}_{3} & =\frac{9+11+10.8+9.2}{4}=10\end{aligned}
+\begin{aligned}\overline{x}_{1} & =\frac{15+17+16+14}{4}=15.5 \\ \overline{x}_{2} & =\frac{12.5+11.5+13+11}{4}=12 \\ \overline{x}_{3} & =\frac{9+11+10.8+9.2}{4}=10\end{aligned}
 
 
 $$
@@ -88,7 +88,7 @@ Now, we compute the sum of the squared deviations from the sample mean of each s
 $$
 
 
-\begin{aligned}\underset{\underset{𝑗=1}{∑}}{\overset{}{4}}(𝑥_{𝑗1}−\overset{𝑥}{}_{1})^{2} & =(−0.5)^{2}+(1.5)^{2}+(0.5)^{2}+(−1.5)^{2}=5 \\ \underset{\underset{𝑗=1}{∑}}{\overset{}{4}}(𝑥_{𝑗2}−\overset{𝑥}{}_{2})^{2} & =(0.5)^{2}+(−0.5)^{2}+(1)^{2}+(−1)^{2}=2.5 \\ \underset{\underset{𝑗=1}{∑}}{\overset{}{4}}(𝑥_{𝑗3}−\overset{𝑥}{}_{3})^{2} & =(−1)^{2}+(1)^{2}+(0.8)^{2}+(−0.8)^{2}=3.28\end{aligned}
+\begin{aligned}\sum_{j=1}^{4}(𝑥_{𝑗1}−\overline{x}_{1})^{2} & =(−0.5)^{2}+(1.5)^{2}+(0.5)^{2}+(−1.5)^{2}=5 \\ \sum_{j=1}^{4}(𝑥_{𝑗2}−\overline{x}_{2})^{2} & =(0.5)^{2}+(−0.5)^{2}+(1)^{2}+(−1)^{2}=2.5 \\ \sum_{j=1}^{4}(𝑥_{𝑗3}−\overline{x}_{3})^{2} & =(−1)^{2}+(1)^{2}+(0.8)^{2}+(−0.8)^{2}=3.28\end{aligned}
 
 
 $$
@@ -140,7 +140,7 @@ First, let's compute the means of each group:
 $$
 
 
-\begin{aligned}\overset{𝑥}{}_{1} & =\frac{9.5+7+7.5+8}{4}=8 \\ \overset{𝑥}{}_{2} & =\frac{7+5+6}{3}=6 \\ \overset{𝑥}{}_{3} & =\frac{8+9+9.2+10+8.8}{5}=9\end{aligned}
+\begin{aligned}\overline{x}_{1} & =\frac{9.5+7+7.5+8}{4}=8 \\ \overline{x}_{2} & =\frac{7+5+6}{3}=6 \\ \overline{x}_{3} & =\frac{8+9+9.2+10+8.8}{5}=9\end{aligned}
 
 
 $$
@@ -312,7 +312,7 @@ First, let's compute the mean of each group:
 $$
 
 
-\begin{aligned}\overset{𝑥}{}_{1} & =\frac{15+7+14+16}{4}=13 \\ \overset{𝑥}{}_{2} & =\frac{10+11+8+7}{4}=9 \\ \overset{𝑥}{}_{3} & =\frac{9+7+8+8}{4}=8\end{aligned}
+\begin{aligned}\overline{x}_{1} & =\frac{15+7+14+16}{4}=13 \\ \overline{x}_{2} & =\frac{10+11+8+7}{4}=9 \\ \overline{x}_{3} & =\frac{9+7+8+8}{4}=8\end{aligned}
 
 
 $$
@@ -366,7 +366,7 @@ First, let's compute the mean of each group:
 $$
 
 
-\begin{aligned}\overset{𝑥}{}_{1} & =\frac{9+7+8}{3}=8 \\ \overset{𝑥}{}_{2} & =\frac{10+11+8+7}{4}=9 \\ \overset{𝑥}{}_{3} & =\frac{18+7+11+16+8}{5}=12\end{aligned}
+\begin{aligned}\overline{x}_{1} & =\frac{9+7+8}{3}=8 \\ \overline{x}_{2} & =\frac{10+11+8+7}{4}=9 \\ \overline{x}_{3} & =\frac{18+7+11+16+8}{5}=12\end{aligned}
 
 
 $$

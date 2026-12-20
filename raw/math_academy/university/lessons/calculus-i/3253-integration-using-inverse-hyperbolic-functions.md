@@ -13,7 +13,7 @@ Topic ID: 3253
 
 ### Introduction
 
-Recall the following derivatives of the inverse hyperbolic functions: $$
+Recall the following derivatives of the inverse hyperbolic functions:
 
 $$
 
@@ -57,13 +57,11 @@ $$
 
 #### Question
 
-$$
+
 
 $\displaystyle \int \dfrac{-3}{\sqrt{x^2+1}}\,\textrm d x=$
 
 #### Explanation
-
-$$
 
 The derivative of the inverse hyperbolic sine function is given by
 
@@ -89,13 +87,11 @@ $$
 
 #### Question
 
-$$
+
 
 $\displaystyle \int \dfrac{\ln{\pi}}{\sqrt{x^2-1}}\,\textrm d x=$
 
 #### Explanation
-
-$$
 
 The derivative of the inverse hyperbolic cosine function is given by
 
@@ -121,13 +117,9 @@ $$
 
 #### Question
 
-$$
-
 Calculate $\displaystyle \int \dfrac{1}{2(1-x^2)}\,\textrm d x$ for $|x|< 1.$
 
 #### Explanation
-
-$$
 
 The derivative of the inverse hyperbolic tangent function is given by
 

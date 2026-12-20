@@ -18,7 +18,7 @@ For a function $f(x)$ that's infinitely differentiable at a point $x=a,$ the Tay
 $$
 
 
-\begin{aligned}𝑓(𝑥) & =𝑓(𝑎)+𝑓^{′}(𝑎)(𝑥−𝑎)+\frac{𝑓^{″}(𝑎)}{2!}(𝑥−𝑎)^{2}+\frac{𝑓^{‴}(𝑎)}{3!}(𝑥−𝑎)^{3}+⋯ \\ & =\underset{\underset{𝑘=0}{∑}}{\overset{}{∞}}\frac{𝑓^{(𝑘)}(𝑎)}{𝑘!}(𝑥−𝑎)^{𝑘}.\end{aligned}
+\begin{aligned}𝑓(𝑥) & =𝑓(𝑎)+𝑓^{′}(𝑎)(𝑥−𝑎)+\frac{𝑓^{″}(𝑎)}{2!}(𝑥−𝑎)^{2}+\frac{𝑓^{‴}(𝑎)}{3!}(𝑥−𝑎)^{3}+⋯ \\ & =\sum_{k=0}^{∞}\frac{𝑓^{(𝑘)}(𝑎)}{𝑘!}(𝑥−𝑎)^{𝑘}.\end{aligned}
 
 
 $$

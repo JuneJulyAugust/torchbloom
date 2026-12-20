@@ -95,7 +95,7 @@ Indeed, if $\displaystyle f(x) = \sum_{k=0}^\infty c_k x^k$ is the Maclaurin ser
 $$
 
 
-\begin{aligned}𝑓(𝐷) & =\underset{\underset{𝑘=0}{∑}}{\overset{}{∞}}𝑐_{𝑘}𝐷^{𝑘} \\ & =\underset{\underset{𝑘=0}{∑}}{\overset{}{∞}}𝑐_{𝑘}\begin{matrix}𝜆_{1} & 0 & ⋯ & 0 \\ 0 & 𝜆_{2} & ⋯ & 0 \\ ⋮ & ⋮ & ⋱ & ⋮ \\ 0 & 0 & ⋯ & 𝜆_{𝑛}\end{matrix}^{𝑘} \\ & =\underset{\underset{𝑘=0}{∑}}{\overset{}{∞}}𝑐_{𝑘}\begin{matrix}𝜆_{𝑘1} & 0 & ⋯ & 0 \\ 0 & 𝜆_{𝑘2} & ⋯ & 0 \\ ⋮ & ⋮ & ⋱ & ⋮ \\ 0 & 0 & ⋯ & 𝜆_{𝑘𝑛}\end{matrix} \\ & =\begin{matrix}\underset{\underset{𝑘=0}{∑}}{\overset{}{∞}}𝑐_{𝑘}𝜆_{𝑘1} & 0 & ⋯ & 0 \\ 0 & \underset{\underset{𝑘=0}{∑}}{\overset{}{∞}}𝑐_{𝑘}𝜆_{𝑘2} & ⋯ & 0 \\ ⋮ & ⋮ & ⋱ & ⋮ \\ 0 & 0 & ⋯ & \underset{\underset{𝑘=0}{∑}}{\overset{}{∞}}𝑐_{𝑘}𝜆_{𝑘𝑛}\end{matrix} \\ & =\begin{matrix}𝑓(𝜆_{1}) & 0 & ⋯ & 0 \\ 0 & 𝑓(𝜆_{2}) & ⋯ & 0 \\ ⋮ & ⋮ & ⋱ & ⋮ \\ 0 & 0 & ⋯ & 𝑓(𝜆_{𝑛})\end{matrix}.\end{aligned}
+\begin{aligned}𝑓(𝐷) & =\sum_{k=0}^{∞}𝑐_{𝑘}𝐷^{𝑘} \\ & =\sum_{k=0}^{∞}𝑐_{𝑘}\begin{matrix}𝜆_{1} & 0 & ⋯ & 0 \\ 0 & 𝜆_{2} & ⋯ & 0 \\ ⋮ & ⋮ & ⋱ & ⋮ \\ 0 & 0 & ⋯ & 𝜆_{𝑛}\end{matrix}^{𝑘} \\ & =\sum_{k=0}^{∞}𝑐_{𝑘}\begin{matrix}𝜆_{𝑘1} & 0 & ⋯ & 0 \\ 0 & 𝜆_{𝑘2} & ⋯ & 0 \\ ⋮ & ⋮ & ⋱ & ⋮ \\ 0 & 0 & ⋯ & 𝜆_{𝑘𝑛}\end{matrix} \\ & =\begin{matrix}\sum_{k=0}^{∞}𝑐_{𝑘}𝜆_{𝑘1} & 0 & ⋯ & 0 \\ 0 & \sum_{k=0}^{∞}𝑐_{𝑘}𝜆_{𝑘2} & ⋯ & 0 \\ ⋮ & ⋮ & ⋱ & ⋮ \\ 0 & 0 & ⋯ & \sum_{k=0}^{∞}𝑐_{𝑘}𝜆_{𝑘𝑛}\end{matrix} \\ & =\begin{matrix}𝑓(𝜆_{1}) & 0 & ⋯ & 0 \\ 0 & 𝑓(𝜆_{2}) & ⋯ & 0 \\ ⋮ & ⋮ & ⋱ & ⋮ \\ 0 & 0 & ⋯ & 𝑓(𝜆_{𝑛})\end{matrix}.\end{aligned}
 
 
 $$
@@ -291,7 +291,7 @@ Indeed, given the Maclaurin series $\displaystyle f(x) = \sum_{k=0}^\infty c_kx^
 $$
 
 
-\begin{aligned}𝑓(𝑆𝐴𝑆^{−1}) & =\underset{\underset{𝑘=0}{∑}}{\overset{}{∞}}𝑐_{𝑘}(𝑆𝐴𝑆^{−1})^{𝑘} \\ & =\underset{\underset{𝑘=0}{∑}}{\overset{}{∞}}𝑐_{𝑘}𝑆𝐴^{𝑘}𝑆^{−1} \\ & =𝑆(\underset{\underset{𝑘=0}{∑}}{\overset{}{∞}}𝑐_{𝑘}𝐴^{𝑘})𝑆^{−1} \\ & =𝑆𝑓(𝐴)𝑆^{−1}.\end{aligned}
+\begin{aligned}𝑓(𝑆𝐴𝑆^{−1}) & =\sum_{k=0}^{∞}𝑐_{𝑘}(𝑆𝐴𝑆^{−1})^{𝑘} \\ & =\sum_{k=0}^{∞}𝑐_{𝑘}𝑆𝐴^{𝑘}𝑆^{−1} \\ & =𝑆(\sum_{k=0}^{∞}𝑐_{𝑘}𝐴^{𝑘})𝑆^{−1} \\ & =𝑆𝑓(𝐴)𝑆^{−1}.\end{aligned}
 
 
 $$

@@ -114,7 +114,7 @@ Since there are $7$ petals, the total area bounded by the polar curve can be cal
 $$
 
 
-\begin{aligned}𝐴_{total} & =7⋅𝐴_{petal} \\ & =7⋅\frac{1}{2}∫_{𝜋/70}sin^{2}⁡(7𝜃)\,d𝜃 \\ & =\frac{7}{2}⋅\frac{1}{2}∫_{𝜋/70}(1−cos⁡(14𝜃))d𝜃 \\ & =\frac{7}{4}(𝜃−\frac{1}{14}sin⁡(14𝜃))_{𝜋/70} \\ & =\frac{7}{4}[(\frac{𝜋}{7}−\frac{1}{14}sin⁡(2𝜋))−(0−\frac{1}{14}sin⁡(0))] \\ & =\frac{7}{4}(\frac{𝜋}{7}−0) \\ & =\frac{𝜋}{4}\end{aligned}
+\begin{aligned}𝐴_{total} & =7⋅𝐴_{petal} \\ & =7⋅\frac{1}{2}\int_{0}^{\pi /7}sin^{2}⁡(7𝜃)\,d𝜃 \\ & =\frac{7}{2}⋅\frac{1}{2}\int_{0}^{\pi /7}(1−cos⁡(14𝜃))d𝜃 \\ & =\frac{7}{4}(𝜃−\frac{1}{14}sin⁡(14𝜃))\big|_{0}^{\pi /7} \\ & =\frac{7}{4}[(\frac{𝜋}{7}−\frac{1}{14}sin⁡(2𝜋))−(0−\frac{1}{14}sin⁡(0))] \\ & =\frac{7}{4}(\frac{𝜋}{7}−0) \\ & =\frac{𝜋}{4}\end{aligned}
 
 
 $$

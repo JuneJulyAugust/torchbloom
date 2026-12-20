@@ -64,7 +64,7 @@ We can now write the volume of the solid, as follows:
 $$
 
 
-\begin{aligned}𝑉 & =∫_{𝑏𝑎}𝐴(𝑥)\,d𝑥 \\ & =\frac{\sqrt{3}}{4}∫_{30}(9−𝑥^{2})d𝑥\end{aligned}
+\begin{aligned}𝑉 & =\int_{a}^{b}𝐴(𝑥)\,d𝑥 \\ & =\frac{\sqrt{3}}{4}\int_{0}^{3}(9−𝑥^{2})d𝑥\end{aligned}
 
 
 $$
@@ -152,7 +152,7 @@ We can now calculate the volume of the solid, as follows:
 $$
 
 
-\begin{aligned}𝑉 & =∫_{𝑏𝑎}𝐴(𝑥)\,d𝑥 \\ & =∫_{−1−3}(−\frac{1}{4}𝑥)d𝑥 \\ & =−\frac{1}{4}∫_{−1−3}𝑥\,d𝑥 \\ & =−\frac{1}{4}⋅\frac{𝑥^{2}}{2}_{−1−3} \\ & =−\frac{1}{4}(\frac{(−1)^{2}}{2}−\frac{(−3)^{2}}{2}) \\ & =1\end{aligned}
+\begin{aligned}𝑉 & =\int_{a}^{b}𝐴(𝑥)\,d𝑥 \\ & =\int_{-3}^{-1}(−\frac{1}{4}𝑥)d𝑥 \\ & =−\frac{1}{4}\int_{-3}^{-1}𝑥\,d𝑥 \\ & =−\frac{1}{4}⋅\frac{𝑥^{2}}{2}\big|_{-3}^{-1} \\ & =−\frac{1}{4}(\frac{(−1)^{2}}{2}−\frac{(−3)^{2}}{2}) \\ & =1\end{aligned}
 
 
 $$
@@ -220,7 +220,7 @@ We can now write the volume of the solid, as follows:
 $$
 
 
-\begin{aligned}𝑉 & =∫_{𝑏𝑎}𝐴(𝑥)\,d𝑥 \\ & =\sqrt{3}∫_{1−1}(1−2𝑥^{2}+𝑥^{4})d𝑥\end{aligned}
+\begin{aligned}𝑉 & =\int_{a}^{b}𝐴(𝑥)\,d𝑥 \\ & =\sqrt{3}\int_{-1}^{1}(1−2𝑥^{2}+𝑥^{4})d𝑥\end{aligned}
 
 
 $$
@@ -278,7 +278,7 @@ We can now write the volume of the solid as an integral, as follows:
 $$
 
 
-\begin{aligned}𝑉 & =∫_{𝑑𝑐}𝐴(𝑦)\,d𝑦 \\ & =\frac{1}{2}∫_{\sqrt{2}0}^{}(2−𝑦^{2})\,d𝑦\end{aligned}
+\begin{aligned}𝑉 & =\int_{c}^{d}𝐴(𝑦)\,d𝑦 \\ & =\frac{1}{2}\int_{0}^{\sqrt{2}}(2−𝑦^{2})\,d𝑦\end{aligned}
 
 
 $$
@@ -334,7 +334,7 @@ We can now write the volume of the solid, as follows:
 $$
 
 
-\begin{aligned}𝑉 & =∫_{𝑑𝑐}𝐴(𝑦)\,d𝑦 \\ & =∫_{\sqrt{2}0}^{}(1−\frac{𝑦^{2}}{2})d𝑦\end{aligned}
+\begin{aligned}𝑉 & =\int_{c}^{d}𝐴(𝑦)\,d𝑦 \\ & =\int_{0}^{\sqrt{2}}(1−\frac{𝑦^{2}}{2})d𝑦\end{aligned}
 
 
 $$
@@ -402,7 +402,7 @@ We can now calculate the volume of the solid, as follows:
 $$
 
 
-\begin{aligned}𝑉 & =∫_{𝑑𝑐}𝐴(𝑦)\,d𝑦 \\ & =\frac{1}{2}∫_{10}(𝑦−2𝑦^{3/2}+𝑦^{2})\,d𝑦 \\ & =\frac{1}{2}[\frac{𝑦^{2}}{2}−\frac{4}{5}𝑦^{5/2}+\frac{𝑦^{3}}{3}]_{10} \\ & =\frac{1}{2}(\frac{1}{2}−\frac{4}{5}+\frac{1}{3})−0 \\ & =\frac{1}{2}⋅\frac{1}{30} \\ & =\frac{1}{60}\end{aligned}
+\begin{aligned}𝑉 & =\int_{c}^{d}𝐴(𝑦)\,d𝑦 \\ & =\frac{1}{2}\int_{0}^{1}(𝑦−2𝑦^{3/2}+𝑦^{2})\,d𝑦 \\ & =\frac{1}{2}[\frac{𝑦^{2}}{2}−\frac{4}{5}𝑦^{5/2}+\frac{𝑦^{3}}{3}]_{0}^{1} \\ & =\frac{1}{2}(\frac{1}{2}−\frac{4}{5}+\frac{1}{3})−0 \\ & =\frac{1}{2}⋅\frac{1}{30} \\ & =\frac{1}{60}\end{aligned}
 
 
 $$

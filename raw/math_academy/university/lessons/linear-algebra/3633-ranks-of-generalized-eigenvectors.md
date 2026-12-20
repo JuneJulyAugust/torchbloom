@@ -105,7 +105,7 @@ and our generalized eigenvectors form the following chains:
 $$
 
 
-\begin{aligned}\underset{𝐰}{\begin{matrix}0 \\ 0 \\ 1\end{matrix}}\overset{}{𝐴−4𝐼\,}\underset{𝐯}{\begin{matrix}0 \\ 1 \\ 0\end{matrix}}\overset{}{𝐴−4𝐼\,}𝟎 & \\ \underset{𝐮}{\begin{matrix}1 \\ 0 \\ 0\end{matrix}}\overset{}{𝐴−4𝐼\,}𝟎 & \end{aligned}
+\begin{aligned}\underset{𝐰}{\begin{matrix}0 \\ 0 \\ 1\end{matrix}}\xrightarrow{A-4I}\underset{𝐯}{\begin{matrix}0 \\ 1 \\ 0\end{matrix}}\xrightarrow{A-4I}𝟎 & \\ \underset{𝐮}{\begin{matrix}1 \\ 0 \\ 0\end{matrix}}\xrightarrow{A-4I}𝟎 & \end{aligned}
 
 
 $$

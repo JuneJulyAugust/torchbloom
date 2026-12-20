@@ -113,7 +113,7 @@ Therefore, the length of the curve $C$ is given by the integral
 $$
 
 
-\begin{aligned}𝐿 & =∫_{10}\sqrt{𝑡^{4}+𝑡^{2}}\,d𝑡 \\ & =∫_{10}\sqrt{𝑡^{2}⋅(𝑡^{2}+1)}\,d𝑡 \\ & =∫_{10}\sqrt{𝑡^{2}}⋅\sqrt{𝑡^{2}+1}\,d𝑡 \\ & =∫_{10}|𝑡|⋅\sqrt{𝑡^{2}+1}\,d𝑡 \\ & =∫_{10}𝑡⋅\sqrt{𝑡^{2}+1}\,d𝑡.\end{aligned}
+\begin{aligned}𝐿 & =\int_{0}^{1}\sqrt{𝑡^{4}+𝑡^{2}}\,d𝑡 \\ & =\int_{0}^{1}\sqrt{𝑡^{2}⋅(𝑡^{2}+1)}\,d𝑡 \\ & =\int_{0}^{1}\sqrt{𝑡^{2}}⋅\sqrt{𝑡^{2}+1}\,d𝑡 \\ & =\int_{0}^{1}|𝑡|⋅\sqrt{𝑡^{2}+1}\,d𝑡 \\ & =\int_{0}^{1}𝑡⋅\sqrt{𝑡^{2}+1}\,d𝑡.\end{aligned}
 
 
 $$
@@ -123,7 +123,7 @@ We can solve this integral using substitution. Let $u = t^2+1,$ then $\textrm d 
 $$
 
 
-\begin{aligned}𝐿 & =∫_{10}𝑡⋅\sqrt{𝑡^{2}+1}\,d𝑡 \\ & =\frac{1}{2}∫_{21}\sqrt{𝑢}\,d𝑢 \\ & =\frac{1}{2}∫_{21}𝑢^{1/2}\,d𝑢 \\ & =\frac{1}{2}⋅\frac{2}{3}[𝑢^{3/2}]_{21} \\ & =\frac{1}{3}(2\sqrt{2}−1).\end{aligned}
+\begin{aligned}𝐿 & =\int_{0}^{1}𝑡⋅\sqrt{𝑡^{2}+1}\,d𝑡 \\ & =\frac{1}{2}\int_{1}^{2}\sqrt{𝑢}\,d𝑢 \\ & =\frac{1}{2}\int_{1}^{2}𝑢^{1/2}\,d𝑢 \\ & =\frac{1}{2}⋅\frac{2}{3}[𝑢^{3/2}]_{1}^{2} \\ & =\frac{1}{3}(2\sqrt{2}−1).\end{aligned}
 
 
 $$
@@ -153,7 +153,7 @@ Therefore, the arc length of the curve is
 $$
 
 
-\begin{aligned}𝐿 & =∫_{𝑏𝑎}‖𝐟^{′}(𝑡)‖\,d𝑡 \\ & =∫_{2𝜋3𝜋/2}\sqrt{9cos^{2}⁡𝑡+16cos^{2}⁡2𝑡}\,d𝑡.\end{aligned}
+\begin{aligned}𝐿 & =\int_{a}^{b}‖𝐟^{′}(𝑡)‖\,d𝑡 \\ & =\int_{3\pi /2}^{2\pi}\sqrt{9cos^{2}⁡𝑡+16cos^{2}⁡2𝑡}\,d𝑡.\end{aligned}
 
 
 $$
@@ -183,7 +183,7 @@ Therefore, the arc length of the curve is
 $$
 
 
-\begin{aligned}𝐿 & =∫_{𝑏𝑎}‖𝐠^{′}(𝑡)‖\,d𝑡 \\ & =∫_{𝜋𝜋/3}4\,d𝑡 \\ & =4𝑡\,_{𝜋𝜋/3} \\ & =4(𝜋−\frac{𝜋}{3}) \\ & =\frac{8𝜋}{3}.\end{aligned}
+\begin{aligned}𝐿 & =\int_{a}^{b}‖𝐠^{′}(𝑡)‖\,d𝑡 \\ & =\int_{\pi /3}^{\pi}4\,d𝑡 \\ & =4𝑡\,\big|_{\pi /3}^{\pi} \\ & =4(𝜋−\frac{𝜋}{3}) \\ & =\frac{8𝜋}{3}.\end{aligned}
 
 
 $$
@@ -213,7 +213,7 @@ Therefore, the arc length of the curve is
 $$
 
 
-\begin{aligned}𝐿 & =∫_{2𝜋0}‖𝐫^{′}(𝑡)‖\,d𝑡 \\ & =∫_{2𝜋0}\sqrt{2}\,d𝑡 \\ & = \sqrt{2}\,𝑡_{2𝜋0} \\ & =\sqrt{2}(2𝜋−0) \\ & =2\sqrt{2}𝜋.\end{aligned}
+\begin{aligned}𝐿 & =\int_{0}^{2\pi}‖𝐫^{′}(𝑡)‖\,d𝑡 \\ & =\int_{0}^{2\pi}\sqrt{2}\,d𝑡 \\ & = \sqrt{2}\,𝑡\big|_{0}^{2\pi} \\ & =\sqrt{2}(2𝜋−0) \\ & =2\sqrt{2}𝜋.\end{aligned}
 
 
 $$
@@ -251,7 +251,7 @@ If $P_k$ is at the tip of $\mathbf r(t_k),$ then by the mean value theorem,
 $$
 
 
-\begin{aligned}\overset{𝑃_{𝑘−1}𝑃_{𝑘}}{} & =‖𝐫^{′}(𝑐_{𝑘})‖(𝑡_{𝑘}−𝑡_{𝑘−1}) \\ & =‖𝐫^{′}(𝑐_{𝑘})‖Δ𝑡_{𝑘}\end{aligned}
+\begin{aligned}\overline{P_{k-1}P_{k}} & =‖𝐫^{′}(𝑐_{𝑘})‖(𝑡_{𝑘}−𝑡_{𝑘−1}) \\ & =‖𝐫^{′}(𝑐_{𝑘})‖Δ𝑡_{𝑘}\end{aligned}
 
 
 $$
@@ -263,7 +263,7 @@ Therefore,
 $$
 
 
-\begin{aligned}𝐿 & ≈\,\overset{𝑃_{0}𝑃_{1}}{}+\overset{𝑃_{1}𝑃_{2}}{}+…+\overset{𝑃_{𝑛−1}𝑃_{𝑛}}{} \\ & =\underset{\underset{𝑘=1}{∑}}{\overset{}{𝑛}}‖𝐫^{′}(𝑐_{𝑘})‖Δ𝑡_{𝑘}.\end{aligned}
+\begin{aligned}𝐿 & ≈\,\overline{P_{0}P_{1}}+\overline{P_{1}P_{2}}+…+\overline{P_{n-1}P_{n}} \\ & =\sum_{k=1}^{n}‖𝐫^{′}(𝑐_{𝑘})‖Δ𝑡_{𝑘}.\end{aligned}
 
 
 $$

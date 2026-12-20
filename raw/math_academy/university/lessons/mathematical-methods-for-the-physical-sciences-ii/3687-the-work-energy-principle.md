@@ -37,7 +37,7 @@ Substituting the given values into our formula, we obtain
 $$
 
 
-\begin{aligned}𝑊 & =∫_{21}4𝑥^{3}\,d𝑥 \\ & =𝑥^{4}\,_{21} \\ & =16−1 \\ & =15\,J.\end{aligned}
+\begin{aligned}𝑊 & =\int_{1}^{2}4𝑥^{3}\,d𝑥 \\ & =𝑥^{4}\,\big|_{1}^{2} \\ & =16−1 \\ & =15\,J.\end{aligned}
 
 
 $$
@@ -81,7 +81,7 @@ Now, substituting the known values into our integral, we obtain
 $$
 
 
-\begin{aligned}𝑊 & =∫_{20}(3+6𝑥^{2})\,d𝑥 \\ & =[3𝑥+2𝑥^{3}]_{20} \\ & =3(2)+2(2^{3})−(3(0)+2(0^{3})) \\ & =6+16−0 \\ & =22\,J.\end{aligned}
+\begin{aligned}𝑊 & =\int_{0}^{2}(3+6𝑥^{2})\,d𝑥 \\ & =[3𝑥+2𝑥^{3}]_{0}^{2} \\ & =3(2)+2(2^{3})−(3(0)+2(0^{3})) \\ & =6+16−0 \\ & =22\,J.\end{aligned}
 
 
 $$
@@ -339,7 +339,7 @@ First, we calculate the work done by the force in moving the particle from $x=2$
 $$
 
 
-\begin{aligned}𝑊 & =∫_{𝑥_{2}𝑥_{1}}^{}𝐹(𝑥)\,d𝑥 \\ & =∫_{42}(𝑥+3)\,d𝑥 \\ & =[\frac{𝑥^{2}}{2}+3𝑥]_{42} \\ & =(8+12)−(2+6) \\ & =12\,J\end{aligned}
+\begin{aligned}𝑊 & =\int_{x_{1}}^{x_{2}}𝐹(𝑥)\,d𝑥 \\ & =\int_{2}^{4}(𝑥+3)\,d𝑥 \\ & =[\frac{𝑥^{2}}{2}+3𝑥]_{2}^{4} \\ & =(8+12)−(2+6) \\ & =12\,J\end{aligned}
 
 
 $$

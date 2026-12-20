@@ -97,7 +97,7 @@ Therefore, we can write the integral as
 $$
 
 
-\begin{aligned}\underset{𝐶}{∫}𝑓(𝑥,𝑦)\,d𝑥 & =∫_{10}𝑓(𝐫(𝑡))\,\frac{d𝑥}{d𝑡}\,d𝑡 \\ & =∫_{10}6𝑡⋅3\,d𝑡 \\ & =18∫_{10}𝑡\,d𝑡.\end{aligned}
+\begin{aligned}\underset{𝐶}{∫}𝑓(𝑥,𝑦)\,d𝑥 & =\int_{0}^{1}𝑓(𝐫(𝑡))\,\frac{d𝑥}{d𝑡}\,d𝑡 \\ & =\int_{0}^{1}6𝑡⋅3\,d𝑡 \\ & =18\int_{0}^{1}𝑡\,d𝑡.\end{aligned}
 
 
 $$
@@ -183,7 +183,7 @@ Therefore, we can write the integral as
 $$
 
 
-\begin{aligned}\underset{𝐶}{∫}𝑓(𝑥,𝑦)\,d𝑦 & =∫_{𝜋/20}𝑓(𝐫(𝑡))\,\frac{d𝑦}{d𝑡}\,d𝑡 \\ & =∫_{𝜋/20}(4cos^{2}⁡𝑡)⋅5cos⁡𝑡\,d𝑡 \\ & =20∫_{𝜋/20}cos^{3}⁡𝑡\,d𝑡.\end{aligned}
+\begin{aligned}\underset{𝐶}{∫}𝑓(𝑥,𝑦)\,d𝑦 & =\int_{0}^{\pi /2}𝑓(𝐫(𝑡))\,\frac{d𝑦}{d𝑡}\,d𝑡 \\ & =\int_{0}^{\pi /2}(4cos^{2}⁡𝑡)⋅5cos⁡𝑡\,d𝑡 \\ & =20\int_{0}^{\pi /2}cos^{3}⁡𝑡\,d𝑡.\end{aligned}
 
 
 $$
@@ -243,7 +243,7 @@ We can now evaluate the integral:
 $$
 
 
-\begin{aligned}\underset{𝐶}{∫}𝑓(𝑥,𝑦)\,d𝑦 & =∫_{𝜋/20}𝑓(𝐫(𝑡))\,\frac{d𝑦}{d𝑡}\,d𝑡 \\ & =∫_{𝜋/20}4⋅(2cos⁡𝑡)⋅d𝑡 \\ & =8∫_{𝜋/20}cos⁡𝑡\,d𝑡 \\ & =8sin⁡𝑡\,_{𝜋/20} \\ & =8sin⁡(\frac{𝜋}{2})−8sin⁡0 \\ & =8.\end{aligned}
+\begin{aligned}\underset{𝐶}{∫}𝑓(𝑥,𝑦)\,d𝑦 & =\int_{0}^{\pi /2}𝑓(𝐫(𝑡))\,\frac{d𝑦}{d𝑡}\,d𝑡 \\ & =\int_{0}^{\pi /2}4⋅(2cos⁡𝑡)⋅d𝑡 \\ & =8\int_{0}^{\pi /2}cos⁡𝑡\,d𝑡 \\ & =8sin⁡𝑡\,\big|_{0}^{\pi /2} \\ & =8sin⁡(\frac{𝜋}{2})−8sin⁡0 \\ & =8.\end{aligned}
 
 
 $$

@@ -80,7 +80,7 @@ So, the $z$-score of the observation $x=17.3$ is given by
 $$
 
 
-\begin{aligned}𝑧 & =\frac{𝑥−\overset{𝑥}{𝜎} \\ & ≈\frac{17.3−15}{\sqrt{3.25}} \\ & ≈1.28\end{aligned}
+\begin{aligned}𝑧 & =\frac{x-\bar{x}}{\sigma} \\ & ≈\frac{17.3−15}{\sqrt{3.25}} \\ & ≈1.28\end{aligned}
 
 
 $$
@@ -96,7 +96,7 @@ To accomplish this, we can take the formula for the $z$-score and solve for $x\m
 $$
 
 
-\begin{aligned}𝑧 & =\frac{𝑥−\overset{𝑥}{𝜎} \\ 𝑧⋅𝜎 & =𝑥−\overset{𝑥}{} \\ 𝑥 & =\overset{𝑥}{}+𝑧⋅𝜎\end{aligned}
+\begin{aligned}𝑧 & =\frac{x-\bar{x}}{\sigma} \\ 𝑧⋅𝜎 & =𝑥−\bar{x} \\ 𝑥 & =\bar{x}+𝑧⋅𝜎\end{aligned}
 
 
 $$
@@ -106,7 +106,7 @@ For example, suppose that a data set has a mean of $\overline{x}=15$ and a stand
 $$
 
 
-\begin{aligned}𝑥 & =\overset{𝑥}{}+𝑧⋅𝜎 \\ & =15+2⋅1.5 \\ & =15+3 \\ & =18\end{aligned}
+\begin{aligned}𝑥 & =\bar{x}+𝑧⋅𝜎 \\ & =15+2⋅1.5 \\ & =15+3 \\ & =18\end{aligned}
 
 
 $$
@@ -134,7 +134,7 @@ Substituting $x=13.2,$ $z=-1.5,$ and $\sigma=1.2$ into the formula and solving f
 $$
 
 
-\begin{aligned}𝑥 & =\overset{𝑥}{}+𝑧⋅𝜎 \\ 13.2 & =\overset{𝑥}{}+(−1.5)⋅1.2 \\ 13.2 & =\overset{𝑥}{}−1.8 \\ \overset{𝑥}{} & =13.2+1.8 \\ \overset{𝑥}{} & =15\end{aligned}
+\begin{aligned}𝑥 & =\bar{x}+𝑧⋅𝜎 \\ 13.2 & =\bar{x}+(−1.5)⋅1.2 \\ 13.2 & =\bar{x}−1.8 \\ \bar{x} & =13.2+1.8 \\ \bar{x} & =15\end{aligned}
 
 
 $$
@@ -220,7 +220,7 @@ Substituting $x=184,$ $\overline{x}=178,$ and $z=1.5$ into the formula and solvi
 $$
 
 
-\begin{aligned}𝑥 & =\overset{𝑥}{}+𝑧⋅𝜎 \\ 184 & =178+1.5⋅𝜎 \\ 6 & =1.5⋅𝜎 \\ 𝜎 & =\frac{6}{1.5} \\ 𝜎 & =4.\end{aligned}
+\begin{aligned}𝑥 & =\bar{x}+𝑧⋅𝜎 \\ 184 & =178+1.5⋅𝜎 \\ 6 & =1.5⋅𝜎 \\ 𝜎 & =\frac{6}{1.5} \\ 𝜎 & =4.\end{aligned}
 
 
 $$

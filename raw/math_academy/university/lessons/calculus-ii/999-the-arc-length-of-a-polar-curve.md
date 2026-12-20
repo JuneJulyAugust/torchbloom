@@ -41,7 +41,7 @@ and therefore, the arc length can be calculated as follows:
 $$
 
 
-\begin{aligned}𝐿 & =∫_{𝜃_{2}𝜃_{1}}^{}\sqrt{𝑟^{2}+(\frac{d𝑟}{d𝜃})^{2}}d𝜃 \\ & =∫_{2𝜋/3𝜋/6}\sqrt{2^{2}+(0)^{2}}d𝜃 \\ & =∫_{2𝜋/3𝜋/6}2\,d𝜃 \\ & =2∫_{2𝜋/3𝜋/6}d𝜃 \\ & =2𝜃\,_{2𝜋/3𝜋/6} \\ & =2(\frac{2𝜋}{3}−\frac{𝜋}{6}) \\ & =𝜋\end{aligned}
+\begin{aligned}𝐿 & =\int_{\theta _{1}}^{\theta _{2}}\sqrt{𝑟^{2}+(\frac{d𝑟}{d𝜃})^{2}}d𝜃 \\ & =\int_{\pi /6}^{2\pi /3}\sqrt{2^{2}+(0)^{2}}d𝜃 \\ & =\int_{\pi /6}^{2\pi /3}2\,d𝜃 \\ & =2\int_{\pi /6}^{2\pi /3}d𝜃 \\ & =2𝜃\,\big|_{\pi /6}^{2\pi /3} \\ & =2(\frac{2𝜋}{3}−\frac{𝜋}{6}) \\ & =𝜋\end{aligned}
 
 
 $$
@@ -81,7 +81,7 @@ Therefore, the arc length is
 $$
 
 
-\begin{aligned}𝐿 & =∫_{𝜃_{2}𝜃_{1}}^{}\sqrt{𝑟^{2}+(\frac{d𝑟}{d𝜃})^{2}}\,d𝜃 \\ & =∫_{𝜋0}\sqrt{(3−sin⁡(7𝜃))^{2}+(−7cos⁡(7𝜃))^{2}}\,d𝜃 \\ & =∫_{𝜋0}\sqrt{9−6sin⁡(7𝜃)+sin^{2}⁡(7𝜃)+49cos^{2}⁡(7𝜃)}\,d𝜃 \\ & =∫_{𝜋0}\sqrt{9−6sin⁡(7𝜃)+sin^{2}⁡(7𝜃)+cos^{2}⁡(7𝜃)+48cos^{2}⁡(7𝜃)}\,d𝜃 \\ & =∫_{𝜋0}\sqrt{9−6sin⁡(7𝜃)+1+48cos^{2}⁡(7𝜃)}\,d𝜃 \\ & =∫_{𝜋0}\sqrt{10−6sin⁡(7𝜃)+48cos^{2}⁡(7𝜃)}\,d𝜃\,.\end{aligned}
+\begin{aligned}𝐿 & =\int_{\theta _{1}}^{\theta _{2}}\sqrt{𝑟^{2}+(\frac{d𝑟}{d𝜃})^{2}}\,d𝜃 \\ & =\int_{0}^{\pi}\sqrt{(3−sin⁡(7𝜃))^{2}+(−7cos⁡(7𝜃))^{2}}\,d𝜃 \\ & =\int_{0}^{\pi}\sqrt{9−6sin⁡(7𝜃)+sin^{2}⁡(7𝜃)+49cos^{2}⁡(7𝜃)}\,d𝜃 \\ & =\int_{0}^{\pi}\sqrt{9−6sin⁡(7𝜃)+sin^{2}⁡(7𝜃)+cos^{2}⁡(7𝜃)+48cos^{2}⁡(7𝜃)}\,d𝜃 \\ & =\int_{0}^{\pi}\sqrt{9−6sin⁡(7𝜃)+1+48cos^{2}⁡(7𝜃)}\,d𝜃 \\ & =\int_{0}^{\pi}\sqrt{10−6sin⁡(7𝜃)+48cos^{2}⁡(7𝜃)}\,d𝜃\,.\end{aligned}
 
 
 $$
@@ -121,7 +121,7 @@ Therefore, the arc length is
 $$
 
 
-\begin{aligned}𝐿 & =∫_{𝜃_{2}𝜃_{1}}^{}\sqrt{𝑟^{2}+(\frac{d𝑟}{d𝜃})^{2}}\,d𝜃 \\ & =∫_{𝜋0}\sqrt{(2−2cos⁡𝜃)^{2}+(2sin⁡𝜃)^{2}}\,d𝜃 \\ & =∫_{𝜋0}\sqrt{4−8cos⁡𝜃+4cos^{2}⁡𝜃+4sin^{2}⁡𝜃}\,d𝜃 \\ & =∫_{𝜋0}\sqrt{4−8cos⁡𝜃+4}\,d𝜃 \\ & =∫_{𝜋0}\sqrt{8−8cos⁡𝜃}\,d𝜃 \\ & =2\sqrt{2}∫_{𝜋0}\sqrt{1−cos⁡𝜃}\,d𝜃.\end{aligned}
+\begin{aligned}𝐿 & =\int_{\theta _{1}}^{\theta _{2}}\sqrt{𝑟^{2}+(\frac{d𝑟}{d𝜃})^{2}}\,d𝜃 \\ & =\int_{0}^{\pi}\sqrt{(2−2cos⁡𝜃)^{2}+(2sin⁡𝜃)^{2}}\,d𝜃 \\ & =\int_{0}^{\pi}\sqrt{4−8cos⁡𝜃+4cos^{2}⁡𝜃+4sin^{2}⁡𝜃}\,d𝜃 \\ & =\int_{0}^{\pi}\sqrt{4−8cos⁡𝜃+4}\,d𝜃 \\ & =\int_{0}^{\pi}\sqrt{8−8cos⁡𝜃}\,d𝜃 \\ & =2\sqrt{2}\int_{0}^{\pi}\sqrt{1−cos⁡𝜃}\,d𝜃.\end{aligned}
 
 
 $$
@@ -131,7 +131,7 @@ We now use the half-angle formula $1-\cos\theta =2\sin^2\left(\dfrac{\theta}{2}\
 $$
 
 
-\begin{aligned}𝐿 & =2\sqrt{2}∫_{𝜋0}\sqrt{2sin^{2}⁡(\frac{𝜃}{2})}\,d𝜃 \\ & =2\sqrt{2}⋅\sqrt{2}⋅∫_{𝜋0}sin⁡(\frac{𝜃}{2})\,d𝜃 \\ & =−4⋅2(cos⁡(\frac{𝜃}{2}))_{𝜋0} \\ & =−8(cos⁡(\frac{𝜋}{2})−cos⁡0) \\ & =−8(0−1) \\ & =8.\end{aligned}
+\begin{aligned}𝐿 & =2\sqrt{2}\int_{0}^{\pi}\sqrt{2sin^{2}⁡(\frac{𝜃}{2})}\,d𝜃 \\ & =2\sqrt{2}⋅\sqrt{2}⋅\int_{0}^{\pi}sin⁡(\frac{𝜃}{2})\,d𝜃 \\ & =−4⋅2(cos⁡(\frac{𝜃}{2}))\big|_{0}^{\pi} \\ & =−8(cos⁡(\frac{𝜋}{2})−cos⁡0) \\ & =−8(0−1) \\ & =8.\end{aligned}
 
 
 $$
@@ -203,7 +203,7 @@ Substituting the above into our expression for $L,$ we reach the desired formula
 $$
 
 
-\begin{aligned}𝐿 & =∫_{𝜃_{2}𝜃_{1}}^{}\sqrt{(\frac{d𝑥}{d𝜃})^{2}+(\frac{d𝑦}{d𝜃})^{2}}\,d𝜃 \\ & =∫_{𝜃_{2}𝜃_{1}}^{}\sqrt{(\frac{d𝑟}{d𝜃}cos⁡𝜃−𝑟sin⁡𝜃)^{2}+(\frac{d𝑟}{d𝜃}sin⁡𝜃+𝑟cos⁡𝜃)^{2}}\,d𝜃 \\ & =∫_{𝜃_{2}𝜃_{1}}^{}\sqrt{(\frac{d𝑟}{d𝜃})^{2}cos^{2}⁡𝜃+𝑟^{2}sin^{2}⁡𝜃+(\frac{d𝑟}{d𝜃})^{2}sin^{2}⁡𝜃+𝑟^{2}cos^{2}⁡𝜃}\,d𝜃 \\ & =∫_{𝜃_{2}𝜃_{1}}^{}\sqrt{𝑟^{2}(cos^{2}⁡𝜃+sin^{2}⁡𝜃)+(\frac{d𝑟}{d𝜃})^{2}(cos^{2}⁡𝜃+sin^{2}⁡𝜃)}\,d𝜃 \\ & =∫_{𝜃_{2}𝜃_{1}}^{}\sqrt{𝑟^{2}+(\frac{d𝑟}{d𝜃})^{2}}\,d𝜃.\end{aligned}
+\begin{aligned}𝐿 & =\int_{\theta _{1}}^{\theta _{2}}\sqrt{(\frac{d𝑥}{d𝜃})^{2}+(\frac{d𝑦}{d𝜃})^{2}}\,d𝜃 \\ & =\int_{\theta _{1}}^{\theta _{2}}\sqrt{(\frac{d𝑟}{d𝜃}cos⁡𝜃−𝑟sin⁡𝜃)^{2}+(\frac{d𝑟}{d𝜃}sin⁡𝜃+𝑟cos⁡𝜃)^{2}}\,d𝜃 \\ & =\int_{\theta _{1}}^{\theta _{2}}\sqrt{(\frac{d𝑟}{d𝜃})^{2}cos^{2}⁡𝜃+𝑟^{2}sin^{2}⁡𝜃+(\frac{d𝑟}{d𝜃})^{2}sin^{2}⁡𝜃+𝑟^{2}cos^{2}⁡𝜃}\,d𝜃 \\ & =\int_{\theta _{1}}^{\theta _{2}}\sqrt{𝑟^{2}(cos^{2}⁡𝜃+sin^{2}⁡𝜃)+(\frac{d𝑟}{d𝜃})^{2}(cos^{2}⁡𝜃+sin^{2}⁡𝜃)}\,d𝜃 \\ & =\int_{\theta _{1}}^{\theta _{2}}\sqrt{𝑟^{2}+(\frac{d𝑟}{d𝜃})^{2}}\,d𝜃.\end{aligned}
 
 
 $$

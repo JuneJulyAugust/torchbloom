@@ -78,7 +78,7 @@ Therefore, using sigma notation, the midpoint Riemann sum can be expressed as
 $$
 
 
-\begin{aligned}\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑚}}𝑓(𝑥_{∗𝑖})Δ𝑥 & =\underset{\underset{𝑖=1}{∑}}{\overset{}{4}}𝑓(𝑥_{∗𝑖})Δ𝑥 \\ & =\underset{\underset{𝑖=1}{∑}}{\overset{}{4}}𝑓(0+(𝑖−\frac{1}{2})⋅1)⋅1 \\ & =\underset{\underset{𝑖=1}{∑}}{\overset{}{4}}𝑓(𝑖−\frac{1}{2}) \\ & =\underset{\underset{𝑖=1}{∑}}{\overset{}{4}}\sqrt{𝑖−\frac{1}{2}}\,.\end{aligned}
+\begin{aligned}\sum_{i=1}^{m}𝑓(𝑥_{∗𝑖})Δ𝑥 & =\sum_{i=1}^{4}𝑓(𝑥_{∗𝑖})Δ𝑥 \\ & =\sum_{i=1}^{4}𝑓(0+(𝑖−\frac{1}{2})⋅1)⋅1 \\ & =\sum_{i=1}^{4}𝑓(𝑖−\frac{1}{2}) \\ & =\sum_{i=1}^{4}\sqrt{𝑖−\frac{1}{2}}\,.\end{aligned}
 
 
 $$
@@ -118,7 +118,7 @@ Therefore, using sigma notation, we can express the midpoint Riemann sum as
 $$
 
 
-\begin{aligned}\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑚}}𝑓(𝑥_{∗𝑖})Δ𝑥 & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑚}}𝑓(0+(𝑖−\frac{1}{2})⋅\frac{2}{𝑚})⋅\frac{2}{𝑚} \\ & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑚}}\frac{2}{𝑚}⋅𝑓(\frac{2𝑖−1}{𝑚}) \\ & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑚}}\frac{2}{𝑚}⋅(\frac{2𝑖−1}{𝑚}+1) \\ & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑚}}\frac{2}{𝑚}⋅(\frac{2𝑖−1+𝑚}{𝑚}) \\ & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑚}}\frac{4𝑖−2+2𝑚}{𝑚^{2}}.\end{aligned}
+\begin{aligned}\sum_{i=1}^{m}𝑓(𝑥_{∗𝑖})Δ𝑥 & =\sum_{i=1}^{m}𝑓(0+(𝑖−\frac{1}{2})⋅\frac{2}{𝑚})⋅\frac{2}{𝑚} \\ & =\sum_{i=1}^{m}\frac{2}{𝑚}⋅𝑓(\frac{2𝑖−1}{𝑚}) \\ & =\sum_{i=1}^{m}\frac{2}{𝑚}⋅(\frac{2𝑖−1}{𝑚}+1) \\ & =\sum_{i=1}^{m}\frac{2}{𝑚}⋅(\frac{2𝑖−1+𝑚}{𝑚}) \\ & =\sum_{i=1}^{m}\frac{4𝑖−2+2𝑚}{𝑚^{2}}.\end{aligned}
 
 
 $$
@@ -184,7 +184,7 @@ Therefore, using sigma notation, the trapezoidal rule sum can be expressed as
 $$
 
 
-\begin{aligned}\frac{Δ𝑥}{2}[𝑓(𝑎)+2(\underset{\underset{𝑗=1}{∑}}{\overset{}{𝑛−1}}𝑓(𝑥_{𝑗}))+𝑓(𝑏)] & =\frac{1}{2}[𝑓(−2)+2(\underset{\underset{𝑗=1}{∑}}{\overset{}{3−1}}𝑓(−2+𝑗⋅1))+𝑓(1)] \\ & =\frac{1}{2}[10+2(\underset{\underset{𝑗=1}{∑}}{\overset{}{2}}𝑓(𝑗−2))+1] \\ & =\frac{1}{2}[11+2\underset{\underset{𝑗=1}{∑}}{\overset{}{2}}𝑓(𝑗−2)] \\ & =\frac{1}{2}[11+2\underset{\underset{𝑗=1}{∑}}{\overset{}{2}}(2−(𝑗−2)^{3})] \\ & =\frac{11}{2}+\underset{\underset{𝑗=1}{∑}}{\overset{}{2}}(2−(𝑗−2)^{3}).\end{aligned}
+\begin{aligned}\frac{Δ𝑥}{2}[𝑓(𝑎)+2(\sum_{j=1}^{n-1}𝑓(𝑥_{𝑗}))+𝑓(𝑏)] & =\frac{1}{2}[𝑓(−2)+2(\sum_{j=1}^{3-1}𝑓(−2+𝑗⋅1))+𝑓(1)] \\ & =\frac{1}{2}[10+2(\sum_{j=1}^{2}𝑓(𝑗−2))+1] \\ & =\frac{1}{2}[11+2\sum_{j=1}^{2}𝑓(𝑗−2)] \\ & =\frac{1}{2}[11+2\sum_{j=1}^{2}(2−(𝑗−2)^{3})] \\ & =\frac{11}{2}+\sum_{j=1}^{2}(2−(𝑗−2)^{3}).\end{aligned}
 
 
 $$
@@ -224,7 +224,7 @@ Therefore, using sigma notation, the trapezoidal rule sum can be expressed as
 $$
 
 
-\begin{aligned}\frac{Δ𝑥}{2}[𝑓(𝑎)+2(\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛−1}}𝑓(𝑥_{𝑖}))+𝑓(𝑏)] & =\frac{1}{2}⋅\frac{1}{𝑛}[𝑓(0)+2(\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛−1}}𝑓(0+𝑖⋅\frac{1}{𝑛}))+𝑓(1)] \\ & =\frac{1}{2𝑛}[0+2(\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛−1}}𝑓(\frac{𝑖}{𝑛}))+1] \\ & =\frac{1}{2𝑛}[1+2\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛−1}}(\frac{𝑖}{𝑛})^{3}]\end{aligned}
+\begin{aligned}\frac{Δ𝑥}{2}[𝑓(𝑎)+2(\sum_{i=1}^{n-1}𝑓(𝑥_{𝑖}))+𝑓(𝑏)] & =\frac{1}{2}⋅\frac{1}{𝑛}[𝑓(0)+2(\sum_{i=1}^{n-1}𝑓(0+𝑖⋅\frac{1}{𝑛}))+𝑓(1)] \\ & =\frac{1}{2𝑛}[0+2(\sum_{i=1}^{n-1}𝑓(\frac{𝑖}{𝑛}))+1] \\ & =\frac{1}{2𝑛}[1+2\sum_{i=1}^{n-1}(\frac{𝑖}{𝑛})^{3}]\end{aligned}
 
 
 $$

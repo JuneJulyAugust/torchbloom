@@ -162,7 +162,7 @@ Consider the values $x_1 = 5, x_2 = -3, x_3 = 2.$ Using the formula:
 $$
 
 
-\begin{aligned}\underset{\underset{𝑖=1}{∑}}{\overset{}{3}}𝟏[𝑥_{𝑖}>0]⋅𝑥_{𝑖} & =𝟏[5>0]⋅5+𝟏[−3>0]⋅(−3)+𝟏[2>0]⋅2 \\ & =1⋅5+0⋅(−3)+1⋅2 \\ & =5+0+2 \\ & =7.\end{aligned}
+\begin{aligned}\sum_{i=1}^{3}𝟏[𝑥_{𝑖}>0]⋅𝑥_{𝑖} & =𝟏[5>0]⋅5+𝟏[−3>0]⋅(−3)+𝟏[2>0]⋅2 \\ & =1⋅5+0⋅(−3)+1⋅2 \\ & =5+0+2 \\ & =7.\end{aligned}
 
 
 $$

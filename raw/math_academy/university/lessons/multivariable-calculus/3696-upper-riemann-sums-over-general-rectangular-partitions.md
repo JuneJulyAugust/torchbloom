@@ -109,7 +109,7 @@ The upper Riemann sum is given by
 $$
 
 
-\begin{aligned}𝑈(𝑓,𝑃) & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑚}}\underset{\underset{𝑗=1}{∑}}{\overset{}{𝑛}}𝑀_{𝑖𝑗}Δ𝑥_{𝑖}Δ𝑦_{𝑗}\end{aligned}
+\begin{aligned}𝑈(𝑓,𝑃) & =\sum_{i=1}^{m}\sum_{j=1}^{n}𝑀_{𝑖𝑗}Δ𝑥_{𝑖}Δ𝑦_{𝑗}\end{aligned}
 
 
 $$
@@ -149,7 +149,7 @@ Finally, the upper Riemann sum is
 $$
 
 
-\begin{aligned}𝑈(𝑓,𝑃) & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑚}}\underset{\underset{𝑗=1}{∑}}{\overset{}{𝑛}}(𝑥_{𝑖}+2𝑦_{𝑗})Δ𝑥_{𝑖}Δ𝑦_{𝑗}.\end{aligned}
+\begin{aligned}𝑈(𝑓,𝑃) & =\sum_{i=1}^{m}\sum_{j=1}^{n}(𝑥_{𝑖}+2𝑦_{𝑗})Δ𝑥_{𝑖}Δ𝑦_{𝑗}.\end{aligned}
 
 
 $$
@@ -177,7 +177,7 @@ The upper Riemann sum is given by
 $$
 
 
-\begin{aligned}𝑈(𝑓,𝑃) & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑚}}\underset{\underset{𝑗=1}{∑}}{\overset{}{𝑛}}𝑀_{𝑖𝑗}Δ𝑥_{𝑖}Δ𝑦_{𝑗}\end{aligned}
+\begin{aligned}𝑈(𝑓,𝑃) & =\sum_{i=1}^{m}\sum_{j=1}^{n}𝑀_{𝑖𝑗}Δ𝑥_{𝑖}Δ𝑦_{𝑗}\end{aligned}
 
 
 $$
@@ -217,7 +217,7 @@ Finally, the upper Riemann sum is
 $$
 
 
-\begin{aligned}𝑈(𝑓,𝑃) & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑚}}\underset{\underset{𝑗=1}{∑}}{\overset{}{𝑛}}(90−𝑥_{2𝑖−1}−𝑦_{2𝑗−1})Δ𝑥_{𝑖}Δ𝑦_{𝑗}.\end{aligned}
+\begin{aligned}𝑈(𝑓,𝑃) & =\sum_{i=1}^{m}\sum_{j=1}^{n}(90−𝑥_{2𝑖−1}−𝑦_{2𝑗−1})Δ𝑥_{𝑖}Δ𝑦_{𝑗}.\end{aligned}
 
 
 $$
@@ -245,7 +245,7 @@ The upper Riemann sum is given by
 $$
 
 
-\begin{aligned}𝑈(𝑓,𝑃) & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑚}}\underset{\underset{𝑗=1}{∑}}{\overset{}{𝑛}}𝑀_{𝑖𝑗}Δ𝑥_{𝑖}Δ𝑦_{𝑗}\end{aligned}
+\begin{aligned}𝑈(𝑓,𝑃) & =\sum_{i=1}^{m}\sum_{j=1}^{n}𝑀_{𝑖𝑗}Δ𝑥_{𝑖}Δ𝑦_{𝑗}\end{aligned}
 
 
 $$
@@ -285,7 +285,7 @@ Finally, the upper Riemann sum is
 $$
 
 
-\begin{aligned}𝑈(𝑓,𝑃) & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑚}}\underset{\underset{𝑗=1}{∑}}{\overset{}{𝑛}}(2𝑥_{𝑖}−𝑦_{𝑗−1})Δ𝑥_{𝑖}Δ𝑦_{𝑗}.\end{aligned}
+\begin{aligned}𝑈(𝑓,𝑃) & =\sum_{i=1}^{m}\sum_{j=1}^{n}(2𝑥_{𝑖}−𝑦_{𝑗−1})Δ𝑥_{𝑖}Δ𝑦_{𝑗}.\end{aligned}
 
 
 $$

@@ -267,7 +267,7 @@ Using our usual formula for calculating line integrals, we can write the left-ha
 $$
 
 
-\begin{aligned}∫_{𝐶}∇𝑓⋅d𝐫 & =∫_{𝑏𝑎}∇𝑓⋅𝐫^{′}(𝑡)\,d𝑡 \\ & =∫_{𝑏𝑎}(\frac{𝜕𝑓}{𝜕𝑥}\,𝐢+\frac{𝜕𝑓}{𝜕𝑦}\,𝐣)⋅(\frac{d𝑥}{d𝑡}\,𝐢+\frac{d𝑦}{d𝑡}\,𝐣)\,d𝑡 \\ & =∫_{𝑏𝑎}\frac{𝜕𝑓}{𝜕𝑥}\frac{d𝑥}{d𝑡}+\frac{𝜕𝑓}{𝜕𝑦}\frac{d𝑦}{d𝑡}\,d𝑡.\end{aligned}
+\begin{aligned}∫_{𝐶}∇𝑓⋅d𝐫 & =\int_{a}^{b}∇𝑓⋅𝐫^{′}(𝑡)\,d𝑡 \\ & =\int_{a}^{b}(\frac{𝜕𝑓}{𝜕𝑥}\,𝐢+\frac{𝜕𝑓}{𝜕𝑦}\,𝐣)⋅(\frac{d𝑥}{d𝑡}\,𝐢+\frac{d𝑦}{d𝑡}\,𝐣)\,d𝑡 \\ & =\int_{a}^{b}\frac{𝜕𝑓}{𝜕𝑥}\frac{d𝑥}{d𝑡}+\frac{𝜕𝑓}{𝜕𝑦}\frac{d𝑦}{d𝑡}\,d𝑡.\end{aligned}
 
 
 $$

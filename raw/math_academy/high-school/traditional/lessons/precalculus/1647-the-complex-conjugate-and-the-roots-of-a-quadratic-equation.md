@@ -24,7 +24,7 @@ $$
 
 
 
-\begin{aligned}\overset{𝑧}{–}^{2}−2\overset{𝑧}{–}+2 & =0 \\ (1−i)^{2}−2(1−i)+2 & =0 \\ 1−2i+i^{2}−2+2i+2 & =0 \\ 1−2i−1−2+2i+2 & =0 \\ 0 & =0.\,✓\end{aligned}
+\begin{aligned}\overline{z}^{2}−2\overline{z}+2 & =0 \\ (1−i)^{2}−2(1−i)+2 & =0 \\ 1−2i+i^{2}−2+2i+2 & =0 \\ 1−2i−1−2+2i+2 & =0 \\ 0 & =0.\,✓\end{aligned}
 
 
 

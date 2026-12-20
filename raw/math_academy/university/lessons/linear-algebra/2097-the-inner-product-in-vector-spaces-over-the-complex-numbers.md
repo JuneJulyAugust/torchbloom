@@ -51,7 +51,7 @@ we define the **standard Hermitian inner product** as
 $$
 
 
-\begin{aligned}⟨𝐱,𝐲⟩ & =𝑥_{1}⋅\overset{𝑦_{1}}{}+𝑥_{2}⋅\overset{𝑦_{2}}{}+⋯+𝑥_{𝑛}⋅\overset{𝑦_{𝑛}}{} \\ & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑥_{𝑖}⋅\overset{𝑦_{𝑖}}{},\end{aligned}
+\begin{aligned}⟨𝐱,𝐲⟩ & =𝑥_{1}⋅\overline{y_{1}}+𝑥_{2}⋅\overline{y_{2}}+⋯+𝑥_{𝑛}⋅\overline{y_{n}} \\ & =\sum_{i=1}^{n}𝑥_{𝑖}⋅\overline{y_{i}},\end{aligned}
 
 
 $$
@@ -63,7 +63,7 @@ Using the standard Hermitian inner product instead of the dot product, our desir
 $$
 
 
-\begin{aligned}⟨[\begin{matrix}i \\ 0\end{matrix}],[\begin{matrix}i \\ 0\end{matrix}]⟩ & =i⋅\overset{\,i\,}{}+0⋅\overset{\,0\,}{} \\ & =i⋅(−i)+0⋅0 \\ & =1+0 \\ & =1 \\ & ≥0\,✓\end{aligned}
+\begin{aligned}⟨[\begin{matrix}i \\ 0\end{matrix}],[\begin{matrix}i \\ 0\end{matrix}]⟩ & =i⋅\overline{\,i\,}+0⋅\overline{\,0\,} \\ & =i⋅(−i)+0⋅0 \\ & =1+0 \\ & =1 \\ & ≥0\,✓\end{aligned}
 
 
 $$
@@ -93,7 +93,7 @@ Using the definition of the standard Hermitian inner product, we obtain
 $$
 
 
-\begin{aligned}⟨𝐱,𝐲⟩ & =𝑥_{1}\overset{𝑦_{1}}{}+𝑥_{2}\overset{𝑦_{2}}{}+𝑥_{3}\overset{𝑦_{3}}{} \\ & =i⋅(\overset{−3}{})+(−2)⋅\overset{4+i}{}+0⋅\overset{5}{–} \\ & =i⋅(−3)+(−2)⋅(4−i)+0 \\ & =−3i−8+2i \\ & =−8−i.\end{aligned}
+\begin{aligned}⟨𝐱,𝐲⟩ & =𝑥_{1}\overline{y_{1}}+𝑥_{2}\overline{y_{2}}+𝑥_{3}\overline{y_{3}} \\ & =i⋅(\overline{-3})+(−2)⋅\overline{4+i}+0⋅\overline{5} \\ & =i⋅(−3)+(−2)⋅(4−i)+0 \\ & =−3i−8+2i \\ & =−8−i.\end{aligned}
 
 
 $$
@@ -185,7 +185,7 @@ Next, we use the fact that the inner product over $\mathbb{C}$ has conjugate sym
 $$
 
 
-\begin{aligned}−2⟨𝐚,𝐜⟩+3⟨𝐛,𝐜⟩ & =−2⟨𝐚,𝐜⟩+3\overset{⟨𝐜,𝐛⟩}{}\end{aligned}
+\begin{aligned}−2⟨𝐚,𝐜⟩+3⟨𝐛,𝐜⟩ & =−2⟨𝐚,𝐜⟩+3\overline{⟨𝐜,𝐛⟩}\end{aligned}
 
 
 $$
@@ -195,7 +195,7 @@ Finally, we substitute the values for $\langle \mathbf{a}, \mathbf{c} \rangle$ a
 $$
 
 
-\begin{aligned}−2⟨𝐚,𝐜⟩+3\overset{⟨𝐜,𝐛⟩}{} & =−2(3+5i)+3\overset{(2−4i)}{} \\ & =−2(3+5i)+3(2+4i) \\ & =−6−10i+6+12i \\ & =2i\end{aligned}
+\begin{aligned}−2⟨𝐚,𝐜⟩+3\overline{⟨𝐜,𝐛⟩} & =−2(3+5i)+3\overline{(2-4i)} \\ & =−2(3+5i)+3(2+4i) \\ & =−6−10i+6+12i \\ & =2i\end{aligned}
 
 
 $$

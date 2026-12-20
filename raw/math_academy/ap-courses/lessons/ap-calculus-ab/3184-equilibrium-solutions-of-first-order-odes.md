@@ -101,11 +101,11 @@ and we get that $f(y) = y^2 - y - 6.$
 
 Now, let's check each proposed solution by substituting them into $f(y).$
 
-- $y=-3$ is ** an equilibrium point. We have $f(-3) = (-3)^2 - (-3) - 6 = 6 \neq 0.$ $\quad \color{red}{\times}$
+- $y=-3$ is **not** an equilibrium point. We have $f(-3) = (-3)^2 - (-3) - 6 = 6 \neq 0.$ $\quad \color{red}{\times}$
 
-- $y = -2$ is an equilibrium point. We have $f(-2) = (-2)^2 - (-2) - 6 = 0.$\quad \color{green}{\checkmark}$
+- $y = -2$ is an equilibrium point. We have $f(-2) = (-2)^2 - (-2) - 6 = 0.\quad \color{green}{\checkmark}$
 
-- $y= -1$ is ** an equilibrium point. We have $f(-1) = (-1)^2 - (-1) - 6 = -4 \neq 0.$ $\quad \color{red}{\times}$
+- $y= -1$ is **not** an equilibrium point. We have $f(-1) = (-1)^2 - (-1) - 6 = -4 \neq 0.$ $\quad \color{red}{\times}$
 
 Therefore, the correct answer is "II only."
 

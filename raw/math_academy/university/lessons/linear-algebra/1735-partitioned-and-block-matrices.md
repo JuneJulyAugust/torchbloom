@@ -37,7 +37,7 @@ When partitioned in this way, we say that the matrix $M$ consists of four **bloc
 $$
 
 
-\begin{aligned}\overset{[\begin{matrix}2 & 1 \\ 0 & 5\end{matrix}]}{}}{𝑀_{11}} & \,\,\overset{[\begin{matrix}0 & 4 \\ 1 & −2\end{matrix}]}{}}{𝑀_{12}} \\ \underset{𝑀_{21}}{\underset{}{[\begin{matrix}4\, & 0\end{matrix}]}}\, & \,\,\,\underset{𝑀_{22}}{\underset{}{[\begin{matrix}0\, & −5\end{matrix}]}}\end{aligned}
+\begin{aligned}\overset{[\begin{matrix}2 & 1 \\ 0 & 5\end{matrix}]}{𝑀_{11}} & \,\,\overset{[\begin{matrix}0 & 4 \\ 1 & −2\end{matrix}]}{𝑀_{12}} \\ \underset{𝑀_{21}}{\underset{}{[\begin{matrix}4\, & 0\end{matrix}]}}\, & \,\,\,\underset{𝑀_{22}}{\underset{}{[\begin{matrix}0\, & −5\end{matrix}]}}\end{aligned}
 
 
 $$

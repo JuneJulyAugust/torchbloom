@@ -39,7 +39,7 @@ In this case, $a_1 = 3,$ $r = 4,$ and $N = 5.$ If we substitute these values int
 $$
 
 
-\begin{aligned}\underset{\underset{𝑛=1}{∑}}{\overset{}{5}}3(4)^{𝑛−1} & =3⋅(\frac{1−4^{5}}{1−4}) \\ & =3⋅(\frac{−1023}{−3}) \\ & =1023\end{aligned}
+\begin{aligned}\sum_{n=1}^{5}3(4)^{𝑛−1} & =3⋅(\frac{1−4^{5}}{1−4}) \\ & =3⋅(\frac{−1023}{−3}) \\ & =1023\end{aligned}
 
 
 $$
@@ -69,7 +69,7 @@ In this case, $a_1 = 3,$ $r = 2,$ and $N = 8.$ If we substitute these values int
 $$
 
 
-\begin{aligned}\underset{\underset{𝑛=1}{∑}}{\overset{}{8}}3(2)^{𝑛−1} & =3⋅(\frac{1−2^{8}}{1−2}) \\ & =3⋅(\frac{−255}{−1}) \\ & =765\end{aligned}
+\begin{aligned}\sum_{n=1}^{8}3(2)^{𝑛−1} & =3⋅(\frac{1−2^{8}}{1−2}) \\ & =3⋅(\frac{−255}{−1}) \\ & =765\end{aligned}
 
 
 $$
@@ -121,7 +121,7 @@ If we substitute $a_1 = 12,$ $r = 4,$ and $N = 5$ into the formula for $S_N,$ we
 $$
 
 
-\begin{aligned}\underset{\underset{𝑛=1}{∑}}{\overset{}{5}}3(4)^{𝑛} & =12⋅\frac{(1−4^{5})}{1−4} \\ & =−\frac{12}{3}(−1\,023) \\ & =4\,092\end{aligned}
+\begin{aligned}\sum_{n=1}^{5}3(4)^{𝑛} & =12⋅\frac{(1−4^{5})}{1−4} \\ & =−\frac{12}{3}(−1\,023) \\ & =4\,092\end{aligned}
 
 
 $$
@@ -161,7 +161,7 @@ In this case, $a_1 =8,$ $r = \dfrac{1}{2},$ and $N = 5.$ If we substitute these 
 $$
 
 
-\begin{aligned}\underset{\underset{𝑛=1}{∑}}{\overset{}{5}}\frac{8}{2^{𝑛−1}} & =8⋅\frac{[1−(\frac{1}{2})^{5}]}{2} \\ & =8⋅\frac{(\frac{31}{32})}{32} \\ & =8⋅\frac{31}{16} \\ & =\frac{31}{2}\end{aligned}
+\begin{aligned}\sum_{n=1}^{5}\frac{8}{2^{𝑛−1}} & =8⋅\frac{[1−(\frac{1}{2})^{5}]}{2} \\ & =8⋅\frac{(\frac{31}{32})}{32} \\ & =8⋅\frac{31}{16} \\ & =\frac{31}{2}\end{aligned}
 
 
 $$

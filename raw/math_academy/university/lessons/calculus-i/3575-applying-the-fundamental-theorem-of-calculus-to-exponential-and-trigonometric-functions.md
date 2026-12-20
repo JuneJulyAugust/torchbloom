@@ -40,7 +40,7 @@ Recall that the antiderivative of $2^x$ is $\dfrac{2^x}{\ln{2}}.$ Therefore, eva
 $$
 
 
-\begin{aligned}∫_{31}2^{𝑥}\,d𝑥 & =\frac{2^{𝑥}}{ln⁡2}_{31} \\ & =\frac{1}{ln⁡2}(2^{3}−2^{1}) \\ & =\frac{1}{ln⁡2}(8−2) \\ & =\frac{6}{ln⁡2}.\end{aligned}
+\begin{aligned}\int_{1}^{3}2^{𝑥}\,d𝑥 & =\frac{2^{𝑥}}{ln⁡2}\big|_{1}^{3} \\ & =\frac{1}{ln⁡2}(2^{3}−2^{1}) \\ & =\frac{1}{ln⁡2}(8−2) \\ & =\frac{6}{ln⁡2}.\end{aligned}
 
 
 $$
@@ -58,7 +58,7 @@ Taking the antiderivative and evaluating the difference at the bounds, we get
 $$
 
 
-\begin{aligned}∫_{50}𝑒^{𝑥}\,d𝑥 & =𝑒^{𝑥}_{50} \\ & =𝑒^{5}−𝑒^{0} \\ & =𝑒^{5}−1.\end{aligned}
+\begin{aligned}\int_{0}^{5}𝑒^{𝑥}\,d𝑥 & =𝑒^{𝑥}\big|_{0}^{5} \\ & =𝑒^{5}−𝑒^{0} \\ & =𝑒^{5}−1.\end{aligned}
 
 
 $$
@@ -76,7 +76,7 @@ Taking the antiderivative and evaluating the difference at the bounds, we get
 $$
 
 
-\begin{aligned}∫_{𝜋/20}cos⁡𝑥\,d𝑥 & =sin⁡𝑥\,_{𝜋/20} \\ & =sin⁡(\frac{𝜋}{2})−sin⁡(0) \\ & =1−0 \\ & =1.\end{aligned}
+\begin{aligned}\int_{0}^{\pi /2}cos⁡𝑥\,d𝑥 & =sin⁡𝑥\,\big|_{0}^{\pi /2} \\ & =sin⁡(\frac{𝜋}{2})−sin⁡(0) \\ & =1−0 \\ & =1.\end{aligned}
 
 
 $$

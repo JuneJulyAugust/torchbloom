@@ -124,7 +124,7 @@ Using the commutative, associative, and idempotent properties of intersection, w
 $$
 
 
-\begin{aligned}𝐴∩(\overset{𝐵}{}∩𝐴) & =𝐴∩(𝐴∩\overset{𝐵}{}) \\ & =(𝐴∩𝐴)∩\overset{𝐵}{} \\ & =𝐴∩\overset{𝐵}{}.\end{aligned}
+\begin{aligned}𝐴∩(\overline{B}∩𝐴) & =𝐴∩(𝐴∩\overline{B}) \\ & =(𝐴∩𝐴)∩\overline{B} \\ & =𝐴∩\overline{B}.\end{aligned}
 
 
 $$

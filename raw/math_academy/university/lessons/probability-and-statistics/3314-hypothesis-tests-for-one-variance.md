@@ -180,7 +180,7 @@ First, we calculate an unbiased estimate of the population variance:
 $$
 
 
-\begin{aligned}𝑠^{2} & =\frac{𝑛}{𝑛−1}[\overset{𝑥^{2}}{}−(\overset{𝑥}{})^{2}] \\ & =\frac{36}{36−1}⋅(235.8−(15.2)^{2}) \\ & =4.896\end{aligned}
+\begin{aligned}𝑠^{2} & =\frac{𝑛}{𝑛−1}[\overline{x^{2}}−(\overline{x})^{2}] \\ & =\frac{36}{36−1}⋅(235.8−(15.2)^{2}) \\ & =4.896\end{aligned}
 
 
 $$

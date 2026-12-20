@@ -57,7 +57,7 @@ So, we obtain
 $$
 
 
-\begin{aligned}∫_{2−2}𝑓(𝑥)\,d𝑥 & =𝐴_{1}+𝐴_{2} \\ & =3+2 \\ & =5.\end{aligned}
+\begin{aligned}\int_{-2}^{2}𝑓(𝑥)\,d𝑥 & =𝐴_{1}+𝐴_{2} \\ & =3+2 \\ & =5.\end{aligned}
 
 
 $$
@@ -127,7 +127,7 @@ Therefore, we obtain
 $$
 
 
-\begin{aligned}∫_{40}𝑓(𝑥)\,d𝑥 & =𝐴_{1}+𝐴_{2}−𝐴_{3} \\ & =5+\frac{3}{2}−\frac{1}{2} \\ & =6.\end{aligned}
+\begin{aligned}\int_{0}^{4}𝑓(𝑥)\,d𝑥 & =𝐴_{1}+𝐴_{2}−𝐴_{3} \\ & =5+\frac{3}{2}−\frac{1}{2} \\ & =6.\end{aligned}
 
 
 $$
@@ -197,7 +197,7 @@ Therefore, we obtain
 $$
 
 
-\begin{aligned}∫_{4−3}𝑓(𝑥)\,d𝑥 & =−𝐴_{1}+𝐴_{2}+𝐴_{3} \\ & =−\frac{𝜋}{4}+2+𝜋 \\ & =2+\frac{3𝜋}{4}.\end{aligned}
+\begin{aligned}\int_{-3}^{4}𝑓(𝑥)\,d𝑥 & =−𝐴_{1}+𝐴_{2}+𝐴_{3} \\ & =−\frac{𝜋}{4}+2+𝜋 \\ & =2+\frac{3𝜋}{4}.\end{aligned}
 
 
 $$

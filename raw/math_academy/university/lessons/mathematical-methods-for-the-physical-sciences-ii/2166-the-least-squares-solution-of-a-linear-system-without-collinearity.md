@@ -200,7 +200,7 @@ First of all, we write the given system in the form $A \mathbf{x} = \mathbf{b}\m
 $$
 
 
-\begin{aligned}\overset{\begin{matrix}1 & 1 \\ 1 & 0 \\ −1 & 0 \\ −1 & −1\end{matrix}}{𝐴}\overset{[\begin{matrix}𝑥_{1} \\ 𝑥_{2}\end{matrix}]}{}}{𝐱} & =\overset{\begin{matrix}22 \\ 0 \\ 0 \\ 2\end{matrix}}{𝐛} \\ 𝐴𝐱 & =𝐛\end{aligned}
+\begin{aligned}\overset{\begin{matrix}1 & 1 \\ 1 & 0 \\ −1 & 0 \\ −1 & −1\end{matrix}}{𝐴}\overset{[\begin{matrix}𝑥_{1} \\ 𝑥_{2}\end{matrix}]}{𝐱} & =\overset{\begin{matrix}22 \\ 0 \\ 0 \\ 2\end{matrix}}{𝐛} \\ 𝐴𝐱 & =𝐛\end{aligned}
 
 
 $$

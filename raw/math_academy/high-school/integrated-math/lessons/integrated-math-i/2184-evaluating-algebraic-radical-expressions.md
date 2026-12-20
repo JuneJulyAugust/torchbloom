@@ -117,7 +117,7 @@ $$
 
 
 
-\begin{aligned}\sqrt[√𝑥+6]{3} & = \\ \sqrt[√2+6]{3} & = \\ \sqrt[√8]{3} & = \\ \sqrt[√2^{3}]{3} & = \\ 2 & \end{aligned}
+\begin{aligned}\sqrt[3]{𝑥+6} & = \\ \sqrt[3]{2+6} & = \\ \sqrt[3]{8} & = \\ \sqrt[3]{2^{3}} & = \\ 2 & \end{aligned}
 
 
 

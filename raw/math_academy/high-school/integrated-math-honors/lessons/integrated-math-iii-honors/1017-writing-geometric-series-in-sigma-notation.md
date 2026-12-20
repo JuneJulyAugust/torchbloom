@@ -59,7 +59,7 @@ Finally, we can simplify the above series using the laws of exponents, as follow
 $$
 
 
-\begin{aligned}\underset{\underset{𝑛=1}{∑}}{\overset{}{7}}2⋅2^{𝑛−1} & =\underset{\underset{𝑛=1}{∑}}{\overset{}{7}}2⋅2^{𝑛}⋅2^{−1} \\ & =\underset{\underset{𝑛=1}{∑}}{\overset{}{7}}2⋅2^{𝑛}⋅\frac{1}{2} \\ & =\underset{\underset{𝑛=1}{∑}}{\overset{}{7}}2⋅\frac{1}{2}⋅2^{𝑛} \\ & =\underset{\underset{𝑛=1}{∑}}{\overset{}{7}}2^{𝑛}\end{aligned}
+\begin{aligned}\sum_{n=1}^{7}2⋅2^{𝑛−1} & =\sum_{n=1}^{7}2⋅2^{𝑛}⋅2^{−1} \\ & =\sum_{n=1}^{7}2⋅2^{𝑛}⋅\frac{1}{2} \\ & =\sum_{n=1}^{7}2⋅\frac{1}{2}⋅2^{𝑛} \\ & =\sum_{n=1}^{7}2^{𝑛}\end{aligned}
 
 
 $$
@@ -99,7 +99,7 @@ Therefore, expressing the geometric series given in sigma notation, we obtain
 $$
 
 
-\begin{aligned}4+12+36+108+324 & =\underset{\underset{𝑛=1}{∑}}{\overset{}{5}}4⋅3^{𝑛−1}.\end{aligned}
+\begin{aligned}4+12+36+108+324 & =\sum_{n=1}^{5}4⋅3^{𝑛−1}.\end{aligned}
 
 
 $$
@@ -149,7 +149,7 @@ Finally, we can simplify the above series using the laws of exponents, as follow
 $$
 
 
-\begin{aligned}\underset{\underset{𝑛=1}{∑}}{\overset{}{5}}4⋅2^{𝑛−1} & =\underset{\underset{𝑛=1}{∑}}{\overset{}{5}}4⋅2^{𝑛}⋅2^{−1} \\ & =\underset{\underset{𝑛=1}{∑}}{\overset{}{5}}4⋅2^{𝑛}⋅\frac{1}{2} \\ & =\underset{\underset{𝑛=1}{∑}}{\overset{}{5}}4⋅\frac{1}{2}⋅2^{𝑛} \\ & =\underset{\underset{𝑛=1}{∑}}{\overset{}{5}}2⋅2^{𝑛}\end{aligned}
+\begin{aligned}\sum_{n=1}^{5}4⋅2^{𝑛−1} & =\sum_{n=1}^{5}4⋅2^{𝑛}⋅2^{−1} \\ & =\sum_{n=1}^{5}4⋅2^{𝑛}⋅\frac{1}{2} \\ & =\sum_{n=1}^{5}4⋅\frac{1}{2}⋅2^{𝑛} \\ & =\sum_{n=1}^{5}2⋅2^{𝑛}\end{aligned}
 
 
 $$
@@ -199,7 +199,7 @@ Finally, we can simplify the above using the laws of exponents, as follows:
 $$
 
 
-\begin{aligned}1−4+16−64+256 & =\underset{\underset{𝑛=1}{∑}}{\overset{}{5}}1⋅(−4)^{𝑛−1} \\ & =\underset{\underset{𝑛=1}{∑}}{\overset{}{5}}(−4)^{𝑛}(−4)^{−1} \\ & =\underset{\underset{𝑛=1}{∑}}{\overset{}{5}}(−4)^{𝑛}(−\frac{1}{4}) \\ & =\underset{\underset{𝑛=1}{∑}}{\overset{}{5}}(−\frac{1}{4})(−4)^{𝑛}\end{aligned}
+\begin{aligned}1−4+16−64+256 & =\sum_{n=1}^{5}1⋅(−4)^{𝑛−1} \\ & =\sum_{n=1}^{5}(−4)^{𝑛}(−4)^{−1} \\ & =\sum_{n=1}^{5}(−4)^{𝑛}(−\frac{1}{4}) \\ & =\sum_{n=1}^{5}(−\frac{1}{4})(−4)^{𝑛}\end{aligned}
 
 
 $$
@@ -259,7 +259,7 @@ Expressing the geometric series in sigma notation, we obtain
 $$
 
 
-\begin{aligned}1+3+9+⋯+243 & =\underset{\underset{𝑛=1}{∑}}{\overset{}{6}}1⋅3^{𝑛−1} \\ & =\underset{\underset{𝑛=1}{∑}}{\overset{}{6}}3^{𝑛−1}.\end{aligned}
+\begin{aligned}1+3+9+⋯+243 & =\sum_{n=1}^{6}1⋅3^{𝑛−1} \\ & =\sum_{n=1}^{6}3^{𝑛−1}.\end{aligned}
 
 
 $$

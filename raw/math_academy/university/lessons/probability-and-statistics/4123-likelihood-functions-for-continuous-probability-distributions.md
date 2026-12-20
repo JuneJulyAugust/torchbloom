@@ -50,7 +50,7 @@ In this case, we compute the likelihood function as follows:
 $$
 
 
-\begin{aligned}𝐿(𝜃) & =\underset{\underset{𝑖=1}{∏}}{\overset{}{𝑛}}(𝜃𝑥_{−𝜃−1𝑖}) \\ & =(𝜃𝑥_{−𝜃−11})⋅(𝜃𝑥_{−𝜃−12})⋯(𝜃𝑥_{−𝜃−1𝑛}) \\ & =𝜃^{𝑛}(𝑥_{−𝜃−11})⋅(𝑥_{−𝜃−12})⋯(𝑥_{−𝜃−1𝑛}) \\ & =𝜃^{𝑛}(𝑥_{1}⋅𝑥_{2}⋯𝑥_{𝑛})^{−𝜃−1} \\ & =𝜃^{𝑛}(\underset{\underset{𝑖=1}{∏}}{\overset{}{𝑛}}𝑥_{𝑖})^{−𝜃−1}\end{aligned}
+\begin{aligned}𝐿(𝜃) & =\prod_{i=1}^{n}(𝜃𝑥_{−𝜃−1𝑖}) \\ & =(𝜃𝑥_{−𝜃−11})⋅(𝜃𝑥_{−𝜃−12})⋯(𝜃𝑥_{−𝜃−1𝑛}) \\ & =𝜃^{𝑛}(𝑥_{−𝜃−11})⋅(𝑥_{−𝜃−12})⋯(𝑥_{−𝜃−1𝑛}) \\ & =𝜃^{𝑛}(𝑥_{1}⋅𝑥_{2}⋯𝑥_{𝑛})^{−𝜃−1} \\ & =𝜃^{𝑛}(\prod_{i=1}^{n}𝑥_{𝑖})^{−𝜃−1}\end{aligned}
 
 
 $$
@@ -60,7 +60,7 @@ For our sample, we have $n=3$, and
 $$
 
 
-\begin{aligned}\underset{\underset{𝑖=1}{∏}}{\overset{}{𝑛}}𝑥_{𝑖} & =2.5⋅3.2⋅1.2=9.6.\end{aligned}
+\begin{aligned}\prod_{i=1}^{n}𝑥_{𝑖} & =2.5⋅3.2⋅1.2=9.6.\end{aligned}
 
 
 $$
@@ -116,7 +116,7 @@ We can calculate the likelihood function as follows:
 $$
 
 
-\begin{aligned}𝐿(𝜃) & =\underset{\underset{𝑖=1}{∏}}{\overset{}{𝑛}}((𝜃+1)𝑥_{−𝜃−2𝑖}) \\ & =(𝜃+1)^{𝑛}⋅\underset{\underset{𝑖=1}{∏}}{\overset{}{𝑛}}𝑥_{−𝜃−2𝑖} \\ & =(𝜃+1)^{𝑛}(\underset{\underset{𝑖=1}{∏}}{\overset{}{𝑛}}𝑥_{𝑖})^{−𝜃−2}\end{aligned}
+\begin{aligned}𝐿(𝜃) & =\prod_{i=1}^{n}((𝜃+1)𝑥_{−𝜃−2𝑖}) \\ & =(𝜃+1)^{𝑛}⋅\prod_{i=1}^{n}𝑥_{−𝜃−2𝑖} \\ & =(𝜃+1)^{𝑛}(\prod_{i=1}^{n}𝑥_{𝑖})^{−𝜃−2}\end{aligned}
 
 
 $$
@@ -126,7 +126,7 @@ For our sample, we have that
 $$
 
 
-\begin{aligned}\underset{\underset{𝑖=1}{∏}}{\overset{}{𝑛}}𝑥_{𝑖} & =2.0⋅4.5⋅5.1=45.9\end{aligned}
+\begin{aligned}\prod_{i=1}^{n}𝑥_{𝑖} & =2.0⋅4.5⋅5.1=45.9\end{aligned}
 
 
 $$
@@ -174,7 +174,7 @@ We can calculate the likelihood function as follows:
 $$
 
 
-\begin{aligned}𝐿(𝜃) & =\underset{\underset{𝑖=1}{∏}}{\overset{}{𝑛}}𝜃𝑒^{−𝜃𝑥_{𝑖}} \\ & =(𝜃𝑒^{−𝜃𝑥_{1}})⋅(𝜃𝑒^{−𝜃𝑥_{2}})⋯(𝜃𝑒^{−𝜃𝑥_{𝑛}}) \\ & =𝜃^{𝑛}\,𝑒^{−𝜃(𝑥_{1}+𝑥_{2}+⋯+𝑥_{𝑛})} \\ & =𝜃^{𝑛}\,𝑒^{−𝜃∑𝑥_{𝑖}} \\ & =𝜃^{𝑛}\,𝑒^{−𝑆𝜃}\end{aligned}
+\begin{aligned}𝐿(𝜃) & =\prod_{i=1}^{n}𝜃𝑒^{−𝜃𝑥_{𝑖}} \\ & =(𝜃𝑒^{−𝜃𝑥_{1}})⋅(𝜃𝑒^{−𝜃𝑥_{2}})⋯(𝜃𝑒^{−𝜃𝑥_{𝑛}}) \\ & =𝜃^{𝑛}\,𝑒^{−𝜃(𝑥_{1}+𝑥_{2}+⋯+𝑥_{𝑛})} \\ & =𝜃^{𝑛}\,𝑒^{−𝜃∑𝑥_{𝑖}} \\ & =𝜃^{𝑛}\,𝑒^{−𝑆𝜃}\end{aligned}
 
 
 $$
@@ -186,7 +186,7 @@ For our sample, we have that
 $$
 
 
-\begin{aligned}𝑆 & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑥_{𝑖} \\ & =1.5+2.0+1.1+0.4+3.3+2.7 \\ & =11\end{aligned}
+\begin{aligned}𝑆 & =\sum_{i=1}^{n}𝑥_{𝑖} \\ & =1.5+2.0+1.1+0.4+3.3+2.7 \\ & =11\end{aligned}
 
 
 $$
@@ -274,7 +274,7 @@ We can calculate the likelihood function as follows:
 $$
 
 
-\begin{aligned}𝐿(𝜃) & =\underset{\underset{𝑖=1}{∏}}{\overset{}{𝑛}}(\frac{1}{\sqrt{2𝜋}}𝑒^{−(𝑥_{𝑖}−𝜃)^{2}/2}) \\ & =(2𝜋)^{−𝑛/2}\,𝑒^{−∑(𝑥_{𝑖}−𝜃)^{2}/2} \\ & =(2𝜋)^{−𝑛/2}\,𝑒^{−(∑𝑥_{2𝑖}−2𝜃∑𝑥_{𝑖}+𝑛𝜃^{2})/2} \\ & =(2𝜋)^{−𝑛/2}\,𝑒^{−(𝐶−2𝑆𝜃+𝑛𝜃^{2})/2}\end{aligned}
+\begin{aligned}𝐿(𝜃) & =\prod_{i=1}^{n}(\frac{1}{\sqrt{2𝜋}}𝑒^{−(𝑥_{𝑖}−𝜃)^{2}/2}) \\ & =(2𝜋)^{−𝑛/2}\,𝑒^{−∑(𝑥_{𝑖}−𝜃)^{2}/2} \\ & =(2𝜋)^{−𝑛/2}\,𝑒^{−(∑x_{i}^{2}−2𝜃∑𝑥_{𝑖}+𝑛𝜃^{2})/2} \\ & =(2𝜋)^{−𝑛/2}\,𝑒^{−(𝐶−2𝑆𝜃+𝑛𝜃^{2})/2}\end{aligned}
 
 
 $$
@@ -286,7 +286,7 @@ For our sample, we have that $n=4,$ and
 $$
 
 
-\begin{aligned}𝑆 & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑥_{𝑖} \\ & =0.4+(−0.3)+(−2.2)+(−0.4) \\ & =−2.5 \\ 𝐶 & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑥_{2𝑖} \\ & =(0.4)^{2}+(−0.3)^{2}+(−2.2)^{2}+(−0.4)^{2} \\ & =5.25\end{aligned}
+\begin{aligned}𝑆 & =\sum_{i=1}^{n}𝑥_{𝑖} \\ & =0.4+(−0.3)+(−2.2)+(−0.4) \\ & =−2.5 \\ 𝐶 & =\sum_{i=1}^{n}x_{i}^{2} \\ & =(0.4)^{2}+(−0.3)^{2}+(−2.2)^{2}+(−0.4)^{2} \\ & =5.25\end{aligned}
 
 
 $$

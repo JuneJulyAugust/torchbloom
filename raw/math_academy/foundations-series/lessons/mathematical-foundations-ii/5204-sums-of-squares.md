@@ -80,7 +80,7 @@ Finally, we can define the variance and covariance in terms of $S_{xx}, S_{yy},$
 $$
 
 
-\begin{aligned}𝜎_{2𝑥} & =\frac{𝑆_{𝑥𝑥}}{𝑛},\,𝜎_{2𝑦}=\frac{𝑆_{𝑦𝑦}}{𝑛},\,Cov(𝑥,𝑦)=\frac{𝑆_{𝑥𝑦}}{𝑛}\end{aligned}
+\begin{aligned}\sigma_{x}^{2} & =\frac{𝑆_{𝑥𝑥}}{𝑛},\,\sigma_{y}^{2}=\frac{𝑆_{𝑦𝑦}}{𝑛},\,Cov(𝑥,𝑦)=\frac{𝑆_{𝑥𝑦}}{𝑛}\end{aligned}
 
 
 $$
@@ -100,7 +100,7 @@ Given a set of $n$ paired observations $x_{1}, x_2, \ldots, x_{n}$ and $y_{1}, y
 $$
 
 
-\begin{aligned}𝑆_{𝑥𝑦} & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}(𝑥_{𝑖}−\overset{𝑥}{})(𝑦_{𝑖}−\overset{𝑦}{–}).\end{aligned}
+\begin{aligned}𝑆_{𝑥𝑦} & =\sum_{i=1}^{n}(𝑥_{𝑖}−\overline{x})(𝑦_{𝑖}−\overline{y}).\end{aligned}
 
 
 $$
@@ -182,7 +182,7 @@ Calculating $S_{xx}, S_{yy},$ and $S_{xy}$ using their definitions can be cumber
 $$
 
 
-\begin{aligned}𝑆_{𝑥𝑥} & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑥_{2𝑖}−\frac{1}{𝑛}(\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑥_{𝑖})^{2} \\ 𝑆_{𝑦𝑦} & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑦_{2𝑖}−\frac{1}{𝑛}(\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑦_{𝑖})^{2} \\ 𝑆_{𝑥𝑦} & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑥_{𝑖}𝑦_{𝑖}−\frac{1}{𝑛}(\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑥_{𝑖})(\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑦_{𝑖})\end{aligned}
+\begin{aligned}𝑆_{𝑥𝑥} & =\sum_{i=1}^{n}x_{i}^{2}−\frac{1}{𝑛}(\sum_{i=1}^{n}𝑥_{𝑖})^{2} \\ 𝑆_{𝑦𝑦} & =\sum_{i=1}^{n}y_{i}^{2}−\frac{1}{𝑛}(\sum_{i=1}^{n}𝑦_{𝑖})^{2} \\ 𝑆_{𝑥𝑦} & =\sum_{i=1}^{n}𝑥_{𝑖}𝑦_{𝑖}−\frac{1}{𝑛}(\sum_{i=1}^{n}𝑥_{𝑖})(\sum_{i=1}^{n}𝑦_{𝑖})\end{aligned}
 
 
 $$
@@ -204,7 +204,7 @@ Given a set of $n$ paired observations $x_{1}, x_2, \ldots, x_{n}$ and $y_{1}, y
 $$
 
 
-\begin{aligned}𝑆_{𝑥𝑥} & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}(𝑥_{𝑖}−\overset{𝑥}{})^{2} \\ & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑥_{2𝑖}−\frac{1}{𝑛}(\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑥_{𝑖})^{2}.\end{aligned}
+\begin{aligned}𝑆_{𝑥𝑥} & =\sum_{i=1}^{n}(𝑥_{𝑖}−\overline{x})^{2} \\ & =\sum_{i=1}^{n}x_{i}^{2}−\frac{1}{𝑛}(\sum_{i=1}^{n}𝑥_{𝑖})^{2}.\end{aligned}
 
 
 $$
@@ -240,7 +240,7 @@ Consider two sets of $30$ paired observations $x_{1}, x_2, \ldots, x_{30},$ and 
 $$
 
 
-\begin{aligned} & \underset{\underset{𝑖=1}{∑}}{\overset{}{30}}𝑥_{𝑖}=315, \\ & \underset{\underset{𝑖=1}{∑}}{\overset{}{30}}𝑦_{𝑖}=278, \\ & \underset{\underset{𝑖=1}{∑}}{\overset{}{30}}𝑥_{𝑖}𝑦_{𝑖}=2\,964.\end{aligned}
+\begin{aligned} & \sum_{i=1}^{30}𝑥_{𝑖}=315, \\ & \sum_{i=1}^{30}𝑦_{𝑖}=278, \\ & \sum_{i=1}^{30}𝑥_{𝑖}𝑦_{𝑖}=2\,964.\end{aligned}
 
 
 $$
@@ -254,7 +254,7 @@ Given a set of $n$ paired observations $x_{1}, x_2, \ldots, x_{n}$ and $y_{1}, y
 $$
 
 
-\begin{aligned}𝑆_{𝑥𝑦} & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}(𝑥_{𝑖}−\overset{𝑥}{})(𝑦_{𝑖}−\overset{𝑦}{–}) \\ & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑥_{𝑖}𝑦_{𝑖}−\frac{1}{𝑛}(\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑥_{𝑖})(\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑦_{𝑖}).\end{aligned}
+\begin{aligned}𝑆_{𝑥𝑦} & =\sum_{i=1}^{n}(𝑥_{𝑖}−\overline{x})(𝑦_{𝑖}−\overline{y}) \\ & =\sum_{i=1}^{n}𝑥_{𝑖}𝑦_{𝑖}−\frac{1}{𝑛}(\sum_{i=1}^{n}𝑥_{𝑖})(\sum_{i=1}^{n}𝑦_{𝑖}).\end{aligned}
 
 
 $$

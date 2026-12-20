@@ -12,8 +12,6 @@ Topic ID: 1362
 
 ### Introduction
 
-$$
-
 Since the hyperbolic functions are defined in terms of exponential functions, we can easily calculate their derivatives.
 
 The derivatives of the basic hyperbolic functions are as follows:
@@ -50,13 +48,9 @@ $$
 
 #### Question
 
-$$
-
 Find the derivative of $y = 3\tanh{x}- \sinh{x}.$
 
 #### Explanation
-
-$$
 
 First, we recall the results for the derivatives of the basic hyperbolic functions:
 
@@ -81,8 +75,6 @@ $$
 ### Example: Differentiating Hyperbolic Functions Using the Chain Rule
 
 #### Question
-
-$$
 
 Find the derivative of $f(x) = \cosh{\sqrt x}.$
 
@@ -142,13 +134,9 @@ $$
 
 #### Question
 
-$$
-
 Find the derivative of $f(x) = 2x\tanh{x}.$
 
 #### Explanation
-
-$$
 
 Here, we have the product of two functions $u(x) = 2x$ and $v(x)=\tanh x.$ So, we apply the product rule:
 
@@ -164,13 +152,9 @@ $$
 
 #### Question
 
-$$
-
 Find the derivative of $w(x) = \dfrac{x^3}{\cosh{x}}.$
 
 #### Explanation
-
-$$
 
 In this case, the expression for $w(x)$ is a quotient $\dfrac{u(x)}{v(x)}$ with $u(x) = x^3$ and $v(x) = \cosh{x}.$
 
@@ -185,8 +169,6 @@ $$
 $$
 
 ### Deriving the Formula for the Derivative of the Hyperbolic Sine
-
-$\%$
 
 We would like the prove the following result:
 
@@ -221,8 +203,6 @@ $$
 The proof for the derivative of the hyperbolic cosine is very similar. You may wish to try it for yourself.
 
 ### Deriving the Formula for the Derivative of the Hyperbolic Tangent
-
-$$
 
 We would like the prove the following result:
 

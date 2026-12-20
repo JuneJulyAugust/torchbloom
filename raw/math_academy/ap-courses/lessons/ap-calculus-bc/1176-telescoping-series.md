@@ -46,10 +46,6 @@ Computing the first few partial sums, *without* simplifying, notice that many te
 
 $$
 
-
-
-$$
-
 \begin{aligned}𝑠_{1} & =(1\,−\,\frac{1}{2}) \\ 𝑠_{2} & =(1−\frac{1}{2})+(\frac{1}{2}\,−\,\frac{1}{3}) \\ 𝑠_{3} & =(1−\frac{1}{2})+(\frac{1}{2}−\frac{1}{3})+(\frac{1}{3}\,−\,\frac{1}{4}) \\ 𝑠_{4} & =(1−\frac{1}{2})+(\frac{1}{2}−\frac{1}{3})+(\frac{1}{3}−\frac{1}{4})+(\frac{1}{4}\,−\,\frac{1}{5}).\end{aligned}
 
 $$
@@ -72,7 +68,7 @@ Finally, we can determine the sum of the series by computing the limit of $s_N$ 
 
 $$
 
-\begin{aligned}\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}\frac{1}{𝑛(𝑛+1)} & =\underset{𝑁→∞}{lim}(1−\frac{1}{𝑁+1}) \\ & =1−0 \\ & =1.\end{aligned}
+\begin{aligned}\sum_{n=1}^{∞}\frac{1}{𝑛(𝑛+1)} & =\underset{𝑁→∞}{lim}(1−\frac{1}{𝑁+1}) \\ & =1−0 \\ & =1.\end{aligned}
 
 $$
 
@@ -110,9 +106,6 @@ Computing the first few partial sums, starting with $n=4,$ gives
 
 $$
 
-$$
-
-
 \begin{aligned}𝑠_{4} & =3[(\frac{1}{4}−\frac{1}{5})] \\ 𝑠_{5} & =3[(\frac{1}{4}−\frac{1}{5})+(\frac{1}{5}−\frac{1}{6})] \\ 𝑠_{6} & =3[(\frac{1}{4}−\frac{1}{5})+(\frac{1}{5}−\frac{1}{6})+(\frac{1}{6}−\frac{1}{7})] \\ 𝑠_{7} & =3[(\frac{1}{4}−\frac{1}{5})+(\frac{1}{5}−\frac{1}{6})+(\frac{1}{6}−\frac{1}{7})+(\frac{1}{7}−\frac{1}{8})].\end{aligned}
 
 
@@ -133,7 +126,7 @@ Finally, we can determine the sum of the series by taking the limit of $s_N\math
 $$
 
 
-\begin{aligned}\underset{\underset{𝑛=4}{∑}}{\overset{}{∞}}\frac{3}{𝑛(𝑛+1)} & =\underset{𝑁→∞}{lim}𝑠_{𝑁} \\ & =\underset{𝑁→∞}{lim}3[\frac{1}{4}−\frac{1}{𝑁+1}] \\ & =3[\frac{1}{4}−0] \\ & =\frac{3}{4}\end{aligned}
+\begin{aligned}\sum_{n=4}^{∞}\frac{3}{𝑛(𝑛+1)} & =\underset{𝑁→∞}{lim}𝑠_{𝑁} \\ & =\underset{𝑁→∞}{lim}3[\frac{1}{4}−\frac{1}{𝑁+1}] \\ & =3[\frac{1}{4}−0] \\ & =\frac{3}{4}\end{aligned}
 
 
 $$
@@ -191,7 +184,7 @@ Finally, we can determine the sum of the series by taking the limit of $s_N\math
 $$
 
 
-\begin{aligned}\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}\frac{1}{(𝑛+2)(𝑛+3)} & =\underset{𝑁→∞}{lim}𝑠_{𝑁} \\ & =\underset{𝑁→∞}{lim}(\frac{1}{3}−\frac{1}{𝑁+3}) \\ & =\frac{1}{3}−0 \\ & =\frac{1}{3}\end{aligned}
+\begin{aligned}\sum_{n=1}^{∞}\frac{1}{(𝑛+2)(𝑛+3)} & =\underset{𝑁→∞}{lim}𝑠_{𝑁} \\ & =\underset{𝑁→∞}{lim}(\frac{1}{3}−\frac{1}{𝑁+3}) \\ & =\frac{1}{3}−0 \\ & =\frac{1}{3}\end{aligned}
 
 
 $$

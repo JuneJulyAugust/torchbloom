@@ -64,7 +64,7 @@ To compute this double sum, we can proceed as follows:
 $$
 
 
-\begin{aligned}\underset{\underset{𝑖=1}{∑}}{\overset{}{2}}\underset{\underset{𝑗=1}{∑}}{\overset{}{4}}(𝑖+𝑗) & =\underset{\underset{𝑖=1}{∑}}{\overset{}{2}}[(\underset{\underset{𝑗=1}{∑}}{\overset{}{4}}(𝑖+𝑗))] \\ & =\underset{\underset{𝑖=1}{∑}}{\overset{}{2}}[(𝑖+1)+(𝑖+2)+(𝑖+3)+(𝑖+4)] \\ & =\underset{\underset{𝑖=1}{∑}}{\overset{}{2}}(4𝑖+10) \\ & =4(1)+10+4(2)+10 \\ & =4+10+8+10 \\ & =32\end{aligned}
+\begin{aligned}\sum_{i=1}^{2}\sum_{j=1}^{4}(𝑖+𝑗) & =\sum_{i=1}^{2}[(\sum_{j=1}^{4}(𝑖+𝑗))] \\ & =\sum_{i=1}^{2}[(𝑖+1)+(𝑖+2)+(𝑖+3)+(𝑖+4)] \\ & =\sum_{i=1}^{2}(4𝑖+10) \\ & =4(1)+10+4(2)+10 \\ & =4+10+8+10 \\ & =32\end{aligned}
 
 
 $$
@@ -84,7 +84,7 @@ First, we write out the inner summation by summing over the index $i\mathbin{:}$
 $$
 
 
-\begin{aligned}\underset{\underset{𝑗=1}{∑}}{\overset{}{3}}\underset{\underset{𝑖=1}{∑}}{\overset{}{2}}(𝑖+𝑗) & =\underset{\underset{𝑗=1}{∑}}{\overset{}{3}}[\underset{\underset{𝑖=1}{∑}}{\overset{}{2}}(𝑖+𝑗)] \\ & =\underset{\underset{𝑗=1}{∑}}{\overset{}{3}}[(1+𝑗)+(2+𝑗)] \\ & =\underset{\underset{𝑗=1}{∑}}{\overset{}{3}}(3+2𝑗)\end{aligned}
+\begin{aligned}\sum_{j=1}^{3}\sum_{i=1}^{2}(𝑖+𝑗) & =\sum_{j=1}^{3}[\sum_{i=1}^{2}(𝑖+𝑗)] \\ & =\sum_{j=1}^{3}[(1+𝑗)+(2+𝑗)] \\ & =\sum_{j=1}^{3}(3+2𝑗)\end{aligned}
 
 
 $$
@@ -94,7 +94,7 @@ Then, we calculate the sum above by summing over the index $j\mathbin{:}$
 $$
 
 
-\begin{aligned}\underset{\underset{𝑗=1}{∑}}{\overset{}{3}}(3+2𝑗) & =(3+2⋅1)+(3+2⋅2)+(3+2⋅3) \\ & =5+7+9 \\ & =21\end{aligned}
+\begin{aligned}\sum_{j=1}^{3}(3+2𝑗) & =(3+2⋅1)+(3+2⋅2)+(3+2⋅3) \\ & =5+7+9 \\ & =21\end{aligned}
 
 
 $$
@@ -180,7 +180,7 @@ The sum and constant multiple rules for double summations state that
 $$
 
 
-\begin{aligned}\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑚}}\underset{\underset{𝑗=1}{∑}}{\overset{}{𝑛}}(𝑎_{𝑖𝑗}+𝑏_{𝑖𝑗}) & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑚}}\underset{\underset{𝑗=1}{∑}}{\overset{}{𝑛}}𝑎_{𝑖𝑗}+\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑚}}\underset{\underset{𝑗=1}{∑}}{\overset{}{𝑛}}𝑏_{𝑖𝑗}, \\ \underset{\underset{𝑖=1}{∑}}{\overset{}{𝑚}}\underset{\underset{𝑗=1}{∑}}{\overset{}{𝑛}}𝑘𝑎_{𝑖𝑗} & =𝑘\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑚}}\underset{\underset{𝑗=1}{∑}}{\overset{}{𝑛}}𝑎_{𝑖𝑗}.\end{aligned}
+\begin{aligned}\sum_{i=1}^{m}\sum_{j=1}^{n}(𝑎_{𝑖𝑗}+𝑏_{𝑖𝑗}) & =\sum_{i=1}^{m}\sum_{j=1}^{n}𝑎_{𝑖𝑗}+\sum_{i=1}^{m}\sum_{j=1}^{n}𝑏_{𝑖𝑗}, \\ \sum_{i=1}^{m}\sum_{j=1}^{n}𝑘𝑎_{𝑖𝑗} & =𝑘\sum_{i=1}^{m}\sum_{j=1}^{n}𝑎_{𝑖𝑗}.\end{aligned}
 
 
 $$
@@ -190,7 +190,7 @@ Applying the sum rule to the given double summation, we have
 $$
 
 
-\begin{aligned}\underset{\underset{𝑖=1}{∑}}{\overset{}{5}}\underset{\underset{𝑗=1}{∑}}{\overset{}{8}}(1+2𝑎_{𝑖𝑗}−𝑏_{𝑖𝑗}) & =\underset{\underset{𝑖=1}{∑}}{\overset{}{5}}\underset{\underset{𝑗=1}{∑}}{\overset{}{8}}1+\underset{\underset{𝑖=1}{∑}}{\overset{}{5}}\underset{\underset{𝑗=1}{∑}}{\overset{}{8}}2𝑎_{𝑖𝑗}−\underset{\underset{𝑖=1}{∑}}{\overset{}{5}}\underset{\underset{𝑗=1}{∑}}{\overset{}{8}}𝑏_{𝑖𝑗} \\ & =(\underset{\underset{𝑖=1}{∑}}{\overset{}{5}}\underset{\underset{𝑗=1}{∑}}{\overset{}{8}}1)+2\underset{\underset{𝑖=1}{∑}}{\overset{}{5}}\underset{\underset{𝑗=1}{∑}}{\overset{}{8}}𝑎_{𝑖𝑗}−\underset{\underset{𝑖=1}{∑}}{\overset{}{5}}\underset{\underset{𝑗=1}{∑}}{\overset{}{8}}𝑏_{𝑖𝑗} \\ & =(\underset{\underset{𝑖=1}{∑}}{\overset{}{5}}\underset{\underset{𝑗=1}{∑}}{\overset{}{8}}1)+2(8)−15 \\ & =(\underset{\underset{𝑖=1}{∑}}{\overset{}{5}}\underset{\underset{𝑗=1}{∑}}{\overset{}{8}}1)+1.\end{aligned}
+\begin{aligned}\sum_{i=1}^{5}\sum_{j=1}^{8}(1+2𝑎_{𝑖𝑗}−𝑏_{𝑖𝑗}) & =\sum_{i=1}^{5}\sum_{j=1}^{8}1+\sum_{i=1}^{5}\sum_{j=1}^{8}2𝑎_{𝑖𝑗}−\sum_{i=1}^{5}\sum_{j=1}^{8}𝑏_{𝑖𝑗} \\ & =(\sum_{i=1}^{5}\sum_{j=1}^{8}1)+2\sum_{i=1}^{5}\sum_{j=1}^{8}𝑎_{𝑖𝑗}−\sum_{i=1}^{5}\sum_{j=1}^{8}𝑏_{𝑖𝑗} \\ & =(\sum_{i=1}^{5}\sum_{j=1}^{8}1)+2(8)−15 \\ & =(\sum_{i=1}^{5}\sum_{j=1}^{8}1)+1.\end{aligned}
 
 
 $$
@@ -210,7 +210,7 @@ we have
 $$
 
 
-\begin{aligned}(\underset{\underset{𝑖=1}{∑}}{\overset{}{5}}\underset{\underset{𝑗=1}{∑}}{\overset{}{8}}1)+1 & =5⋅8+1 \\ & =40+1 \\ & =41.\end{aligned}
+\begin{aligned}(\sum_{i=1}^{5}\sum_{j=1}^{8}1)+1 & =5⋅8+1 \\ & =40+1 \\ & =41.\end{aligned}
 
 
 $$
@@ -294,7 +294,7 @@ So, using the product rule for double summations, we get
 $$
 
 
-\begin{aligned}\underset{\underset{𝑖=1}{∑}}{\overset{}{15}}\underset{\underset{𝑗=1}{∑}}{\overset{}{18}}(𝑎_{𝑖}−2)(𝑏_{𝑗}+1) & =\underset{\underset{𝑖=1}{∑}}{\overset{}{15}}(𝑎_{𝑖}−2)\underset{\underset{𝑗=1}{∑}}{\overset{}{18}}(𝑏_{𝑗}+1).\end{aligned}
+\begin{aligned}\sum_{i=1}^{15}\sum_{j=1}^{18}(𝑎_{𝑖}−2)(𝑏_{𝑗}+1) & =\sum_{i=1}^{15}(𝑎_{𝑖}−2)\sum_{j=1}^{18}(𝑏_{𝑗}+1).\end{aligned}
 
 
 $$
@@ -304,7 +304,7 @@ Now, using the rules for single summations, we obtain
 $$
 
 
-\begin{aligned}\underset{\underset{𝑖=1}{∑}}{\overset{}{15}}(𝑎_{𝑖}−2)\underset{\underset{𝑗=1}{∑}}{\overset{}{18}}(𝑏_{𝑗}+1) & =(\underset{\underset{𝑖=1}{∑}}{\overset{}{15}}𝑎_{𝑖}−\underset{\underset{𝑖=1}{∑}}{\overset{}{15}}2)⋅(\underset{\underset{𝑗=1}{∑}}{\overset{}{18}}𝑏_{𝑗}+\underset{\underset{𝑗=1}{∑}}{\overset{}{18}}1) \\ & =(\underset{\underset{𝑖=1}{∑}}{\overset{}{15}}𝑎_{𝑖}−2\underset{\underset{𝑖=1}{∑}}{\overset{}{15}}1)⋅(\underset{\underset{𝑗=1}{∑}}{\overset{}{18}}𝑏_{𝑗}+\underset{\underset{𝑗=1}{∑}}{\overset{}{18}}1) \\ & =(40−2⋅15)⋅(−8+18) \\ & =(10)⋅(10) \\ & =100.\end{aligned}
+\begin{aligned}\sum_{i=1}^{15}(𝑎_{𝑖}−2)\sum_{j=1}^{18}(𝑏_{𝑗}+1) & =(\sum_{i=1}^{15}𝑎_{𝑖}−\sum_{i=1}^{15}2)⋅(\sum_{j=1}^{18}𝑏_{𝑗}+\sum_{j=1}^{18}1) \\ & =(\sum_{i=1}^{15}𝑎_{𝑖}−2\sum_{i=1}^{15}1)⋅(\sum_{j=1}^{18}𝑏_{𝑗}+\sum_{j=1}^{18}1) \\ & =(40−2⋅15)⋅(−8+18) \\ & =(10)⋅(10) \\ & =100.\end{aligned}
 
 
 $$

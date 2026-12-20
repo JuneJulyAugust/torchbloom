@@ -93,7 +93,7 @@ $$
 
 
 
-\begin{aligned}𝐴⇒𝐵 & ≡\overset{𝐴}{}∨𝐵, \\ 𝐴⇔𝐵 & ≡(𝐴∧𝐵)∨(\overset{𝐴}{}∧\overset{𝐵}{}), \\ 𝐴⊕𝐵 & ≡(𝐴∧\overset{𝐵}{})∨(\overset{𝐴}{}∧𝐵).\end{aligned}
+\begin{aligned}𝐴⇒𝐵 & ≡\overline{A}∨𝐵, \\ 𝐴⇔𝐵 & ≡(𝐴∧𝐵)∨(\overline{A}∧\overline{B}), \\ 𝐴⊕𝐵 & ≡(𝐴∧\overline{B})∨(\overline{A}∧𝐵).\end{aligned}
 
 
 
@@ -145,7 +145,7 @@ $$
 
 
 
-\begin{aligned}𝐴⇒𝐵 & ≡\overset{𝐴}{}∨𝐵 \\ 𝐴⇔𝐵 & ≡(𝐴∧𝐵)∨(\overset{𝐴}{}∧\overset{𝐵}{}) \\ 𝐴⊕𝐵 & ≡(𝐴∧\overset{𝐵}{})∨(\overset{𝐴}{}∧𝐵)\end{aligned}
+\begin{aligned}𝐴⇒𝐵 & ≡\overline{A}∨𝐵 \\ 𝐴⇔𝐵 & ≡(𝐴∧𝐵)∨(\overline{A}∧\overline{B}) \\ 𝐴⊕𝐵 & ≡(𝐴∧\overline{B})∨(\overline{A}∧𝐵)\end{aligned}
 
 
 

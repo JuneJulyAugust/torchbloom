@@ -391,7 +391,7 @@ Therefore, for the mean of $\widehat{\,p},$ we have
 $$
 
 
-\begin{aligned}E[\overset{\,𝑝}{ˆ}] & =E[\frac{𝑋}{𝑛}] \\ & =\frac{1}{𝑛}⋅E[𝑋] \\ & =\frac{1}{𝑛}⋅𝑛𝑝 \\ & =𝑝.\end{aligned}
+\begin{aligned}E[\hat{\,p}] & =E[\frac{𝑋}{𝑛}] \\ & =\frac{1}{𝑛}⋅E[𝑋] \\ & =\frac{1}{𝑛}⋅𝑛𝑝 \\ & =𝑝.\end{aligned}
 
 
 $$
@@ -401,7 +401,7 @@ For the variance of $\widehat{\,p},$ we have
 $$
 
 
-\begin{aligned}Var[\overset{\,𝑝}{ˆ}] & =Var[\frac{𝑋}{𝑛}] \\ & =\frac{1}{𝑛^{2}}⋅Var[𝑋] \\ & =\frac{1}{𝑛^{2}}⋅𝑛𝑝(1−𝑝) \\ & =\frac{𝑝(1−𝑝)}{𝑛}.\end{aligned}
+\begin{aligned}Var[\hat{\,p}] & =Var[\frac{𝑋}{𝑛}] \\ & =\frac{1}{𝑛^{2}}⋅Var[𝑋] \\ & =\frac{1}{𝑛^{2}}⋅𝑛𝑝(1−𝑝) \\ & =\frac{𝑝(1−𝑝)}{𝑛}.\end{aligned}
 
 
 $$
@@ -509,7 +509,7 @@ In our case, we have $p = 42 \% = 0.42,$ and $n = 40.$ Therefore,
 $$
 
 
-\begin{aligned}E[\overset{\,𝑝}{ˆ}] & =42\%=0.42, \\ Var[\overset{\,𝑝}{ˆ}] & =\frac{0.42(1−0.42)}{40} \\ & ≈0.0061\end{aligned}
+\begin{aligned}E[\hat{\,p}] & =42\%=0.42, \\ Var[\hat{\,p}] & =\frac{0.42(1−0.42)}{40} \\ & ≈0.0061\end{aligned}
 
 
 $$

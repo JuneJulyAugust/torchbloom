@@ -140,9 +140,9 @@ Using a benchmark of $1,$ determine which symbols could replace the empty box ab
 
 Notice the following:
 
-- For the fraction $\dfrac{8}{9},$ the numerator $(8)$ is ** the denominator $(9).$ It is a proper fraction, so it must be ** $1.$
+- For the fraction $\dfrac{8}{9},$ the numerator $(8)$ is **less than** the denominator $(9).$ It is a proper fraction, so it must be **less than** $1.$
 
-- For the fraction $\dfrac{7}{6},$ the numerator $(7)$ is ** the denomionator $(6).$ It is an improper fraction, so it must be ** $1.$
+- For the fraction $\dfrac{7}{6},$ the numerator $(7)$ is **greater than** the denominator $(6).$ It is an improper fraction, so it must be **greater than** $1.$
 
 Therefore, the correct statement is the following:
 

@@ -17,7 +17,7 @@ $$
 
 
 
-\begin{aligned}\underset{\underset{𝑛=1}{∑}}{\overset{}{𝑁}}𝑛 & =1+2+3+⋯+(𝑁−1)+𝑁 \\ & =\frac{1}{2}𝑁(𝑁+1)\end{aligned}
+\begin{aligned}\sum_{n=1}^{N}𝑛 & =1+2+3+⋯+(𝑁−1)+𝑁 \\ & =\frac{1}{2}𝑁(𝑁+1)\end{aligned}
 
 
 
@@ -39,7 +39,7 @@ $$
 
 
 
-\begin{aligned}\underset{\underset{𝑛=1}{∑}}{\overset{}{𝑁}}𝑛 & =\frac{1}{2}𝑁(𝑁+1)\end{aligned}
+\begin{aligned}\sum_{n=1}^{N}𝑛 & =\frac{1}{2}𝑁(𝑁+1)\end{aligned}
 
 
 
@@ -51,7 +51,7 @@ $$
 
 
 
-\begin{aligned}\underset{\underset{𝑛=1}{∑}}{\overset{}{100}}𝑛 & =\frac{1}{2}⋅100⋅(100+1) \\ & =\frac{1}{2}⋅100⋅101 \\ & =5\,050.\end{aligned}
+\begin{aligned}\sum_{n=1}^{100}𝑛 & =\frac{1}{2}⋅100⋅(100+1) \\ & =\frac{1}{2}⋅100⋅101 \\ & =5\,050.\end{aligned}
 
 
 
@@ -83,7 +83,7 @@ $$
 
 
 
-\begin{aligned}\underset{\underset{𝑛=1}{∑}}{\overset{}{𝑁}}𝑛 & =\frac{1}{2}𝑁(𝑁+1)\end{aligned}
+\begin{aligned}\sum_{n=1}^{N}𝑛 & =\frac{1}{2}𝑁(𝑁+1)\end{aligned}
 
 
 
@@ -95,7 +95,7 @@ $$
 
 
 
-\begin{aligned}4\underset{\underset{𝑛=1}{∑}}{\overset{}{100}}𝑛 & =4(\frac{1}{2}⋅100⋅101) \\ & =4⋅5\,050 \\ & =20\,200.\end{aligned}
+\begin{aligned}4\sum_{n=1}^{100}𝑛 & =4(\frac{1}{2}⋅100⋅101) \\ & =4⋅5\,050 \\ & =20\,200.\end{aligned}
 
 
 
@@ -115,7 +115,7 @@ $$
 
 
 
-\begin{aligned}\underset{\underset{𝑛=1}{∑}}{\overset{}{200}}(3𝑛+2) & =\underset{\underset{𝑛=1}{∑}}{\overset{}{200}}3𝑛+\underset{\underset{𝑛=1}{∑}}{\overset{}{200}}2 \\ & =3\underset{\underset{𝑛=1}{∑}}{\overset{}{200}}𝑛+2\underset{\underset{𝑛=1}{∑}}{\overset{}{200}}1\end{aligned}
+\begin{aligned}\sum_{n=1}^{200}(3𝑛+2) & =\sum_{n=1}^{200}3𝑛+\sum_{n=1}^{200}2 \\ & =3\sum_{n=1}^{200}𝑛+2\sum_{n=1}^{200}1\end{aligned}
 
 
 

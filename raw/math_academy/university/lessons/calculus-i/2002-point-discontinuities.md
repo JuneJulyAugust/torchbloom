@@ -33,7 +33,7 @@ In general, a function $f(x)$ has a removable discontinuity at $x=c$ if
 
 - $\displaystyle\lim_{x\to c} f(x)$ exists $\,{\color{green}{\checkmark}}$
 
-- $\displaystyle\lim_{x\to c} f(x) \neq f(c)$\,{\color{red}{\times}}$
+- $\displaystyle\lim_{x\to c} f(x) \neq f(c)\,{\color{red}{\times}}$
 
 In addition, both $f(c)$ and $\displaystyle \lim_{x\to c}f(x)$ should be finite.
 
@@ -73,7 +73,7 @@ The function has a discontinuity at $x=-3.$ Checking our continuity conditions, 
 
 - $\displaystyle \lim_{x\to -3}f(x)= -2$ exists $\,\,{\color{green}{\checkmark}}$
 
-- $\displaystyle \lim_{x\to -3}f(x) \neq f(3)$ $\,\,{\color{red}{\times}}$
+- $\displaystyle \lim_{x\to -3}f(x) \neq f(-3)$ $\,\,{\color{red}{\times}}$
 
 So it's the third condition that failed, which tells us that $x=-3$ is a removable discontinuity. A similar argument applies for $x=3$, which is also a removable discontinuity. So, the function has removable discontinuities at $x=-3, 3.$
 

@@ -77,7 +77,7 @@ Finally, we obtain the following approximation for our definite integral:
 $$
 
 
-\begin{aligned}A & =∫_{51}𝑔(𝑥)\,d𝑥 \\ & ≈(3+8+9+16)⋅1 \\ & =36⋅1 \\ & =36\end{aligned}
+\begin{aligned}A & =\int_{1}^{5}𝑔(𝑥)\,d𝑥 \\ & ≈(3+8+9+16)⋅1 \\ & =36⋅1 \\ & =36\end{aligned}
 
 
 $$
@@ -131,7 +131,7 @@ Finally, we obtain the following approximation for our area:
 $$
 
 
-\begin{aligned}A & =∫_{2−2}(𝑥+3)⋅𝑓(𝑥)\,d𝑥 \\ & ≈(8+9+4+10)⋅1 \\ & =31⋅1 \\ & =31\end{aligned}
+\begin{aligned}A & =\int_{-2}^{2}(𝑥+3)⋅𝑓(𝑥)\,d𝑥 \\ & ≈(8+9+4+10)⋅1 \\ & =31⋅1 \\ & =31\end{aligned}
 
 
 $$
@@ -211,7 +211,7 @@ Finally, we obtain the following approximation for our volume:
 $$
 
 
-\begin{aligned}𝑉 & =𝜋∫_{91}𝑔(𝑥)\,d𝑥 \\ & ≈𝜋⋅(𝑔(1)+𝑔(3)+𝑔(5)+𝑔(7))⋅Δ𝑥 \\ & =𝜋⋅(1+9+1+0)⋅2 \\ & =𝜋⋅11⋅2 \\ & =22𝜋\end{aligned}
+\begin{aligned}𝑉 & =𝜋\int_{1}^{9}𝑔(𝑥)\,d𝑥 \\ & ≈𝜋⋅(𝑔(1)+𝑔(3)+𝑔(5)+𝑔(7))⋅Δ𝑥 \\ & =𝜋⋅(1+9+1+0)⋅2 \\ & =𝜋⋅11⋅2 \\ & =22𝜋\end{aligned}
 
 
 $$
@@ -293,7 +293,7 @@ Finally, we obtain the following approximation for our arc length:
 $$
 
 
-\begin{aligned}𝐿 & =∫_{41}𝑔(𝑥)\,d𝑥 \\ & ≈(𝑔(2)+𝑔(3)+𝑔(4))⋅Δ𝑥 \\ & =(10+1+2)⋅1 \\ & =13⋅1 \\ & =13\end{aligned}
+\begin{aligned}𝐿 & =\int_{1}^{4}𝑔(𝑥)\,d𝑥 \\ & ≈(𝑔(2)+𝑔(3)+𝑔(4))⋅Δ𝑥 \\ & =(10+1+2)⋅1 \\ & =13⋅1 \\ & =13\end{aligned}
 
 
 $$

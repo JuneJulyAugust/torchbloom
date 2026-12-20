@@ -78,7 +78,7 @@ Therefore, we can calculate $P\left(X < 2\right)$ as follows:
 $$
 
 
-\begin{aligned}𝑃(𝑋<2) & =∫_{20}𝑓(𝑥)\,d𝑥 \\ & =∫_{20}𝑒^{−𝑥}\,d𝑥 \\ & =−𝑒^{−𝑥}_{20} \\ & =−𝑒^{−2}+𝑒^{0} \\ & ≈0.8647\end{aligned}
+\begin{aligned}𝑃(𝑋<2) & =\int_{0}^{2}𝑓(𝑥)\,d𝑥 \\ & =\int_{0}^{2}𝑒^{−𝑥}\,d𝑥 \\ & =−𝑒^{−𝑥}\big|_{0}^{2} \\ & =−𝑒^{−2}+𝑒^{0} \\ & ≈0.8647\end{aligned}
 
 
 $$
@@ -126,7 +126,7 @@ Therefore, we can calculate $P\left(X \geq 3\right)$ as follows:
 $$
 
 
-\begin{aligned}𝑃(𝑋≥3) & =∫_{∞3}𝑓(𝑥)\,d𝑥 \\ & =∫_{∞3}\frac{2}{3}𝑒^{−2𝑥/3}\,d𝑥 \\ & =−𝑒^{−2𝑥/3}_{∞3} \\ & =𝑒^{−2} \\ & ≈0.1353\end{aligned}
+\begin{aligned}𝑃(𝑋≥3) & =\int_{3}^{\infty}𝑓(𝑥)\,d𝑥 \\ & =\int_{3}^{\infty}\frac{2}{3}𝑒^{−2𝑥/3}\,d𝑥 \\ & =−𝑒^{−2𝑥/3}\big|_{3}^{\infty} \\ & =𝑒^{−2} \\ & ≈0.1353\end{aligned}
 
 
 $$
@@ -174,7 +174,7 @@ Therefore, we can calculate $P\left(\dfrac 12 < X < 2\right)$ as follows:
 $$
 
 
-\begin{aligned}𝑃(\frac{1}{2}<𝑋<2) & =∫_{21/2}𝑓(𝑥)\,d𝑥 \\ & =∫_{21/2}2𝑒^{−2𝑥}\,d𝑥 \\ & =−𝑒^{−2𝑥}_{21/2} \\ & =−𝑒^{−4}+𝑒^{−1} \\ & ≈0.3496\end{aligned}
+\begin{aligned}𝑃(\frac{1}{2}<𝑋<2) & =\int_{1/2}^{2}𝑓(𝑥)\,d𝑥 \\ & =\int_{1/2}^{2}2𝑒^{−2𝑥}\,d𝑥 \\ & =−𝑒^{−2𝑥}\big|_{1/2}^{2} \\ & =−𝑒^{−4}+𝑒^{−1} \\ & ≈0.3496\end{aligned}
 
 
 $$
@@ -228,7 +228,7 @@ Next, let's recall how to calculate $P(X > a)$ for some $a>0{:}$
 $$
 
 
-\begin{aligned}𝑃(𝑋>𝑎) & =1−𝑃(𝑋<𝑎) \\ & =1−∫_{𝑎0}𝜆𝑒^{−𝜆𝑥}\,d𝑥 \\ & =1+𝑒^{−𝜆𝑥}_{𝑎0} \\ & =1+𝑒^{−𝜆𝑎}−𝑒^{0} \\ & =𝑒^{−𝜆𝑎}.\end{aligned}
+\begin{aligned}𝑃(𝑋>𝑎) & =1−𝑃(𝑋<𝑎) \\ & =1−\int_{0}^{a}𝜆𝑒^{−𝜆𝑥}\,d𝑥 \\ & =1+𝑒^{−𝜆𝑥}\big|_{0}^{a} \\ & =1+𝑒^{−𝜆𝑎}−𝑒^{0} \\ & =𝑒^{−𝜆𝑎}.\end{aligned}
 
 
 $$

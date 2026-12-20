@@ -56,7 +56,7 @@ $$
 $$
 
 
-\begin{aligned}𝑦^{′} & =(\underset{\underset{𝑛=0}{∑}}{\overset{}{∞}}𝑎_{𝑛}𝑥^{𝜆+𝑛})^{′}=\underset{\underset{𝑛=0}{∑}}{\overset{}{∞}}(𝜆+𝑛)𝑎_{𝑛}𝑥^{𝜆+𝑛−1} \\ 𝑦^{″} & =(\underset{\underset{𝑛=0}{∑}}{\overset{}{∞}}(𝜆+𝑛)𝑎_{𝑛}𝑥^{𝜆+𝑛−1})^{′}=\underset{\underset{𝑛=0}{∑}}{\overset{}{∞}}(𝜆+𝑛−1)(𝜆+𝑛)𝑎_{𝑛}𝑥^{𝜆+𝑛−2}.\end{aligned}
+\begin{aligned}𝑦^{′} & =(\sum_{n=0}^{∞}𝑎_{𝑛}𝑥^{𝜆+𝑛})^{′}=\sum_{n=0}^{∞}(𝜆+𝑛)𝑎_{𝑛}𝑥^{𝜆+𝑛−1} \\ 𝑦^{″} & =(\sum_{n=0}^{∞}(𝜆+𝑛)𝑎_{𝑛}𝑥^{𝜆+𝑛−1})^{′}=\sum_{n=0}^{∞}(𝜆+𝑛−1)(𝜆+𝑛)𝑎_{𝑛}𝑥^{𝜆+𝑛−2}.\end{aligned}
 
 
 $$
@@ -68,7 +68,7 @@ The terms of the differential equation are
 $$
 
 
-\begin{aligned}4𝑥𝑦^{″} & =4𝑥⋅\underset{\underset{𝑛=0}{∑}}{\overset{}{∞}}(𝜆+𝑛−1)(𝜆+𝑛)𝑎_{𝑛}𝑥^{𝜆+𝑛−2} \\ & =\underset{\underset{𝑛=0}{∑}}{\overset{}{∞}}4((𝜆+𝑛)^{2}−(𝜆+𝑛))𝑎_{𝑛}𝑥^{𝜆+𝑛−1}, \\ 2𝑦^{′} & =2⋅\underset{\underset{𝑛=0}{∑}}{\overset{}{∞}}(𝜆+𝑛)𝑎_{𝑛}𝑥^{𝜆+𝑛−1} \\ & =\underset{\underset{𝑛=0}{∑}}{\overset{}{∞}}2(𝜆+𝑛)𝑎_{𝑛}𝑥^{𝜆+𝑛−1}, \\ −𝑦 & =−\underset{\underset{𝑛=0}{∑}}{\overset{}{∞}}𝑎_{𝑛}𝑥^{𝜆+𝑛}.\end{aligned}
+\begin{aligned}4𝑥𝑦^{″} & =4𝑥⋅\sum_{n=0}^{∞}(𝜆+𝑛−1)(𝜆+𝑛)𝑎_{𝑛}𝑥^{𝜆+𝑛−2} \\ & =\sum_{n=0}^{∞}4((𝜆+𝑛)^{2}−(𝜆+𝑛))𝑎_{𝑛}𝑥^{𝜆+𝑛−1}, \\ 2𝑦^{′} & =2⋅\sum_{n=0}^{∞}(𝜆+𝑛)𝑎_{𝑛}𝑥^{𝜆+𝑛−1} \\ & =\sum_{n=0}^{∞}2(𝜆+𝑛)𝑎_{𝑛}𝑥^{𝜆+𝑛−1}, \\ −𝑦 & =−\sum_{n=0}^{∞}𝑎_{𝑛}𝑥^{𝜆+𝑛}.\end{aligned}
 
 
 $$
@@ -98,7 +98,7 @@ Now, isolating the $\color{blue}n=0$ terms for the other terms in the ODE, we ha
 $$
 
 
-\begin{aligned}4𝑥𝑦^{″} & =4(𝜆^{2}−𝜆)𝑎_{0}𝑥^{𝜆−1}+\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}4((𝜆+𝑛)^{2}−(𝜆+𝑛))𝑎_{𝑛}𝑥^{𝜆+𝑛−1}, \\ 2𝑦^{′} & =2𝜆𝑎_{0}𝑥^{𝜆−1}+\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}2(𝜆+𝑛)𝑎_{𝑛}𝑥^{𝜆+𝑛−1}.\end{aligned}
+\begin{aligned}4𝑥𝑦^{″} & =4(𝜆^{2}−𝜆)𝑎_{0}𝑥^{𝜆−1}+\sum_{n=1}^{∞}4((𝜆+𝑛)^{2}−(𝜆+𝑛))𝑎_{𝑛}𝑥^{𝜆+𝑛−1}, \\ 2𝑦^{′} & =2𝜆𝑎_{0}𝑥^{𝜆−1}+\sum_{n=1}^{∞}2(𝜆+𝑛)𝑎_{𝑛}𝑥^{𝜆+𝑛−1}.\end{aligned}
 
 
 $$
@@ -130,7 +130,7 @@ for some $b_n(\lambda),$ $n\ge 1.$ Therefore, substituting into the homogeneous 
 $$
 
 
-\begin{aligned}(4𝜆^{2}−2𝜆)𝑎_{0}𝑥^{𝜆−1}+𝑥^{𝜆−1}\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}𝑏_{𝑛}(𝜆)𝑥^{𝑛} & =0 \\ 2(2𝜆^{2}−𝜆)𝑎_{0}+\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}𝑏_{𝑛}(𝜆)𝑥^{𝑛} & =0.\end{aligned}
+\begin{aligned}(4𝜆^{2}−2𝜆)𝑎_{0}𝑥^{𝜆−1}+𝑥^{𝜆−1}\sum_{n=1}^{∞}𝑏_{𝑛}(𝜆)𝑥^{𝑛} & =0 \\ 2(2𝜆^{2}−𝜆)𝑎_{0}+\sum_{n=1}^{∞}𝑏_{𝑛}(𝜆)𝑥^{𝑛} & =0.\end{aligned}
 
 
 $$
@@ -218,7 +218,7 @@ $$
 $$
 
 
-\begin{aligned}𝑦^{′} & =(\underset{\underset{𝑛=0}{∑}}{\overset{}{∞}}𝑎_{𝑛}𝑥^{𝜆+𝑛})^{′}=\underset{\underset{𝑛=0}{∑}}{\overset{}{∞}}(𝜆+𝑛)𝑎_{𝑛}𝑥^{𝜆+𝑛−1} \\ 𝑦^{″} & =(\underset{\underset{𝑛=0}{∑}}{\overset{}{∞}}(𝜆+𝑛)𝑎_{𝑛}𝑥^{𝜆+𝑛−1})^{′}=\underset{\underset{𝑛=0}{∑}}{\overset{}{∞}}(𝜆+𝑛−1)(𝜆+𝑛)𝑎_{𝑛}𝑥^{𝜆+𝑛−2}\end{aligned}
+\begin{aligned}𝑦^{′} & =(\sum_{n=0}^{∞}𝑎_{𝑛}𝑥^{𝜆+𝑛})^{′}=\sum_{n=0}^{∞}(𝜆+𝑛)𝑎_{𝑛}𝑥^{𝜆+𝑛−1} \\ 𝑦^{″} & =(\sum_{n=0}^{∞}(𝜆+𝑛)𝑎_{𝑛}𝑥^{𝜆+𝑛−1})^{′}=\sum_{n=0}^{∞}(𝜆+𝑛−1)(𝜆+𝑛)𝑎_{𝑛}𝑥^{𝜆+𝑛−2}\end{aligned}
 
 
 $$
@@ -230,7 +230,7 @@ The terms of the differential equation are
 $$
 
 
-\begin{aligned}𝑥^{2}𝑦^{″} & =𝑥^{2}⋅\underset{\underset{𝑛=0}{∑}}{\overset{}{∞}}(𝜆+𝑛−1)(𝜆+𝑛)𝑎_{𝑛}𝑥^{𝜆+𝑛−2} \\ & =\underset{\underset{𝑛=0}{∑}}{\overset{}{∞}}((𝜆+𝑛)^{2}−(𝜆+𝑛))𝑎_{𝑛}𝑥^{𝜆+𝑛}, \\ 𝑥(𝑥−3)𝑦^{′} & =(𝑥^{2}−3𝑥)⋅\underset{\underset{𝑛=0}{∑}}{\overset{}{∞}}(𝜆+𝑛)𝑎_{𝑛}𝑥^{𝜆+𝑛−1} \\ & =\underset{\underset{𝑛=0}{∑}}{\overset{}{∞}}(𝜆+𝑛)𝑎_{𝑛}𝑥^{𝜆+𝑛+1}−\underset{\underset{𝑛=0}{∑}}{\overset{}{∞}}3(𝜆+𝑛)𝑎_{𝑛}𝑥^{𝜆+𝑛}, \\ −6𝑦 & =−\underset{\underset{𝑛=0}{∑}}{\overset{}{∞}}6𝑎_{𝑛}𝑥^{𝜆+𝑛}.\end{aligned}
+\begin{aligned}𝑥^{2}𝑦^{″} & =𝑥^{2}⋅\sum_{n=0}^{∞}(𝜆+𝑛−1)(𝜆+𝑛)𝑎_{𝑛}𝑥^{𝜆+𝑛−2} \\ & =\sum_{n=0}^{∞}((𝜆+𝑛)^{2}−(𝜆+𝑛))𝑎_{𝑛}𝑥^{𝜆+𝑛}, \\ 𝑥(𝑥−3)𝑦^{′} & =(𝑥^{2}−3𝑥)⋅\sum_{n=0}^{∞}(𝜆+𝑛)𝑎_{𝑛}𝑥^{𝜆+𝑛−1} \\ & =\sum_{n=0}^{∞}(𝜆+𝑛)𝑎_{𝑛}𝑥^{𝜆+𝑛+1}−\sum_{n=0}^{∞}3(𝜆+𝑛)𝑎_{𝑛}𝑥^{𝜆+𝑛}, \\ −6𝑦 & =−\sum_{n=0}^{∞}6𝑎_{𝑛}𝑥^{𝜆+𝑛}.\end{aligned}
 
 
 $$
@@ -250,7 +250,7 @@ Then, replacing $m$ with $n$ (since it does not matter which letter we use) and 
 $$
 
 
-\begin{aligned}𝑥(𝑥−3)𝑦^{′} & =\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}(𝜆+𝑛−1)𝑎_{𝑛−1}𝑥^{𝜆+𝑛}−\underset{\underset{𝑛=0}{∑}}{\overset{}{∞}}3(𝜆+𝑛)𝑎_{𝑛}𝑥^{𝜆+𝑛} \\ & =\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}(𝜆+𝑛−1)𝑎_{𝑛−1}𝑥^{𝜆+𝑛}−3𝜆𝑎_{0}𝑥^{𝜆}−\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}3(𝜆+𝑛)𝑎_{𝑛}𝑥^{𝜆+𝑛} \\ & =−3𝜆𝑎_{0}𝑥^{𝜆}+\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}[(𝜆+𝑛−1)𝑎_{𝑛−1}−3(𝜆+𝑛)𝑎_{𝑛}]𝑥^{𝜆+𝑛}.\end{aligned}
+\begin{aligned}𝑥(𝑥−3)𝑦^{′} & =\sum_{n=1}^{∞}(𝜆+𝑛−1)𝑎_{𝑛−1}𝑥^{𝜆+𝑛}−\sum_{n=0}^{∞}3(𝜆+𝑛)𝑎_{𝑛}𝑥^{𝜆+𝑛} \\ & =\sum_{n=1}^{∞}(𝜆+𝑛−1)𝑎_{𝑛−1}𝑥^{𝜆+𝑛}−3𝜆𝑎_{0}𝑥^{𝜆}−\sum_{n=1}^{∞}3(𝜆+𝑛)𝑎_{𝑛}𝑥^{𝜆+𝑛} \\ & =−3𝜆𝑎_{0}𝑥^{𝜆}+\sum_{n=1}^{∞}[(𝜆+𝑛−1)𝑎_{𝑛−1}−3(𝜆+𝑛)𝑎_{𝑛}]𝑥^{𝜆+𝑛}.\end{aligned}
 
 
 $$
@@ -260,7 +260,7 @@ Similarly, isolating the ${\color{blue}n=0}$ terms for the other terms in the OD
 $$
 
 
-\begin{aligned}𝑥^{2}𝑦^{″} & =(𝜆^{2}−𝜆)𝑎_{0}𝑥^{𝜆}+\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}((𝜆+𝑛)^{2}−(𝜆+𝑛))𝑎_{𝑛}𝑥^{𝜆+𝑛}, \\ −6𝑦 & =−6𝑎_{0}𝑥^{𝜆}−\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}6𝑎_{𝑛}𝑥^{𝜆+𝑛}.\end{aligned}
+\begin{aligned}𝑥^{2}𝑦^{″} & =(𝜆^{2}−𝜆)𝑎_{0}𝑥^{𝜆}+\sum_{n=1}^{∞}((𝜆+𝑛)^{2}−(𝜆+𝑛))𝑎_{𝑛}𝑥^{𝜆+𝑛}, \\ −6𝑦 & =−6𝑎_{0}𝑥^{𝜆}−\sum_{n=1}^{∞}6𝑎_{𝑛}𝑥^{𝜆+𝑛}.\end{aligned}
 
 
 $$
@@ -282,7 +282,7 @@ Similarly, collecting terms for $n\geq 1,$ we obtain an infinite series of the f
 $$
 
 
-\begin{aligned}(𝜆^{2}−4𝜆−6)𝑎_{0}𝑥^{𝜆}+𝑥^{𝜆}\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}𝑏_{𝑛}(𝜆)𝑥^{𝑛} & =0 \\ (𝜆^{2}−4𝜆−6)𝑎_{0}+\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}𝑏_{𝑛}(𝜆)𝑥^{𝑛} & =0.\end{aligned}
+\begin{aligned}(𝜆^{2}−4𝜆−6)𝑎_{0}𝑥^{𝜆}+𝑥^{𝜆}\sum_{n=1}^{∞}𝑏_{𝑛}(𝜆)𝑥^{𝑛} & =0 \\ (𝜆^{2}−4𝜆−6)𝑎_{0}+\sum_{n=1}^{∞}𝑏_{𝑛}(𝜆)𝑥^{𝑛} & =0.\end{aligned}
 
 
 $$
@@ -340,7 +340,7 @@ We are given the three terms of the ODE as power series with the $\color{blue}n=
 $$
 
 
-\begin{aligned}12𝑥^{2}𝑦^{″} & =12(𝜆^{2}−𝜆)𝑎_{0}𝑥^{𝜆}+\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}12((𝜆+𝑛)^{2}−(𝜆+𝑛))𝑎_{𝑛}𝑥^{𝜆+𝑛}, \\ 7𝑥𝑦^{′} & =7𝜆𝑎_{0}𝑥^{𝜆}+\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}7(𝜆+𝑛)𝑎_{𝑛}𝑥^{𝜆+𝑛}, \\ (2𝑥−3)𝑦 & =−3𝑎_{0}𝑥^{𝜆}+\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}(2𝑎_{𝑛−1}−3𝑎_{𝑛})𝑥^{𝜆+𝑛}.\end{aligned}
+\begin{aligned}12𝑥^{2}𝑦^{″} & =12(𝜆^{2}−𝜆)𝑎_{0}𝑥^{𝜆}+\sum_{n=1}^{∞}12((𝜆+𝑛)^{2}−(𝜆+𝑛))𝑎_{𝑛}𝑥^{𝜆+𝑛}, \\ 7𝑥𝑦^{′} & =7𝜆𝑎_{0}𝑥^{𝜆}+\sum_{n=1}^{∞}7(𝜆+𝑛)𝑎_{𝑛}𝑥^{𝜆+𝑛}, \\ (2𝑥−3)𝑦 & =−3𝑎_{0}𝑥^{𝜆}+\sum_{n=1}^{∞}(2𝑎_{𝑛−1}−3𝑎_{𝑛})𝑥^{𝜆+𝑛}.\end{aligned}
 
 
 $$
@@ -364,7 +364,7 @@ Similarly, collecting terms for $n\geq 1,$ we obtain an infinite series of the f
 $$
 
 
-\begin{aligned}(12𝜆^{2}−5𝜆−3)𝑎_{0}𝑥^{𝜆}+𝑥^{𝜆}\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}𝑏_{𝑛}(𝜆)𝑥^{𝑛} & =0 \\ (12𝜆^{2}−5𝜆−3)𝑎_{0}+\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}𝑏_{𝑛}(𝜆)𝑥^{𝑛} & =0.\end{aligned}
+\begin{aligned}(12𝜆^{2}−5𝜆−3)𝑎_{0}𝑥^{𝜆}+𝑥^{𝜆}\sum_{n=1}^{∞}𝑏_{𝑛}(𝜆)𝑥^{𝑛} & =0 \\ (12𝜆^{2}−5𝜆−3)𝑎_{0}+\sum_{n=1}^{∞}𝑏_{𝑛}(𝜆)𝑥^{𝑛} & =0.\end{aligned}
 
 
 $$
@@ -396,7 +396,7 @@ Therefore, the two Frobenius series solutions have the forms
 $$
 
 
-\begin{aligned}𝑦(𝑥)=\underset{\underset{𝑛=0}{∑}}{\overset{}{∞}}𝑎_{𝑛}𝑥^{𝑛−1/3}\,and\,𝑦(𝑥)=\underset{\underset{𝑛=0}{∑}}{\overset{}{∞}}𝑎_{𝑛}𝑥^{𝑛+3/4},\end{aligned}
+\begin{aligned}𝑦(𝑥)=\sum_{n=0}^{∞}𝑎_{𝑛}𝑥^{𝑛−1/3}\,and\,𝑦(𝑥)=\sum_{n=0}^{∞}𝑎_{𝑛}𝑥^{𝑛+3/4},\end{aligned}
 
 
 $$

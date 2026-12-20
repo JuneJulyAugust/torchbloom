@@ -188,7 +188,7 @@ Nonetheless, it is possible to evaluate the integral by setting the upper bound 
 $$
 
 
-\begin{aligned}∫_{10}\frac{1}{\sqrt{1−𝑥^{2}}}d𝑥 & =\underset{𝑏→1^{−}}{lim}∫_{𝑏0}\frac{1}{\sqrt{1−𝑥^{2}}}d𝑥 \\ & =\underset{𝑏→1^{−}}{lim}arcsin⁡𝑥_{𝑏0} \\ & =\underset{𝑏→1^{−}}{lim}[arcsin⁡𝑏−arcsin⁡0] \\ & =\underset{𝑏→1^{−}}{lim}[arcsin⁡𝑏−0] \\ & =\underset{𝑏→1^{−}}{lim}arcsin⁡𝑏 \\ & =arcsin⁡(1) \\ & =\frac{𝜋}{2}\end{aligned}
+\begin{aligned}\int_{0}^{1}\frac{1}{\sqrt{1−𝑥^{2}}}d𝑥 & =\underset{𝑏→1^{−}}{lim}\int_{0}^{b}\frac{1}{\sqrt{1−𝑥^{2}}}d𝑥 \\ & =\underset{𝑏→1^{−}}{lim}arcsin⁡𝑥\big|_{0}^{b} \\ & =\underset{𝑏→1^{−}}{lim}[arcsin⁡𝑏−arcsin⁡0] \\ & =\underset{𝑏→1^{−}}{lim}[arcsin⁡𝑏−0] \\ & =\underset{𝑏→1^{−}}{lim}arcsin⁡𝑏 \\ & =arcsin⁡(1) \\ & =\frac{𝜋}{2}\end{aligned}
 
 
 $$
@@ -230,7 +230,7 @@ Carrying out the change of variable, we have
 $$
 
 
-\begin{aligned}∫_{𝜋/20}tan⁡𝑥\,d𝑥 & =∫_{𝜋/20}\frac{sin⁡𝑥}{cos⁡𝑥}\,d𝑥 \\ & =∫_{𝜋/20}\frac{sin⁡𝑥\,d𝑥}{cos⁡𝑥} \\ & =∫_{01}\frac{−d𝑢}{𝑢} \\ & =−∫_{01}\frac{d𝑢}{𝑢} \\ & =∫_{10}\frac{d𝑢}{𝑢}.\end{aligned}
+\begin{aligned}\int_{0}^{\pi /2}tan⁡𝑥\,d𝑥 & =\int_{0}^{\pi /2}\frac{sin⁡𝑥}{cos⁡𝑥}\,d𝑥 \\ & =\int_{0}^{\pi /2}\frac{sin⁡𝑥\,d𝑥}{cos⁡𝑥} \\ & =\int_{1}^{0}\frac{−d𝑢}{𝑢} \\ & =−\int_{1}^{0}\frac{d𝑢}{𝑢} \\ & =\int_{0}^{1}\frac{d𝑢}{𝑢}.\end{aligned}
 
 
 $$
@@ -250,7 +250,7 @@ Nonetheless, it is possible to calculate the integral by setting the ** bound eq
 $$
 
 
-\begin{aligned}∫_{10}\frac{d𝑢}{𝑢} & =\underset{𝑎→0^{+}}{lim}∫_{1𝑎}\frac{d𝑢}{𝑢} \\ & =\underset{𝑎→0^{+}}{lim}ln⁡|𝑢||_{1𝑎} \\ & =\underset{𝑎→0^{+}}{lim}[ln⁡|1|−ln⁡|𝑎|] \\ & =\underset{𝑎→0^{+}}{lim}[0−ln⁡|𝑎|] \\ & =−(−∞) \\ & =∞\end{aligned}
+\begin{aligned}\int_{0}^{1}\frac{d𝑢}{𝑢} & =\underset{𝑎→0^{+}}{lim}\int_{a}^{1}\frac{d𝑢}{𝑢} \\ & =\underset{𝑎→0^{+}}{lim}ln⁡|𝑢||\big|_{a}^{1} \\ & =\underset{𝑎→0^{+}}{lim}[ln⁡|1|−ln⁡|𝑎|] \\ & =\underset{𝑎→0^{+}}{lim}[0−ln⁡|𝑎|] \\ & =−(−∞) \\ & =∞\end{aligned}
 
 
 $$

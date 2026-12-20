@@ -133,7 +133,7 @@ Proof:
 $$
 
 
-\begin{aligned}𝑥∈\overset{𝐴}{}∪\overset{𝐵}{}\, & ⇒\,(𝑥∈\overset{𝐴}{})∨(𝑥∈\overset{𝐵}{}) \\ & ⇒\,(𝑥∉𝐴)∨(𝑥∉𝐵) \\ & ⇒\,¬(𝑥∈𝐴)∨¬(𝑥∈𝐵) \\ & ⇒\,¬((𝑥∈𝐴)∧(𝑥∈𝐵)) \\ & ⇒\,¬(𝑥∈𝐴∩𝐵) \\ & ⇒\,𝑥∉𝐴∩𝐵 \\ & ⇒\,𝑥∈\overset{𝐴∩𝐵}{}\end{aligned}
+\begin{aligned}𝑥∈\overline{A}∪\overline{B}\, & ⇒\,(𝑥∈\overline{A})∨(𝑥∈\overline{B}) \\ & ⇒\,(𝑥∉𝐴)∨(𝑥∉𝐵) \\ & ⇒\,¬(𝑥∈𝐴)∨¬(𝑥∈𝐵) \\ & ⇒\,¬((𝑥∈𝐴)∧(𝑥∈𝐵)) \\ & ⇒\,¬(𝑥∈𝐴∩𝐵) \\ & ⇒\,𝑥∉𝐴∩𝐵 \\ & ⇒\,𝑥∈\overline{A∩B}\end{aligned}
 
 
 $$

@@ -64,7 +64,7 @@ $$
 
 $$
 
-This is a basic integral for an inverse reciprocal hyperbolic function, and we can solve it in one step: $$
+This is a basic integral for an inverse reciprocal hyperbolic function, and we can solve it in one step:
 
 $$
 

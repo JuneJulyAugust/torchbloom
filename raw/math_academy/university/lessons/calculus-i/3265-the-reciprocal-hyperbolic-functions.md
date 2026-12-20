@@ -33,13 +33,9 @@ Note the following properties of
 
 #### Question
 
-$$
-
 Evaluate $\operatorname{csch} (-9).$
 
 #### Explanation
-
-$$
 
 The definition of $\operatorname{csch} x$ is
 
@@ -81,13 +77,9 @@ Note the following properties of
 
 #### Question
 
-$$
-
 Evaluate $\operatorname{sech} \left(-t \right).$
 
 #### Explanation
-
-$$
 
 The definition of $\operatorname{sech}{x}$ is
 
@@ -133,13 +125,9 @@ Using the alternative definitions of we can write down two more definitions for
 
 #### Question
 
-$$
-
 Evaluate $\coth (-\ln 3).$
 
 #### Explanation
-
-$$
 
 The definition of $\coth x$ is
 

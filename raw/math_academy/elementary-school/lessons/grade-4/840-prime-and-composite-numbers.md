@@ -129,12 +129,12 @@ With that in mind, let's examine the numbers in the list.
 
 - $13$ is prime since it has only two factors: $1$ and $13.$
 
-- $15$ is ** prime as it has factors distinct from itself and $1.$ For example, $3$ is a factor of $15\mathbin{:}$
+- $15$ is **not** prime as it has factors distinct from itself and $1.$ For example, $3$ is a factor of $15\mathbin{:}$
 
 - $17$ is prime since it has only two factors: $1$ and $17.$
 
-- $1$ is ** prime since it has only one factor. Moreover, $1$ is ** composite either.
+- $1$ is **not** prime since it has only one factor. Moreover, $1$ is **not** composite either.
 
-- $6$ is ** prime as it has factors distinct from itself and $1.$ For example, $3$ is a factor of $6\mathbin{:}$
+- $6$ is **not** prime as it has factors distinct from itself and $1.$ For example, $3$ is a factor of $6\mathbin{:}$
 
 Therefore, only $13$ and $17$ are prime.

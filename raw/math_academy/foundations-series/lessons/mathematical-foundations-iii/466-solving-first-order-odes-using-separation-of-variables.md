@@ -125,7 +125,7 @@ $$
 
 #### Explanation
 
-A differentiable equation is ** if it can be written in the form
+A differential equation is **separable** if it can be written in the form
 
 $$
 
@@ -135,7 +135,7 @@ $$
 
 $$
 
-If an equation is separable, we say that the variables are ** when it is written in the form
+If an equation is separable, we say that the variables are **separated** when it is written in the form
 
 $$
 

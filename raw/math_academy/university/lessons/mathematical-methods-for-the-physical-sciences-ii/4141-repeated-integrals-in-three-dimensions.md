@@ -41,7 +41,7 @@ We now carry out the integration. First, we integrate the inner integral by inte
 $$
 
 
-\begin{aligned}∫_{21}∫_{20}[∫_{10}𝑥(𝑦+𝑧)^{2}\,d𝑧]d𝑦\,d𝑥 & =∫_{21}∫_{20}𝑥[\frac{(𝑦+𝑧)^{3}}{3}]_{𝑧=1𝑧=0}\,d𝑦\,d𝑥 \\ & =∫_{21}∫_{20}𝑥(\frac{(𝑦+1)^{3}}{3}−\frac{𝑦^{3}}{3})d𝑦\,d𝑥 \\ & =∫_{21}∫_{20}\frac{1}{3}𝑥((𝑦+1)^{3}−𝑦^{3})d𝑦\,d𝑥 \\ & =\frac{1}{3}∫_{21}∫_{20}𝑥((𝑦+1)^{3}−𝑦^{3})d𝑦\,d𝑥\end{aligned}
+\begin{aligned}\int_{1}^{2}\int_{0}^{2}[\int_{0}^{1}𝑥(𝑦+𝑧)^{2}\,d𝑧]d𝑦\,d𝑥 & =\int_{1}^{2}\int_{0}^{2}𝑥[\frac{(𝑦+𝑧)^{3}}{3}]_{z=0}^{z=1}\,d𝑦\,d𝑥 \\ & =\int_{1}^{2}\int_{0}^{2}𝑥(\frac{(𝑦+1)^{3}}{3}−\frac{𝑦^{3}}{3})d𝑦\,d𝑥 \\ & =\int_{1}^{2}\int_{0}^{2}\frac{1}{3}𝑥((𝑦+1)^{3}−𝑦^{3})d𝑦\,d𝑥 \\ & =\frac{1}{3}\int_{1}^{2}\int_{0}^{2}𝑥((𝑦+1)^{3}−𝑦^{3})d𝑦\,d𝑥\end{aligned}
 
 
 $$
@@ -61,7 +61,7 @@ Evaluating the inner integral by integrating with respect to $y,$ *treating $x$ 
 $$
 
 
-\begin{aligned}\frac{1}{3}∫_{21}[∫_{20}𝑥((𝑦+1)^{3}−𝑦^{3})d𝑦]d𝑥 & =\frac{1}{3}∫_{21}𝑥[(\frac{(𝑦+1)^{4}}{4}−\frac{𝑦^{4}}{4})]_{𝑦=2𝑦=0}\,d𝑥 \\ & =\frac{1}{3}∫_{21}𝑥[(\frac{81}{4}−\frac{16}{4})−(\frac{1}{4}−0)]d𝑥 \\ & =\frac{1}{3}∫_{21}𝑥⋅(\frac{64}{4})\,d𝑥 \\ & =\frac{1}{3}∫_{21}16𝑥\,d𝑥.\end{aligned}
+\begin{aligned}\frac{1}{3}\int_{1}^{2}[\int_{0}^{2}𝑥((𝑦+1)^{3}−𝑦^{3})d𝑦]d𝑥 & =\frac{1}{3}\int_{1}^{2}𝑥[(\frac{(𝑦+1)^{4}}{4}−\frac{𝑦^{4}}{4})]_{y=0}^{y=2}\,d𝑥 \\ & =\frac{1}{3}\int_{1}^{2}𝑥[(\frac{81}{4}−\frac{16}{4})−(\frac{1}{4}−0)]d𝑥 \\ & =\frac{1}{3}\int_{1}^{2}𝑥⋅(\frac{64}{4})\,d𝑥 \\ & =\frac{1}{3}\int_{1}^{2}16𝑥\,d𝑥.\end{aligned}
 
 
 $$
@@ -71,7 +71,7 @@ Finally, we integrate with respect to $x{:}$
 $$
 
 
-\begin{aligned}\frac{1}{3}∫_{21}16𝑥\,d𝑥 & =\frac{1}{3}[8𝑥^{2}]_{𝑥=2𝑥=1} \\ & =\frac{1}{3}(32−8) \\ & =\frac{1}{3}⋅24 \\ & =8\end{aligned}
+\begin{aligned}\frac{1}{3}\int_{1}^{2}16𝑥\,d𝑥 & =\frac{1}{3}[8𝑥^{2}]_{x=1}^{x=2} \\ & =\frac{1}{3}(32−8) \\ & =\frac{1}{3}⋅24 \\ & =8\end{aligned}
 
 
 $$
@@ -99,7 +99,7 @@ First, we evaluate the inner integral by integrating with respect to $z$, treati
 $$
 
 
-\begin{aligned}∫_{21}∫_{2−1}∫_{10}𝑥^{2}𝑦+𝑥𝑧^{2}\,d𝑧\,d𝑥\,d𝑦 & =∫_{21}∫_{2−1}[∫_{10}𝑥^{2}𝑦+𝑥𝑧^{2}\,d𝑧]d𝑥\,d𝑦 \\ & =∫_{21}∫_{2−1}[𝑥^{2}𝑦𝑧+\frac{𝑥𝑧^{3}}{3}]_{𝑧=1𝑧=0}\,d𝑥\,d𝑦 \\ & =∫_{21}∫_{2−1}𝑥^{2}𝑦(1−0)+𝑥(\frac{1}{3}−0)\,d𝑥\,d𝑦 \\ & =∫_{21}∫_{2−1}𝑥^{2}𝑦+\frac{1}{3}𝑥\,d𝑥\,d𝑦\end{aligned}
+\begin{aligned}\int_{1}^{2}\int_{-1}^{2}\int_{0}^{1}𝑥^{2}𝑦+𝑥𝑧^{2}\,d𝑧\,d𝑥\,d𝑦 & =\int_{1}^{2}\int_{-1}^{2}[\int_{0}^{1}𝑥^{2}𝑦+𝑥𝑧^{2}\,d𝑧]d𝑥\,d𝑦 \\ & =\int_{1}^{2}\int_{-1}^{2}[𝑥^{2}𝑦𝑧+\frac{𝑥𝑧^{3}}{3}]_{z=0}^{z=1}\,d𝑥\,d𝑦 \\ & =\int_{1}^{2}\int_{-1}^{2}𝑥^{2}𝑦(1−0)+𝑥(\frac{1}{3}−0)\,d𝑥\,d𝑦 \\ & =\int_{1}^{2}\int_{-1}^{2}𝑥^{2}𝑦+\frac{1}{3}𝑥\,d𝑥\,d𝑦\end{aligned}
 
 
 $$
@@ -109,7 +109,7 @@ Next, we evaluate the inner integral by integrating with respect to $x$, treatin
 $$
 
 
-\begin{aligned}∫_{21}∫_{2−1}𝑥^{2}𝑦+\frac{1}{3}𝑥\,d𝑥\,d𝑦 & =∫_{21}[∫_{2−1}𝑥^{2}𝑦+\frac{1}{3}𝑥\,d𝑥]d𝑦 \\ & =∫_{21}[\frac{1}{3}𝑥^{3}𝑦+\frac{1}{6}𝑥^{2}]_{𝑥=2𝑥=−1}\,d𝑦 \\ & =∫_{21}\frac{1}{3}𝑦(2^{3}−(−1)^{3})+\frac{1}{6}(2^{2}−(−1)^{2}))\,d𝑦 \\ & =∫_{21}3𝑦+\frac{1}{2}\,d𝑦\end{aligned}
+\begin{aligned}\int_{1}^{2}\int_{-1}^{2}𝑥^{2}𝑦+\frac{1}{3}𝑥\,d𝑥\,d𝑦 & =\int_{1}^{2}[\int_{-1}^{2}𝑥^{2}𝑦+\frac{1}{3}𝑥\,d𝑥]d𝑦 \\ & =\int_{1}^{2}[\frac{1}{3}𝑥^{3}𝑦+\frac{1}{6}𝑥^{2}]_{x=-1}^{x=2}\,d𝑦 \\ & =\int_{1}^{2}\frac{1}{3}𝑦(2^{3}−(−1)^{3})+\frac{1}{6}(2^{2}−(−1)^{2}))\,d𝑦 \\ & =\int_{1}^{2}3𝑦+\frac{1}{2}\,d𝑦\end{aligned}
 
 
 $$
@@ -119,7 +119,7 @@ Finally, we integrate with respect to $y{:}$
 $$
 
 
-\begin{aligned}∫_{21}3𝑦+\frac{1}{2}\,d𝑥 & =[\frac{3𝑦^{2}}{2}+\frac{𝑦}{2}]_{𝑦=2𝑦=1} \\ & =(6+1)−(\frac{3}{2}+\frac{1}{2}) \\ & =5\end{aligned}
+\begin{aligned}\int_{1}^{2}3𝑦+\frac{1}{2}\,d𝑥 & =[\frac{3𝑦^{2}}{2}+\frac{𝑦}{2}]_{y=1}^{y=2} \\ & =(6+1)−(\frac{3}{2}+\frac{1}{2}) \\ & =5\end{aligned}
 
 
 $$
@@ -137,7 +137,7 @@ First, we evaluate the inner integral by integrating with respect to $z,$ treati
 $$
 
 
-\begin{aligned}∫_{20}∫_{𝑥0}∫_{3−𝑥−𝑦0}𝑥\,d𝑧\,d𝑦\,d𝑥 & =∫_{20}∫_{𝑥0}[∫_{3−𝑥−𝑦0}𝑥\,d𝑧]d𝑦\,d𝑥 \\ & =∫_{20}∫_{𝑥0}𝑥⋅[𝑧]_{𝑧=3−𝑥−𝑦𝑧=0}\,d𝑦\,d𝑥 \\ & =∫_{20}∫_{𝑥0}𝑥(3−𝑥−𝑦)\,d𝑦\,d𝑥 \\ & =∫_{20}∫_{𝑥0}3𝑥−𝑥^{2}−𝑥𝑦\,d𝑦\,d𝑥\end{aligned}
+\begin{aligned}\int_{0}^{2}\int_{0}^{x}\int_{0}^{3-x-y}𝑥\,d𝑧\,d𝑦\,d𝑥 & =\int_{0}^{2}\int_{0}^{x}[\int_{0}^{3-x-y}𝑥\,d𝑧]d𝑦\,d𝑥 \\ & =\int_{0}^{2}\int_{0}^{x}𝑥⋅[𝑧]_{z=0}^{z=3-x-y}\,d𝑦\,d𝑥 \\ & =\int_{0}^{2}\int_{0}^{x}𝑥(3−𝑥−𝑦)\,d𝑦\,d𝑥 \\ & =\int_{0}^{2}\int_{0}^{x}3𝑥−𝑥^{2}−𝑥𝑦\,d𝑦\,d𝑥\end{aligned}
 
 
 $$
@@ -147,7 +147,7 @@ Next, we evaluate the inner integral by integrating with respect to $y,$ treatin
 $$
 
 
-\begin{aligned}∫_{20}∫_{𝑥0}3𝑥−𝑥^{2}−𝑥𝑦\,d𝑦\,d𝑥 & =∫_{20}[∫_{𝑥0}3𝑥−𝑥^{2}−𝑥𝑦\,d𝑦]d𝑥 \\ & =∫_{20}[(3𝑥−𝑥^{2})𝑦−\frac{1}{2}𝑥𝑦^{2}]_{𝑦=𝑥𝑦=0}\,d𝑥 \\ & =∫_{20}(3𝑥−𝑥^{2})(𝑥−0)−\frac{1}{2}𝑥(𝑥^{2}−0)\,d𝑥 \\ & =∫_{20}3𝑥^{2}−𝑥^{3}−\frac{1}{2}𝑥^{3}\,d𝑥 \\ & =∫_{20}3𝑥^{2}−\frac{3}{2}𝑥^{3}\,d𝑥\end{aligned}
+\begin{aligned}\int_{0}^{2}\int_{0}^{x}3𝑥−𝑥^{2}−𝑥𝑦\,d𝑦\,d𝑥 & =\int_{0}^{2}[\int_{0}^{x}3𝑥−𝑥^{2}−𝑥𝑦\,d𝑦]d𝑥 \\ & =\int_{0}^{2}[(3𝑥−𝑥^{2})𝑦−\frac{1}{2}𝑥𝑦^{2}]_{y=0}^{y=x}\,d𝑥 \\ & =\int_{0}^{2}(3𝑥−𝑥^{2})(𝑥−0)−\frac{1}{2}𝑥(𝑥^{2}−0)\,d𝑥 \\ & =\int_{0}^{2}3𝑥^{2}−𝑥^{3}−\frac{1}{2}𝑥^{3}\,d𝑥 \\ & =\int_{0}^{2}3𝑥^{2}−\frac{3}{2}𝑥^{3}\,d𝑥\end{aligned}
 
 
 $$
@@ -157,7 +157,7 @@ Finally, we integrate with respect to $x{:}$
 $$
 
 
-\begin{aligned}∫_{20}3𝑥^{2}−\frac{3}{2}𝑥^{3}\,d𝑥 & =[𝑥^{3}−\frac{3}{8}𝑥^{4}]_{𝑥=2𝑥=0} \\ & =8−6 \\ & =2\end{aligned}
+\begin{aligned}\int_{0}^{2}3𝑥^{2}−\frac{3}{2}𝑥^{3}\,d𝑥 & =[𝑥^{3}−\frac{3}{8}𝑥^{4}]_{x=0}^{x=2} \\ & =8−6 \\ & =2\end{aligned}
 
 
 $$
@@ -255,7 +255,7 @@ Therefore, we conclude that
 $$
 
 
-\begin{aligned}∫_{1−1}∫_{10}∫_{20}(𝑥+𝑦+𝑧)\,d𝑥\,d𝑦\,d𝑧=4+2+0=6\end{aligned}
+\begin{aligned}\int_{-1}^{1}\int_{0}^{1}\int_{0}^{2}(𝑥+𝑦+𝑧)\,d𝑥\,d𝑦\,d𝑧=4+2+0=6\end{aligned}
 
 
 $$
@@ -273,7 +273,7 @@ Since the domain of integration $R = [1,2] \times \left[0,\pi/2\right] \times [1
 $$
 
 
-\begin{aligned}∫_{21}∫_{𝜋/20}∫_{41}\frac{sin⁡𝑦}{𝑥}\,d𝑧\,d𝑦\,d𝑥 & =∫_{21}\frac{d𝑥}{𝑥}∫_{𝜋/20}sin⁡𝑦\,d𝑦∫_{41}d𝑧\end{aligned}
+\begin{aligned}\int_{1}^{2}\int_{0}^{\pi /2}\int_{1}^{4}\frac{sin⁡𝑦}{𝑥}\,d𝑧\,d𝑦\,d𝑥 & =\int_{1}^{2}\frac{d𝑥}{𝑥}\int_{0}^{\pi /2}sin⁡𝑦\,d𝑦\int_{1}^{4}d𝑧\end{aligned}
 
 
 $$
@@ -283,7 +283,7 @@ Evaluating each integral separately, we get
 $$
 
 
-\begin{aligned}∫_{21}\frac{1}{𝑥}\,d𝑥∫_{𝜋/20}sin⁡𝑦\,d𝑦\,∫_{41}d𝑧 & =[ln⁡|𝑥|]_{21}⋅[−cos⁡𝑦]_{𝜋/20}⋅(4−1) \\ & =(ln⁡2−ln⁡1)⋅(−cos⁡(\frac{𝜋}{2})+cos⁡(0))⋅3 \\ & =(ln⁡2−0)⋅(0+1)⋅3 \\ & =3ln⁡2.\end{aligned}
+\begin{aligned}\int_{1}^{2}\frac{1}{𝑥}\,d𝑥\int_{0}^{\pi /2}sin⁡𝑦\,d𝑦\,\int_{1}^{4}d𝑧 & =[ln⁡|𝑥|]_{1}^{2}⋅[−cos⁡𝑦]_{0}^{\pi /2}⋅(4−1) \\ & =(ln⁡2−ln⁡1)⋅(−cos⁡(\frac{𝜋}{2})+cos⁡(0))⋅3 \\ & =(ln⁡2−0)⋅(0+1)⋅3 \\ & =3ln⁡2.\end{aligned}
 
 
 $$

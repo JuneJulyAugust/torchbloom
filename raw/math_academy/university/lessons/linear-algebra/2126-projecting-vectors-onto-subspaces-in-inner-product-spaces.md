@@ -222,7 +222,7 @@ In our case, we have
 $$
 
 
-\begin{aligned}⟨𝑔(𝑡),𝑓_{2}(𝑡)⟩ & =∫_{1−1}𝑔(𝑡)𝑓_{2}(𝑡)\,d𝑡 \\ & =∫_{1−1}6𝑡^{2}⋅sin⁡(𝜋𝑡)\,d𝑡 \\ & =∫_{1−1}6𝑡^{2}sin⁡(𝜋𝑡)\,d𝑡.\end{aligned}
+\begin{aligned}⟨𝑔(𝑡),𝑓_{2}(𝑡)⟩ & =\int_{-1}^{1}𝑔(𝑡)𝑓_{2}(𝑡)\,d𝑡 \\ & =\int_{-1}^{1}6𝑡^{2}⋅sin⁡(𝜋𝑡)\,d𝑡 \\ & =\int_{-1}^{1}6𝑡^{2}sin⁡(𝜋𝑡)\,d𝑡.\end{aligned}
 
 
 $$
@@ -284,7 +284,7 @@ The distance between the functions $f(t)=4t$ and $g(t)=t+1$ with respect to the 
 $$
 
 
-\begin{aligned}𝑑 & =‖𝑓(𝑡)−𝑔(𝑡)‖ \\ & =‖4𝑡−(𝑡+1)‖ \\ & =‖3𝑡−1‖ \\ & =\sqrt{⟨3𝑡−1,3𝑡−1⟩} \\ & =\sqrt{∫_{10}(3𝑡−1)^{2}\,d𝑡} \\ & =\sqrt{\frac{1}{9}⋅(3𝑡−1)^{3}_{10}} \\ & =\sqrt{\frac{1}{9}⋅[(8)−(−1)]} \\ & =\sqrt{\frac{1}{9}⋅9} \\ & =\sqrt{1} \\ & =1.\end{aligned}
+\begin{aligned}𝑑 & =‖𝑓(𝑡)−𝑔(𝑡)‖ \\ & =‖4𝑡−(𝑡+1)‖ \\ & =‖3𝑡−1‖ \\ & =\sqrt{⟨3𝑡−1,3𝑡−1⟩} \\ & =\sqrt{\int_{0}^{1}(3𝑡−1)^{2}\,d𝑡} \\ & =\sqrt{\frac{1}{9}⋅(3𝑡−1)^{3}\big|_{0}^{1}} \\ & =\sqrt{\frac{1}{9}⋅[(8)−(−1)]} \\ & =\sqrt{\frac{1}{9}⋅9} \\ & =\sqrt{1} \\ & =1.\end{aligned}
 
 
 $$

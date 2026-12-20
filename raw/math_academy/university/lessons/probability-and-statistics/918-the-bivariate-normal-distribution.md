@@ -29,7 +29,7 @@ where
 $$
 
 
-\begin{aligned}𝝁=[\begin{matrix}𝜇_{1} \\ 𝜇_{2}\end{matrix}],\,Σ=[\begin{matrix}𝜎_{21} & 𝜎_{12} \\ 𝜎_{21} & 𝜎_{22}\end{matrix}]=[\begin{matrix}𝜎_{21} & 𝜌𝜎_{1}𝜎_{2} \\ 𝜌𝜎_{1}𝜎_{2} & 𝜎_{22}\end{matrix}],\end{aligned}
+\begin{aligned}𝝁=[\begin{matrix}𝜇_{1} \\ 𝜇_{2}\end{matrix}],\,Σ=[\begin{matrix}\sigma_{1}^{2} & 𝜎_{12} \\ 𝜎_{21} & \sigma_{2}^{2}\end{matrix}]=[\begin{matrix}\sigma_{1}^{2} & 𝜌𝜎_{1}𝜎_{2} \\ 𝜌𝜎_{1}𝜎_{2} & \sigma_{2}^{2}\end{matrix}],\end{aligned}
 
 
 $$
@@ -103,7 +103,7 @@ where the mean vector $\boldsymbol{\mu}$ and covariance matrix $\Sigma$ are give
 $$
 
 
-\begin{aligned}𝜇=[\begin{matrix}𝜇_{1} \\ 𝜇_{2}\end{matrix}],\,Σ=[\begin{matrix}𝜎_{21} & 𝜎_{12} \\ 𝜎_{21} & 𝜎_{22}\end{matrix}]=[\begin{matrix}𝜎_{21} & 𝜌𝜎_{1}𝜎_{2} \\ 𝜌𝜎_{1}𝜎_{2} & 𝜎_{22}\end{matrix}].\end{aligned}
+\begin{aligned}𝜇=[\begin{matrix}𝜇_{1} \\ 𝜇_{2}\end{matrix}],\,Σ=[\begin{matrix}\sigma_{1}^{2} & 𝜎_{12} \\ 𝜎_{21} & \sigma_{2}^{2}\end{matrix}]=[\begin{matrix}\sigma_{1}^{2} & 𝜌𝜎_{1}𝜎_{2} \\ 𝜌𝜎_{1}𝜎_{2} & \sigma_{2}^{2}\end{matrix}].\end{aligned}
 
 
 $$
@@ -165,7 +165,7 @@ Recall that if $\mathbf{X} = [X_1, X_2]^T$ is a bivariate normal vector with mea
 $$
 
 
-\begin{aligned}𝜇=(\begin{matrix}𝜇_{1} \\ 𝜇_{2}\end{matrix}),\,Σ=[\begin{matrix}𝜎_{21} & 𝜎_{12} \\ 𝜎_{21} & 𝜎_{22}\end{matrix}]=[\begin{matrix}𝜎_{21} & 𝜌𝜎_{1}𝜎_{2} \\ 𝜌𝜎_{1}𝜎_{2} & 𝜎_{22}\end{matrix}]\end{aligned}
+\begin{aligned}𝜇=(\begin{matrix}𝜇_{1} \\ 𝜇_{2}\end{matrix}),\,Σ=[\begin{matrix}\sigma_{1}^{2} & 𝜎_{12} \\ 𝜎_{21} & \sigma_{2}^{2}\end{matrix}]=[\begin{matrix}\sigma_{1}^{2} & 𝜌𝜎_{1}𝜎_{2} \\ 𝜌𝜎_{1}𝜎_{2} & \sigma_{2}^{2}\end{matrix}]\end{aligned}
 
 
 $$
@@ -223,7 +223,7 @@ A linear combination of coordinates of a bivariate normal random vector generate
 $$
 
 
-\begin{aligned}𝝁=[\begin{matrix}𝜇_{1} \\ 𝜇_{2}\end{matrix}],\,Σ=[\begin{matrix}𝜎_{21} & 𝜎_{12} \\ 𝜎_{21} & 𝜎_{22}\end{matrix}],\end{aligned}
+\begin{aligned}𝝁=[\begin{matrix}𝜇_{1} \\ 𝜇_{2}\end{matrix}],\,Σ=[\begin{matrix}\sigma_{1}^{2} & 𝜎_{12} \\ 𝜎_{21} & \sigma_{2}^{2}\end{matrix}],\end{aligned}
 
 
 $$
@@ -243,7 +243,7 @@ $$
 $$
 
 
-\begin{aligned}E[𝑌] & =𝑎𝜇_{1}+𝑏𝜇_{2}, \\ Var[𝑌] & =𝑎^{2}𝜎_{21}+𝑏^{2}𝜎_{22}+2𝑎𝑏𝜎_{12}.\end{aligned}
+\begin{aligned}E[𝑌] & =𝑎𝜇_{1}+𝑏𝜇_{2}, \\ Var[𝑌] & =𝑎^{2}\sigma_{1}^{2}+𝑏^{2}\sigma_{2}^{2}+2𝑎𝑏𝜎_{12}.\end{aligned}
 
 
 $$
@@ -271,7 +271,7 @@ Recall that if $\mathbf{X} = [X_1, X_2]^T$ is a bivariate normal random vector w
 $$
 
 
-\begin{aligned}𝝁=[\begin{matrix}𝜇_{1} \\ 𝜇_{2}\end{matrix}],\,Σ=[\begin{matrix}𝜎_{21} & 𝜎_{12} \\ 𝜎_{21} & 𝜎_{22}\end{matrix}],\end{aligned}
+\begin{aligned}𝝁=[\begin{matrix}𝜇_{1} \\ 𝜇_{2}\end{matrix}],\,Σ=[\begin{matrix}\sigma_{1}^{2} & 𝜎_{12} \\ 𝜎_{21} & \sigma_{2}^{2}\end{matrix}],\end{aligned}
 
 
 $$
@@ -291,7 +291,7 @@ is a normally distributed random variable for all values of $a$ and $b,$ where
 $$
 
 
-\begin{aligned}E[𝑌] & =𝑎𝜇_{1}+𝑏𝜇_{2}, \\ Var[𝑌] & =𝑎^{2}𝜎_{21}+𝑏^{2}𝜎_{22}+2𝑎𝑏𝜎_{12}.\end{aligned}
+\begin{aligned}E[𝑌] & =𝑎𝜇_{1}+𝑏𝜇_{2}, \\ Var[𝑌] & =𝑎^{2}\sigma_{1}^{2}+𝑏^{2}\sigma_{2}^{2}+2𝑎𝑏𝜎_{12}.\end{aligned}
 
 
 $$

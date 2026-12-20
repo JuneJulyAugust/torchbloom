@@ -51,7 +51,7 @@ Calculating this integral using the usual methods, we get
 $$
 
 
-\begin{aligned}∫_{∞0}𝑒^{−𝑥}\,d𝑥 & =[−𝑒^{−𝑥}]_{∞0} \\ & =[−𝑒^{−∞}]−[−𝑒^{0}] \\ & =0−(−1) \\ & =1.\end{aligned}
+\begin{aligned}\int_{0}^{\infty}𝑒^{−𝑥}\,d𝑥 & =[−𝑒^{−𝑥}]_{0}^{\infty} \\ & =[−𝑒^{−∞}]−[−𝑒^{0}] \\ & =0−(−1) \\ & =1.\end{aligned}
 
 
 $$
@@ -135,7 +135,7 @@ Computing the integral on the left-hand side, we get
 $$
 
 
-\begin{aligned}∫_{∞0}\frac{𝑘}{(4𝑥+1)^{3}}\,d𝑥 & =−[\frac{𝑘}{8(4𝑥+1)^{2}}]_{∞0} \\ & =\frac{𝑘}{8}.\end{aligned}
+\begin{aligned}\int_{0}^{\infty}\frac{𝑘}{(4𝑥+1)^{3}}\,d𝑥 & =−[\frac{𝑘}{8(4𝑥+1)^{2}}]_{0}^{\infty} \\ & =\frac{𝑘}{8}.\end{aligned}
 
 
 $$
@@ -181,7 +181,7 @@ So, in our case, we have
 $$
 
 
-\begin{aligned}𝑃(𝑋>8) & =𝑃(8<𝑋<∞) \\ & =∫_{∞8}𝑓(𝑥)\,d𝑥 \\ & =∫_{∞8}5𝑒^{−5𝑥}\,d𝑥 \\ & =[−𝑒^{−5𝑥}]_{∞8} \\ & =𝑒^{−40}.\end{aligned}
+\begin{aligned}𝑃(𝑋>8) & =𝑃(8<𝑋<∞) \\ & =\int_{8}^{\infty}𝑓(𝑥)\,d𝑥 \\ & =\int_{8}^{\infty}5𝑒^{−5𝑥}\,d𝑥 \\ & =[−𝑒^{−5𝑥}]_{8}^{\infty} \\ & =𝑒^{−40}.\end{aligned}
 
 
 $$

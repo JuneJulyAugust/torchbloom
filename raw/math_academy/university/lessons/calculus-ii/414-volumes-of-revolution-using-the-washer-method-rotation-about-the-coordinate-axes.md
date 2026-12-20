@@ -51,7 +51,7 @@ In our case, the outer curve is $f(x)=\sqrt{x}$ and the inner curve is $g(x) = \
 $$
 
 
-\begin{aligned}𝑉=𝜋∫_{20}(\sqrt{𝑥})^{2}−(\frac{1}{2}𝑥)^{2}d𝑥.\end{aligned}
+\begin{aligned}𝑉=𝜋\int_{0}^{2}(\sqrt{𝑥})^{2}−(\frac{1}{2}𝑥)^{2}d𝑥.\end{aligned}
 
 
 $$
@@ -61,7 +61,7 @@ which simplifies to
 $$
 
 
-\begin{aligned}𝑉=𝜋∫_{20}(𝑥−\frac{𝑥^{2}}{4})d𝑥.\end{aligned}
+\begin{aligned}𝑉=𝜋\int_{0}^{2}(𝑥−\frac{𝑥^{2}}{4})d𝑥.\end{aligned}
 
 
 $$
@@ -71,7 +71,7 @@ Evaluating this integral gives
 $$
 
 
-\begin{aligned}𝑉 & =𝜋(∫_{20}𝑥\,d𝑥−\frac{1}{4}∫_{20}𝑥^{2}\,d𝑥) \\ & =𝜋(\frac{𝑥^{2}}{2}_{20}−\frac{1}{4}⋅\frac{𝑥^{3}}{3}_{20}) \\ & =𝜋((\frac{4}{2}−0)−\frac{1}{4}(\frac{8}{3}−0)) \\ & =𝜋(2−\frac{2}{3}) \\ & =\frac{4𝜋}{3}.\end{aligned}
+\begin{aligned}𝑉 & =𝜋(\int_{0}^{2}𝑥\,d𝑥−\frac{1}{4}\int_{0}^{2}𝑥^{2}\,d𝑥) \\ & =𝜋(\frac{𝑥^{2}}{2}\big|_{0}^{2}−\frac{1}{4}⋅\frac{𝑥^{3}}{3}\big|_{0}^{2}) \\ & =𝜋((\frac{4}{2}−0)−\frac{1}{4}(\frac{8}{3}−0)) \\ & =𝜋(2−\frac{2}{3}) \\ & =\frac{4𝜋}{3}.\end{aligned}
 
 
 $$
@@ -102,22 +102,22 @@ $$
 
 Hence, the limits of integration are from $x=0$ to $x=1.$
 
-Let's draw our vertical arrow through the region to determine the inner function and the outer function. The arrow should be pointing ** from the axis of rotation.
+Let's draw our vertical arrow through the region to determine the inner function and the outer function. The arrow should be pointing **away** from the axis of rotation.
 
 ![Instructional graphic](../../../lesson-assets/calculus-ii/topic-414/de227ad1cfc6adc3.png)
 
 The vertical arrow
 
-- ** the region through the inner function $y=g(x)=x^3,$ and
+- **enters** the region through the inner function $y=g(x)=x^3,$ and
 
-- ** through the outer function $y=f(x)=\sqrt{x}.$
+- **exits** through the outer function $y=f(x)=\sqrt{x}.$
 
 Therefore, the integral that gives our volume is
 
 $$
 
 
-\begin{aligned}𝑉 & =𝜋∫_{𝑏𝑎}([outer]^{2}−[inner]^{2})d𝑥 \\ & =𝜋∫_{10}([\sqrt{𝑥}]^{2}−[𝑥^{3}]^{2})d𝑥 \\ & =𝜋∫_{10}(𝑥−𝑥^{6})\,d𝑥.\end{aligned}
+\begin{aligned}𝑉 & =𝜋\int_{a}^{b}([outer]^{2}−[inner]^{2})d𝑥 \\ & =𝜋\int_{0}^{1}([\sqrt{𝑥}]^{2}−[𝑥^{3}]^{2})d𝑥 \\ & =𝜋\int_{0}^{1}(𝑥−𝑥^{6})\,d𝑥.\end{aligned}
 
 
 $$
@@ -146,22 +146,22 @@ $$
 
 Hence, the limits of integration are from $x=0$ to $x=1.$
 
-Let's draw our vertical arrow through the region to determine the inner function and the outer function. The arrow should be pointing ** from the axis of rotation.
+Let's draw our vertical arrow through the region to determine the inner function and the outer function. The arrow should be pointing **away** from the axis of rotation.
 
 ![Instructional graphic](../../../lesson-assets/calculus-ii/topic-414/92ab7be17ba5d259.png)
 
 The vertical arrow
 
-- ** the region through the inner function $y=g(x)=x^5,$ and
+- **enters** the region through the inner function $y=g(x)=x^5,$ and
 
-- ** through the outer function $y=f(x)=x^2.$
+- **exits** through the outer function $y=f(x)=x^2.$
 
 Therefore, the volume is given by
 
 $$
 
 
-\begin{aligned}𝑉 & =𝜋∫_{𝑏𝑎}([outer]^{2}−[inner]^{2})d𝑥 \\ & =𝜋∫_{10}([𝑥^{2}]^{2}−[𝑥^{5}]^{2})d𝑥 \\ & =𝜋∫_{10}(𝑥^{4}−𝑥^{10})d𝑥 \\ & =𝜋(\frac{𝑥^{5}}{5}−\frac{𝑥^{11}}{11})_{10} \\ & =𝜋[(\frac{1}{5}−\frac{1}{11})−0] \\ & =\frac{6𝜋}{55}.\end{aligned}
+\begin{aligned}𝑉 & =𝜋\int_{a}^{b}([outer]^{2}−[inner]^{2})d𝑥 \\ & =𝜋\int_{0}^{1}([𝑥^{2}]^{2}−[𝑥^{5}]^{2})d𝑥 \\ & =𝜋\int_{0}^{1}(𝑥^{4}−𝑥^{10})d𝑥 \\ & =𝜋(\frac{𝑥^{5}}{5}−\frac{𝑥^{11}}{11})\big|_{0}^{1} \\ & =𝜋[(\frac{1}{5}−\frac{1}{11})−0] \\ & =\frac{6𝜋}{55}.\end{aligned}
 
 
 $$
@@ -209,7 +209,7 @@ Writing our first function in terms of $y,$ we get
 $$
 
 
-\begin{aligned}𝑦=𝑥^{3}\,⟹\,𝑥=\sqrt[√𝑦]{3}.\end{aligned}
+\begin{aligned}𝑦=𝑥^{3}\,⟹\,𝑥=\sqrt[3]{𝑦}.\end{aligned}
 
 
 $$
@@ -221,29 +221,29 @@ Now, we determine the limits of integration. To do that, we find the intersectio
 $$
 
 
-\begin{aligned}𝑓(𝑦) & =𝑔(𝑦) \\ \sqrt[√𝑦]{3} & =𝑦 \\ 𝑦 & =𝑦^{3} \\ 𝑦^{3}−𝑦 & =0 \\ 𝑦(𝑦^{2}−1) & =0\end{aligned}
+\begin{aligned}𝑓(𝑦) & =𝑔(𝑦) \\ \sqrt[3]{𝑦} & =𝑦 \\ 𝑦 & =𝑦^{3} \\ 𝑦^{3}−𝑦 & =0 \\ 𝑦(𝑦^{2}−1) & =0\end{aligned}
 
 
 $$
 
 Hence $y=0$ and $y=\pm 1.$ But, since $y \leq 0,$ the limits of integration are from $y=0$ to $y=-1.$
 
-Let's draw our horizontal arrow through the region to determine the inner function and the outer function. The arrow should be pointing ** from the axis of rotation.
+Let's draw our horizontal arrow through the region to determine the inner function and the outer function. The arrow should be pointing **away** from the axis of rotation.
 
 ![Instructional graphic](../../../lesson-assets/calculus-ii/topic-414/7c84c2079670df97.png)
 
 The horizontal arrow
 
-- ** the region through the inner function $x=g(y)=y,$ and
+- **enters** the region through the inner function $x=g(y)=y,$ and
 
-- ** through the outer function $x=f(y)=\sqrt[3]{y}.$
+- **exits** through the outer function $x=f(y)=\sqrt[3]{y}.$
 
 Therefore, the integral that gives our volume is
 
 $$
 
 
-\begin{aligned}𝑉 & =𝜋∫_{𝑏𝑎}([outer]^{2}−[inner]^{2})d𝑦 \\ & =𝜋∫_{0−1}([\sqrt[√𝑦]{3}]^{2}−[𝑦]^{2})d𝑦 \\ & =𝜋∫_{0−1}(\sqrt[√𝑦^{2}]{3}−𝑦^{2})d𝑦.\end{aligned}
+\begin{aligned}𝑉 & =𝜋\int_{a}^{b}([outer]^{2}−[inner]^{2})d𝑦 \\ & =𝜋\int_{-1}^{0}([\sqrt[3]{𝑦}]^{2}−[𝑦]^{2})d𝑦 \\ & =𝜋\int_{-1}^{0}(\sqrt[3]{𝑦^{2}}−𝑦^{2})d𝑦.\end{aligned}
 
 
 $$
@@ -266,16 +266,16 @@ Let's draw our horizontal arrow through the region to determine the inner functi
 
 The horizontal arrow
 
-- ** the region through the inner function $x=g(y)=1,$ and
+- **enters** the region through the inner function $x=g(y)=1,$ and
 
-- ** through the outer function $x=f(y)=\sqrt{4-y^2}.$
+- **exits** through the outer function $x=f(y)=\sqrt{4-y^2}.$
 
 Therefore, the integral that gives our volume is
 
 $$
 
 
-\begin{aligned}𝑉 & =𝜋∫_{𝑑𝑐}([outer]^{2}−[inner]^{2})\,d𝑦 \\ & =𝜋∫_{1−1}([\sqrt{4−𝑦^{2}}]^{2}−1^{2})d𝑦 \\ & =𝜋∫_{1−1}(3−𝑦^{2})d𝑦 \\ & =2𝜋∫_{10}(3−𝑦^{2})d𝑦 \\ & =2𝜋(3𝑦−\frac{𝑦^{3}}{3})_{10} \\ & =2𝜋(3−\frac{1}{3}−0) \\ & =\frac{16𝜋}{3}.\end{aligned}
+\begin{aligned}𝑉 & =𝜋\int_{c}^{d}([outer]^{2}−[inner]^{2})\,d𝑦 \\ & =𝜋\int_{-1}^{1}([\sqrt{4−𝑦^{2}}]^{2}−1^{2})d𝑦 \\ & =𝜋\int_{-1}^{1}(3−𝑦^{2})d𝑦 \\ & =2𝜋\int_{0}^{1}(3−𝑦^{2})d𝑦 \\ & =2𝜋(3𝑦−\frac{𝑦^{3}}{3})\big|_{0}^{1} \\ & =2𝜋(3−\frac{1}{3}−0) \\ & =\frac{16𝜋}{3}.\end{aligned}
 
 
 $$

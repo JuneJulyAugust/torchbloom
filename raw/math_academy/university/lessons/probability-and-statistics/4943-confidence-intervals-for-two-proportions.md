@@ -121,7 +121,7 @@ and our confidence interval can be written as follows:
 $$
 
 
-\begin{aligned}(\overset{\,𝑝}{ˆ}_{1}−\overset{\,𝑝}{ˆ}_{2}−[margin of error], & \,\overset{\,𝑝}{ˆ}_{1}−\overset{\,𝑝}{ˆ}_{2}+[margin of error])\end{aligned}
+\begin{aligned}(\hat{\,p}_{1}−\hat{\,p}_{2}−[margin of error], & \,\hat{\,p}_{1}−\hat{\,p}_{2}+[margin of error])\end{aligned}
 
 
 $$

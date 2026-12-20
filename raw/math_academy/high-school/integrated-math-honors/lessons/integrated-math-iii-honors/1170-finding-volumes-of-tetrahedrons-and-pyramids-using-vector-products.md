@@ -124,7 +124,7 @@ First, let's compute the triple product:
 $$
 
 
-\begin{aligned}\overset{𝐴𝑆}{}⋅(\overset{𝐴𝐵}{}×\overset{𝐴𝐷}{}) & =\begin{matrix}6 & 1 & 1 \\ 0 & 2 & 0 \\ 0 & 0 & 2\end{matrix} \\ & =6⋅\begin{matrix}2 & 0 \\ 0 & 2\end{matrix}−1⋅\begin{matrix}0 & 0 \\ 0 & 2\end{matrix}+1⋅\begin{matrix}0 & 2 \\ 0 & 0\end{matrix} \\ & =6(4−0)−(0−0)+(0−0) \\ & =24−0+0 \\ & =24\end{aligned}
+\begin{aligned}\overrightarrow{AS}⋅(\overrightarrow{AB}×\overrightarrow{AD}) & =\begin{matrix}6 & 1 & 1 \\ 0 & 2 & 0 \\ 0 & 0 & 2\end{matrix} \\ & =6⋅\begin{matrix}2 & 0 \\ 0 & 2\end{matrix}−1⋅\begin{matrix}0 & 0 \\ 0 & 2\end{matrix}+1⋅\begin{matrix}0 & 2 \\ 0 & 0\end{matrix} \\ & =6(4−0)−(0−0)+(0−0) \\ & =24−0+0 \\ & =24\end{aligned}
 
 
 $$
@@ -180,7 +180,7 @@ Note that the vector $\overrightarrow{AS}$ is not given directly. But we can eva
 $$
 
 
-\begin{aligned}\overset{𝐴𝑆}{} & =\overset{𝑂𝑆}{}−\overset{𝑂𝐴}{} \\ & =⟨−1,3,2⟩−⟨1,2,−1⟩ \\ & =⟨−2,1,3⟩\end{aligned}
+\begin{aligned}\overrightarrow{AS} & =\overrightarrow{OS}−\overrightarrow{OA} \\ & =⟨−1,3,2⟩−⟨1,2,−1⟩ \\ & =⟨−2,1,3⟩\end{aligned}
 
 
 $$
@@ -190,7 +190,7 @@ Now, let's compute the triple product:
 $$
 
 
-\begin{aligned}\overset{𝐴𝑆}{}⋅(\overset{𝐴𝐵}{}×\overset{𝐴𝐷}{}) & =\begin{matrix}−2 & 1 & 3 \\ 3 & −1 & 2 \\ −2 & 4 & 1\end{matrix} \\ & =(−2)⋅\begin{matrix}−1 & 2 \\ 4 & 1\end{matrix}−1⋅\begin{matrix}3 & 2 \\ −2 & 1\end{matrix}+3⋅\begin{matrix}3 & −1 \\ −2 & 4\end{matrix} \\ & =(−2)(−1−8)−1(3−(−4))+3(12−2) \\ & =18−7+30 \\ & =41\end{aligned}
+\begin{aligned}\overrightarrow{AS}⋅(\overrightarrow{AB}×\overrightarrow{AD}) & =\begin{matrix}−2 & 1 & 3 \\ 3 & −1 & 2 \\ −2 & 4 & 1\end{matrix} \\ & =(−2)⋅\begin{matrix}−1 & 2 \\ 4 & 1\end{matrix}−1⋅\begin{matrix}3 & 2 \\ −2 & 1\end{matrix}+3⋅\begin{matrix}3 & −1 \\ −2 & 4\end{matrix} \\ & =(−2)(−1−8)−1(3−(−4))+3(12−2) \\ & =18−7+30 \\ & =41\end{aligned}
 
 
 $$
@@ -228,7 +228,7 @@ First, we find the vectors $\overrightarrow{AB},$ $\overrightarrow{AC},$ and $\o
 $$
 
 
-\begin{aligned}\overset{𝐴𝐵}{} & =𝐛−𝐚 \\ & =⟨2,1,1⟩−⟨−1,1,−2⟩ \\ & =⟨3,0,3⟩ \\ \overset{𝐴𝐶}{} & =𝐜−𝐚 \\ & =⟨2,2,1⟩−⟨−1,1,−2⟩ \\ & =⟨3,1,3⟩ \\ \overset{𝐴𝐷}{} & =𝐝−𝐚 \\ & =⟨1,0,−1⟩−⟨−1,1,−2⟩ \\ & =⟨2,−1,1⟩\end{aligned}
+\begin{aligned}\overrightarrow{AB} & =𝐛−𝐚 \\ & =⟨2,1,1⟩−⟨−1,1,−2⟩ \\ & =⟨3,0,3⟩ \\ \overrightarrow{AC} & =𝐜−𝐚 \\ & =⟨2,2,1⟩−⟨−1,1,−2⟩ \\ & =⟨3,1,3⟩ \\ \overrightarrow{AD} & =𝐝−𝐚 \\ & =⟨1,0,−1⟩−⟨−1,1,−2⟩ \\ & =⟨2,−1,1⟩\end{aligned}
 
 
 $$
@@ -248,7 +248,7 @@ Let's compute the triple product:
 $$
 
 
-\begin{aligned}\overset{𝐴𝐵}{}⋅(\overset{𝐴𝐶}{}×\overset{𝐴𝐷}{}) & =\begin{matrix}3 & 0 & 3 \\ 3 & 1 & 3 \\ 2 & −1 & 1\end{matrix} \\ & =3⋅\begin{matrix}1 & 3 \\ −1 & 1\end{matrix}−0⋅\begin{matrix}3 & 3 \\ 2 & 1\end{matrix}+3⋅\begin{matrix}3 & 1 \\ 2 & −1\end{matrix} \\ & =3(1+3)−0+3(−3−2) \\ & =12−0−15 \\ & =−3\end{aligned}
+\begin{aligned}\overrightarrow{AB}⋅(\overrightarrow{AC}×\overrightarrow{AD}) & =\begin{matrix}3 & 0 & 3 \\ 3 & 1 & 3 \\ 2 & −1 & 1\end{matrix} \\ & =3⋅\begin{matrix}1 & 3 \\ −1 & 1\end{matrix}−0⋅\begin{matrix}3 & 3 \\ 2 & 1\end{matrix}+3⋅\begin{matrix}3 & 1 \\ 2 & −1\end{matrix} \\ & =3(1+3)−0+3(−3−2) \\ & =12−0−15 \\ & =−3\end{aligned}
 
 
 $$

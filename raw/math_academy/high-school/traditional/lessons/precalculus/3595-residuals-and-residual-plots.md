@@ -17,7 +17,7 @@ $$
 
 
 
-\begin{aligned}Residual & =Actual−Estimated \\ & =𝑦−𝑓(𝑥) \\ & =𝑦−\overset{𝑦}{ˆ}.\end{aligned}
+\begin{aligned}Residual & =Actual−Estimated \\ & =𝑦−𝑓(𝑥) \\ & =𝑦−\hat{y}.\end{aligned}
 
 
 
@@ -53,7 +53,7 @@ $$
 
 
 
-\begin{aligned}\overset{𝑦}{ˆ} & =2.5𝑥+165 \\ & =2.5(82)+165 \\ & =370\end{aligned}
+\begin{aligned}\hat{y} & =2.5𝑥+165 \\ & =2.5(82)+165 \\ & =370\end{aligned}
 
 
 
@@ -67,7 +67,7 @@ $$
 
 
 
-\begin{aligned}Residual & =Actual−Estimated \\ & =𝑦−\overset{𝑦}{ˆ} \\ & =360−370 \\ & =−10.\end{aligned}
+\begin{aligned}Residual & =Actual−Estimated \\ & =𝑦−\hat{y} \\ & =360−370 \\ & =−10.\end{aligned}
 
 
 
@@ -113,7 +113,7 @@ $$
 
 
 
-\begin{aligned}\overset{𝑦}{ˆ} & =0.5𝑥+7 \\ & =0.5(6)+7 \\ & =10\end{aligned}
+\begin{aligned}\hat{y} & =0.5𝑥+7 \\ & =0.5(6)+7 \\ & =10\end{aligned}
 
 
 
@@ -125,7 +125,7 @@ $$
 
 
 
-\begin{aligned}Residual & =Actual−Estimated \\ & =𝑦−\overset{𝑦}{ˆ} \\ & =12−10 \\ & =2.\end{aligned}
+\begin{aligned}Residual & =Actual−Estimated \\ & =𝑦−\hat{y} \\ & =12−10 \\ & =2.\end{aligned}
 
 
 
@@ -165,7 +165,7 @@ $$
 
 
 
-\begin{aligned}Residual & =Actual−Estimated \\ & =𝑦−\overset{𝑦}{ˆ} \\ & =70−65 \\ & =5.\end{aligned}
+\begin{aligned}Residual & =Actual−Estimated \\ & =𝑦−\hat{y} \\ & =70−65 \\ & =5.\end{aligned}
 
 
 

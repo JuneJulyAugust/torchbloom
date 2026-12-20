@@ -54,7 +54,7 @@ Therefore, $\theta_1 = 0, \theta_2 = \dfrac\pi 3,$ and the area of the first pet
 $$
 
 
-\begin{aligned}A & =\frac{1}{2}∫_{𝜋/30}sin^{2}⁡(3𝜃)\,d𝜃 \\ & =\frac{1}{4}∫_{𝜋/30}(1−cos⁡(6𝜃))\,d𝜃 \\ & =\frac{1}{4}(𝜃_{𝜋/30}−\frac{1}{6}sin⁡(6𝜃)_{𝜋/30}) \\ & =\frac{1}{4}(\frac{𝜋}{3}+0) \\ & =\frac{𝜋}{12}\,.\end{aligned}
+\begin{aligned}A & =\frac{1}{2}\int_{0}^{\pi /3}sin^{2}⁡(3𝜃)\,d𝜃 \\ & =\frac{1}{4}\int_{0}^{\pi /3}(1−cos⁡(6𝜃))\,d𝜃 \\ & =\frac{1}{4}(𝜃\big|_{0}^{\pi /3}−\frac{1}{6}sin⁡(6𝜃)\big|_{0}^{\pi /3}) \\ & =\frac{1}{4}(\frac{𝜋}{3}+0) \\ & =\frac{𝜋}{12}\,.\end{aligned}
 
 
 $$
@@ -84,7 +84,7 @@ Since $r(\theta) = \sin(5\theta)$, we obtain
 $$
 
 
-\begin{aligned}𝐴 & =\frac{1}{2}∫_{𝜃_{2}𝜃_{1}}^{}(sin⁡(5𝜃))^{2}\,d𝜃 \\ & =\frac{1}{2}∫_{𝜃_{2}𝜃_{1}}^{}sin^{2}⁡(5𝜃)\,d𝜃.\end{aligned}
+\begin{aligned}𝐴 & =\frac{1}{2}\int_{\theta _{1}}^{\theta _{2}}(sin⁡(5𝜃))^{2}\,d𝜃 \\ & =\frac{1}{2}\int_{\theta _{1}}^{\theta _{2}}sin^{2}⁡(5𝜃)\,d𝜃.\end{aligned}
 
 
 $$
@@ -174,7 +174,7 @@ Since $r(\theta) = \sqrt{2}\cos(6\theta)$, we obtain
 $$
 
 
-\begin{aligned}𝐴 & =\frac{1}{2}∫_{𝜃_{2}𝜃_{1}}^{}(\sqrt{2}cos⁡(6𝜃))^{2}\,d𝜃 \\ & =∫_{𝜃_{2}𝜃_{1}}^{}cos^{2}⁡(6𝜃)\,d𝜃.\end{aligned}
+\begin{aligned}𝐴 & =\frac{1}{2}\int_{\theta _{1}}^{\theta _{2}}(\sqrt{2}cos⁡(6𝜃))^{2}\,d𝜃 \\ & =\int_{\theta _{1}}^{\theta _{2}}cos^{2}⁡(6𝜃)\,d𝜃.\end{aligned}
 
 
 $$
@@ -240,7 +240,7 @@ Since $r(\theta) = 1+\sqrt{2}\cos\left(2\theta+\dfrac{\pi}{2}\right)$, we obtain
 $$
 
 
-\begin{aligned}𝐴 & =\frac{1}{2}∫_{𝜃_{2}𝜃_{1}}^{}(1+\sqrt{2}cos⁡(2𝜃+\frac{𝜋}{2}))^{2}\,d𝜃\end{aligned}
+\begin{aligned}𝐴 & =\frac{1}{2}\int_{\theta _{1}}^{\theta _{2}}(1+\sqrt{2}cos⁡(2𝜃+\frac{𝜋}{2}))^{2}\,d𝜃\end{aligned}
 
 
 $$

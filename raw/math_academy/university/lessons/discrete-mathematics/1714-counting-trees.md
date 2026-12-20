@@ -196,7 +196,7 @@ $$
 
 
 
-\begin{aligned}|𝑇_{′𝑛}| & =(# of choices for the root)×(# of labeled trees) \\ & =𝑛⋅𝑛^{𝑛−2} \\ & =𝑛^{𝑛−1}.\end{aligned}
+\begin{aligned}|𝑇_{′𝑛}| & =(\text{\# of choices for the root})×(\text{\# of labeled trees}) \\ & =𝑛⋅𝑛^{𝑛−2} \\ & =𝑛^{𝑛−1}.\end{aligned}
 
 
 
@@ -242,7 +242,7 @@ $$
 
 
 
-\begin{aligned}# of labeled rooted trees & =(# of choices for the root)×(# of labeled trees) \\ & =𝑛⋅𝑛^{𝑛−2} \\ & =𝑛^{𝑛−1}.\end{aligned}
+\begin{aligned}\text{\# of labeled rooted trees} & =(\text{\# of choices for the root})×(\text{\# of labeled trees}) \\ & =𝑛⋅𝑛^{𝑛−2} \\ & =𝑛^{𝑛−1}.\end{aligned}
 
 
 
@@ -436,7 +436,7 @@ $$
 
 
 
-\begin{aligned}# sequenced out-trees on n vertices & =𝑛(𝑛−1)⋅𝑛(𝑛−2)⋅𝑛(𝑛−3)⋯𝑛⋅1 \\ & =𝑛^{𝑛−1}⋅(𝑛−1)! \\ & =𝑛^{𝑛−2}⋅𝑛!\end{aligned}
+\begin{aligned}\text{\# sequenced out}-trees on n vertices & =𝑛(𝑛−1)⋅𝑛(𝑛−2)⋅𝑛(𝑛−3)⋯𝑛⋅1 \\ & =𝑛^{𝑛−1}⋅(𝑛−1)! \\ & =𝑛^{𝑛−2}⋅𝑛!\end{aligned}
 
 
 

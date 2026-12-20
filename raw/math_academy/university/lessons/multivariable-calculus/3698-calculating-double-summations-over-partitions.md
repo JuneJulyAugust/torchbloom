@@ -90,7 +90,7 @@ Therefore, we conclude that
 $$
 
 
-\begin{aligned}\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑚}}\underset{\underset{𝑗=1}{∑}}{\overset{}{𝑛}}Δ𝑥_{𝑖}Δ𝑦_{𝑗} & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑚}}Δ𝑥_{𝑖}⋅\underset{\underset{𝑗=1}{∑}}{\overset{}{𝑛}}Δ𝑦_{𝑗} \\ & =3⋅2 \\ & =6.\end{aligned}
+\begin{aligned}\sum_{i=1}^{m}\sum_{j=1}^{n}Δ𝑥_{𝑖}Δ𝑦_{𝑗} & =\sum_{i=1}^{m}Δ𝑥_{𝑖}⋅\sum_{j=1}^{n}Δ𝑦_{𝑗} \\ & =3⋅2 \\ & =6.\end{aligned}
 
 
 $$
@@ -120,7 +120,7 @@ Using the constant multiple and product rules, we can write the summation as
 $$
 
 
-\begin{aligned}\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑚}}\underset{\underset{𝑗=1}{∑}}{\overset{}{𝑛}}3Δ𝑥_{𝑖}Δ𝑦_{𝑗} & =3\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑚}}\underset{\underset{𝑗=1}{∑}}{\overset{}{𝑛}}Δ𝑥_{𝑖}Δ𝑦_{𝑗} \\ & =3\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑚}}Δ𝑥_{𝑖}\underset{\underset{𝑗=1}{∑}}{\overset{}{𝑛}}Δ𝑦_{𝑗}.\end{aligned}
+\begin{aligned}\sum_{i=1}^{m}\sum_{j=1}^{n}3Δ𝑥_{𝑖}Δ𝑦_{𝑗} & =3\sum_{i=1}^{m}\sum_{j=1}^{n}Δ𝑥_{𝑖}Δ𝑦_{𝑗} \\ & =3\sum_{i=1}^{m}Δ𝑥_{𝑖}\sum_{j=1}^{n}Δ𝑦_{𝑗}.\end{aligned}
 
 
 $$
@@ -130,7 +130,7 @@ Note that $\displaystyle \sum_{i=1}^m\Delta x_i$ and $\displaystyle \sum_{j=1}^n
 $$
 
 
-\begin{aligned}\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑚}}Δ𝑥_{𝑖} & =2−(−1)=3, \\ \underset{\underset{𝑗=1}{∑}}{\overset{}{𝑛}}Δ𝑦_{𝑗} & =3−2=1.\end{aligned}
+\begin{aligned}\sum_{i=1}^{m}Δ𝑥_{𝑖} & =2−(−1)=3, \\ \sum_{j=1}^{n}Δ𝑦_{𝑗} & =3−2=1.\end{aligned}
 
 
 $$
@@ -174,7 +174,7 @@ Note that $\displaystyle \sum_{j=1}^n\Delta y_j$ is just the length of the inter
 $$
 
 
-\begin{aligned}\underset{\underset{𝑗=1}{∑}}{\overset{}{𝑛}}Δ𝑦_{𝑗}=6−2=4.\end{aligned}
+\begin{aligned}\sum_{j=1}^{n}Δ𝑦_{𝑗}=6−2=4.\end{aligned}
 
 
 $$
@@ -184,7 +184,7 @@ For the sum over $i,$ we can evaluate it as follows:
 $$
 
 
-\begin{aligned}\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑚}}(𝑥_{𝑖}+𝑥_{𝑖−1})Δ𝑥_{𝑖} & =(𝑥_{1}+𝑥_{0})Δ𝑥_{1}+(𝑥_{2}+𝑥_{1})Δ𝑥_{2}+⋯+(𝑥_{𝑚}+𝑥_{𝑚−1})Δ𝑥_{𝑚} \\ & =(𝑥_{1}\,+\,𝑥_{0})(𝑥_{1}\,−\,𝑥_{0})+(𝑥_{2}\,+\,𝑥_{1})(𝑥_{2}\,−\,𝑥_{1})+(𝑥_{𝑚}\,+\,𝑥_{𝑚−1})(𝑥_{𝑚}\,−\,𝑥_{𝑚−1}) \\ & =(𝑥_{21}−𝑥_{20})+(𝑥_{22}−𝑥_{21})+⋯+(𝑥_{2𝑚}−𝑥_{2𝑚−1}) \\ & =(𝑥_{21}−𝑥_{20})+(𝑥_{22}−𝑥_{21})+⋯+(𝑥_{2𝑚}−𝑥_{2𝑚−1}) \\ & =−𝑥_{20}+𝑥_{2𝑚} \\ & =𝑥_{2𝑚}−𝑥_{20} \\ & =6^{2}−4^{2} \\ & =20\end{aligned}
+\begin{aligned}\sum_{i=1}^{m}(𝑥_{𝑖}+𝑥_{𝑖−1})Δ𝑥_{𝑖} & =(𝑥_{1}+𝑥_{0})Δ𝑥_{1}+(𝑥_{2}+𝑥_{1})Δ𝑥_{2}+⋯+(𝑥_{𝑚}+𝑥_{𝑚−1})Δ𝑥_{𝑚} \\ & =(𝑥_{1}\,+\,𝑥_{0})(𝑥_{1}\,−\,𝑥_{0})+(𝑥_{2}\,+\,𝑥_{1})(𝑥_{2}\,−\,𝑥_{1})+(𝑥_{𝑚}\,+\,𝑥_{𝑚−1})(𝑥_{𝑚}\,−\,𝑥_{𝑚−1}) \\ & =(x_{1}^{2}−x_{0}^{2})+(x_{2}^{2}−x_{1}^{2})+⋯+(x_{m}^{2}−x_{m-1}^{2}) \\ & =(x_{1}^{2}−x_{0}^{2})+(x_{2}^{2}−x_{1}^{2})+⋯+(x_{m}^{2}−x_{m-1}^{2}) \\ & =−x_{0}^{2}+x_{m}^{2} \\ & =x_{m}^{2}−x_{0}^{2} \\ & =6^{2}−4^{2} \\ & =20\end{aligned}
 
 
 $$

@@ -40,7 +40,7 @@ Following the order of operations, we obtain:
 
 $$
 
-\begin{aligned}(1−\sqrt[√−27]{3})÷2 & = \\ (1−\sqrt[√(−3)^{3}]{3})÷2 & = \\ (1−(−3))÷2 & = \\ 4÷2 & = \\ 2 & \end{aligned}
+\begin{aligned}(1−\sqrt[3]{−27})÷2 & = \\ (1−\sqrt[3]{(−3)^{3}})÷2 & = \\ (1−(−3))÷2 & = \\ 4÷2 & = \\ 2 & \end{aligned}
 
 $$
 
@@ -62,7 +62,7 @@ Therefore, we first evaluate the value of the radical, and we obtain
 
 $$
 
-\begin{aligned}7×\sqrt[√−8]{3} & = \\ 7×\sqrt[√(−2)⋅(−2)⋅(−2)]{3} & = \\ 7×\sqrt[√(−2)^{3}]{3} & = \\ 7×(−2) & = \\ −14. & \end{aligned}
+\begin{aligned}7×\sqrt[3]{−8} & = \\ 7×\sqrt[3]{(−2)⋅(−2)⋅(−2)} & = \\ 7×\sqrt[3]{(−2)^{3}} & = \\ 7×(−2) & = \\ −14. & \end{aligned}
 
 $$
 

@@ -51,7 +51,7 @@ In general, for a function $f(x)$ that's infinitely differentiable at $x=0,$ the
 $$
 
 
-\begin{aligned}𝑓(𝑥) & =𝑓(0)+𝑓^{′}(0)𝑥+\frac{𝑓^{″}(0)}{2!}𝑥^{2}+\frac{𝑓^{‴}(0)}{3!}𝑥^{3}+⋯ \\ & =\underset{\underset{𝑘=0}{∑}}{\overset{}{∞}}\frac{𝑓^{(𝑘)}(0)}{𝑘!}𝑥^{𝑘}.\end{aligned}
+\begin{aligned}𝑓(𝑥) & =𝑓(0)+𝑓^{′}(0)𝑥+\frac{𝑓^{″}(0)}{2!}𝑥^{2}+\frac{𝑓^{‴}(0)}{3!}𝑥^{3}+⋯ \\ & =\sum_{k=0}^{∞}\frac{𝑓^{(𝑘)}(0)}{𝑘!}𝑥^{𝑘}.\end{aligned}
 
 
 $$
@@ -151,7 +151,7 @@ Therefore, we have
 $$
 
 
-\begin{aligned}cos⁡𝑥 & =\underset{\underset{𝑛=0}{∑}}{\overset{}{∞}}\frac{(−1)^{𝑛}𝑥^{2𝑛}}{(2𝑛)!}\,.\end{aligned}
+\begin{aligned}cos⁡𝑥 & =\sum_{n=0}^{∞}\frac{(−1)^{𝑛}𝑥^{2𝑛}}{(2𝑛)!}\,.\end{aligned}
 
 
 $$

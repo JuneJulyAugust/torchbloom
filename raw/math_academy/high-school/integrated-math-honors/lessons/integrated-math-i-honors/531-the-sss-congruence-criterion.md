@@ -86,7 +86,7 @@ Indeed, $\overline{OB}$ is the common side of the triangles, and we have the fol
 $$
 
 
-\begin{aligned}\overset{𝐴𝐵}{} & ≅\overset{𝐵𝐶}{} \\ \overset{𝑂𝐴}{} & ≅\overset{𝑂𝐶}{}\end{aligned}
+\begin{aligned}\overline{AB} & ≅\overline{BC} \\ \overline{OA} & ≅\overline{OC}\end{aligned}
 
 
 $$

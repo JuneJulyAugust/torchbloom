@@ -148,7 +148,7 @@ We can simplify our expression by combining the two radicals, as follows:
 $$
 
 
-\begin{aligned}4\sqrt[√2]{3}−6\sqrt[√2]{3} & = \\ (4−6)\sqrt[√2]{3} & = \\ −2\sqrt[√2]{3} & \end{aligned}
+\begin{aligned}4\sqrt[3]{2}−6\sqrt[3]{2} & = \\ (4−6)\sqrt[3]{2} & = \\ −2\sqrt[3]{2} & \end{aligned}
 
 
 $$
@@ -190,7 +190,7 @@ First, we use the product rule for radicals, as follows:
 $$
 
 
-\begin{aligned}\sqrt[√40]{3} & =\sqrt[√8⋅5]{3}=\sqrt[√8]{3}⋅\sqrt[√5]{3}=2\sqrt[√5]{3} & \end{aligned}
+\begin{aligned}\sqrt[3]{40} & =\sqrt[3]{8⋅5}=\sqrt[3]{8}⋅\sqrt[3]{5}=2\sqrt[3]{5} & \end{aligned}
 
 
 $$
@@ -200,7 +200,7 @@ As a result, we have
 $$
 
 
-\begin{aligned}2\sqrt[√5]{3}+5\sqrt{10}−3\sqrt[√40]{3} & = \\ 2\sqrt[√5]{3}+5\sqrt{10}−3(2\sqrt[√5]{3}) & = \\ 2\sqrt[√5]{3}+5\sqrt{10}−6\sqrt[√5]{3}. & \end{aligned}
+\begin{aligned}2\sqrt[3]{5}+5\sqrt{10}−3\sqrt[3]{40} & = \\ 2\sqrt[3]{5}+5\sqrt{10}−3(2\sqrt[3]{5}) & = \\ 2\sqrt[3]{5}+5\sqrt{10}−6\sqrt[3]{5}. & \end{aligned}
 
 
 $$
@@ -210,7 +210,7 @@ Now, we can combine the two $\sqrt[3]{5}$ terms together:
 $$
 
 
-\begin{aligned}2\sqrt[√5]{3}+5\sqrt{10}−6\sqrt[√5]{3} & = \\ 5\sqrt{10}+(2\sqrt[√5]{3}−6\sqrt[√5]{3}) & = \\ 5\sqrt{10}+(2−6)\sqrt[√5]{3} & = \\ 5\sqrt{10}−4\sqrt[√5]{3} & \end{aligned}
+\begin{aligned}2\sqrt[3]{5}+5\sqrt{10}−6\sqrt[3]{5} & = \\ 5\sqrt{10}+(2\sqrt[3]{5}−6\sqrt[3]{5}) & = \\ 5\sqrt{10}+(2−6)\sqrt[3]{5} & = \\ 5\sqrt{10}−4\sqrt[3]{5} & \end{aligned}
 
 
 $$

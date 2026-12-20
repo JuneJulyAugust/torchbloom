@@ -207,7 +207,7 @@ First, we rewrite the integral as
 $$
 
 
-\begin{aligned}∫_{\sqrt{2}0}^{}\frac{1}{2+𝑥^{2}}\,d𝑥 & =∫_{\sqrt{2}0}^{}\frac{1}{2(1+𝑥^{2}/2)}\,d𝑥 \\ & =∫_{\sqrt{2}0}^{}\frac{1}{2(1+(𝑥/\sqrt{2})^{2})}\,d𝑥 \\ & =\frac{1}{2}∫_{\sqrt{2}0}^{}\frac{1}{1+(𝑥/\sqrt{2})^{2}}\,d𝑥.\end{aligned}
+\begin{aligned}\int_{0}^{\sqrt{2}}\frac{1}{2+𝑥^{2}}\,d𝑥 & =\int_{0}^{\sqrt{2}}\frac{1}{2(1+𝑥^{2}/2)}\,d𝑥 \\ & =\int_{0}^{\sqrt{2}}\frac{1}{2(1+(𝑥/\sqrt{2})^{2})}\,d𝑥 \\ & =\frac{1}{2}\int_{0}^{\sqrt{2}}\frac{1}{1+(𝑥/\sqrt{2})^{2}}\,d𝑥.\end{aligned}
 
 
 $$
@@ -239,7 +239,7 @@ Using the above, we can now write the integral in terms of $u,$ and evaluate:
 $$
 
 
-\begin{aligned}∫_{\sqrt{2}0}^{}\frac{1}{2+𝑥^{2}}\,d𝑥 & =\frac{1}{2}∫_{10}\frac{1}{1+𝑢^{2}}\,⋅\sqrt{2}\,d𝑢 \\ & =\frac{\sqrt{2}}{2}∫_{10}\frac{1}{1+𝑢^{2}}\,d𝑢 \\ & =\frac{\sqrt{2}}{2}arctan⁡𝑢|_{10} \\ & =\frac{\sqrt{2}}{2}(arctan⁡1−arctan⁡0) \\ & =\frac{\sqrt{2}}{2}(\frac{𝜋}{4}−0) \\ & =\frac{𝜋\sqrt{2}}{8}\end{aligned}
+\begin{aligned}\int_{0}^{\sqrt{2}}\frac{1}{2+𝑥^{2}}\,d𝑥 & =\frac{1}{2}\int_{0}^{1}\frac{1}{1+𝑢^{2}}\,⋅\sqrt{2}\,d𝑢 \\ & =\frac{\sqrt{2}}{2}\int_{0}^{1}\frac{1}{1+𝑢^{2}}\,d𝑢 \\ & =\frac{\sqrt{2}}{2}arctan⁡𝑢|\big|_{0}^{1} \\ & =\frac{\sqrt{2}}{2}(arctan⁡1−arctan⁡0) \\ & =\frac{\sqrt{2}}{2}(\frac{𝜋}{4}−0) \\ & =\frac{𝜋\sqrt{2}}{8}\end{aligned}
 
 
 $$

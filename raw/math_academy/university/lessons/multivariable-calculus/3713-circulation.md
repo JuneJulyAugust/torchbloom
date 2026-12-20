@@ -159,7 +159,7 @@ Finally, we evaluate the integral as follows:
 $$
 
 
-\begin{aligned}Γ=\underset{𝐶}{∮}𝐅⋅d𝐫 & =∫_{2𝜋0}𝐅(𝑟(𝑡))⋅𝐫^{′}(𝑡)\,d𝑡 \\ & =∫_{2𝜋0}\,d𝑡 \\ & =2𝜋.\end{aligned}
+\begin{aligned}Γ=\underset{𝐶}{∮}𝐅⋅d𝐫 & =\int_{0}^{2\pi}𝐅(𝑟(𝑡))⋅𝐫^{′}(𝑡)\,d𝑡 \\ & =\int_{0}^{2\pi}\,d𝑡 \\ & =2𝜋.\end{aligned}
 
 
 $$

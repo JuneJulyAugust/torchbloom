@@ -107,7 +107,7 @@ We start by writing our number into a place value chart. Notice the ** place:
 
 We then look one digit to the right in the chart (this will be the ** place) and compare it to the number $5{:}$
 
-Since $\color{red}4$ is ** $5$, we round **. To do this, we put $\color{blue}0$ in the ones place:
+Since $4<5$, we round **down**. To do this, we put $\color{blue}0$ in the ones place:
 
 Therefore, $25,234$ rounded to the nearest ten is $25,230.$
 
@@ -137,7 +137,7 @@ We start by writing our number into a place value chart. Notice the ** place:
 
 We then look one digit to the right in the chart (this will be the ** place) and compare it to the number $5{:}$
 
-Since $\color{red}3$ is ** $5$, we round **. To do this, we put $\color{blue}0$ in all places to the right of the hundreds (into tens and ones):
+Since $3<5$, we round **down**. To do this, we put $\color{blue}0$ in all places to the right of the hundreds (into tens and ones):
 
 Therefore, $200,238$ rounded to the nearest hundred is $200,200.$
 
@@ -153,6 +153,6 @@ We start by writing our number into a place value chart. Notice the ** place:
 
 We then look one digit to the right in the chart (this will be the ** place) and compare it to the number $5{:}$
 
-Since $\color{red}4$ is ** $5$, we round **. To do this, we put $\color{blue}0$ in all places to the right of the thousands (into hundreds, tens, and ones):
+Since $4<5$, we round **down**. To do this, we put $\color{blue}0$ in all places to the right of the thousands (into hundreds, tens, and ones):
 
 Therefore, $7,452$ rounded to the nearest thousand is $7,000.$

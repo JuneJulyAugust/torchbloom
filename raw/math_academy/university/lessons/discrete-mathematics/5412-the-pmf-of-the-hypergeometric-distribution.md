@@ -22,7 +22,7 @@ $$
 
 
 
-6
+P(X=x)=\frac{\binom{12}{x}\binom{6}{6-x}}{\binom{18}{6}}
 
 
 
@@ -32,9 +32,9 @@ Here, a "success" means selecting a veteran player, and a "failure" means choosi
 
 Let's calculate the numerator and denominator separately.
 
-- First, let's find the number of samples of size $6$ with precisely $x$ veteran players. The number of ways of selecting $x$ veteran players from a total of $12$ in the population is The other $6-x$ players in the sample are beginners. The number of ways of selecting $6-x$ beginners from a total of $18-12=6$ in the population is So, by the rule of product, the number of samples of size $6$ with precisely $x$ veteran players is
+- Choose $x$ successes from $12$ and $6-x$ failures from $6$. There are $\binom{12}{x}\binom{6}{6-x}$ such samples.
 
-- Next, we find the number of samples of size $6$ from a population of size $18.$ This is given by
+- The total number of samples is $\binom{18}{6}$.
 
 Therefore, for $X \in \{0,1,2,3,4,5,6\},$ we get
 
@@ -42,7 +42,7 @@ $$
 
 
 
-\begin{aligned}𝑃(𝑋=𝑥) & =\frac{\# of samples of size 6 with x successes}{# of samples of size 6} \\ & =\frac{(\frac{12}{𝑥})⋅(\frac{6}{6−𝑥})}{𝑥}.\end{aligned}
+P(X=x)=\frac{\binom{12}{x}\binom{6}{6-x}}{\binom{18}{6}}.
 
 
 
@@ -64,7 +64,7 @@ $$
 
 
 
-8
+P(X=x)=\frac{\binom{15}{x}\binom{9}{8-x}}{\binom{24}{8}}
 
 
 
@@ -72,19 +72,19 @@ $$
 
 Let's calculate the numerator and denominator separately.
 
-- First, let's find the number of samples of size $8$ with precisely $x$ successes. The number of ways of selecting $x$ successes from a total of $10$ successes in the population is The other $8-x$ items in the sample are failures. The number of ways of selecting $8-x$ failures from a total of $24-15=9$ failures in the population is So, by the rule of product, the number of samples of size $8$ with precisely $x$ successes is
+- Choose $x$ successes from $15$ and $8-x$ failures from $9$.
 
 $$
 
 
 
-\begin{aligned}# of samples with precisely x successes & =# of ways to select x successes \\ & \,\,×\,# of ways to select (8-x) failures \\ & =(\frac{15}{𝑥})⋅(\frac{9}{8−𝑥}).\end{aligned}
+\text{Number of qualifying samples}=\binom{15}{x}\binom{9}{8-x}.
 
 
 
 $$
 
-- Next, we find the number of samples of size $8$ from a population of size $24.$ This is given by
+- The total number of samples is $\binom{24}{8}$.
 
 Therefore, for $X \in \{0,1,\ldots,8\},$ we get
 
@@ -92,7 +92,7 @@ $$
 
 
 
-\begin{aligned}𝑃(𝑋=𝑥) & =\frac{\# of samples of size 8 with precisely x successes}{# of samples of size 8} \\ & =\frac{(\frac{15}{𝑥})⋅(\frac{9}{8−𝑥})}{𝑥}.\end{aligned}
+P(X=x)=\frac{\binom{15}{x}\binom{9}{8-x}}{\binom{24}{8}}.
 
 
 
@@ -106,7 +106,7 @@ $$
 
 
 
-\begin{aligned}\frac{(\frac{𝐾}{𝑥})(\frac{𝑁−𝐾}{𝑛−𝑥})}{𝑥}, & if max(0,𝑛+𝐾−𝑁)≤𝑥≤min(𝑛,𝐾) \\ 0, & otherwise.\end{aligned}
+P(X=x)=\begin{cases}\dfrac{\binom{K}{x}\binom{N-K}{n-x}}{\binom{N}{n}}, & \max(0,n+K-N)\le x\le\min(n,K), \\ 0, & \text{otherwise}.\end{cases}
 
 
 
@@ -174,11 +174,11 @@ A classic card deck contains $52$ cards, $13$ of which are hearts and the rest a
 
 We need to find an upper-bound and lower-bound of $X.$
 
-- Clearly, the number of heart cards $X$ in the sample cannot be larger than the sample size $(5)$ and cannot be larger than the number of heart cards in the population $(13).$ So, we have
+- Clearly, the number of heart cards $X$ in the sample cannot be larger than the sample size $(5)$ and cannot be larger than the number of heart cards in the population $(13).$ So, we have $X\le 5$.
 
-- There are $52-13=39$ spades, clubs, and diamond cards in the population, so it is ** for a sample of size $5$ to contain only spades, clubs, and diamond cards. In this case, the sample would contain no heart cards. So, we have
+- There are $52-13=39$ spades, clubs, and diamond cards in the population, so it is possible for a sample of size $5$ to contain only spades, clubs, and diamond cards. In this case, the sample would contain no heart cards. So, we have $X\ge 0$.
 
-Therefore, since $X$ takes integer values, the support of $X$ is an integer such that
+Therefore, since $X$ takes integer values, the support consists of all integers satisfying
 
 $$
 

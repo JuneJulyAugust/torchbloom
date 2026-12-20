@@ -20,8 +20,6 @@ Osborn's rule states that to convert a trigonometric identity to a corresponding
 
 - for any product of two trigonometric sines, change the sign of the corresponding product of hyperbolic sines.
 
-$$
-
 For example, let's consider the following integral:
 
 $$
@@ -269,7 +267,7 @@ We can now integrate as follows:
 $$
 
 
-\begin{aligned}∫_{ln⁡20}8sinh^{2}⁡𝑥\,d𝑥 & =∫_{ln⁡20}8⋅\frac{1}{2}(cosh⁡2𝑥−1)\,d𝑥 \\ & =∫_{ln⁡20}4cosh⁡2𝑥−4\,d𝑥 \\ & =(2sinh⁡2𝑥−4𝑥)\,_{ln⁡20} \\ & =(2sinh⁡(2ln⁡2)−4ln⁡2)−(2sinh⁡0−4⋅0) \\ & =2⋅\frac{𝑒^{2ln⁡2}−𝑒^{−2ln⁡2}}{2}−4ln⁡2 \\ & =(2^{2}−2^{−2})−4ln⁡2 \\ & =\frac{15}{4}−4ln⁡2\end{aligned}
+\begin{aligned}\int_{0}^{\ln 2}8sinh^{2}⁡𝑥\,d𝑥 & =\int_{0}^{\ln 2}8⋅\frac{1}{2}(cosh⁡2𝑥−1)\,d𝑥 \\ & =\int_{0}^{\ln 2}4cosh⁡2𝑥−4\,d𝑥 \\ & =(2sinh⁡2𝑥−4𝑥)\,\big|_{0}^{\ln 2} \\ & =(2sinh⁡(2ln⁡2)−4ln⁡2)−(2sinh⁡0−4⋅0) \\ & =2⋅\frac{𝑒^{2ln⁡2}−𝑒^{−2ln⁡2}}{2}−4ln⁡2 \\ & =(2^{2}−2^{−2})−4ln⁡2 \\ & =\frac{15}{4}−4ln⁡2\end{aligned}
 
 
 $$

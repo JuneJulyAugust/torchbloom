@@ -227,7 +227,7 @@ Since we want to find the surface area of cube $B$ in terms of $x,$ we solve thi
 $$
 
 
-\begin{aligned}𝑦^{3} & =𝑥^{3}−11 \\ 𝑦 & =\sqrt[√𝑥^{3}−11]{3}\end{aligned}
+\begin{aligned}𝑦^{3} & =𝑥^{3}−11 \\ 𝑦 & =\sqrt[3]{𝑥^{3}−11}\end{aligned}
 
 
 $$
@@ -237,7 +237,7 @@ Therefore, the function $S$ that represents the surface area of cube $B$ is give
 $$
 
 
-\begin{aligned}𝑆(𝑥) & =6𝑦^{2} \\ & =6(\sqrt[√𝑥^{3}−11]{3})^{2} \\ & =6((𝑥^{3}−11)^{1/3})^{2} \\ & =6(𝑥^{3}−11)^{2/3} \\ & =6\sqrt[√(𝑥^{3}−11)^{2}]{3}.\end{aligned}
+\begin{aligned}𝑆(𝑥) & =6𝑦^{2} \\ & =6(\sqrt[3]{𝑥^{3}−11})^{2} \\ & =6((𝑥^{3}−11)^{1/3})^{2} \\ & =6(𝑥^{3}−11)^{2/3} \\ & =6\sqrt[3]{(𝑥^{3}−11)^{2}}.\end{aligned}
 
 
 $$

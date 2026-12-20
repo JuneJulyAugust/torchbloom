@@ -103,7 +103,7 @@ Therefore, using the change of variables formula, we obtain
 $$
 
 
-\begin{aligned}\underset{𝑅}{∭}(𝑥^{2}+𝑦^{2}+𝑧^{2})^{3/2}\,d𝑉 & =\underset{Δ}{∭}𝜌^{3}⋅𝜌^{2}sin⁡𝜙\,d𝜌\,d𝜃\,d𝜙 \\ & =∫_{𝜋0}∫_{2𝜋0}∫_{10}𝜌^{5}sin⁡𝜙\,d𝜌\,d𝜃\,d𝜙 \\ & =∫_{𝜋0}sin⁡𝜙\,d𝜙⋅∫_{2𝜋0}d𝜃⋅∫_{10}𝜌^{5}\,d𝜌 \\ & =[−cos⁡𝜙]_{𝜙=𝜋𝜙=0}⋅[𝜃]_{𝜃=2𝜋𝜃=0}⋅[\frac{1}{6}𝜌^{6}]_{𝜌=1𝜌=0}\,d𝜌 \\ & =−(−1−1)⋅(2𝜋−0)⋅\frac{1}{6}(1−0) \\ & =2⋅2𝜋⋅\frac{1}{6} \\ & =\frac{2𝜋}{3}.\end{aligned}
+\begin{aligned}\underset{𝑅}{∭}(𝑥^{2}+𝑦^{2}+𝑧^{2})^{3/2}\,d𝑉 & =\underset{Δ}{∭}𝜌^{3}⋅𝜌^{2}sin⁡𝜙\,d𝜌\,d𝜃\,d𝜙 \\ & =\int_{0}^{\pi}\int_{0}^{2\pi}\int_{0}^{1}𝜌^{5}sin⁡𝜙\,d𝜌\,d𝜃\,d𝜙 \\ & =\int_{0}^{\pi}sin⁡𝜙\,d𝜙⋅\int_{0}^{2\pi}d𝜃⋅\int_{0}^{1}𝜌^{5}\,d𝜌 \\ & =[−cos⁡𝜙]_{\phi =0}^{\phi =\pi}⋅[𝜃]_{\theta =0}^{\theta =2\pi}⋅[\frac{1}{6}𝜌^{6}]_{𝜌=0}^{𝜌=1}\,d𝜌 \\ & =−(−1−1)⋅(2𝜋−0)⋅\frac{1}{6}(1−0) \\ & =2⋅2𝜋⋅\frac{1}{6} \\ & =\frac{2𝜋}{3}.\end{aligned}
 
 
 $$
@@ -169,7 +169,7 @@ Therefore, using the change of variables formula, we obtain
 $$
 
 
-\begin{aligned}\underset{𝑅}{∭}(𝑦−𝑧)\sqrt{𝑥^{2}+𝑦^{2}+𝑧^{2}}\,d𝑉 & =\underset{Δ}{∭}𝜌^{2}(sin⁡𝜃sin⁡𝜙−cos⁡𝜙)⋅𝜌^{2}sin⁡𝜙\,d𝜌\,d𝜃\,d𝜙 \\ & =∫_{𝜋0}∫_{2𝜋0}∫_{20}𝜌^{4}sin⁡𝜙(sin⁡𝜃sin⁡𝜙−cos⁡𝜙)\,d𝜌\,d𝜃\,d𝜙.\end{aligned}
+\begin{aligned}\underset{𝑅}{∭}(𝑦−𝑧)\sqrt{𝑥^{2}+𝑦^{2}+𝑧^{2}}\,d𝑉 & =\underset{Δ}{∭}𝜌^{2}(sin⁡𝜃sin⁡𝜙−cos⁡𝜙)⋅𝜌^{2}sin⁡𝜙\,d𝜌\,d𝜃\,d𝜙 \\ & =\int_{0}^{\pi}\int_{0}^{2\pi}\int_{0}^{2}𝜌^{4}sin⁡𝜙(sin⁡𝜃sin⁡𝜙−cos⁡𝜙)\,d𝜌\,d𝜃\,d𝜙.\end{aligned}
 
 
 $$
@@ -239,7 +239,7 @@ Therefore, using the change of variables formula, we obtain
 $$
 
 
-\begin{aligned}\underset{𝑅}{∭}\frac{1}{𝑥^{2}+𝑦^{2}+𝑧^{2}}\,d𝑉 & =\underset{Δ}{∭}\frac{1}{𝜌^{2}}⋅𝜌^{2}sin⁡𝜙\,d𝜌\,d𝜃\,d𝜙 \\ & =∫_{𝜋0}∫_{2𝜋𝜋}∫_{20}sin⁡𝜙\,d𝜌\,d𝜃\,d𝜙.\end{aligned}
+\begin{aligned}\underset{𝑅}{∭}\frac{1}{𝑥^{2}+𝑦^{2}+𝑧^{2}}\,d𝑉 & =\underset{Δ}{∭}\frac{1}{𝜌^{2}}⋅𝜌^{2}sin⁡𝜙\,d𝜌\,d𝜃\,d𝜙 \\ & =\int_{0}^{\pi}\int_{\pi}^{2\pi}\int_{0}^{2}sin⁡𝜙\,d𝜌\,d𝜃\,d𝜙.\end{aligned}
 
 
 $$
@@ -323,7 +323,7 @@ Therefore, using the change of variables formula, we obtain
 $$
 
 
-\begin{aligned}\underset{𝑅}{∭}\frac{1}{\sqrt{𝑥^{2}+𝑦^{2}+𝑧^{2}}}\,d𝑉 & =\underset{Δ}{∭}\frac{1}{𝜌}⋅𝜌^{2}sin⁡𝜙\,d𝜌\,d𝜃\,d𝜙 \\ & =∫_{𝜋𝜋/2}∫_{2𝜋3𝜋/2}∫_{10cos⁡𝜃sin⁡𝜙0}\,\,\,\,\,\,\,\,\,\,\,𝜌sin⁡𝜙\,d𝜌\,d𝜃\,d𝜙.\end{aligned}
+\begin{aligned}\underset{𝑅}{∭}\frac{1}{\sqrt{𝑥^{2}+𝑦^{2}+𝑧^{2}}}\,d𝑉 & =\underset{Δ}{∭}\frac{1}{𝜌}⋅𝜌^{2}sin⁡𝜙\,d𝜌\,d𝜃\,d𝜙 \\ & =\int_{\pi /2}^{\pi}\int_{3\pi /2}^{2\pi}\int_{0}^{10\cos \theta \sin \phi}\,\,\,\,\,\,\,\,\,\,\,𝜌sin⁡𝜙\,d𝜌\,d𝜃\,d𝜙.\end{aligned}
 
 
 $$
@@ -397,7 +397,7 @@ Therefore, using the change of variables formula, we obtain
 $$
 
 
-\begin{aligned}\underset{𝑅}{∭}2𝑧\sqrt{𝑥^{2}+𝑦^{2}+𝑧^{2}}\,d𝑉 & =\underset{Δ}{∭}2𝜌^{2}cos⁡𝜙⋅𝜌^{2}sin⁡𝜙\,d𝜌\,d𝜃\,d𝜙 \\ & =∫_{𝜋0}∫_{2𝜋𝜋}∫_{30}𝜌^{4}sin⁡2𝜙\,d𝜌\,d𝜃\,d𝜙 \\ & =∫_{𝜋0}sin⁡2𝜙\,d𝜙⋅∫_{2𝜋𝜋}d𝜃⋅∫_{30}𝜌^{4}\,d𝜌 \\ & =[−\frac{1}{2}cos⁡2𝜙]_{𝜙=𝜋𝜙=0}⋅[𝜃]_{𝜃=2𝜋𝜃=𝜋}⋅[\frac{1}{5}𝜌^{5}]_{𝜌=3𝜌=0} \\ & =−\frac{1}{2}(1−1)⋅(2𝜋−𝜋)⋅\frac{1}{5}(243−0) \\ & =0⋅𝜋⋅\frac{243}{5} \\ & =0\end{aligned}
+\begin{aligned}\underset{𝑅}{∭}2𝑧\sqrt{𝑥^{2}+𝑦^{2}+𝑧^{2}}\,d𝑉 & =\underset{Δ}{∭}2𝜌^{2}cos⁡𝜙⋅𝜌^{2}sin⁡𝜙\,d𝜌\,d𝜃\,d𝜙 \\ & =\int_{0}^{\pi}\int_{\pi}^{2\pi}\int_{0}^{3}𝜌^{4}sin⁡2𝜙\,d𝜌\,d𝜃\,d𝜙 \\ & =\int_{0}^{\pi}sin⁡2𝜙\,d𝜙⋅\int_{\pi}^{2\pi}d𝜃⋅\int_{0}^{3}𝜌^{4}\,d𝜌 \\ & =[−\frac{1}{2}cos⁡2𝜙]_{\phi =0}^{\phi =\pi}⋅[𝜃]_{\theta =\pi}^{\theta =2\pi}⋅[\frac{1}{5}𝜌^{5}]_{𝜌=0}^{𝜌=3} \\ & =−\frac{1}{2}(1−1)⋅(2𝜋−𝜋)⋅\frac{1}{5}(243−0) \\ & =0⋅𝜋⋅\frac{243}{5} \\ & =0\end{aligned}
 
 
 $$

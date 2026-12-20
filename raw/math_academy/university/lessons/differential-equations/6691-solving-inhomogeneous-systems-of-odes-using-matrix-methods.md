@@ -72,7 +72,7 @@ Finally, we convert back to the initial variable $\mathbf{x}(t).$ To do that we 
 $$
 
 
-\begin{aligned}𝑒^{𝐴(𝑡−𝑡_{0})}𝐲(𝑡) & =𝑒^{𝐴(𝑡−𝑡_{0})}𝐱(𝑡_{0})+𝑒^{𝐴(𝑡−𝑡_{0})}∫_{𝑡𝑡_{0}}^{}𝑒^{−𝐴(𝑠−𝑡_{0})}𝐠(𝑠)\,d𝑠 \\ 𝐱(𝑡) & =𝑒^{𝐴(𝑡−𝑡_{0})}𝐱(𝑡_{0})+∫_{𝑡𝑡_{0}}^{}𝑒^{𝐴(𝑡−𝑡_{0})}𝑒^{−𝐴(𝑠−𝑡_{0})}𝐠(𝑠)\,d𝑠 \\ & =𝑒^{𝐴(𝑡−𝑡_{0})}𝐱(𝑡_{0})+∫_{𝑡𝑡_{0}}^{}𝑒^{𝐴(𝑡−𝑡_{0})−𝐴(𝑠−𝑡_{0})}𝐠(𝑠)\,d𝑠 \\ & =𝑒^{𝐴(𝑡−𝑡_{0})}𝐱(𝑡_{0})+∫_{𝑡𝑡_{0}}^{}𝑒^{𝐴(𝑡−𝑠)}𝐠(𝑠)\,d𝑠\end{aligned}
+\begin{aligned}𝑒^{𝐴(𝑡−𝑡_{0})}𝐲(𝑡) & =𝑒^{𝐴(𝑡−𝑡_{0})}𝐱(𝑡_{0})+𝑒^{𝐴(𝑡−𝑡_{0})}\int_{t_{0}}^{t}𝑒^{−𝐴(𝑠−𝑡_{0})}𝐠(𝑠)\,d𝑠 \\ 𝐱(𝑡) & =𝑒^{𝐴(𝑡−𝑡_{0})}𝐱(𝑡_{0})+\int_{t_{0}}^{t}𝑒^{𝐴(𝑡−𝑡_{0})}𝑒^{−𝐴(𝑠−𝑡_{0})}𝐠(𝑠)\,d𝑠 \\ & =𝑒^{𝐴(𝑡−𝑡_{0})}𝐱(𝑡_{0})+\int_{t_{0}}^{t}𝑒^{𝐴(𝑡−𝑡_{0})−𝐴(𝑠−𝑡_{0})}𝐠(𝑠)\,d𝑠 \\ & =𝑒^{𝐴(𝑡−𝑡_{0})}𝐱(𝑡_{0})+\int_{t_{0}}^{t}𝑒^{𝐴(𝑡−𝑠)}𝐠(𝑠)\,d𝑠\end{aligned}
 
 
 $$
@@ -110,7 +110,7 @@ Fill in the blanks in the expression that gives the solution of the initial valu
 $$
 
 
-\begin{aligned}𝐱(𝑡) & =[\begin{matrix}\,\,𝑋𝑋𝑋𝑋\, \\ 3𝑒^{4(𝑡−1)}\end{matrix}]+∫_{𝑡1}[\begin{matrix}𝑒^{4𝑡} \\ \,\,𝑋𝑋\,\end{matrix}]d𝑠.\end{aligned}
+\begin{aligned}𝐱(𝑡) & =[\begin{matrix}\,\,𝑋𝑋𝑋𝑋\, \\ 3𝑒^{4(𝑡−1)}\end{matrix}]+\int_{1}^{t}[\begin{matrix}𝑒^{4𝑡} \\ \,\,𝑋𝑋\,\end{matrix}]d𝑠.\end{aligned}
 
 
 $$
@@ -140,7 +140,7 @@ Therefore, we get
 $$
 
 
-\begin{aligned}𝐱(𝑡) & =\begin{matrix}3(𝑡−1)𝑒^{4(𝑡−1)} \\ 3𝑒^{4(𝑡−1)}\end{matrix}+∫_{𝑡1}[\begin{matrix}𝑒^{4𝑡} \\ 0\end{matrix}]d𝑠.\end{aligned}
+\begin{aligned}𝐱(𝑡) & =\begin{matrix}3(𝑡−1)𝑒^{4(𝑡−1)} \\ 3𝑒^{4(𝑡−1)}\end{matrix}+\int_{1}^{t}[\begin{matrix}𝑒^{4𝑡} \\ 0\end{matrix}]d𝑠.\end{aligned}
 
 
 $$

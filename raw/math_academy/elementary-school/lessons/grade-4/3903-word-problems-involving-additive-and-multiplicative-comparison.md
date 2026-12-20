@@ -63,7 +63,7 @@ Let's start by writing down the important parts of the given information:
 
 - There were also $36$ girls at the camp, and this was $9$ more than the number of boys.
 
-So, the number of girls, $36$, is $9$ **** than the number of boys, $B.$ This can be represented by the following addition problems:
+So, the number of girls, $36$, is $9$ more than the number of boys, $B.$ This can be represented by the following addition problems:
 
 $$
 
@@ -85,7 +85,7 @@ Let's start by writing down the important parts of the given information:
 
 - The task of handing out the flyers was given to $4$ employees.
 
-So, the total number of flyers, $F$, is $4$ **** than the number of flyers given to each employee, $40.$ This can be represented by the following multiplication problems:
+So, the total number of flyers, $F$, is $4$ times the number of flyers given to each employee, $40.$ This can be represented by the following multiplication problems:
 
 $$
 
@@ -107,7 +107,7 @@ Let's start by writing down the important parts of the given information:
 
 - Eve spent $5$ times as much as Rosie.
 
-So, the amount spent by Eve, $105,$ is $5$ **** than the amount spent by Rosie, $R.$ This can be represented by the following multiplication problems:
+So, the amount spent by Eve, $105,$ is $5$ times the amount spent by Rosie, $R.$ This can be represented by the following multiplication problems:
 
 $$
 

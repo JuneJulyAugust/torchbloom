@@ -186,7 +186,7 @@ Finally, we can evaluate this integral as follows:
 $$
 
 
-\begin{aligned}\underset{𝑆}{∬}𝑓(𝑥,𝑦,𝑧)\,d𝑆 & =4\sqrt{2}\underset{𝐷}{∬}\,𝑢^{2}+2𝑣^{2}\,d𝐴 \\ & =4\sqrt{2}\underset{𝐷}{∬}\,𝑢^{2}+4\sqrt{2}\underset{𝐷}{∬}2𝑣^{2}\,d𝐴 \\ & =4\sqrt{2}\underset{𝐷}{∬}\,𝑢^{2}+8\sqrt{2}\underset{𝐷}{∬}𝑣^{2}\,d𝐴 \\ & =4\sqrt{2}∫_{10}∫_{10}𝑢^{2}\,d𝑢\,d𝑣+8\sqrt{2}∫_{10}∫_{10}𝑣^{2}\,d𝑢\,d𝑣 \\ & =4\sqrt{2}∫_{10}∫_{10}𝑢^{2}\,d𝑢\,d𝑣+8\sqrt{2}∫_{10}∫_{10}𝑢^{2}\,d𝑢\,d𝑣 \\ & =12\sqrt{2}∫_{10}∫_{10}𝑢^{2}\,d𝑢\,d𝑣 \\ & =12\sqrt{2}∫_{10}\,d𝑣∫_{10}𝑢^{2}\,d𝑢 \\ & =12\sqrt{2}⋅(1−0)⋅∫_{10}𝑢^{2}\,d𝑢 \\ & =12\sqrt{2}⋅[\frac{1}{3}𝑢^{3}]_{10} \\ & =12\sqrt{2}⋅\frac{1}{3} \\ & =4\sqrt{2}\end{aligned}
+\begin{aligned}\underset{𝑆}{∬}𝑓(𝑥,𝑦,𝑧)\,d𝑆 & =4\sqrt{2}\underset{𝐷}{∬}\,𝑢^{2}+2𝑣^{2}\,d𝐴 \\ & =4\sqrt{2}\underset{𝐷}{∬}\,𝑢^{2}+4\sqrt{2}\underset{𝐷}{∬}2𝑣^{2}\,d𝐴 \\ & =4\sqrt{2}\underset{𝐷}{∬}\,𝑢^{2}+8\sqrt{2}\underset{𝐷}{∬}𝑣^{2}\,d𝐴 \\ & =4\sqrt{2}\int_{0}^{1}\int_{0}^{1}𝑢^{2}\,d𝑢\,d𝑣+8\sqrt{2}\int_{0}^{1}\int_{0}^{1}𝑣^{2}\,d𝑢\,d𝑣 \\ & =4\sqrt{2}\int_{0}^{1}\int_{0}^{1}𝑢^{2}\,d𝑢\,d𝑣+8\sqrt{2}\int_{0}^{1}\int_{0}^{1}𝑢^{2}\,d𝑢\,d𝑣 \\ & =12\sqrt{2}\int_{0}^{1}\int_{0}^{1}𝑢^{2}\,d𝑢\,d𝑣 \\ & =12\sqrt{2}\int_{0}^{1}\,d𝑣\int_{0}^{1}𝑢^{2}\,d𝑢 \\ & =12\sqrt{2}⋅(1−0)⋅\int_{0}^{1}𝑢^{2}\,d𝑢 \\ & =12\sqrt{2}⋅[\frac{1}{3}𝑢^{3}]_{0}^{1} \\ & =12\sqrt{2}⋅\frac{1}{3} \\ & =4\sqrt{2}\end{aligned}
 
 
 $$
@@ -362,7 +362,7 @@ our surface integral can be written as
 $$
 
 
-\begin{aligned}\underset{𝑆}{∬}(𝑥−𝑦)\,d𝑆 & =\underset{𝐷}{∬}𝑓(𝐫(𝑢,𝑣))𝐫_{′𝑢}×𝐫_{′𝑣}d𝐴 \\ & =\underset{𝐷}{∬}\,2𝑣\sqrt{6}\,d𝐴 \\ & =\sqrt{6}\underset{𝐷}{∬}\,2𝑣\,d𝐴 \\ & =\sqrt{6}∫_{30}2𝑣\,d𝑣⋅∫_{30}1\,d𝑢 \\ & =\sqrt{6}⋅[𝑣^{2}]_{30}⋅[𝑢]_{30} \\ & =\sqrt{6}⋅9⋅3 \\ & =27\sqrt{6}.\end{aligned}
+\begin{aligned}\underset{𝑆}{∬}(𝑥−𝑦)\,d𝑆 & =\underset{𝐷}{∬}𝑓(𝐫(𝑢,𝑣))𝐫_{′𝑢}×𝐫_{′𝑣}d𝐴 \\ & =\underset{𝐷}{∬}\,2𝑣\sqrt{6}\,d𝐴 \\ & =\sqrt{6}\underset{𝐷}{∬}\,2𝑣\,d𝐴 \\ & =\sqrt{6}\int_{0}^{3}2𝑣\,d𝑣⋅\int_{0}^{3}1\,d𝑢 \\ & =\sqrt{6}⋅[𝑣^{2}]_{0}^{3}⋅[𝑢]_{0}^{3} \\ & =\sqrt{6}⋅9⋅3 \\ & =27\sqrt{6}.\end{aligned}
 
 
 $$

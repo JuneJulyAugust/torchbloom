@@ -14,7 +14,7 @@ Topic ID: 969
 
 ### Introduction
 
-The hyperbolic functions have inverse functions that are easy to define. The **inverse hyperbolic functions** are the following: $$
+The hyperbolic functions have inverse functions that are easy to define. The **inverse hyperbolic functions** are the following:
 
 - The **inverse hyperbolic sine**, defined as The graph of the inverse hyperbolic sine function is given below.
 
@@ -36,13 +36,11 @@ $$
 
 #### Question
 
-$$
+
 
 $\operatorname{arsinh}{2} =$
 
 #### Explanation
-
-$$
 
 The definition of $\operatorname{arsinh} x$ is
 
@@ -68,13 +66,11 @@ $$
 
 #### Question
 
-$$
+
 
 $\operatorname{arcosh}{3} =$
 
 #### Explanation
-
-$$
 
 The definition of $\operatorname{arcosh}{x}$ is
 
@@ -100,13 +96,11 @@ $$
 
 #### Question
 
-$$
+
 
 $\operatorname{artanh}\left (\dfrac{1}{2} \right) =$
 
 #### Explanation
-
-$$
 
 The definition of $\operatorname{artanh}{x}$ is
 
@@ -132,7 +126,7 @@ $$
 
 We can derive the formulas from inverse hyperbolic sine, cosine, and tangent from the definition of these base functions.
 
-For example, let's show that $$
+For example, let's show that
 
 $$
 
@@ -210,13 +204,9 @@ $$
 
 #### Question
 
-$$
-
 Using the definition of the hyperbolic sine, calculate $f^{-1}(x)$ given that $f(x) = \sinh{\left(x^2\right)}$ and $x \geq 0.$
 
 #### Explanation
-
-$$
 
 Let $y = \sinh{\left(x^2\right)}.$ Since $x \geq 0,$ we have $y \geq 0.$
 

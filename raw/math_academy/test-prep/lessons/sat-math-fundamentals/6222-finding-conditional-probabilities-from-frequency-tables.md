@@ -40,7 +40,7 @@ To determine the desired probability, we must find the fraction of participants 
 $$
 
 
-\begin{aligned}\,\,\,\,\,\,𝑃(Exercised≥60\,|\,Exercised≥40) & = \\ \frac{\# participants who exercised at least 40 and at least 60}{# participants who exercised at least 40} & = \\ \frac{\# participants who exercised at least 60}{# participants who exercised at least 40} & \end{aligned}
+\begin{aligned}\,\,\,\,\,\,𝑃(Exercised≥60\,|\,Exercised≥40) & = \\ \frac{\text{\# participants who exercised at least 40 and at least 60}}{\text{\# participants who exercised at least 40}} & = \\ \frac{\text{\# participants who exercised at least 60}}{\text{\# participants who exercised at least 40}} & \end{aligned}
 
 
 $$
@@ -90,7 +90,7 @@ To determine the desired probability, we must find the fraction of orders betwee
 $$
 
 
-\begin{aligned}\,\,\,\,\,\,\,\,\,\,\,\,\,\,\, 𝑃(50≤Value≤75\,|\,25 & ≤Value≤100) \\ & =\frac{\# orders between 25 and 100 and between 50 and 75}{# orders between 25 and 100} \\ & =\frac{\# orders between 50 and 75}{# orders between 25 and 100}\end{aligned}
+\begin{aligned}\,\,\,\,\,\,\,\,\,\,\,\,\,\,\, 𝑃(50≤Value≤75\,|\,25 & ≤Value≤100) \\ & =\frac{\text{\# orders between 25 and 100 and between 50 and 75}}{\text{\# orders between 25 and 100}} \\ & =\frac{\text{\# orders between 50 and 75}}{\text{\# orders between 25 and 100}}\end{aligned}
 
 
 $$

@@ -31,7 +31,7 @@ $$
 
 
 
-\begin{aligned}𝑥^{6} & =64 \\ \sqrt[√𝑥^{6}]{6} & =±\sqrt[√64]{6} \\ 𝑥 & =±\sqrt[√2^{6}]{6} \\ 𝑥 & =±2\end{aligned}
+\begin{aligned}𝑥^{6} & =64 \\ \sqrt[6]{𝑥^{6}} & =±\sqrt[6]{64} \\ 𝑥 & =±\sqrt[6]{2^{6}} \\ 𝑥 & =±2\end{aligned}
 
 
 
@@ -83,7 +83,7 @@ $$
 
 
 
-\begin{aligned}𝑥^{4} & =\frac{1}{81} \\ \sqrt[√𝑥^{4}]{4} & =±\sqrt[√\frac{1}{81}]{4} \\ 𝑥 & =±\sqrt[√(\frac{1}{3})^{4}]{4} \\ 𝑥 & =±\frac{1}{3}\end{aligned}
+\begin{aligned}𝑥^{4} & =\frac{1}{81} \\ \sqrt[4]{𝑥^{4}} & =±\sqrt[4]{\frac{1}{81}} \\ 𝑥 & =±\sqrt[4]{(\frac{1}{3})^{4}} \\ 𝑥 & =±\frac{1}{3}\end{aligned}
 
 
 

@@ -7,7 +7,7 @@
  *   node scripts/audit-math-academy-katex.cjs [path] [--summary] [--samples]
  *   node scripts/audit-math-academy-katex.cjs --fix
  *
- * `--fix` intentionally contains only inspected, semantics-preserving repairs.
+ * `--fix` intentionally contains only the two confirmed duplicate radical patterns.
  */
 
 const fs = require("node:fs");
@@ -86,108 +86,27 @@ function extractMath(text) {
         continue;
       }
     }
-    expressions.push({ expression: text.slice(start, end), display, line: lineNumber(text, cursor) });
+    expressions.push({ start, end, expression: text.slice(start, end), display, line: lineNumber(text, cursor) });
     cursor = end + openingLength;
   }
   return { expressions, failures };
 }
 
-function normalizeMatrices(text) {
+function repairRadicals(text) {
+  const { expressions, failures } = extractMath(text);
+  if (failures.length) return text;
   let result = "";
   let cursor = 0;
-  while (cursor < text.length) {
-    const match = text.slice(cursor).match(/^\\matrix\s*\{/);
-    if (!match) {
-      result += text[cursor];
-      cursor += 1;
-      continue;
-    }
-    const bodyStart = cursor + match[0].length;
-    let depth = 1;
-    let end = bodyStart;
-    while (end < text.length && depth) {
-      if (text[end] === "{" && !escaped(text, end)) depth += 1;
-      else if (text[end] === "}" && !escaped(text, end)) depth -= 1;
-      end += 1;
-    }
-    if (depth) {
-      result += text[cursor];
-      cursor += 1;
-      continue;
-    }
-    result += `\\begin{matrix}${text.slice(bodyStart, end - 1)}\\end{matrix}`;
+  for (const { start, end, expression } of expressions) {
+    // A copied radical can be part of the index, with the actual degree
+    // in the radicand. Both orders parse, but only one matches the source.
+    const repaired = expression
+      .replace(/\\sqrt\[√([^\]\n]+)\]\{([3-7𝑛])\}/gu, "\\sqrt[$2]{$1}")
+      .replaceAll("\\sqrt{√", "\\sqrt{");
+    result += text.slice(cursor, start) + repaired;
     cursor = end;
   }
-  return result;
-}
-
-function normalizeNestedAligned(text) {
-  let depth = 0;
-  return text.replace(/\\(begin|end)\{aligned\}/g, (match, command) => {
-    if (command === "begin") {
-      const replacement = depth > 0 ? "\\begin{matrix}" : match;
-      depth += 1;
-      return replacement;
-    }
-    depth = Math.max(0, depth - 1);
-    return depth > 0 ? "\\end{matrix}" : match;
-  });
-}
-
-function normalizeVerifiedMathAcademyText(text) {
-  // The source sometimes places a Unicode radical immediately inside LaTeX's
-  // `\\sqrt{...}`. It is a duplicate glyph, not a nested square root.
-  let result = text.replace(/\\sqrt\{√/g, "\\sqrt{");
-  // Source-side display limits use MathJax's invalid `operator_\\limits{}`
-  // shape. The equivalent KaTeX form has `\\limits` before the subscript.
-  result = result.replace(/\\(lim|int|iint)_\\limits\s*\{/g, "\\$1\\limits_{");
-  // A line-break spacing option must follow KaTeX's two-backslash row break.
-  result = result.replace(/\\{3}\[([^\]\n]*)\]/g, "\\\\[$1]");
-  result = result.replace(/(^|[^\\])\\\[(-?\d+(?:\.\d+)?(?:pt|ex|em))\]/g, "$1\\\\[$2]");
-  // KaTeX already supplies these functions; source declarations conflict.
-  result = result.replace(/\\newcommand\{\\(?:arsinh|arcosh|artanh|arsech|arcsch|arcoth|coth|cosh|sinh|tanh|sech|csch)\}\{\\mathop\{\\rm [^}]+\}\\nolimits\}\s*/g, "");
-  result = result.replace(/\\nolimits\}\s*/g, "");
-  for (const name of ["arsinh", "arcosh", "artanh", "arsech", "arcsch", "arcoth", "sech", "csch"]) {
-    result = result.replace(new RegExp(String.raw`\\${name}\b`, "g"), `\\operatorname{${name}}`);
-    result = result.replace(new RegExp(String.raw`\\newcommand\{\\operatorname\{${name}\}\}`, "g"), `\\newcommand{\\${name}}`);
-  }
-  // Blank answer placeholders and unbraced subscripts are source text rather
-  // than valid TeX operators.
-  result = result.replace(/_{2,}/g, "\\underline{\\hspace{3em}}");
-  result = result.replace(/_\\(min|max)\b/g, "_{\\$1}");
-  result = result.replace(/_\\boldsymbol(\{[^{}]+\})/g, "_{\\boldsymbol$1}");
-  result = result.replace(/\^\\sqrt\s*(\{[^{}]+\}|[A-Za-z0-9])/g, "^{\\sqrt $1}");
-  result = result.replace(/(_\{[^{}]*\})\^\{\}/g, "$1");
-  result = result.replace(/\\overset\{([^{}]+)\}\{\^\}/g, "\\hat{$1}");
-  // These source formatting commands have direct KaTeX equivalents.
-  result = result.replace(/\\enclose\{longdiv\}\{([^{}]*)\}/g, "\\overline{$1}");
-  result = result.replace(/\\enclose\{longdiv\}\{/g, "\\overline{");
-  result = result.replace(/\\raise\{[^{}]*\}\{([^{}]*)\}/g, "$1");
-  result = result.replace(/\\color\{\}/g, "");
-  result = result.replace(/\\color\{\\(green|red|blue)\}/g, "\\color{$1}");
-  result = result.replace(/\\textrm\{([^{}]*)\}/g, "\\text{$1}");
-  result = result.replace(/\\phantom\{\\text\{([^{}]*)\}\}/g, "\\phantom{\\mathrm{$1}}");
-  // Repair malformed source wrappers around annotations and embedded matrices.
-  result = result.replace(/\\overset\{\\overset\\begin\{aligned\}/g, "\\overset{\\begin{aligned}");
-  result = result.replace(/\\overset\{\\overset\{/g, "\\overset{");
-  result = result.replace(/\{\\underset\{\}\\begin\{aligned\}/g, "{\\begin{aligned}");
-  result = result.replace(/\\overset\\begin\{aligned\}/g, "\\overset{\\begin{aligned}");
-  result = result.replace(/\\frac\\begin\{aligned\}/g, "\\frac{\\begin{aligned}");
-  // The exporter occasionally inserts an empty second argument before the
-  // actual annotation: `\\overset{top}{}}{base}`.
-  result = result.replace(/\\overset\{([^{}]*)\}\{\}\}\{/g, "\\overset{$1}{");
-  result = result.replace(/\\underset\{([^{}]*)\}\{\}\}\{/g, "\\underset{$1}{");
-  result = result.replace(/\\end\{aligned\}\}\{\}\}\{/g, "\\end{aligned}}{");
-  result = result.replace(/\\end\{aligned\}\}\\begin\{aligned\}/g, "\\end{aligned}}{\\begin{aligned}");
-  result = result.replace(/\\end\{aligned\}\}\}/g, "\\end{aligned}}");
-  result = result.replace(/\\frac\{#/g, "\\frac{\\#");
-  result = result.replace(/\\text\{#/g, "\\text{\\#");
-  // Most exported matrices contain no nested braces; convert these to KaTeX's
-  // environment syntax without touching inline text around them.
-  result = normalizeMatrices(result);
-  result = normalizeNestedAligned(result);
-  result = result.replace(/2−𝑥\^\{2\}\^\{2\}/g, "(2−𝑥^{2})^{2}");
-  return result;
+  return result + text.slice(cursor);
 }
 
 const warning = console.warn;
@@ -202,7 +121,7 @@ const files = markdownFiles(target);
 for (const filePath of files) {
   let text = fs.readFileSync(filePath, "utf8");
   if (fixMode) {
-    const normalized = normalizeVerifiedMathAcademyText(text);
+    const normalized = repairRadicals(text);
     if (normalized !== text) {
       fs.writeFileSync(filePath, normalized);
       text = normalized;
@@ -213,6 +132,10 @@ for (const filePath of files) {
   expressionCount += extracted.expressions.length;
   for (const failure of extracted.failures) failures.push({ filePath, ...failure });
   for (const entry of extracted.expressions) {
+    if (!entry.expression.trim() || /\\sqrt(?:\{|\[)√/.test(entry.expression)) {
+      failures.push({ filePath, line: entry.line, kind: "export", message: "Empty math or duplicate radical glyph" });
+      continue;
+    }
     try {
       katex.renderToString(entry.expression, { displayMode: entry.display, strict: false, throwOnError: true });
     } catch (caught) {

@@ -25,7 +25,7 @@ $$
 
 
 
-\begin{aligned}\overset{𝑃𝑅}{} & =\overset{𝑃𝑄}{}+\overset{𝑄𝑅}{}\end{aligned}
+\begin{aligned}\overrightarrow{PR} & =\overrightarrow{PQ}+\overrightarrow{QR}\end{aligned}
 
 
 
@@ -55,7 +55,7 @@ $$
 
 
 
-\begin{aligned}\overset{𝑃𝑅}{} & =\overset{𝑃𝑄}{}+\overset{𝑄𝑅}{} \\ & =𝐚+(−𝐛) \\ & =𝐚−𝐛.\end{aligned}
+\begin{aligned}\overrightarrow{PR} & =\overrightarrow{PQ}+\overrightarrow{QR} \\ & =𝐚+(−𝐛) \\ & =𝐚−𝐛.\end{aligned}
 
 
 
@@ -113,7 +113,7 @@ $$
 
 
 
-\begin{aligned}\overset{𝑇𝑄}{} & =\overset{𝑇𝑆}{}+\overset{𝑆𝑄}{} \\ & =𝐝+(−𝐛) \\ & =𝐝−𝐛.\end{aligned}
+\begin{aligned}\overrightarrow{TQ} & =\overrightarrow{TS}+\overrightarrow{SQ} \\ & =𝐝+(−𝐛) \\ & =𝐝−𝐛.\end{aligned}
 
 
 
@@ -169,7 +169,7 @@ $$
 
 
 
-\begin{aligned}\overset{𝑇𝑆}{} & =\overset{𝑇𝑃}{}+\overset{𝑃𝑄}{}+\overset{𝑄𝑆}{} \\ & =−𝐛+𝐚+𝐜 \\ & =𝐚−𝐛+𝐜.\end{aligned}
+\begin{aligned}\overrightarrow{TS} & =\overrightarrow{TP}+\overrightarrow{PQ}+\overrightarrow{QS} \\ & =−𝐛+𝐚+𝐜 \\ & =𝐚−𝐛+𝐜.\end{aligned}
 
 
 

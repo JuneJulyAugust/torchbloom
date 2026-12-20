@@ -268,7 +268,7 @@ Using this result, we can show that $\displaystyle \sum\limits_{x \in S} f(x) = 
 $$
 
 
-\begin{aligned}\underset{𝑥∈𝑆}{∑}𝑓(𝑥) & =\underset{\underset{𝑥=0}{∑}}{\overset{}{∞}}𝑓(𝑥) \\ & =\underset{\underset{𝑥=0}{∑}}{\overset{}{∞}}\frac{𝜆^{𝑥}𝑒^{−𝜆}}{𝑥!} \\ & =𝑒^{−𝜆}\underset{\underset{𝑥=0}{∑}}{\overset{}{∞}}\frac{𝜆^{𝑥}}{𝑥!} \\ & =𝑒^{−𝜆}⋅𝑒^{𝜆} \\ & =𝑒^{0} \\ & =1\end{aligned}
+\begin{aligned}\underset{𝑥∈𝑆}{∑}𝑓(𝑥) & =\sum_{x=0}^{∞}𝑓(𝑥) \\ & =\sum_{x=0}^{∞}\frac{𝜆^{𝑥}𝑒^{−𝜆}}{𝑥!} \\ & =𝑒^{−𝜆}\sum_{x=0}^{∞}\frac{𝜆^{𝑥}}{𝑥!} \\ & =𝑒^{−𝜆}⋅𝑒^{𝜆} \\ & =𝑒^{0} \\ & =1\end{aligned}
 
 
 $$

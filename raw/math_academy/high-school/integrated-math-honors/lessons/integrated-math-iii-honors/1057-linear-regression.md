@@ -65,7 +65,7 @@ where
 $$
 
 
-\begin{aligned}𝑚 & =\frac{𝑆_{𝑥𝑦}}{𝑆_{𝑥𝑥}},\,𝑏=\overset{𝑦}{–}−𝑚\overset{𝑥}{}.\end{aligned}
+\begin{aligned}𝑚 & =\frac{𝑆_{𝑥𝑦}}{𝑆_{𝑥𝑥}},\,𝑏=\overline{y}−𝑚\overline{x}.\end{aligned}
 
 
 $$
@@ -91,7 +91,7 @@ Next, we substitute into the formula for $b{:}$
 $$
 
 
-\begin{aligned}𝑏 & =\overset{𝑦}{–}−𝑚\overset{𝑥}{} \\ & =3−(−\frac{13}{19})⋅4 \\ & =\frac{109}{19} \\ & ≈5.7\end{aligned}
+\begin{aligned}𝑏 & =\overline{y}−𝑚\overline{x} \\ & =3−(−\frac{13}{19})⋅4 \\ & =\frac{109}{19} \\ & ≈5.7\end{aligned}
 
 
 $$
@@ -129,7 +129,7 @@ where
 $$
 
 
-\begin{aligned}𝑚 & =\frac{𝑆_{𝑥𝑦}}{𝑆_{𝑥𝑥}},\,𝑏=\overset{𝑦}{–}−𝑚\overset{𝑥}{}.\end{aligned}
+\begin{aligned}𝑚 & =\frac{𝑆_{𝑥𝑦}}{𝑆_{𝑥𝑥}},\,𝑏=\overline{y}−𝑚\overline{x}.\end{aligned}
 
 
 $$
@@ -147,7 +147,7 @@ Next, we substitute into the formula for $b{:}$
 $$
 
 
-\begin{aligned}𝑏 & =\overset{𝑦}{–}−𝑚\overset{𝑥}{} \\ & =24−(−\frac{9}{2})⋅2 \\ & =33\end{aligned}
+\begin{aligned}𝑏 & =\overline{y}−𝑚\overline{x} \\ & =24−(−\frac{9}{2})⋅2 \\ & =33\end{aligned}
 
 
 $$

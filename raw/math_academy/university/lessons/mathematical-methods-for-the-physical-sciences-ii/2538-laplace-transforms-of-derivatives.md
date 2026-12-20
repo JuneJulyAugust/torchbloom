@@ -100,7 +100,7 @@ Writing the improper integral as a limit of proper integrals, we have
 $$
 
 
-\begin{aligned}L{𝑓^{′}(𝑡)} & =∫_{∞0}𝑒^{−𝑠𝑡}𝑓^{′}(𝑡)\,d𝑡 \\ & =\underset{𝑎→∞}{lim}∫_{𝑎0}𝑒^{−𝑠𝑡}𝑓^{′}(𝑡)\,d𝑡.\end{aligned}
+\begin{aligned}L{𝑓^{′}(𝑡)} & =\int_{0}^{\infty}𝑒^{−𝑠𝑡}𝑓^{′}(𝑡)\,d𝑡 \\ & =\underset{𝑎→∞}{lim}\int_{0}^{a}𝑒^{−𝑠𝑡}𝑓^{′}(𝑡)\,d𝑡.\end{aligned}
 
 
 $$
@@ -130,7 +130,7 @@ Using the integration-by-parts formula, we obtain
 $$
 
 
-\begin{aligned}∫_{𝑎0}𝑒^{−𝑠𝑡}𝑓^{′}(𝑡)\,d𝑡 & =𝑒^{−𝑠𝑡}𝑓(𝑡)_{𝑎0}−∫_{𝑎0}(−𝑠𝑒^{−𝑠𝑡})𝑓(𝑡)\,d𝑡 \\ & =𝑒^{−𝑠𝑎}𝑓(𝑎)−𝑓(0)+𝑠∫_{𝑎0}𝑒^{−𝑠𝑡}𝑓(𝑡)\,d𝑡.\end{aligned}
+\begin{aligned}\int_{0}^{a}𝑒^{−𝑠𝑡}𝑓^{′}(𝑡)\,d𝑡 & =𝑒^{−𝑠𝑡}𝑓(𝑡)\big|_{0}^{a}−\int_{0}^{a}(−𝑠𝑒^{−𝑠𝑡})𝑓(𝑡)\,d𝑡 \\ & =𝑒^{−𝑠𝑎}𝑓(𝑎)−𝑓(0)+𝑠\int_{0}^{a}𝑒^{−𝑠𝑡}𝑓(𝑡)\,d𝑡.\end{aligned}
 
 
 $$
@@ -140,7 +140,7 @@ Substituting this into the previous expression gives
 $$
 
 
-\begin{aligned}L{𝑓^{′}(𝑡)} & =\underset{𝑎→∞}{lim}(𝑒^{−𝑠𝑎}𝑓(𝑎)−𝑓(0)+𝑠∫_{𝑎0}𝑒^{−𝑠𝑡}𝑓(𝑡)\,d𝑡) \\ & =𝑠∫_{∞0}𝑒^{−𝑠𝑡}𝑓(𝑡)\,d𝑡−𝑓(0)+\underset{𝑎→∞}{lim}𝑒^{−𝑠𝑎}𝑓(𝑎).\end{aligned}
+\begin{aligned}L{𝑓^{′}(𝑡)} & =\underset{𝑎→∞}{lim}(𝑒^{−𝑠𝑎}𝑓(𝑎)−𝑓(0)+𝑠\int_{0}^{a}𝑒^{−𝑠𝑡}𝑓(𝑡)\,d𝑡) \\ & =𝑠\int_{0}^{\infty}𝑒^{−𝑠𝑡}𝑓(𝑡)\,d𝑡−𝑓(0)+\underset{𝑎→∞}{lim}𝑒^{−𝑠𝑎}𝑓(𝑎).\end{aligned}
 
 
 $$

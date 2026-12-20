@@ -99,7 +99,7 @@ over all partitions $P$ of $R,$ where the lower and upper sums respectively are 
 $$
 
 
-\begin{aligned}𝐿(𝑓,𝑃) & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑚}}\underset{\underset{𝑗=1}{∑}}{\overset{}{𝑛}}𝑚_{𝑖𝑗}Δ𝑥_{𝑖}Δ𝑦_{𝑗} \\ 𝑈(𝑓,𝑃) & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑚}}\underset{\underset{𝑗=1}{∑}}{\overset{}{𝑛}}𝑀_{𝑖𝑗}Δ𝑥_{𝑖}Δ𝑦_{𝑗}\end{aligned}
+\begin{aligned}𝐿(𝑓,𝑃) & =\sum_{i=1}^{m}\sum_{j=1}^{n}𝑚_{𝑖𝑗}Δ𝑥_{𝑖}Δ𝑦_{𝑗} \\ 𝑈(𝑓,𝑃) & =\sum_{i=1}^{m}\sum_{j=1}^{n}𝑀_{𝑖𝑗}Δ𝑥_{𝑖}Δ𝑦_{𝑗}\end{aligned}
 
 
 $$
@@ -177,7 +177,7 @@ over all partitions $P$ of $R,$ where the lower and upper sums respectively are 
 $$
 
 
-\begin{aligned}𝐿(𝑓,𝑃) & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑚}}\underset{\underset{𝑗=1}{∑}}{\overset{}{𝑛}}𝑚_{𝑖𝑗}Δ𝑥_{𝑖}Δ𝑦_{𝑗} \\ 𝑈(𝑓,𝑃) & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑚}}\underset{\underset{𝑗=1}{∑}}{\overset{}{𝑛}}𝑀_{𝑖𝑗}Δ𝑥_{𝑖}Δ𝑦_{𝑗}\end{aligned}
+\begin{aligned}𝐿(𝑓,𝑃) & =\sum_{i=1}^{m}\sum_{j=1}^{n}𝑚_{𝑖𝑗}Δ𝑥_{𝑖}Δ𝑦_{𝑗} \\ 𝑈(𝑓,𝑃) & =\sum_{i=1}^{m}\sum_{j=1}^{n}𝑀_{𝑖𝑗}Δ𝑥_{𝑖}Δ𝑦_{𝑗}\end{aligned}
 
 
 $$
@@ -189,7 +189,7 @@ Now, since $m_{ij}=M_{ij}=3,$ we obtain
 $$
 
 
-\begin{aligned}𝐿(𝑓,𝑃)=𝑈(𝑓,𝑃) & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑚}}\underset{\underset{𝑗=1}{∑}}{\overset{}{𝑛}}3\,Δ𝑥_{𝑖}Δ𝑦_{𝑗} \\ & =3(\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑚}}Δ𝑥_{𝑖})(\underset{\underset{𝑗=1}{∑}}{\overset{}{𝑛}}Δ𝑦_{𝑗}) \\ & =3(4−(−1))(2−1) \\ & =3⋅5⋅1 \\ & =15.\end{aligned}
+\begin{aligned}𝐿(𝑓,𝑃)=𝑈(𝑓,𝑃) & =\sum_{i=1}^{m}\sum_{j=1}^{n}3\,Δ𝑥_{𝑖}Δ𝑦_{𝑗} \\ & =3(\sum_{i=1}^{m}Δ𝑥_{𝑖})(\sum_{j=1}^{n}Δ𝑦_{𝑗}) \\ & =3(4−(−1))(2−1) \\ & =3⋅5⋅1 \\ & =15.\end{aligned}
 
 
 $$
@@ -223,7 +223,7 @@ Let $R = [0,2]\times [1,3]$ be a region in the $xy$-plane, and let $f(x,y)$ be a
 $$
 
 
-\begin{aligned}𝐿(𝑓,𝑃) & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑚}}\underset{\underset{𝑗=1}{∑}}{\overset{}{𝑛}}(𝑥_{𝑖−1}+2𝑦_{𝑗−1})\,Δ𝑥_{𝑖}Δ𝑦_{𝑗},\, \\ 𝑈(𝑓,𝑃) & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑚}}\underset{\underset{𝑗=1}{∑}}{\overset{}{𝑛}}(𝑥_{𝑖}+2𝑦_{𝑗})Δ𝑥_{𝑖}Δ𝑦_{𝑗}.\end{aligned}
+\begin{aligned}𝐿(𝑓,𝑃) & =\sum_{i=1}^{m}\sum_{j=1}^{n}(𝑥_{𝑖−1}+2𝑦_{𝑗−1})\,Δ𝑥_{𝑖}Δ𝑦_{𝑗},\, \\ 𝑈(𝑓,𝑃) & =\sum_{i=1}^{m}\sum_{j=1}^{n}(𝑥_{𝑖}+2𝑦_{𝑗})Δ𝑥_{𝑖}Δ𝑦_{𝑗}.\end{aligned}
 
 
 $$
@@ -299,7 +299,7 @@ Using the hint, we get the following:
 $$
 
 
-\begin{aligned}\frac{1}{2}\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑚}}\underset{\underset{𝑗=1}{∑}}{\overset{}{𝑛}}(𝑥_{𝑖−1}+𝑥_{𝑖})Δ𝑥_{𝑖}Δ𝑦_{𝑗} & =\frac{1}{2}(2^{2}−0^{2})(3−1)=4 \\ \underset{\underset{𝑖=1}{∑}}{\overset{}{𝑚}}\underset{\underset{𝑗=1}{∑}}{\overset{}{𝑛}}(𝑦_{𝑗−1}+𝑦_{𝑗})Δ𝑥_{𝑖}Δ𝑦_{𝑗} & =(3^{2}−1^{2})(2−0)=16\end{aligned}
+\begin{aligned}\frac{1}{2}\sum_{i=1}^{m}\sum_{j=1}^{n}(𝑥_{𝑖−1}+𝑥_{𝑖})Δ𝑥_{𝑖}Δ𝑦_{𝑗} & =\frac{1}{2}(2^{2}−0^{2})(3−1)=4 \\ \sum_{i=1}^{m}\sum_{j=1}^{n}(𝑦_{𝑗−1}+𝑦_{𝑗})Δ𝑥_{𝑖}Δ𝑦_{𝑗} & =(3^{2}−1^{2})(2−0)=16\end{aligned}
 
 
 $$

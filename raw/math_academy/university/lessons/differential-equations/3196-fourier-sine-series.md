@@ -45,7 +45,7 @@ Since $f(x)$ is odd and $\sin(nx)$ is odd for any $n \geq 1,$ then $f(x)\sin(nx)
 $$
 
 
-\begin{aligned}𝑏_{𝑛} & =\frac{1}{𝜋}∫_{𝜋−𝜋}𝑓(𝑥)sin⁡(𝑛𝑥)\,d𝑥 \\ & =\frac{1}{𝜋}⋅2∫_{𝜋0}𝑓(𝑥)sin⁡(𝑛𝑥)\,d𝑥 \\ & =\frac{2}{𝜋}∫_{𝜋0}𝑓(𝑥)sin⁡(𝑛𝑥)\,d𝑥\end{aligned}
+\begin{aligned}𝑏_{𝑛} & =\frac{1}{𝜋}\int_{-\pi}^{\pi}𝑓(𝑥)sin⁡(𝑛𝑥)\,d𝑥 \\ & =\frac{1}{𝜋}⋅2\int_{0}^{\pi}𝑓(𝑥)sin⁡(𝑛𝑥)\,d𝑥 \\ & =\frac{2}{𝜋}\int_{0}^{\pi}𝑓(𝑥)sin⁡(𝑛𝑥)\,d𝑥\end{aligned}
 
 
 $$
@@ -149,7 +149,7 @@ Thus, we obtain
 $$
 
 
-\begin{aligned}𝑏_{𝑛} & =\frac{8}{𝜋}(𝑢𝑣\,_{𝜋0}−∫_{𝜋0}𝑣𝑢^{′}\,d𝑥) \\ & =\frac{8}{𝜋}(−\frac{1}{𝑛}[𝑥cos⁡(𝑛𝑥)]_{𝜋0}+\frac{1}{𝑛}∫_{𝜋0}cos⁡(𝑛𝑥)\,d𝑥) \\ & =−\frac{8}{𝑛𝜋}((𝜋⋅cos⁡(𝑛𝜋)−0⋅cos⁡(0))−\frac{1}{𝑛}[sin⁡(𝑛𝑥)]_{𝜋0}) \\ & =−\frac{8}{𝑛𝜋}(𝜋cos⁡(𝑛𝜋)−\frac{1}{𝑛}(sin⁡(𝑛𝜋)−sin⁡(0))) \\ & =−\frac{8cos⁡(𝑛𝜋)}{𝑛}.\end{aligned}
+\begin{aligned}𝑏_{𝑛} & =\frac{8}{𝜋}(𝑢𝑣\,\big|_{0}^{\pi}−\int_{0}^{\pi}𝑣𝑢^{′}\,d𝑥) \\ & =\frac{8}{𝜋}(−\frac{1}{𝑛}[𝑥cos⁡(𝑛𝑥)]_{0}^{\pi}+\frac{1}{𝑛}\int_{0}^{\pi}cos⁡(𝑛𝑥)\,d𝑥) \\ & =−\frac{8}{𝑛𝜋}((𝜋⋅cos⁡(𝑛𝜋)−0⋅cos⁡(0))−\frac{1}{𝑛}[sin⁡(𝑛𝑥)]_{0}^{\pi}) \\ & =−\frac{8}{𝑛𝜋}(𝜋cos⁡(𝑛𝜋)−\frac{1}{𝑛}(sin⁡(𝑛𝜋)−sin⁡(0))) \\ & =−\frac{8cos⁡(𝑛𝜋)}{𝑛}.\end{aligned}
 
 
 $$

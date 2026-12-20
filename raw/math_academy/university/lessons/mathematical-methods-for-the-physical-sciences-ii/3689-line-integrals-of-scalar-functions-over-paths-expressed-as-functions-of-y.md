@@ -117,7 +117,7 @@ Therefore, we can write the integral as
 $$
 
 
-\begin{aligned}\underset{𝐶}{∫}\frac{𝑥}{𝑦}\,d𝑠 & =∫_{31}𝑓(𝐫(𝑡))\,‖𝐫^{′}(𝑡)‖\,d𝑡 \\ & =∫_{31}𝑡\sqrt{4𝑡^{2}+1}\,d𝑡.\end{aligned}
+\begin{aligned}\underset{𝐶}{∫}\frac{𝑥}{𝑦}\,d𝑠 & =\int_{1}^{3}𝑓(𝐫(𝑡))\,‖𝐫^{′}(𝑡)‖\,d𝑡 \\ & =\int_{1}^{3}𝑡\sqrt{4𝑡^{2}+1}\,d𝑡.\end{aligned}
 
 
 $$
@@ -179,7 +179,7 @@ Therefore, we can write the integral as
 $$
 
 
-\begin{aligned}\underset{𝐶}{∫}𝑦^{3}𝑒^{−𝑥}\,d𝑠 & =∫_{2\sqrt{2}1}^{}𝑓(𝐫(𝑡))\,‖𝐫^{′}(𝑡)‖\,d𝑡 \\ & =∫_{2\sqrt{2}1}^{}𝑡^{2}⋅\frac{\sqrt{𝑡^{2}+1}}{𝑡}\,d𝑡 \\ & =∫_{2\sqrt{2}1}^{}𝑡\sqrt{𝑡^{2}+1}\,d𝑡.\end{aligned}
+\begin{aligned}\underset{𝐶}{∫}𝑦^{3}𝑒^{−𝑥}\,d𝑠 & =\int_{1}^{2\sqrt{2}}𝑓(𝐫(𝑡))\,‖𝐫^{′}(𝑡)‖\,d𝑡 \\ & =\int_{1}^{2\sqrt{2}}𝑡^{2}⋅\frac{\sqrt{𝑡^{2}+1}}{𝑡}\,d𝑡 \\ & =\int_{1}^{2\sqrt{2}}𝑡\sqrt{𝑡^{2}+1}\,d𝑡.\end{aligned}
 
 
 $$
@@ -189,7 +189,7 @@ Finally, we evaluate the integral using the substitution $u = t^2 + 1,$ $\text{d
 $$
 
 
-\begin{aligned}∫_{2\sqrt{2}1}^{}𝑡\sqrt{𝑡^{2}+1}\,d𝑡 & =∫_{92}\sqrt{𝑢}⋅\frac{1}{2}\,d𝑢 \\ & =\frac{1}{2}⋅\frac{2}{3}\sqrt{𝑢^{3}}\,_{92} \\ & =\frac{1}{3}[\sqrt{9^{3}}−\sqrt{2^{3}}] \\ & =\frac{27−2\sqrt{2}}{3}\end{aligned}
+\begin{aligned}\int_{1}^{2\sqrt{2}}𝑡\sqrt{𝑡^{2}+1}\,d𝑡 & =\int_{2}^{9}\sqrt{𝑢}⋅\frac{1}{2}\,d𝑢 \\ & =\frac{1}{2}⋅\frac{2}{3}\sqrt{𝑢^{3}}\,\big|_{2}^{9} \\ & =\frac{1}{3}[\sqrt{9^{3}}−\sqrt{2^{3}}] \\ & =\frac{27−2\sqrt{2}}{3}\end{aligned}
 
 
 $$

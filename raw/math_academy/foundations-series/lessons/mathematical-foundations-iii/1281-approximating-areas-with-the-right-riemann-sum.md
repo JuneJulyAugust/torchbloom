@@ -26,7 +26,7 @@ So, we find the area of each rectangle and then add them all together.
 $$
 
 
-\begin{aligned}A & ≈\overset{\,\overset{𝑓(2)}{height}\,⋅\,\underset{base}{\underset{}{1}}\,}{}}{1st rectangle}+\overset{\,\overset{𝑓(3)}{height}\,⋅\,\underset{base}{\underset{}{1}}\,}{}}{2nd rectangle}+\overset{\,\overset{𝑓(4)}{height}\,⋅\,\underset{base}{\underset{}{1}}\,}{}}{3rd rectangle} \\ & =[2^{2}⋅1]+[3^{2}⋅1]+[4^{2}⋅1] \\ & =4+9+16 \\ & =29\end{aligned}
+\begin{aligned}A & ≈\underbrace{\,\overset{\text{height}}{𝑓(2)}\,⋅\,\underset{\text{base}}{\underset{}{1}}\,}_{\text{1st rectangle}}+\underbrace{\,\overset{\text{height}}{𝑓(3)}\,⋅\,\underset{\text{base}}{\underset{}{1}}\,}_{\text{2nd rectangle}}+\underbrace{\,\overset{\text{height}}{𝑓(4)}\,⋅\,\underset{\text{base}}{\underset{}{1}}\,}_{\text{3rd rectangle}} \\ & =[2^{2}⋅1]+[3^{2}⋅1]+[4^{2}⋅1] \\ & =4+9+16 \\ & =29\end{aligned}
 
 
 $$

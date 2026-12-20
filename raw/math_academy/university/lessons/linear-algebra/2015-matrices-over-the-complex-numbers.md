@@ -44,7 +44,7 @@ Taking the complex conjugate of each entry, we get
 $$
 
 
-\begin{aligned}\overset{𝐴}{} & =\overset{\begin{matrix}4i & 3−i & 1+i \\ 2−2i & 2−i & 1+2i \\ i & 3i & 2i\end{matrix}}{} \\ & =\begin{matrix}\overset{4i}{} & \overset{3−i}{} & \overset{1+i}{} \\ \overset{2−2i}{} & \overset{2−i}{} & \overset{1+2i}{} \\ \overset{i}{–} & \overset{3i}{} & \overset{2i}{}\end{matrix} \\ & =\begin{matrix}−4i & 3+i & 1−i \\ 2+2i & 2+i & 1−2i \\ −i & −3i & −2i\end{matrix}.\end{aligned}
+\begin{aligned}\overline{A} & =\overline{\begin{matrix}4i & 3-i & 1+i \\ 2-2i & 2-i & 1+2i \\ i & 3i & 2i\end{matrix}} \\ & =\begin{matrix}\overline{4i} & \overline{3-i} & \overline{1+i} \\ \overline{2-2i} & \overline{2-i} & \overline{1+2i} \\ \overline{i} & \overline{3i} & \overline{2i}\end{matrix} \\ & =\begin{matrix}−4i & 3+i & 1−i \\ 2+2i & 2+i & 1−2i \\ −i & −3i & −2i\end{matrix}.\end{aligned}
 
 
 $$

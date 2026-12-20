@@ -20,7 +20,7 @@ Across the row $i,$ the Laplace expansion of an $n\!\times\! n$ matrix $A$ is gi
 $$
 
 
-\begin{aligned}det(𝐴) & =\underset{\underset{𝑗=1}{∑}}{\overset{}{𝑛}}𝑎_{𝑖𝑗}𝐶_{𝑖𝑗} \\ & =𝑎_{𝑖1}𝐶_{𝑖1}+𝑎_{𝑖2}𝐶_{𝑖2}+⋯+𝑎_{𝑖𝑛}𝐶_{𝑖𝑛},\end{aligned}
+\begin{aligned}det(𝐴) & =\sum_{j=1}^{n}𝑎_{𝑖𝑗}𝐶_{𝑖𝑗} \\ & =𝑎_{𝑖1}𝐶_{𝑖1}+𝑎_{𝑖2}𝐶_{𝑖2}+⋯+𝑎_{𝑖𝑛}𝐶_{𝑖𝑛},\end{aligned}
 
 
 $$
@@ -52,7 +52,7 @@ To compute the determinant of the matrix above, it is most convenient to use a L
 $$
 
 
-\begin{aligned}det\begin{matrix}−1 & 2 & 1 & 1 \\ 0 & −1 & 1 & 1 \\ 0 & 2 & 0 & 0 \\ 0 & 1 & 0 & −3\end{matrix} & =\underset{\underset{𝑗=1}{∑}}{\overset{}{𝑛}}𝑎_{3𝑗}𝐶_{3𝑗} \\ & =0⋅𝐶_{31}+2⋅𝐶_{32}+0⋅𝐶_{33}+0⋅𝐶_{34} \\ & =2⋅(−1)^{3+2}⋅\begin{matrix}−1 & 1 & 1 \\ 0 & 1 & 1 \\ 0 & 0 & −3\end{matrix} \\ & =−2⋅\begin{matrix}−1 & 1 & 1 \\ 0 & 1 & 1 \\ 0 & 0 & −3\end{matrix}\end{aligned}
+\begin{aligned}det\begin{matrix}−1 & 2 & 1 & 1 \\ 0 & −1 & 1 & 1 \\ 0 & 2 & 0 & 0 \\ 0 & 1 & 0 & −3\end{matrix} & =\sum_{j=1}^{n}𝑎_{3𝑗}𝐶_{3𝑗} \\ & =0⋅𝐶_{31}+2⋅𝐶_{32}+0⋅𝐶_{33}+0⋅𝐶_{34} \\ & =2⋅(−1)^{3+2}⋅\begin{matrix}−1 & 1 & 1 \\ 0 & 1 & 1 \\ 0 & 0 & −3\end{matrix} \\ & =−2⋅\begin{matrix}−1 & 1 & 1 \\ 0 & 1 & 1 \\ 0 & 0 & −3\end{matrix}\end{aligned}
 
 
 $$
@@ -140,7 +140,7 @@ We can also use the Laplace expansion across any *column* to find the determinan
 $$
 
 
-\begin{aligned}det(𝐴) & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑎_{𝑖𝑗}𝐶_{𝑖𝑗} \\ & =𝑎_{1𝑗}𝐶_{1𝑗}+𝑎_{2𝑗}𝐶_{2𝑗}+⋯+𝑎_{𝑛𝑗}𝐶_{𝑛𝑗},\end{aligned}
+\begin{aligned}det(𝐴) & =\sum_{i=1}^{n}𝑎_{𝑖𝑗}𝐶_{𝑖𝑗} \\ & =𝑎_{1𝑗}𝐶_{1𝑗}+𝑎_{2𝑗}𝐶_{2𝑗}+⋯+𝑎_{𝑛𝑗}𝐶_{𝑛𝑗},\end{aligned}
 
 
 $$

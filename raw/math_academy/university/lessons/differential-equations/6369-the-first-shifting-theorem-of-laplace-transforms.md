@@ -30,7 +30,7 @@ Starting from the definition of the Laplace transform,
 $$
 
 
-\begin{aligned}L{𝑒^{𝑎𝑡}𝑓(𝑡)} & =∫_{∞0}𝑒^{−𝑠𝑡}\,𝑒^{𝑎𝑡}\,𝑓(𝑡)\,d𝑡 \\ & =∫_{∞0}𝑒^{−(𝑠−𝑎)𝑡}\,𝑓(𝑡)\,d𝑡.\end{aligned}
+\begin{aligned}L{𝑒^{𝑎𝑡}𝑓(𝑡)} & =\int_{0}^{\infty}𝑒^{−𝑠𝑡}\,𝑒^{𝑎𝑡}\,𝑓(𝑡)\,d𝑡 \\ & =\int_{0}^{\infty}𝑒^{−(𝑠−𝑎)𝑡}\,𝑓(𝑡)\,d𝑡.\end{aligned}
 
 
 $$
@@ -334,7 +334,7 @@ Starting from the definition of the Laplace transform, we have
 $$
 
 
-\begin{aligned}L{𝑒^{−7𝑡}𝑓(𝑡)} & =∫_{∞0}𝑒^{−𝑠𝑡}⋅𝑒^{−7𝑡}\,𝑓(𝑡)\,d𝑡 \\ & =∫_{∞0}𝑒^{−(𝑠+7)𝑡}\,𝑓(𝑡)\,d𝑡\end{aligned}
+\begin{aligned}L{𝑒^{−7𝑡}𝑓(𝑡)} & =\int_{0}^{\infty}𝑒^{−𝑠𝑡}⋅𝑒^{−7𝑡}\,𝑓(𝑡)\,d𝑡 \\ & =\int_{0}^{\infty}𝑒^{−(𝑠+7)𝑡}\,𝑓(𝑡)\,d𝑡\end{aligned}
 
 
 $$

@@ -139,7 +139,7 @@ Finally, we integrate this expression term by term to get
 $$
 
 
-\begin{aligned}∫_{10}\frac{2𝑥+3}{(𝑥+1)^{2}}\,d𝑥 & =∫_{10}(\frac{2}{(𝑥+1)}+\frac{1}{(𝑥+1)^{2}})\,d𝑥 \\ & =2∫_{10}\frac{1}{𝑥+1}\,d𝑥+∫_{10}\frac{1}{(𝑥+1)^{2}}\,d𝑥 \\ & =2ln⁡|𝑥+1||_{10}+(−\frac{1}{𝑥+1})_{10} \\ & =2ln⁡|𝑥+1||_{10}−\frac{1}{𝑥+1}_{10} \\ & =2[ln⁡2−ln⁡1]−[\frac{1}{2}−1] \\ & =2ln⁡2+\frac{1}{2}\end{aligned}
+\begin{aligned}\int_{0}^{1}\frac{2𝑥+3}{(𝑥+1)^{2}}\,d𝑥 & =\int_{0}^{1}(\frac{2}{(𝑥+1)}+\frac{1}{(𝑥+1)^{2}})\,d𝑥 \\ & =2\int_{0}^{1}\frac{1}{𝑥+1}\,d𝑥+\int_{0}^{1}\frac{1}{(𝑥+1)^{2}}\,d𝑥 \\ & =2ln⁡|𝑥+1||\big|_{0}^{1}+(−\frac{1}{𝑥+1})\big|_{0}^{1} \\ & =2ln⁡|𝑥+1||\big|_{0}^{1}−\frac{1}{𝑥+1}\big|_{0}^{1} \\ & =2[ln⁡2−ln⁡1]−[\frac{1}{2}−1] \\ & =2ln⁡2+\frac{1}{2}\end{aligned}
 
 
 $$
@@ -297,7 +297,7 @@ Finally, we integrate this expression term by term to get
 $$
 
 
-\begin{aligned}∫_{10}\frac{𝑥}{𝑥^{2}+2𝑥+1}\,d𝑥 & =∫_{10}(\frac{1}{𝑥+1}−\frac{1}{(𝑥+1)^{2}})d𝑥 \\ & =∫_{10}\frac{1}{𝑥+1}\,d𝑥−∫_{10}\frac{1}{(𝑥+1)^{2}}\,d𝑥 \\ & =ln⁡|𝑥+1|_{10}+\frac{1}{𝑥+1}_{10} \\ & =(ln⁡|1+1|−ln⁡|0+1|)+(\frac{1}{1+1}−\frac{1}{0+1}) \\ & =(ln⁡2−ln⁡1)+(\frac{1}{2}−1) \\ & =ln⁡2−\frac{1}{2}.\end{aligned}
+\begin{aligned}\int_{0}^{1}\frac{𝑥}{𝑥^{2}+2𝑥+1}\,d𝑥 & =\int_{0}^{1}(\frac{1}{𝑥+1}−\frac{1}{(𝑥+1)^{2}})d𝑥 \\ & =\int_{0}^{1}\frac{1}{𝑥+1}\,d𝑥−\int_{0}^{1}\frac{1}{(𝑥+1)^{2}}\,d𝑥 \\ & =ln⁡|𝑥+1|\big|_{0}^{1}+\frac{1}{𝑥+1}\big|_{0}^{1} \\ & =(ln⁡|1+1|−ln⁡|0+1|)+(\frac{1}{1+1}−\frac{1}{0+1}) \\ & =(ln⁡2−ln⁡1)+(\frac{1}{2}−1) \\ & =ln⁡2−\frac{1}{2}.\end{aligned}
 
 
 $$

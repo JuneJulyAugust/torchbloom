@@ -105,7 +105,7 @@ Therefore, the curve has the following equation:
 $$
 
 
-\begin{aligned}7𝑦_{21}+2𝑦_{22} & =14 \\ \frac{𝑦_{21}}{(\sqrt{2})^{2}}+\frac{𝑦_{22}}{(\sqrt{7})^{2}} & =1\end{aligned}
+\begin{aligned}7y_{1}^{2}+2y_{2}^{2} & =14 \\ \frac{y_{1}^{2}}{(\sqrt{2})^{2}}+\frac{y_{2}^{2}}{(\sqrt{7})^{2}} & =1\end{aligned}
 
 
 $$
@@ -175,7 +175,7 @@ In the new variables, the curve has the following equation:
 $$
 
 
-\begin{aligned}7𝑦_{21}−10𝑦_{22} & =70 \\ \frac{𝑦_{21}}{10}−\frac{𝑦_{22}}{7} & =1 \\ \frac{𝑦_{21}}{(\sqrt{10})^{2}}−\frac{𝑦_{22}}{(\sqrt{7})^{2}} & =1\end{aligned}
+\begin{aligned}7y_{1}^{2}−10y_{2}^{2} & =70 \\ \frac{y_{1}^{2}}{10}−\frac{y_{2}^{2}}{7} & =1 \\ \frac{y_{1}^{2}}{(\sqrt{10})^{2}}−\frac{y_{2}^{2}}{(\sqrt{7})^{2}} & =1\end{aligned}
 
 
 $$

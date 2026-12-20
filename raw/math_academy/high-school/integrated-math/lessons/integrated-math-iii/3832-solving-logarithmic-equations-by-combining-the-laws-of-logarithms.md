@@ -75,7 +75,7 @@ Now, we solve this equation for $x$ using the usual methods.
 $$
 
 
-\begin{aligned}𝑥^{3} & =1 \\ \sqrt[√𝑥^{3}]{3} & =\sqrt[√1]{3} \\ 𝑥 & =1\end{aligned}
+\begin{aligned}𝑥^{3} & =1 \\ \sqrt[3]{𝑥^{3}} & =\sqrt[3]{1} \\ 𝑥 & =1\end{aligned}
 
 
 $$
@@ -139,7 +139,7 @@ Now, we solve this rational equation for $x$ using the usual methods.
 $$
 
 
-\begin{aligned}\frac{4}{𝑥^{3}} & =2 \\ 𝑥^{3}⋅\frac{4}{𝑥^{3}} & =𝑥^{3}⋅2 \\ 𝑥^{3}⋅\frac{4}{𝑥^{3}} & =2𝑥^{3} \\ 2𝑥^{3} & =4 \\ 𝑥^{3} & =2 \\ 𝑥 & =\sqrt[√2]{3}\end{aligned}
+\begin{aligned}\frac{4}{𝑥^{3}} & =2 \\ 𝑥^{3}⋅\frac{4}{𝑥^{3}} & =𝑥^{3}⋅2 \\ 𝑥^{3}⋅\frac{4}{𝑥^{3}} & =2𝑥^{3} \\ 2𝑥^{3} & =4 \\ 𝑥^{3} & =2 \\ 𝑥 & =\sqrt[3]{2}\end{aligned}
 
 
 $$
@@ -151,7 +151,7 @@ Substituting $x=\sqrt[3]{2}$ back into the original equation, we get
 $$
 
 
-\begin{aligned}log_{2}⁡(4(\sqrt[√2]{3}))−2log_{2}⁡((\sqrt[√2]{3})^{2}) & \overset{=}{?}1 \\ log_{2}⁡(4(\sqrt[√2]{3}))−log_{2}⁡((\sqrt[√2]{3})^{2})^{2} & \overset{=}{?}1 \\ log_{2}⁡(4(\sqrt[√2]{3}))−log_{2}⁡((\sqrt[√2]{3})^{4}) & \overset{=}{?}1 \\ log_{2}⁡(4(\sqrt[√2]{3}))−log_{2}⁡(2(\sqrt[√2]{3})) & \overset{=}{?}1 \\ log_{2}⁡(\frac{4\sqrt[√2]{3}}{2\sqrt[√2]{3}}) & \overset{=}{?}1 \\ log_{2}⁡\frac{4\sqrt[√2]{3}}{2\sqrt[√2]{3}} & \overset{=}{?}1 \\ log_{2}⁡(\frac{4}{2}) & \overset{=}{?}1 \\ log_{2}⁡(2) & \overset{=}{?}1 \\ 1 & =1.\,✓\end{aligned}
+\begin{aligned}log_{2}⁡(4(\sqrt[3]{2}))−2log_{2}⁡((\sqrt[3]{2})^{2}) & \overset{=}{?}1 \\ log_{2}⁡(4(\sqrt[3]{2}))−log_{2}⁡((\sqrt[3]{2})^{2})^{2} & \overset{=}{?}1 \\ log_{2}⁡(4(\sqrt[3]{2}))−log_{2}⁡((\sqrt[3]{2})^{4}) & \overset{=}{?}1 \\ log_{2}⁡(4(\sqrt[3]{2}))−log_{2}⁡(2(\sqrt[3]{2})) & \overset{=}{?}1 \\ log_{2}⁡(\frac{4\sqrt[3]{2}}{2\sqrt[3]{2}}) & \overset{=}{?}1 \\ log_{2}⁡\frac{4\sqrt[3]{2}}{2\sqrt[3]{2}} & \overset{=}{?}1 \\ log_{2}⁡(\frac{4}{2}) & \overset{=}{?}1 \\ log_{2}⁡(2) & \overset{=}{?}1 \\ 1 & =1.\,✓\end{aligned}
 
 
 $$

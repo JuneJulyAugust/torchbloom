@@ -286,7 +286,7 @@ Finally, we determine $y(x)$ by substituting the solution into $z=y^3.$ This res
 $$
 
 
-\begin{aligned}𝑦^{3} & =𝑧 \\ 𝑦^{3} & =−3𝑥^{2}+𝐶𝑥^{3} \\ 𝑦 & =\sqrt[√−3𝑥^{2}+𝐶𝑥^{3}]{3}\,.\end{aligned}
+\begin{aligned}𝑦^{3} & =𝑧 \\ 𝑦^{3} & =−3𝑥^{2}+𝐶𝑥^{3} \\ 𝑦 & =\sqrt[3]{−3𝑥^{2}+𝐶𝑥^{3}}\,.\end{aligned}
 
 
 $$

@@ -241,7 +241,7 @@ Therefore, we can calculate the second theoretical moment as follows:
 $$
 
 
-\begin{aligned}E[𝑋_{2𝑖}] & =Var[𝑋_{𝑖}]+(E[𝑋_{𝑖}])^{2} \\ & =𝜃(1−𝜃)+𝜃^{2} \\ & =𝜃−𝜃^{2}+𝜃^{2} \\ & =𝜃\end{aligned}
+\begin{aligned}E[X_{i}^{2}] & =Var[𝑋_{𝑖}]+(E[𝑋_{𝑖}])^{2} \\ & =𝜃(1−𝜃)+𝜃^{2} \\ & =𝜃−𝜃^{2}+𝜃^{2} \\ & =𝜃\end{aligned}
 
 
 $$
@@ -331,7 +331,7 @@ Therefore, we can calculate the second theoretical moment as follows:
 $$
 
 
-\begin{aligned}E[𝑋_{2𝑖}] & =Var[𝑋_{𝑖}]+(E[𝑋_{𝑖}])^{2} \\ & =𝜃+𝜃^{2}\end{aligned}
+\begin{aligned}E[X_{i}^{2}] & =Var[𝑋_{𝑖}]+(E[𝑋_{𝑖}])^{2} \\ & =𝜃+𝜃^{2}\end{aligned}
 
 
 $$
@@ -351,7 +351,7 @@ Then, we solve for $\widehat{\theta}_{MM}{:}$
 $$
 
 
-\begin{aligned}\overset{𝜃}{ˆ}_{2𝑀𝑀}+\overset{𝜃}{ˆ}_{𝑀𝑀} & =30 \\ \overset{𝜃}{ˆ}_{2𝑀𝑀}+\overset{𝜃}{ˆ}_{𝑀𝑀}−30 & =0 \\ (\overset{𝜃}{ˆ}_{𝑀𝑀}+6)(\overset{𝜃}{ˆ}_{𝑀𝑀}−5) & =0\end{aligned}
+\begin{aligned}\hat{\theta}_{\mathrm{MM}}^2+\hat{𝜃}_{𝑀𝑀} & =30 \\ \hat{\theta}_{\mathrm{MM}}^2+\hat{𝜃}_{𝑀𝑀}−30 & =0 \\ (\hat{𝜃}_{𝑀𝑀}+6)(\hat{𝜃}_{𝑀𝑀}−5) & =0\end{aligned}
 
 
 $$
@@ -451,7 +451,7 @@ Therefore, we can calculate the second theoretical moment as follows:
 $$
 
 
-\begin{aligned}E[𝑋_{2𝑖}] & =Var[𝑋_{𝑖}]+(E[𝑋_{𝑖}])^{2} \\ & =\frac{1−𝜃}{𝜃^{2}}+\frac{1}{𝜃^{2}} \\ & =\frac{2−𝜃}{𝜃^{2}}\end{aligned}
+\begin{aligned}E[X_{i}^{2}] & =Var[𝑋_{𝑖}]+(E[𝑋_{𝑖}])^{2} \\ & =\frac{1−𝜃}{𝜃^{2}}+\frac{1}{𝜃^{2}} \\ & =\frac{2−𝜃}{𝜃^{2}}\end{aligned}
 
 
 $$
@@ -471,7 +471,7 @@ Then, we solve for $\widehat{\theta}_{MM}{:}$
 $$
 
 
-\begin{aligned}\frac{2−\overset{𝜃}{ˆ}_{𝑀𝑀}}{\overset{𝜃}{ˆ}_{2𝑀𝑀}} & =2 \\ 2−\overset{𝜃}{ˆ}_{𝑀𝑀} & =2\overset{𝜃}{ˆ}_{2𝑀𝑀} \\ 2\overset{𝜃}{ˆ}_{2𝑀𝑀}+\overset{𝜃}{ˆ}_{𝑀𝑀}−2 & =0 \\ \overset{𝜃}{ˆ}_{𝑀𝑀} & =\frac{−1±\sqrt{1^{2}−4(2)(−2)}}{2⋅2}\end{aligned}
+\begin{aligned}\frac{2−\hat{𝜃}_{𝑀𝑀}}{\hat{\theta}_{\mathrm{MM}}^2} & =2 \\ 2−\hat{𝜃}_{𝑀𝑀} & =2\hat{\theta}_{\mathrm{MM}}^2 \\ 2\hat{\theta}_{\mathrm{MM}}^2+\hat{𝜃}_{𝑀𝑀}−2 & =0 \\ \hat{𝜃}_{𝑀𝑀} & =\frac{−1±\sqrt{1^{2}−4(2)(−2)}}{2⋅2}\end{aligned}
 
 
 $$
@@ -615,7 +615,7 @@ We can show this is true using the properties of expectation:
 $$
 
 
-\begin{aligned}E[𝑀_{𝑘}] & =E[\frac{1}{𝑛}\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑋_{𝑘𝑖}] \\ & =\frac{1}{𝑛}⋅E[\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑋_{𝑘𝑖}] \\ & =\frac{1}{𝑛}⋅(E[𝑋_{𝑘1}]+𝐸[𝑋_{𝑘2}]+⋯+𝐸[𝑋_{𝑘𝑛}]) \\ & =\frac{1}{𝑛}⋅\underset{𝑛 times}{\underset{}{(𝜇_{𝑘}+𝜇_{𝑘}+⋯+𝜇_{𝑘})}} \\ & =\frac{1}{𝑛}⋅𝑛𝜇_{𝑘} \\ & =𝜇_{𝑘}\end{aligned}
+\begin{aligned}E[𝑀_{𝑘}] & =E[\frac{1}{𝑛}\sum_{i=1}^{n}𝑋_{𝑘𝑖}] \\ & =\frac{1}{𝑛}⋅E[\sum_{i=1}^{n}𝑋_{𝑘𝑖}] \\ & =\frac{1}{𝑛}⋅(E[𝑋_{𝑘1}]+𝐸[𝑋_{𝑘2}]+⋯+𝐸[𝑋_{𝑘𝑛}]) \\ & =\frac{1}{𝑛}⋅\underset{𝑛 times}{\underset{}{(𝜇_{𝑘}+𝜇_{𝑘}+⋯+𝜇_{𝑘})}} \\ & =\frac{1}{𝑛}⋅𝑛𝜇_{𝑘} \\ & =𝜇_{𝑘}\end{aligned}
 
 
 $$

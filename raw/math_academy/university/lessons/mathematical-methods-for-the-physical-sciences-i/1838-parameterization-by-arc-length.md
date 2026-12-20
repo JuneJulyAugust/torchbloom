@@ -27,7 +27,7 @@ For any $t >0,$ the arc length $s$ of $C$ from $\mathbf r(0)$ to $\mathbf r(t)$ 
 $$
 
 
-\begin{aligned}𝑠 & =∫_{𝑡0}‖𝐫^{′}(𝑢)‖\,d𝑢 \\ & =∫_{𝑡0}‖⟨2cos⁡𝑢,\,−2sin⁡𝑢,\,\sqrt{5}⟩‖\,d𝑢 \\ & =∫_{𝑡0}\sqrt{(2cos⁡𝑢)^{2}+(−2sin⁡𝑢)^{2}+(\sqrt{5})^{2}}\,d𝑢 \\ & =∫_{𝑡0}\sqrt{4(cos^{2}⁡𝑢+sin^{2}⁡𝑢)+5}\,d𝑢 \\ & =∫_{𝑡0}\sqrt{9}\,d𝑢 \\ & =3𝑢_{𝑡0} \\ & =3𝑡.\end{aligned}
+\begin{aligned}𝑠 & =\int_{0}^{t}‖𝐫^{′}(𝑢)‖\,d𝑢 \\ & =\int_{0}^{t}‖⟨2cos⁡𝑢,\,−2sin⁡𝑢,\,\sqrt{5}⟩‖\,d𝑢 \\ & =\int_{0}^{t}\sqrt{(2cos⁡𝑢)^{2}+(−2sin⁡𝑢)^{2}+(\sqrt{5})^{2}}\,d𝑢 \\ & =\int_{0}^{t}\sqrt{4(cos^{2}⁡𝑢+sin^{2}⁡𝑢)+5}\,d𝑢 \\ & =\int_{0}^{t}\sqrt{9}\,d𝑢 \\ & =3𝑢\big|_{0}^{t} \\ & =3𝑡.\end{aligned}
 
 
 $$
@@ -157,7 +157,7 @@ Next, we calculate the arc length of the curve from $0$ to $t\mathbin{:}$
 $$
 
 
-\begin{aligned}𝑠 & =∫_{𝑡0}‖𝐫^{′}(𝑢)‖\,d𝑢 \\ & =∫_{𝑡0}2𝑢\,d𝑢 \\ & =𝑢^{2}_{𝑡0} \\ & =𝑡^{2}−0 \\ & =𝑡^{2}\end{aligned}
+\begin{aligned}𝑠 & =\int_{0}^{t}‖𝐫^{′}(𝑢)‖\,d𝑢 \\ & =\int_{0}^{t}2𝑢\,d𝑢 \\ & =𝑢^{2}\big|_{0}^{t} \\ & =𝑡^{2}−0 \\ & =𝑡^{2}\end{aligned}
 
 
 $$

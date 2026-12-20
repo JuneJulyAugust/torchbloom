@@ -29,7 +29,7 @@ we can cube both sides and get
 $$
 
 
-\begin{aligned}(\sqrt[√𝑥−2]{3})^{3} & ≤4^{3} \\ 𝑥−2 & ≤64 \\ 𝑥 & ≤66.\end{aligned}
+\begin{aligned}(\sqrt[3]{𝑥−2})^{3} & ≤4^{3} \\ 𝑥−2 & ≤64 \\ 𝑥 & ≤66.\end{aligned}
 
 
 $$
@@ -69,7 +69,7 @@ Isolating the cubic term, we find
 $$
 
 
-\begin{aligned}\sqrt[√𝑥+3]{3}+1 & ≥0 \\ \sqrt[√𝑥+3]{3} & ≥−1.\end{aligned}
+\begin{aligned}\sqrt[3]{𝑥+3}+1 & ≥0 \\ \sqrt[3]{𝑥+3} & ≥−1.\end{aligned}
 
 
 $$
@@ -79,7 +79,7 @@ Then, we cube both sides and get
 $$
 
 
-\begin{aligned}(\sqrt[√𝑥+3]{3})^{3} & ≥(−1)^{3} \\ 𝑥+3 & ≥−1 \\ 𝑥 & ≥−4.\end{aligned}
+\begin{aligned}(\sqrt[3]{𝑥+3})^{3} & ≥(−1)^{3} \\ 𝑥+3 & ≥−1 \\ 𝑥 & ≥−4.\end{aligned}
 
 
 $$

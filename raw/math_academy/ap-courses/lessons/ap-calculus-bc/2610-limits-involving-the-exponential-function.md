@@ -105,7 +105,7 @@ Now, we rewrite the given limit using the algebra of limits, as follows:
 $$
 
 
-\begin{aligned}\underset{𝑛→∞}{lim}(1+\frac{1}{𝑛})^{𝑛𝑥/3} & =\underset{𝑛→∞}{lim}[(1+\frac{1}{𝑛})^{𝑛}]^{𝑥/3} \\ & =[\underset{𝑛→∞}{lim}(1+\frac{1}{𝑛})^{𝑛}]^{𝑥/3} \\ & =𝑒^{𝑥/3} \\ & =\sqrt[√𝑒^{𝑥}]{3}\end{aligned}
+\begin{aligned}\underset{𝑛→∞}{lim}(1+\frac{1}{𝑛})^{𝑛𝑥/3} & =\underset{𝑛→∞}{lim}[(1+\frac{1}{𝑛})^{𝑛}]^{𝑥/3} \\ & =[\underset{𝑛→∞}{lim}(1+\frac{1}{𝑛})^{𝑛}]^{𝑥/3} \\ & =𝑒^{𝑥/3} \\ & =\sqrt[3]{𝑒^{𝑥}}\end{aligned}
 
 
 $$

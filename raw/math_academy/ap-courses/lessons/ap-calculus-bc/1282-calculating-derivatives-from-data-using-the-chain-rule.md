@@ -145,7 +145,7 @@ Using the chain rule, we get
 $$
 
 
-\begin{aligned}𝑔^{′}(𝑥) & =\frac{d}{d𝑥}(\sqrt[√𝑓(𝑥)]{3}) \\ & =\frac{d}{d𝑥}(𝑓(𝑥))^{1/3} \\ & =\frac{1}{3}(𝑓(𝑥))^{−2/3}⋅𝑓^{′}(𝑥) \\ & =\frac{1}{3(\sqrt[√𝑓(𝑥)]{3})^{2}}⋅𝑓^{′}(𝑥).\end{aligned}
+\begin{aligned}𝑔^{′}(𝑥) & =\frac{d}{d𝑥}(\sqrt[3]{𝑓(𝑥)}) \\ & =\frac{d}{d𝑥}(𝑓(𝑥))^{1/3} \\ & =\frac{1}{3}(𝑓(𝑥))^{−2/3}⋅𝑓^{′}(𝑥) \\ & =\frac{1}{3(\sqrt[3]{𝑓(𝑥)})^{2}}⋅𝑓^{′}(𝑥).\end{aligned}
 
 
 $$
@@ -155,7 +155,7 @@ Evaluating at $x = -1$ and using the values given in the table, we have
 $$
 
 
-\begin{aligned}𝑔^{′}(−1) & =\frac{1}{3(\sqrt[√𝑓(−1)]{3})^{2}}⋅𝑓^{′}(−1) \\ & =\frac{1}{3(\sqrt[√8]{3})^{2}}⋅(−2) \\ & =\frac{1}{3⋅4}⋅(−2) \\ & =−\frac{1}{6}\end{aligned}
+\begin{aligned}𝑔^{′}(−1) & =\frac{1}{3(\sqrt[3]{𝑓(−1)})^{2}}⋅𝑓^{′}(−1) \\ & =\frac{1}{3(\sqrt[3]{8})^{2}}⋅(−2) \\ & =\frac{1}{3⋅4}⋅(−2) \\ & =−\frac{1}{6}\end{aligned}
 
 
 $$

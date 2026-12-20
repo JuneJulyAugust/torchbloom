@@ -131,7 +131,7 @@ The coefficients of the line that best fits the data can be found as the least-s
 $$
 
 
-\begin{aligned}\overset{\begin{matrix}1 & −6 \\ 1 & −3 \\ 1 & −1 \\ 1 & 0 \\ 1 & 4\end{matrix}}{𝑋}\overset{[\begin{matrix}𝛽_{0} \\ 𝛽_{1}\end{matrix}]}{}}{𝜷} & =\overset{\begin{matrix}−7 \\ −4 \\ 2 \\ 8 \\ 10\end{matrix}}{𝐲},\end{aligned}
+\begin{aligned}\overset{\begin{matrix}1 & −6 \\ 1 & −3 \\ 1 & −1 \\ 1 & 0 \\ 1 & 4\end{matrix}}{𝑋}\overset{[\begin{matrix}𝛽_{0} \\ 𝛽_{1}\end{matrix}]}{𝜷} & =\overset{\begin{matrix}−7 \\ −4 \\ 2 \\ 8 \\ 10\end{matrix}}{𝐲},\end{aligned}
 
 
 $$
@@ -163,7 +163,7 @@ The coefficients of the line that best fits the data can be found as the least-s
 $$
 
 
-\begin{aligned}\overset{\begin{matrix}1 & −3 \\ 1 & −1 \\ 1 & 0 \\ 1 & 4\end{matrix}}{𝑋}\overset{[\begin{matrix}𝛽_{0} \\ 𝛽_{1}\end{matrix}]}{}}{𝜷} & =\overset{\begin{matrix}10 \\ 8 \\ 6 \\ 3\end{matrix}}{𝐲},\end{aligned}
+\begin{aligned}\overset{\begin{matrix}1 & −3 \\ 1 & −1 \\ 1 & 0 \\ 1 & 4\end{matrix}}{𝑋}\overset{[\begin{matrix}𝛽_{0} \\ 𝛽_{1}\end{matrix}]}{𝜷} & =\overset{\begin{matrix}10 \\ 8 \\ 6 \\ 3\end{matrix}}{𝐲},\end{aligned}
 
 
 $$
@@ -229,7 +229,7 @@ The coefficients of the line that best fits the data can be found as the least-s
 $$
 
 
-\begin{aligned}\overset{\begin{matrix}1 & 1 \\ 1 & 2 \\ 1 & 4 \\ 1 & 5\end{matrix}}{𝑋}\overset{[\begin{matrix}𝛽_{0} \\ 𝛽_{1}\end{matrix}]}{}}{𝜷} & =\overset{\begin{matrix}0.8 \\ 1.8 \\ 3.2 \\ 4.2\end{matrix}}{𝐲},\end{aligned}
+\begin{aligned}\overset{\begin{matrix}1 & 1 \\ 1 & 2 \\ 1 & 4 \\ 1 & 5\end{matrix}}{𝑋}\overset{[\begin{matrix}𝛽_{0} \\ 𝛽_{1}\end{matrix}]}{𝜷} & =\overset{\begin{matrix}0.8 \\ 1.8 \\ 3.2 \\ 4.2\end{matrix}}{𝐲},\end{aligned}
 
 
 $$
@@ -289,7 +289,7 @@ Given a dataset of paired numerical observations $(x,y)$ and the corresponding l
 $$
 
 
-\begin{aligned}Residual & =Actual−Estimated \\ & =𝑦−𝑓(𝑥) \\ & =𝑦−\overset{𝑦}{ˆ}.\end{aligned}
+\begin{aligned}Residual & =Actual−Estimated \\ & =𝑦−𝑓(𝑥) \\ & =𝑦−\hat{y}.\end{aligned}
 
 
 $$

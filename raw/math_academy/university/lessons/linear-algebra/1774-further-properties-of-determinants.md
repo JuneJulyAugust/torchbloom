@@ -120,7 +120,7 @@ For instance, it's easy to check that
 $$
 
 
-\begin{aligned}\overset{det[\begin{matrix}1 & 2 \\ 3 & 4\end{matrix}]}{}}{−2} & =det[\begin{matrix}1 & 2 \\ 0+3 & 4+0\end{matrix}] \\ & =\underset{4}{\underset{}{det[\begin{matrix}1 & 2 \\ 0 & 4\end{matrix}]}}+\underset{−6}{\underset{}{det[\begin{matrix}1 & 2 \\ 3 & 0\end{matrix}]}}.\end{aligned}
+\begin{aligned}\overset{det[\begin{matrix}1 & 2 \\ 3 & 4\end{matrix}]}{−2} & =det[\begin{matrix}1 & 2 \\ 0+3 & 4+0\end{matrix}] \\ & =\underset{4}{\underset{}{det[\begin{matrix}1 & 2 \\ 0 & 4\end{matrix}]}}+\underset{−6}{\underset{}{det[\begin{matrix}1 & 2 \\ 3 & 0\end{matrix}]}}.\end{aligned}
 
 
 $$
@@ -140,7 +140,7 @@ For example, we have that
 $$
 
 
-\begin{aligned}\overset{det[\begin{matrix}1 & 2 \\ 3 & 4\end{matrix}]}{}}{−2} & =det[\begin{matrix}1+0 & 2 \\ 0+3 & 4\end{matrix}] \\ & =\underset{4}{\underset{}{det[\begin{matrix}1 & 2 \\ 0 & 4\end{matrix}]}}+\underset{−6}{\underset{}{det[\begin{matrix}0 & 2 \\ 3 & 4\end{matrix}]}}.\end{aligned}
+\begin{aligned}\overset{det[\begin{matrix}1 & 2 \\ 3 & 4\end{matrix}]}{−2} & =det[\begin{matrix}1+0 & 2 \\ 0+3 & 4\end{matrix}] \\ & =\underset{4}{\underset{}{det[\begin{matrix}1 & 2 \\ 0 & 4\end{matrix}]}}+\underset{−6}{\underset{}{det[\begin{matrix}0 & 2 \\ 3 & 4\end{matrix}]}}.\end{aligned}
 
 
 $$

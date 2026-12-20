@@ -21,7 +21,7 @@ We start by considering an arbitrary point $R(x,y,z)$ that lies on the plane. Th
 $$
 
 
-\begin{aligned}\overset{𝑃𝑅}{} & =𝐫−𝐩 \\ & =𝐫−⟨1,1,2⟩\end{aligned}
+\begin{aligned}\overrightarrow{PR} & =𝐫−𝐩 \\ & =𝐫−⟨1,1,2⟩\end{aligned}
 
 
 $$

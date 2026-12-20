@@ -113,7 +113,7 @@ Therefore, the distribution of the sample mean $\overline{X}$ is
 $$
 
 
-\begin{aligned}\overset{𝑋}{} & ∼𝑁\,(8,\frac{14^{2}}{28}) \\ & ∼𝑁(8,7).\end{aligned}
+\begin{aligned}\overline{X} & ∼𝑁\,(8,\frac{14^{2}}{28}) \\ & ∼𝑁(8,7).\end{aligned}
 
 
 $$
@@ -153,7 +153,7 @@ Therefore, the distribution of the sample mean $\overline{X}$ is
 $$
 
 
-\begin{aligned}\overset{𝑋}{} & ∼𝑁\,(−4,\frac{20^{2}}{100}) \\ & ∼𝑁(−4,4).\end{aligned}
+\begin{aligned}\overline{X} & ∼𝑁\,(−4,\frac{20^{2}}{100}) \\ & ∼𝑁(−4,4).\end{aligned}
 
 
 $$
@@ -165,7 +165,7 @@ First, we transform $X$ into a standard normal random variable $Z$ by $z$-scorin
 $$
 
 
-\begin{aligned}𝑃(−4.3<\overset{𝑋}{}<−3.9) & =𝑃(\frac{−4.3−(−4)}{\sqrt{4}}<𝑍<\frac{−3.9−(−4)}{\sqrt{4}}) \\ & =𝑃(−0.15<𝑍<0.05) \\ & =Φ(0.05)−Φ(−0.15)\end{aligned}
+\begin{aligned}𝑃(−4.3<\overline{X}<−3.9) & =𝑃(\frac{−4.3−(−4)}{\sqrt{4}}<𝑍<\frac{−3.9−(−4)}{\sqrt{4}}) \\ & =𝑃(−0.15<𝑍<0.05) \\ & =Φ(0.05)−Φ(−0.15)\end{aligned}
 
 
 $$
@@ -225,7 +225,7 @@ We're told that the population mean $\mu=75,$ the population standard deviation 
 $$
 
 
-\begin{aligned}\overset{𝑋}{} & ∼𝑁\,(75,\frac{10^{2}}{10}) \\ & ∼𝑁(75,10).\end{aligned}
+\begin{aligned}\overline{X} & ∼𝑁\,(75,\frac{10^{2}}{10}) \\ & ∼𝑁(75,10).\end{aligned}
 
 
 $$
@@ -237,7 +237,7 @@ First, we transform $X$ into a standard normal random variable $Z$ by $z$-scorin
 $$
 
 
-\begin{aligned}𝑃(\overset{𝑋}{}<70) & =𝑃(𝑍<\frac{70−75}{\sqrt{10}}) \\ & ≈𝑃(𝑍<−1.58) \\ & =Φ(−1.58)\end{aligned}
+\begin{aligned}𝑃(\overline{X}<70) & =𝑃(𝑍<\frac{70−75}{\sqrt{10}}) \\ & ≈𝑃(𝑍<−1.58) \\ & =Φ(−1.58)\end{aligned}
 
 
 $$
@@ -257,7 +257,7 @@ Therefore,
 $$
 
 
-\begin{aligned}𝑃(\overset{𝑋}{}<70) & =Φ(−1.58) \\ & =0.0571.\end{aligned}
+\begin{aligned}𝑃(\overline{X}<70) & =Φ(−1.58) \\ & =0.0571.\end{aligned}
 
 
 $$

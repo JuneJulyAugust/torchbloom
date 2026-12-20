@@ -127,7 +127,7 @@ $$
 
 
 
-\begin{aligned}(\overset{𝑥_{3}}{}⇒𝑥_{2})∧(𝑥_{1}⇒𝑥_{2}) & ≡(\overset{𝑥_{3}}{}}{}∨𝑥_{2})∧(𝑥_{1}⇒𝑥_{2}) \\ & ≡(\overset{𝑥_{3}}{}}{}∨𝑥_{2})∧(\overset{𝑥_{1}}{}∨𝑥_{2})\end{aligned}
+\begin{aligned}(\overline{x_3}⇒𝑥_{2})∧(𝑥_{1}⇒𝑥_{2}) & ≡(\overline{\overline{x_3}}∨𝑥_{2})∧(𝑥_{1}⇒𝑥_{2}) \\ & ≡(\overline{\overline{x_3}}∨𝑥_{2})∧(\overline{x_1}∨𝑥_{2})\end{aligned}
 
 
 
@@ -155,7 +155,7 @@ $$
 
 
 
-\begin{aligned}𝐴⇒𝐵 & ≡\overset{𝐴}{}∨𝐵, \\ 𝐴⇔𝐵 & ≡(\overset{𝐴}{}∨𝐵)∧(𝐴∨\overset{𝐵}{}), \\ 𝐴⊕𝐵 & ≡(𝐴∨𝐵)∧(\overset{𝐴}{}∨\overset{𝐵}{}).\end{aligned}
+\begin{aligned}𝐴⇒𝐵 & ≡\overline{A}∨𝐵, \\ 𝐴⇔𝐵 & ≡(\overline{A}∨𝐵)∧(𝐴∨\overline{B}), \\ 𝐴⊕𝐵 & ≡(𝐴∨𝐵)∧(\overline{A}∨\overline{B}).\end{aligned}
 
 
 
@@ -171,7 +171,7 @@ $$
 
 
 
-\begin{aligned}\overset{𝑥_{3}}{}⇒(𝑥_{1}⊕𝑥_{2}) & ≡ \\ 𝑥_{2}∨(𝑥_{1}⊕𝑥_{2}) & ≡ \\ 𝑥_{2}∨(𝑥_{1}⊕𝑥_{2}) & ≡ \\ 𝑥_{2}∨((\,𝑥_{2}∨𝑥_{2})∧(\overset{𝑥_{1}}{}∨𝑥_{2}\,)) & ≡ \\ (\,𝑥_{2}∨𝑥_{2}∨𝑥_{2}\,)∧(\overset{𝑥_{1}}{}∨𝑥_{2}∨𝑥_{3}) & \end{aligned}
+\begin{aligned}\overline{x_3}⇒(𝑥_{1}⊕𝑥_{2}) & ≡ \\ 𝑥_{2}∨(𝑥_{1}⊕𝑥_{2}) & ≡ \\ 𝑥_{2}∨(𝑥_{1}⊕𝑥_{2}) & ≡ \\ 𝑥_{2}∨((\,𝑥_{2}∨𝑥_{2})∧(\overline{x_1}∨𝑥_{2}\,)) & ≡ \\ (\,𝑥_{2}∨𝑥_{2}∨𝑥_{2}\,)∧(\overline{x_1}∨𝑥_{2}∨𝑥_{3}) & \end{aligned}
 
 
 
@@ -211,7 +211,7 @@ $$
 
 
 
-\begin{aligned}𝐴⇒𝐵 & ≡\overset{𝐴}{}∨𝐵 \\ 𝐴⇔𝐵 & ≡(\overset{𝐴}{}∨𝐵)∧(𝐴∨\overset{𝐵}{}) \\ 𝐴⊕𝐵 & ≡(𝐴∨𝐵)∧(\overset{𝐴}{}∨\overset{𝐵}{})\end{aligned}
+\begin{aligned}𝐴⇒𝐵 & ≡\overline{A}∨𝐵 \\ 𝐴⇔𝐵 & ≡(\overline{A}∨𝐵)∧(𝐴∨\overline{B}) \\ 𝐴⊕𝐵 & ≡(𝐴∨𝐵)∧(\overline{A}∨\overline{B})\end{aligned}
 
 
 

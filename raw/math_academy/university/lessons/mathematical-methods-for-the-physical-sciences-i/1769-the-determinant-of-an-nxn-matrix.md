@@ -156,7 +156,7 @@ In fact, we can use a similar method of multiplying the entries of the top row o
 $$
 
 
-\begin{aligned}det(𝐴) & =\underset{\underset{𝑗=1}{∑}}{\overset{}{𝑛}}𝑎_{1𝑗}𝐶_{1𝑗} \\ & =𝑎_{11}𝐶_{11}+𝑎_{12}𝐶_{12}+⋯+𝑎_{1𝑛}𝐶_{1𝑛}.\end{aligned}
+\begin{aligned}det(𝐴) & =\sum_{j=1}^{n}𝑎_{1𝑗}𝐶_{1𝑗} \\ & =𝑎_{11}𝐶_{11}+𝑎_{12}𝐶_{12}+⋯+𝑎_{1𝑛}𝐶_{1𝑛}.\end{aligned}
 
 
 $$

@@ -117,7 +117,7 @@ First, we need to compute the covariance:
 $$
 
 
-\begin{aligned}Cov(𝑥,𝑦) & =\frac{1}{𝑛}\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}(𝑥_{𝑖}−\overset{𝑥}{})(𝑦_{𝑖}−\overset{𝑦}{–}) \\ & =\frac{1}{4}[(6−2)(5−4)+(3−2)(7−4)+(−1−2)(−2−4)+(0−2)(6−4)] \\ & =\frac{1}{4}[(4)(1)+(1)(3)+(−3)(−6)+(−2)(2)] \\ & =\frac{1}{4}[4+3+18−4] \\ & =\frac{1}{4}⋅21 \\ & =5.25\end{aligned}
+\begin{aligned}Cov(𝑥,𝑦) & =\frac{1}{𝑛}\sum_{i=1}^{n}(𝑥_{𝑖}−\overline{x})(𝑦_{𝑖}−\overline{y}) \\ & =\frac{1}{4}[(6−2)(5−4)+(3−2)(7−4)+(−1−2)(−2−4)+(0−2)(6−4)] \\ & =\frac{1}{4}[(4)(1)+(1)(3)+(−3)(−6)+(−2)(2)] \\ & =\frac{1}{4}[4+3+18−4] \\ & =\frac{1}{4}⋅21 \\ & =5.25\end{aligned}
 
 
 $$
@@ -193,7 +193,7 @@ First, we compute the sum in the numerator:
 $$
 
 
-\begin{aligned}𝑆_{𝑥𝑦} & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}(𝑥_{𝑖}−\overset{𝑥}{})(𝑦_{𝑖}−\overset{𝑦}{–}) \\ & =(13−11)(−1−2)+(10−11)(3−2) \\ & =+(9−11)(2−2)+(12−11)(4−2) \\ & =(2)(−3)+(−1)(1)+(−2)(0)+(1)(2) \\ & =−6−1+0+2 \\ & =−5\end{aligned}
+\begin{aligned}𝑆_{𝑥𝑦} & =\sum_{i=1}^{n}(𝑥_{𝑖}−\overline{x})(𝑦_{𝑖}−\overline{y}) \\ & =(13−11)(−1−2)+(10−11)(3−2) \\ & =+(9−11)(2−2)+(12−11)(4−2) \\ & =(2)(−3)+(−1)(1)+(−2)(0)+(1)(2) \\ & =−6−1+0+2 \\ & =−5\end{aligned}
 
 
 $$
@@ -203,7 +203,7 @@ Second, we compute the sums in the denominator:
 $$
 
 
-\begin{aligned}𝑆_{𝑥𝑥} & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}(𝑥_{𝑖}−\overset{𝑥}{})^{2} \\ & =(13−11)^{2}+(10−11)^{2}+(9−11)^{2}+(12−11)^{2} \\ & =4+1+4+1 \\ & =10 \\ 𝑆_{𝑦𝑦} & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}(𝑦_{𝑖}−\overset{𝑦}{–})^{2} \\ & =(−1−2)^{2}+(3−2)^{2}+(2−2)^{2}+(4−2)^{2} \\ & =9+1+0+4 \\ & =14\end{aligned}
+\begin{aligned}𝑆_{𝑥𝑥} & =\sum_{i=1}^{n}(𝑥_{𝑖}−\overline{x})^{2} \\ & =(13−11)^{2}+(10−11)^{2}+(9−11)^{2}+(12−11)^{2} \\ & =4+1+4+1 \\ & =10 \\ 𝑆_{𝑦𝑦} & =\sum_{i=1}^{n}(𝑦_{𝑖}−\overline{y})^{2} \\ & =(−1−2)^{2}+(3−2)^{2}+(2−2)^{2}+(4−2)^{2} \\ & =9+1+0+4 \\ & =14\end{aligned}
 
 
 $$
@@ -301,7 +301,7 @@ Similarly,
 $$
 
 
-\begin{aligned}𝜎_{𝑥} & =\sqrt{\frac{1}{𝑛}\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}(𝑥_{𝑖}−\overset{𝑥}{})^{2}}=\sqrt{\frac{𝑆_{𝑥𝑥}}{𝑛}} \\ 𝜎_{𝑦} & =\sqrt{\frac{1}{𝑛}\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}(𝑦_{𝑖}−\overset{𝑦}{–})^{2}}=\sqrt{\frac{𝑆_{𝑦𝑦}}{𝑛}}.\end{aligned}
+\begin{aligned}𝜎_{𝑥} & =\sqrt{\frac{1}{𝑛}\sum_{i=1}^{n}(𝑥_{𝑖}−\overline{x})^{2}}=\sqrt{\frac{𝑆_{𝑥𝑥}}{𝑛}} \\ 𝜎_{𝑦} & =\sqrt{\frac{1}{𝑛}\sum_{i=1}^{n}(𝑦_{𝑖}−\overline{y})^{2}}=\sqrt{\frac{𝑆_{𝑦𝑦}}{𝑛}}.\end{aligned}
 
 
 $$

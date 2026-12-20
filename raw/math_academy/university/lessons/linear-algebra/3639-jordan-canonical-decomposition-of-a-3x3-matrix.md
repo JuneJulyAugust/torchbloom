@@ -52,7 +52,7 @@ Notice that the columns of $P$ form a basis of $\mathbb{R}^3$ that consists of t
 $$
 
 
-\begin{aligned}𝐽_{2}(2) & : & 𝐯_{2}\overset{}{𝐴−2𝐼\,}𝐯_{1}\overset{}{𝐴−2𝐼\,}𝟎 \\ 𝐽_{1}(3) & : & 𝐯_{3}\overset{}{𝐴−3𝐼\,}𝟎\end{aligned}
+\begin{aligned}𝐽_{2}(2) & : & 𝐯_{2}\xrightarrow{A-2I}𝐯_{1}\xrightarrow{A-2I}𝟎 \\ 𝐽_{1}(3) & : & 𝐯_{3}\xrightarrow{A-3I}𝟎\end{aligned}
 
 
 $$
@@ -156,7 +156,7 @@ Since the algebraic multiplicity of $\lambda$ is $3$ yet $\dim(V_{\lambda}) = 1,
 $$
 
 
-\begin{aligned}𝐯_{3}\overset{}{𝐴+𝐼\,}𝐯_{2}\overset{}{𝐴+𝐼\,}𝐯_{1}\overset{}{𝐴+𝐼\,}𝟎\end{aligned}
+\begin{aligned}𝐯_{3}\xrightarrow{A+I}𝐯_{2}\xrightarrow{A+I}𝐯_{1}\xrightarrow{A+I}𝟎\end{aligned}
 
 
 $$
@@ -244,7 +244,7 @@ Since the Jordan block $J$ has a single $3 \times 3$ Jordan block corresponding 
 $$
 
 
-\begin{aligned}𝐯_{3}\overset{}{𝐴+4𝐼\,}𝐯_{2}\overset{}{𝐴+4𝐼\,}𝐯_{1}\overset{}{𝐴+4𝐼\,}𝟎\end{aligned}
+\begin{aligned}𝐯_{3}\xrightarrow{A+4I}𝐯_{2}\xrightarrow{A+4I}𝐯_{1}\xrightarrow{A+4I}𝟎\end{aligned}
 
 
 $$
@@ -370,7 +370,7 @@ The generalized eigenvectors make up the columns of $P$ and form the following c
 $$
 
 
-\begin{aligned}𝐽_{2}(2) & : & 𝐯_{2}\overset{}{𝐴−2𝐼\,}𝐯_{1}\overset{}{𝐴−2𝐼\,}𝟎 \\ 𝐽_{1}(3) & : & 𝐯_{3}\overset{}{𝐴−3𝐼\,}𝟎\end{aligned}
+\begin{aligned}𝐽_{2}(2) & : & 𝐯_{2}\xrightarrow{A-2I}𝐯_{1}\xrightarrow{A-2I}𝟎 \\ 𝐽_{1}(3) & : & 𝐯_{3}\xrightarrow{A-3I}𝟎\end{aligned}
 
 
 $$
@@ -462,7 +462,7 @@ Therefore, the columns of $P$ form the following chains:
 $$
 
 
-\begin{aligned}𝐽_{2}(−4) & : & 𝐯_{2}\overset{}{𝐴+4𝐼\,}𝐯_{1}\overset{}{𝐴+4𝐼\,}𝟎 & \\ 𝐽_{1}(3) & : & 𝐯_{3}\overset{}{𝐴−3𝐼\,}𝟎 & \end{aligned}
+\begin{aligned}𝐽_{2}(−4) & : & 𝐯_{2}\xrightarrow{A+4I}𝐯_{1}\xrightarrow{A+4I}𝟎 & \\ 𝐽_{1}(3) & : & 𝐯_{3}\xrightarrow{A-3I}𝟎 & \end{aligned}
 
 
 $$

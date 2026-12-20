@@ -12,7 +12,7 @@ Topic ID: 3256
 
 ### Introduction
 
-Recall the following derivatives of the inverse reciprocal hyperbolic functions: $$
+Recall the following derivatives of the inverse reciprocal hyperbolic functions:
 
 $$
 
@@ -56,13 +56,11 @@ $$
 
 #### Question
 
-$$
+
 
 $\displaystyle \int \dfrac{1}{3|x|\sqrt{x^2+1}}\,\textrm d x=$
 
 #### Explanation
-
-$$
 
 The formula for the derivative of the inverse hyperbolic cosecant function is
 
@@ -88,13 +86,11 @@ $$
 
 #### Question
 
-$$
+
 
 $\displaystyle \int \dfrac{3}{x\sqrt{1-x^2}}\,\textrm d x=$
 
 #### Explanation
-
-$$
 
 The formula for the derivative of the inverse hyperbolic secant function is
 
@@ -120,13 +116,9 @@ $$
 
 #### Question
 
-$$
-
 Calculate $\displaystyle \int \dfrac{8}{1-x^2}\,\textrm d x$ for $|x|>1.$
 
 #### Explanation
-
-$$
 
 The formula for the derivative of the inverse hyperbolic cotangent function is
 
@@ -150,7 +142,7 @@ $$
 
 ### The Importance of the Domain When Integrating Using Inverse Reciprocal Hyperbolic Functions
 
-Recall that $$
+Recall that
 
 $$
 
@@ -179,7 +171,7 @@ For instance, we have that
 $$
 
 
-\begin{aligned}∫_{1/2−1/2}\frac{1}{1−𝑥^{2}}\,d𝑥 & =artanh⁡𝑥\,_{1/2−1/2} \\ & =artanh⁡(\frac{1}{2})−artanh⁡(−\frac{1}{2}).\end{aligned}
+\begin{aligned}\int_{-1/2}^{1/2}\frac{1}{1−𝑥^{2}}\,d𝑥 & =artanh⁡𝑥\,\big|_{-1/2}^{1/2} \\ & =artanh⁡(\frac{1}{2})−artanh⁡(−\frac{1}{2}).\end{aligned}
 
 
 $$
@@ -191,7 +183,7 @@ While, on the other hand, we have that
 $$
 
 
-\begin{aligned}∫_{32}\frac{1}{1−𝑥^{2}}\,d𝑥 & =arcoth⁡𝑥\,_{32} \\ & =arcoth⁡(3)−arcoth⁡(2).\end{aligned}
+\begin{aligned}\int_{2}^{3}\frac{1}{1−𝑥^{2}}\,d𝑥 & =arcoth⁡𝑥\,\big|_{2}^{3} \\ & =arcoth⁡(3)−arcoth⁡(2).\end{aligned}
 
 
 $$

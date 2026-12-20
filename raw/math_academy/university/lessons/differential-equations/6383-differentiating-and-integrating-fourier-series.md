@@ -157,7 +157,7 @@ Therefore, the $10$-periodic extension $f$ is $\boxed{\text{continuous}}$ and $\
 $$
 
 
-\begin{aligned}\frac{d}{d𝑥}(\frac{5}{2}𝑥^{2}−3) & ∼\frac{d}{d𝑥}(\frac{107}{6})+\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}\frac{d}{d𝑥}(\frac{250(−1)^{𝑛}}{𝑛^{2}𝜋^{2}}cos⁡(\frac{𝑛𝜋𝑥}{5})) \\ 5𝑥 & ∼0+\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}\frac{250(−1)^{𝑛}}{𝑛^{2}𝜋^{2}}⋅(−\frac{𝑛𝜋}{5}sin⁡(\frac{𝑛𝜋𝑥}{5})) \\ 5𝑥 & ∼\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}\frac{−50(−1)^{𝑛}}{𝑛𝜋}sin⁡(\frac{𝑛𝜋𝑥}{5}) \\ 5𝑥 & ∼\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}\frac{50(−1)^{𝑛+1}}{𝑛𝜋}⋅sin⁡(\frac{𝑛𝜋𝑥}{5}).\end{aligned}
+\begin{aligned}\frac{d}{d𝑥}(\frac{5}{2}𝑥^{2}−3) & ∼\frac{d}{d𝑥}(\frac{107}{6})+\sum_{n=1}^{∞}\frac{d}{d𝑥}(\frac{250(−1)^{𝑛}}{𝑛^{2}𝜋^{2}}cos⁡(\frac{𝑛𝜋𝑥}{5})) \\ 5𝑥 & ∼0+\sum_{n=1}^{∞}\frac{250(−1)^{𝑛}}{𝑛^{2}𝜋^{2}}⋅(−\frac{𝑛𝜋}{5}sin⁡(\frac{𝑛𝜋𝑥}{5})) \\ 5𝑥 & ∼\sum_{n=1}^{∞}\frac{−50(−1)^{𝑛}}{𝑛𝜋}sin⁡(\frac{𝑛𝜋𝑥}{5}) \\ 5𝑥 & ∼\sum_{n=1}^{∞}\frac{50(−1)^{𝑛+1}}{𝑛𝜋}⋅sin⁡(\frac{𝑛𝜋𝑥}{5}).\end{aligned}
 
 
 $$
@@ -315,7 +315,7 @@ Now, notice that the function $F$ is continuous on $(-4,4).$ Therefore, the $8$-
 $$
 
 
-\begin{aligned}∫_{𝑥0}(−\frac{3}{4}𝑡^{2})\,d𝑡 & ∼∫_{𝑥0}(−4+\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}\frac{48(−1)^{𝑛+1}}{𝑛^{2}𝜋^{2}}cos⁡(\frac{𝑛𝜋𝑡}{4}))d𝑡 \\ [−\frac{1}{4}𝑡^{3}]_{𝑥0} & ∼[−4𝑡]_{𝑥0}+\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}\frac{48(−1)^{𝑛+1}}{𝑛^{2}𝜋^{2}}⋅[\frac{4}{𝑛𝜋}sin⁡(\frac{𝑛𝜋𝑡}{4})]_{𝑥0} \\ −\frac{1}{4}𝑥^{3} & ∼−4𝑥+\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}\,\frac{192(−1)^{𝑛+1}}{𝑛^{3}𝜋^{3}}⋅sin⁡(\frac{𝑛𝜋𝑥}{4})\end{aligned}
+\begin{aligned}\int_{0}^{x}(−\frac{3}{4}𝑡^{2})\,d𝑡 & ∼\int_{0}^{x}(−4+\sum_{n=1}^{∞}\frac{48(−1)^{𝑛+1}}{𝑛^{2}𝜋^{2}}cos⁡(\frac{𝑛𝜋𝑡}{4}))d𝑡 \\ [−\frac{1}{4}𝑡^{3}]_{0}^{x} & ∼[−4𝑡]_{0}^{x}+\sum_{n=1}^{∞}\frac{48(−1)^{𝑛+1}}{𝑛^{2}𝜋^{2}}⋅[\frac{4}{𝑛𝜋}sin⁡(\frac{𝑛𝜋𝑡}{4})]_{0}^{x} \\ −\frac{1}{4}𝑥^{3} & ∼−4𝑥+\sum_{n=1}^{∞}\,\frac{192(−1)^{𝑛+1}}{𝑛^{3}𝜋^{3}}⋅sin⁡(\frac{𝑛𝜋𝑥}{4})\end{aligned}
 
 
 $$

@@ -160,7 +160,7 @@ Then, the moment of inertia about the perpendicular line through the center of m
 $$
 
 
-\begin{aligned}𝐼_{𝑀} & =\underset{𝐷}{∬}((𝑥−\overset{𝑥}{¯})^{2}+(𝑦−\overset{𝑦}{¯})^{2})𝜆(𝑥,𝑦)\,d𝐴 \\ & =∫_{20}∫_{40}\frac{3}{8}((𝑥−1)^{2}+(𝑦−2)^{2})\,d𝑦\,d𝑥 \\ & =\frac{1}{8}∫_{20}∫_{40}3(𝑥−1)^{2}+3(𝑦−2)^{2}\,d𝑦\,d𝑥 \\ & =\frac{1}{8}∫_{20}[3(𝑥−1)^{2}𝑦+(𝑦−2)^{3}]_{𝑦=4𝑦=0}\,d𝑥 \\ & =\frac{1}{8}∫_{20}12(𝑥−1)^{2}+16\,d𝑥 \\ & =\frac{1}{8}[4(𝑥−1)^{3}+16𝑥]_{20} \\ & =\frac{1}{8}(4+32−(−4+0)) \\ & =5\,kg⋅m^{2}.\end{aligned}
+\begin{aligned}𝐼_{𝑀} & =\underset{𝐷}{∬}((𝑥−\overset{𝑥}{¯})^{2}+(𝑦−\overset{𝑦}{¯})^{2})𝜆(𝑥,𝑦)\,d𝐴 \\ & =\int_{0}^{2}\int_{0}^{4}\frac{3}{8}((𝑥−1)^{2}+(𝑦−2)^{2})\,d𝑦\,d𝑥 \\ & =\frac{1}{8}\int_{0}^{2}\int_{0}^{4}3(𝑥−1)^{2}+3(𝑦−2)^{2}\,d𝑦\,d𝑥 \\ & =\frac{1}{8}\int_{0}^{2}[3(𝑥−1)^{2}𝑦+(𝑦−2)^{3}]_{y=0}^{y=4}\,d𝑥 \\ & =\frac{1}{8}\int_{0}^{2}12(𝑥−1)^{2}+16\,d𝑥 \\ & =\frac{1}{8}[4(𝑥−1)^{3}+16𝑥]_{0}^{2} \\ & =\frac{1}{8}(4+32−(−4+0)) \\ & =5\,kg⋅m^{2}.\end{aligned}
 
 
 $$
@@ -212,7 +212,7 @@ Next, we find the mass of the plate as follows:
 $$
 
 
-\begin{aligned}𝑀 & =\underset{𝐷}{∬}𝜆(𝑟,𝜃)⋅𝑟\,d𝑟\,d𝜃 \\ & =∫_{2𝜋0}∫_{10}2𝑟^{2}⋅𝑟\,d𝑟\,d𝜃 \\ & =∫_{10}2𝑟^{3}\,d𝑟⋅∫_{2𝜋0}\,d𝜃 \\ & =\frac{1}{2}𝑟^{4}_{10}⋅𝜃_{2𝜋0} \\ & =\frac{1}{2}⋅2𝜋 \\ & =𝜋\,kg\end{aligned}
+\begin{aligned}𝑀 & =\underset{𝐷}{∬}𝜆(𝑟,𝜃)⋅𝑟\,d𝑟\,d𝜃 \\ & =\int_{0}^{2\pi}\int_{0}^{1}2𝑟^{2}⋅𝑟\,d𝑟\,d𝜃 \\ & =\int_{0}^{1}2𝑟^{3}\,d𝑟⋅\int_{0}^{2\pi}\,d𝜃 \\ & =\frac{1}{2}𝑟^{4}\big|_{0}^{1}⋅𝜃\big|_{0}^{2\pi} \\ & =\frac{1}{2}⋅2𝜋 \\ & =𝜋\,kg\end{aligned}
 
 
 $$
@@ -222,7 +222,7 @@ Then, the moment of inertia about the perpendicular line through the center of m
 $$
 
 
-\begin{aligned}𝐼_{𝑀} & =\underset{𝐷}{∬}𝜆(𝑟,𝜃)⋅𝑟^{3}\,d𝑟\,d𝜃 \\ & =∫_{2𝜋0}∫_{10}2𝑟^{2}⋅𝑟^{3}\,d𝑟\,d𝜃 \\ & =∫_{10}2𝑟^{5}\,d𝑟⋅∫_{2𝜋0}\,d𝜃 \\ & =\frac{1}{3}𝑟^{6}_{10}⋅𝜃_{2𝜋0} \\ & =\frac{1}{3}⋅2𝜋 \\ & =\frac{2𝜋}{3}\,kg⋅m^{2}.\end{aligned}
+\begin{aligned}𝐼_{𝑀} & =\underset{𝐷}{∬}𝜆(𝑟,𝜃)⋅𝑟^{3}\,d𝑟\,d𝜃 \\ & =\int_{0}^{2\pi}\int_{0}^{1}2𝑟^{2}⋅𝑟^{3}\,d𝑟\,d𝜃 \\ & =\int_{0}^{1}2𝑟^{5}\,d𝑟⋅\int_{0}^{2\pi}\,d𝜃 \\ & =\frac{1}{3}𝑟^{6}\big|_{0}^{1}⋅𝜃\big|_{0}^{2\pi} \\ & =\frac{1}{3}⋅2𝜋 \\ & =\frac{2𝜋}{3}\,kg⋅m^{2}.\end{aligned}
 
 
 $$
@@ -284,7 +284,7 @@ Then, the moment of inertia about the perpendicular line through the center of m
 $$
 
 
-\begin{aligned}𝐼_{𝑀} & =\underset{𝐷}{∬}𝜆(𝑟,𝜃)⋅𝑟^{3}\,d𝑟\,d𝜃 \\ & =\frac{1}{8𝜋}∫_{40}𝑟^{3}\,d𝑟∫_{2𝜋0}\,d𝜃 \\ & =\frac{1}{8𝜋}⋅\frac{1}{4}𝑟^{4}\,_{40}⋅𝜃\,_{2𝜋0} \\ & =\frac{1}{8𝜋}⋅64⋅2𝜋 \\ & =16\,kg⋅m^{2}.\end{aligned}
+\begin{aligned}𝐼_{𝑀} & =\underset{𝐷}{∬}𝜆(𝑟,𝜃)⋅𝑟^{3}\,d𝑟\,d𝜃 \\ & =\frac{1}{8𝜋}\int_{0}^{4}𝑟^{3}\,d𝑟\int_{0}^{2\pi}\,d𝜃 \\ & =\frac{1}{8𝜋}⋅\frac{1}{4}𝑟^{4}\,\big|_{0}^{4}⋅𝜃\,\big|_{0}^{2\pi} \\ & =\frac{1}{8𝜋}⋅64⋅2𝜋 \\ & =16\,kg⋅m^{2}.\end{aligned}
 
 
 $$

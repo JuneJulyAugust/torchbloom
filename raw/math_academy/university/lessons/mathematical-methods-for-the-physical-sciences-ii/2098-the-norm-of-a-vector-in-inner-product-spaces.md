@@ -177,7 +177,7 @@ Computing the inner product using our definition, we get
 $$
 
 
-\begin{aligned}⟨𝑓(𝑡),𝑓(𝑡)⟩ & =∫_{10}(𝑓(𝑡))^{2}\,d𝑡 \\ & =∫_{10}(2𝑡−1)^{2}\,d𝑡 \\ & =∫_{10}(4𝑡^{2}−4𝑡+1)\,d𝑡 \\ & =(\frac{4𝑡^{3}}{3}−2𝑡^{2}+𝑡)_{10} \\ & =\frac{4}{3}−2+1 \\ & =\frac{1}{3}\end{aligned}
+\begin{aligned}⟨𝑓(𝑡),𝑓(𝑡)⟩ & =\int_{0}^{1}(𝑓(𝑡))^{2}\,d𝑡 \\ & =\int_{0}^{1}(2𝑡−1)^{2}\,d𝑡 \\ & =\int_{0}^{1}(4𝑡^{2}−4𝑡+1)\,d𝑡 \\ & =(\frac{4𝑡^{3}}{3}−2𝑡^{2}+𝑡)\big|_{0}^{1} \\ & =\frac{4}{3}−2+1 \\ & =\frac{1}{3}\end{aligned}
 
 
 $$
@@ -291,7 +291,7 @@ Computing the inner product using our definition, we get
 $$
 
 
-\begin{aligned}⟨𝑓(𝑡),𝑓(𝑡)⟩ & =∫_{𝜋0}(3𝑡)^{2}\,d𝑡 \\ & =∫_{𝜋0}9𝑡^{2}\,d𝑡 \\ & =3𝑡^{3}\,_{𝜋0} \\ & =3𝜋^{3}\end{aligned}
+\begin{aligned}⟨𝑓(𝑡),𝑓(𝑡)⟩ & =\int_{0}^{\pi}(3𝑡)^{2}\,d𝑡 \\ & =\int_{0}^{\pi}9𝑡^{2}\,d𝑡 \\ & =3𝑡^{3}\,\big|_{0}^{\pi} \\ & =3𝜋^{3}\end{aligned}
 
 
 $$

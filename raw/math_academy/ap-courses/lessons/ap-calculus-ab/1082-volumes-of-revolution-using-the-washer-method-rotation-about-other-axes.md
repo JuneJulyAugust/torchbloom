@@ -47,7 +47,7 @@ The corresponding volume is given by
 $$
 
 
-\begin{aligned}𝑉_{outer} & =𝜋∫_{10}[\,(upper)−(lower)\,]^{2}\,d𝑥 \\ & =𝜋∫_{10}[\,(𝑥)−(−1)\,]^{2}\,d𝑥 \\ & =𝜋∫_{10}[𝑥+1]^{2}\,d𝑥.\end{aligned}
+\begin{aligned}𝑉_{outer} & =𝜋\int_{0}^{1}[\,(upper)−(lower)\,]^{2}\,d𝑥 \\ & =𝜋\int_{0}^{1}[\,(𝑥)−(−1)\,]^{2}\,d𝑥 \\ & =𝜋\int_{0}^{1}[𝑥+1]^{2}\,d𝑥.\end{aligned}
 
 
 $$
@@ -59,7 +59,7 @@ The corresponding volume is given by
 $$
 
 
-\begin{aligned}𝑉_{inner} & =𝜋∫_{10}[\,(upper)−(lower)\,]^{2}\,d𝑥 \\ & =𝜋∫_{10}[\,(𝑥^{4})−(−1)\,]^{2}\,d𝑥 \\ & =𝜋∫_{10}[𝑥^{4}+1]^{2}\,d𝑥.\end{aligned}
+\begin{aligned}𝑉_{inner} & =𝜋\int_{0}^{1}[\,(upper)−(lower)\,]^{2}\,d𝑥 \\ & =𝜋\int_{0}^{1}[\,(𝑥^{4})−(−1)\,]^{2}\,d𝑥 \\ & =𝜋\int_{0}^{1}[𝑥^{4}+1]^{2}\,d𝑥.\end{aligned}
 
 
 $$
@@ -80,7 +80,7 @@ First, let's draw our vertical arrow through the given region. The arrow should 
 
 The vertical arrow
 
-- ** the region through the inner curve $y=-2x,$ and
+- **enters** the region through the inner curve $y=-2x,$ and
 
 - ** though the outer curver $y=2x^2.$
 
@@ -93,7 +93,7 @@ The corresponding volume is given by
 $$
 
 
-\begin{aligned}𝑉_{outer} & =𝜋∫_{0−1}[\,(upper)−(lower)\,]^{2}\,d𝑥 \\ & =𝜋∫_{0−1}[\,(3)−(2𝑥^{2})\,]^{2}\,d𝑥 \\ & =𝜋∫_{0−1}[3−2𝑥^{2}]^{2}\,d𝑥.\end{aligned}
+\begin{aligned}𝑉_{outer} & =𝜋\int_{-1}^{0}[\,(upper)−(lower)\,]^{2}\,d𝑥 \\ & =𝜋\int_{-1}^{0}[\,(3)−(2𝑥^{2})\,]^{2}\,d𝑥 \\ & =𝜋\int_{-1}^{0}[3−2𝑥^{2}]^{2}\,d𝑥.\end{aligned}
 
 
 $$
@@ -107,7 +107,7 @@ The corresponding volume is given by
 $$
 
 
-\begin{aligned}𝑉_{inner} & =𝜋∫_{0−1}[\,(upper)−(lower)\,]^{2}\,d𝑥 \\ & =𝜋∫_{0−1}[\,(3)−(−2𝑥)\,]^{2}\,d𝑥 \\ & =𝜋∫_{0−1}[3+2𝑥]^{2}\,d𝑥.\end{aligned}
+\begin{aligned}𝑉_{inner} & =𝜋\int_{-1}^{0}[\,(upper)−(lower)\,]^{2}\,d𝑥 \\ & =𝜋\int_{-1}^{0}[\,(3)−(−2𝑥)\,]^{2}\,d𝑥 \\ & =𝜋\int_{-1}^{0}[3+2𝑥]^{2}\,d𝑥.\end{aligned}
 
 
 $$
@@ -142,7 +142,7 @@ Now, let's draw our vertical arrow through the given region. The arrow should be
 
 The vertical arrow
 
-- ** the region through the inner curve $y=\sqrt{x},$ and
+- **enters** the region through the inner curve $y=\sqrt{x},$ and
 
 - ** though the outer curver $y=x.$
 
@@ -155,7 +155,7 @@ The corresponding volume is given by
 $$
 
 
-\begin{aligned}𝑉_{outer} & =𝜋∫_{10}[\,(upper)−(lower)\,]^{2}\,d𝑥 \\ & =𝜋∫_{10}[\,(1)−(𝑥)\,]^{2}\,d𝑥 \\ & =𝜋∫_{10}[1−𝑥]^{2}\,d𝑥.\end{aligned}
+\begin{aligned}𝑉_{outer} & =𝜋\int_{0}^{1}[\,(upper)−(lower)\,]^{2}\,d𝑥 \\ & =𝜋\int_{0}^{1}[\,(1)−(𝑥)\,]^{2}\,d𝑥 \\ & =𝜋\int_{0}^{1}[1−𝑥]^{2}\,d𝑥.\end{aligned}
 
 
 $$
@@ -211,7 +211,7 @@ The corresponding volume is given by
 $$
 
 
-\begin{aligned}𝑉_{outer} & =𝜋∫_{20}[\,(right)−(left)\,]^{2}\,d𝑦 \\ & =𝜋∫_{20}[\,(2𝑦)−(−2)\,]^{2}\,d𝑦 \\ & =𝜋∫_{20}[2𝑦+2]^{2}\,d𝑦.\end{aligned}
+\begin{aligned}𝑉_{outer} & =𝜋\int_{0}^{2}[\,(right)−(left)\,]^{2}\,d𝑦 \\ & =𝜋\int_{0}^{2}[\,(2𝑦)−(−2)\,]^{2}\,d𝑦 \\ & =𝜋\int_{0}^{2}[2𝑦+2]^{2}\,d𝑦.\end{aligned}
 
 
 $$
@@ -223,7 +223,7 @@ The corresponding volume is given by
 $$
 
 
-\begin{aligned}𝑉_{inner} & =𝜋∫_{20}[\,(right)−(left)\,]^{2}\,d𝑦 \\ & =𝜋∫_{20}[\,(𝑦^{2})−(−2)\,]^{2}\,d𝑦 \\ & =𝜋∫_{20}[𝑦^{2}+2]^{2}\,d𝑦.\end{aligned}
+\begin{aligned}𝑉_{inner} & =𝜋\int_{0}^{2}[\,(right)−(left)\,]^{2}\,d𝑦 \\ & =𝜋\int_{0}^{2}[\,(𝑦^{2})−(−2)\,]^{2}\,d𝑦 \\ & =𝜋\int_{0}^{2}[𝑦^{2}+2]^{2}\,d𝑦.\end{aligned}
 
 
 $$
@@ -258,7 +258,7 @@ Now, let's draw a horizontal arrow through the given region. The arrow should be
 
 The horizontal arrow
 
-- ** the region through the inner curve $x=-{y}^2,$ and
+- **enters** the region through the inner curve $x=-{y}^2,$ and
 
 - ** though the outer curve $x=-y.$
 
@@ -271,7 +271,7 @@ The corresponding volume is given by
 $$
 
 
-\begin{aligned}𝑉_{outer} & =𝜋∫_{10}[\,(right)−(left)\,]^{2}\,d𝑦 \\ & =𝜋∫_{10}[\,(1)−(−𝑦)\,]^{2}\,d𝑦 \\ & =𝜋∫_{10}[1+𝑦]^{2}\,d𝑦.\end{aligned}
+\begin{aligned}𝑉_{outer} & =𝜋\int_{0}^{1}[\,(right)−(left)\,]^{2}\,d𝑦 \\ & =𝜋\int_{0}^{1}[\,(1)−(−𝑦)\,]^{2}\,d𝑦 \\ & =𝜋\int_{0}^{1}[1+𝑦]^{2}\,d𝑦.\end{aligned}
 
 
 $$
@@ -308,7 +308,7 @@ Next, let's draw a horizontal arrow through the given region. The arrow should b
 
 The horizontal arrow
 
-- ** the region through the inner curve $x=y^2,$ and
+- **enters** the region through the inner curve $x=y^2,$ and
 
 - ** though the outer curve $x={2-y^2}.$
 

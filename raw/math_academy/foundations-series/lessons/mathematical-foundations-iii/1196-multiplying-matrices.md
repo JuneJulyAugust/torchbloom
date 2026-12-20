@@ -145,7 +145,7 @@ $$
 
 #### Question
 
-Compute the product $\left\lbrack \begin{matrix}-1 \ 0 \ -2\end{matrix} \right\rbrack \left\lbrack \begin{matrix}2 & -5\end{matrix} \right\rbrack.$
+Compute the product $\left\lbrack \begin{matrix}-1 \\ 0 \\ -2\end{matrix} \right\rbrack \left\lbrack \begin{matrix}2 & -5\end{matrix} \right\rbrack.$
 
 #### Explanation
 

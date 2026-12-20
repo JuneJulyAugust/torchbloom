@@ -81,7 +81,7 @@ $$
 
 
 
-\begin{aligned}𝑥_{1}∧\overset{𝑥_{2}}{} & ≡1∧\overset{0}{–} \\ & ≡1∧1 \\ & ≡1\end{aligned}
+\begin{aligned}𝑥_{1}∧\overline{x_{2}} & ≡1∧\overline{0} \\ & ≡1∧1 \\ & ≡1\end{aligned}
 
 
 
@@ -117,7 +117,7 @@ $$
 
 
 
-\begin{aligned}\overset{𝑥_{1}}{}∧𝑥_{2}∧𝑥_{3}∧\overset{𝑥_{4}}{} & ≡\overset{0}{–}∧1∧1∧\overset{0}{–} \\ & ≡1∧1∧1∧1 \\ & ≡1.\end{aligned}
+\begin{aligned}\overline{x_{1}}∧𝑥_{2}∧𝑥_{3}∧\overline{x_{4}} & ≡\overline{0}∧1∧1∧\overline{0} \\ & ≡1∧1∧1∧1 \\ & ≡1.\end{aligned}
 
 
 
@@ -151,7 +151,7 @@ $$
 
 
 
-\begin{aligned}𝑥_{1}∧\overset{𝑥_{2}}{}∧𝑥_{3}∧\overset{𝑥_{4}}{} & ≡1∧\overset{0}{–}∧1∧\overset{0}{–} \\ & ≡1∧1∧1∧1 \\ & ≡1.\end{aligned}
+\begin{aligned}𝑥_{1}∧\overline{x_{2}}∧𝑥_{3}∧\overline{x_{4}} & ≡1∧\overline{0}∧1∧\overline{0} \\ & ≡1∧1∧1∧1 \\ & ≡1.\end{aligned}
 
 
 

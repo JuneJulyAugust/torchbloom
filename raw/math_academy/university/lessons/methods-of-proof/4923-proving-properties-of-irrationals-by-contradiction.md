@@ -393,7 +393,7 @@ So, we have
 $$
 
 
-\begin{aligned}3−\sqrt{2} & =\frac{𝑎}{𝑏} \\ −\sqrt{2} & =\frac{𝑎}{𝑏}−3 \\ \sqrt{2} & =3−\frac{𝑎}{𝑏} \\ \sqrt{2} & =\frac{3𝑏}{𝑏}−\frac{𝑎}{𝑏} \\ \sqrt{2} & =\overset{\frac{3𝑏−𝑎}{𝑏}}{}}{𝑐}\end{aligned}
+\begin{aligned}3−\sqrt{2} & =\frac{𝑎}{𝑏} \\ −\sqrt{2} & =\frac{𝑎}{𝑏}−3 \\ \sqrt{2} & =3−\frac{𝑎}{𝑏} \\ \sqrt{2} & =\frac{3𝑏}{𝑏}−\frac{𝑎}{𝑏} \\ \sqrt{2} & =\overset{\frac{3𝑏−𝑎}{𝑏}}{𝑐}\end{aligned}
 
 
 $$

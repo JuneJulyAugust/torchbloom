@@ -56,7 +56,7 @@ We can compute the mean $\overline{x}$ of our sample as follows:
 $$
 
 
-\begin{aligned}\overset{𝑥}{} & =\frac{1}{𝑛}\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑥_{𝑖} \\ & =\frac{1}{5}(201+506+58+104+99) \\ & =\frac{1}{5}⋅968 \\ & =193.6\end{aligned}
+\begin{aligned}\overline{x} & =\frac{1}{𝑛}\sum_{i=1}^{n}𝑥_{𝑖} \\ & =\frac{1}{5}(201+506+58+104+99) \\ & =\frac{1}{5}⋅968 \\ & =193.6\end{aligned}
 
 
 $$
@@ -164,7 +164,7 @@ Therefore, our estimate for the population mean is
 $$
 
 
-\begin{aligned}\hat{𝜇} & =\overset{𝑥}{} \\ & =\frac{1}{𝑛}\underset{\underset{𝑖=1}{∑}}{\overset{}{7}}𝑥_{𝑖} \\ & =\frac{1}{7}(6+13+7+5+14+11+7) \\ & =\frac{63}{7} \\ & =9.\end{aligned}
+\begin{aligned}\hat{𝜇} & =\overline{x} \\ & =\frac{1}{𝑛}\sum_{i=1}^{7}𝑥_{𝑖} \\ & =\frac{1}{7}(6+13+7+5+14+11+7) \\ & =\frac{63}{7} \\ & =9.\end{aligned}
 
 
 $$
@@ -186,7 +186,7 @@ We can easily show that $\overline{X}$ is an unbiased estimator of $\mu$ using t
 $$
 
 
-\begin{aligned}E[\overset{𝑋}{}] & =E[\frac{1}{𝑛}\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑋_{𝑖}] \\ & =\frac{1}{𝑛}⋅E[\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑋_{𝑖}] \\ & =\frac{1}{𝑛}⋅E[𝑋_{1}+𝑋_{2}+⋯+𝑋_{𝑛}] \\ & =\frac{1}{𝑛}⋅(E[𝑋_{1}]+E[𝑋_{2}]+⋯+E[𝑋_{𝑛}]) \\ & =\frac{1}{𝑛}⋅(𝜇+𝜇+⋯+𝜇) \\ & =\frac{1}{𝑛}⋅𝑛𝜇 \\ & =𝜇\end{aligned}
+\begin{aligned}E[\overline{X}] & =E[\frac{1}{𝑛}\sum_{i=1}^{n}𝑋_{𝑖}] \\ & =\frac{1}{𝑛}⋅E[\sum_{i=1}^{n}𝑋_{𝑖}] \\ & =\frac{1}{𝑛}⋅E[𝑋_{1}+𝑋_{2}+⋯+𝑋_{𝑛}] \\ & =\frac{1}{𝑛}⋅(E[𝑋_{1}]+E[𝑋_{2}]+⋯+E[𝑋_{𝑛}]) \\ & =\frac{1}{𝑛}⋅(𝜇+𝜇+⋯+𝜇) \\ & =\frac{1}{𝑛}⋅𝑛𝜇 \\ & =𝜇\end{aligned}
 
 
 $$

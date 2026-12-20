@@ -60,7 +60,7 @@ So, we have
 $$
 
 
-\begin{aligned}\overset{𝑋∪𝑌}{} & =\overset{𝑋}{}∩\overset{𝑌}{} \\ & ={𝑎,𝑐,𝑑}∩{𝑎,𝑒,𝑖,𝑜,𝑢} \\ & ={𝑎}.\end{aligned}
+\begin{aligned}\overline{X∪Y} & =\overline{X}∩\overline{Y} \\ & ={𝑎,𝑐,𝑑}∩{𝑎,𝑒,𝑖,𝑜,𝑢} \\ & ={𝑎}.\end{aligned}
 
 
 $$
@@ -88,7 +88,7 @@ So, we have
 $$
 
 
-\begin{aligned}\overset{𝑃∩𝑄}{} & =\overset{𝑃}{}∪\overset{𝑄}{} \\ & ={2,4,6}∪{1,2,4} \\ & ={1,2,4,6}.\end{aligned}
+\begin{aligned}\overline{P∩Q} & =\overline{P}∪\overline{Q} \\ & ={2,4,6}∪{1,2,4} \\ & ={1,2,4,6}.\end{aligned}
 
 
 $$

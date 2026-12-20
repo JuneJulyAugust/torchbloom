@@ -144,7 +144,7 @@ $$
 
 
 
-\begin{aligned}0.\overset{78}{} & =0.78\,78\,78\,78… \\ 0.\overset{675}{} & =0.675\,675\,675…\end{aligned}
+\begin{aligned}0.\overline{78} & =0.78\,78\,78\,78… \\ 0.\overline{675} & =0.675\,675\,675…\end{aligned}
 
 
 
@@ -172,7 +172,7 @@ $$
 
 
 
-\begin{aligned}0.\overset{3}{–} & =\frac{1}{3} \\ 0.\overset{78}{} & =\frac{26}{33} \\ 0.333\overset{67}{} & =\frac{16517}{49500}\end{aligned}
+\begin{aligned}0.\overline{3} & =\frac{1}{3} \\ 0.\overline{78} & =\frac{26}{33} \\ 0.333\overline{67} & =\frac{16517}{49500}\end{aligned}
 
 
 

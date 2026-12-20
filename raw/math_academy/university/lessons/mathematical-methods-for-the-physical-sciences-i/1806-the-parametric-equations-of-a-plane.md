@@ -153,7 +153,7 @@ First, we need to find two vectors that are parallel to the plane (but not to ea
 $$
 
 
-\begin{aligned}\overset{𝐴𝐵}{} & =⟨7,5,4⟩−⟨−1,4,−3⟩ \\ & =⟨8,1,7⟩ \\ \overset{𝐴𝐶}{} & =⟨2,−2,8⟩−⟨−1,4,−3⟩ \\ & =⟨3,−6,11⟩\end{aligned}
+\begin{aligned}\overrightarrow{AB} & =⟨7,5,4⟩−⟨−1,4,−3⟩ \\ & =⟨8,1,7⟩ \\ \overrightarrow{AC} & =⟨2,−2,8⟩−⟨−1,4,−3⟩ \\ & =⟨3,−6,11⟩\end{aligned}
 
 
 $$
@@ -163,7 +163,7 @@ Now, if we consider the position vector $\mathbf{a}=\langle -1,4,-3 \rangle$ of 
 $$
 
 
-\begin{aligned}𝐫 & =𝐚+𝑠\overset{𝐴𝐵}{}+𝑡\overset{𝐴𝐶}{} \\ 𝐫 & =⟨−1,4,−3⟩+𝑠⟨8,1,7⟩+𝑡⟨3,−6,11⟩,\,𝑠,𝑡∈(−∞,∞).\end{aligned}
+\begin{aligned}𝐫 & =𝐚+𝑠\overrightarrow{AB}+𝑡\overrightarrow{AC} \\ 𝐫 & =⟨−1,4,−3⟩+𝑠⟨8,1,7⟩+𝑡⟨3,−6,11⟩,\,𝑠,𝑡∈(−∞,∞).\end{aligned}
 
 
 $$

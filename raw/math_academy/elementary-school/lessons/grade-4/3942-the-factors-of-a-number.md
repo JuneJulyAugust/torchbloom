@@ -82,7 +82,7 @@ A number is a factor of another number if it divides the number with no remainde
 
 - Of the given numbers, only $7$ divides $14$ with no remainder.
 
-- The other numbers are ** factors of $14.$ For example, $4$ is ** a factor of $14$ because it's not possible to group $14$ into $4$s with no remainder: Likewise, $5$ is ** a factor of $14$ because it's ** possible to group $14$ into $5$s with no remainder:
+- Dividing $14$ by $4$ leaves a remainder of $2$. Dividing $14$ by $5$ leaves a remainder of $4$. Neither number is a factor of $14$.
 
 Therefore, the correct answer is $7.$
 
@@ -126,15 +126,15 @@ For example, $2$ and $3$ is a factor pair of $6$ because $2 \times 3 = 6.$
 
 With that in mind, let's examine each pair:
 
-- $2$ and $10$ is a factor pair of $20$ because
+- $2\times 10=20$, so this is a factor pair.
 
-- $3$ and $6$ is ** a factor pair of $20$ because
+- $3\times 6=18\ne 20$, so this pair fails the test.
 
-- $4$ and $5$ is a factor pair of $20$ because
+- $4\times 5=20$, so this is a factor pair.
 
 Therefore, the correct answer is "I and III only."
 
-****: The symbol $\neq$ means "not equal to."
+The symbol $\neq$ means "not equal to."
 
 ### Example: Identifying All Factors of a Number
 

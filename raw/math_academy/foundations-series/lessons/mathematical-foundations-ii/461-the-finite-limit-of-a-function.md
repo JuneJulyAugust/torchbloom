@@ -97,7 +97,7 @@ $$
 
 $$
 
-Remember, it does not matter that the actual value of $f(0)$ is $2.$ All that matters is that as $x$ approaches $0,$ the function $f(x)$ ** it is getting closer and closer to $1$.
+Although $f(0)=2$, the values of $f(x)$ approach $1$ as $x$ approaches $0$.
 
 ### Example: Identifying True Statements About Limits
 
@@ -117,10 +117,10 @@ Which of the following statements are true concerning the function $y=f(x)$ whos
 
 Let's analyze each statement in turn.
 
-- Statement I is false. As $x$ approaches $0,$ the function $f(x)$ approaches the value $y=-1.$ Consequently,
+- Statement I is false because $\lim_{x\to 0}f(x)=-1$.
 
-- Statement II is true. As $x$ approaches $3,$ the function $f(x)$ approaches the value $y=0.$ Consequently,
+- Statement II is true because $\lim_{x\to 3}f(x)=0$.
 
-- Statement III is false. As $x$ approaches $-1$ the function $f(x)$ approaches the value $y=2,$ and consequently Similiarly, as $x$ approaches $1,$ the function $f(x)$ approaches the value $y=-2,$ and consequently As a result,
+- Statement III is false because $\lim_{x\to -1}f(x)=2$ and $\lim_{x\to 1}f(x)=-2$.
 
 In conclusion, only statement II is true.

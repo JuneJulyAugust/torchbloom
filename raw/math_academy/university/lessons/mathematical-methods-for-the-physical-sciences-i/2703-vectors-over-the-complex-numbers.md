@@ -53,7 +53,7 @@ To find the complex conjugate of a vector, we take the complex conjugate of the 
 $$
 
 
-\begin{aligned}\overset{𝐱}{} & =\overset{\begin{matrix}−2+5i \\ 5−9i \\ −7+8i\end{matrix}}{} \\ & =\begin{matrix}\overset{−2+5i}{} \\ \overset{5−9i}{} \\ \overset{−7+8i}{}\end{matrix} \\ & =\begin{matrix}−2−5i \\ 5+9i \\ −7−8i\end{matrix}.\end{aligned}
+\begin{aligned}\overline{𝐱} & =\overline{\begin{matrix}-2+5i \\ 5-9i \\ -7+8i\end{matrix}} \\ & =\begin{matrix}\overline{-2+5i} \\ \overline{5-9i} \\ \overline{-7+8i}\end{matrix} \\ & =\begin{matrix}−2−5i \\ 5+9i \\ −7−8i\end{matrix}.\end{aligned}
 
 
 $$
@@ -107,7 +107,7 @@ Since $\overline{k\mathbf{v}} = \overline{k} \, \overline{\mathbf{v}},$ we get t
 $$
 
 
-\begin{aligned}\overset{𝑘𝐯}{} & =\overset{𝑘}{–}\,\overset{𝐯}{} \\ [\begin{matrix}8i−12 \\ 0\end{matrix}] & =\overset{𝑘}{–}\,\overset{[\begin{matrix}−4i \\ 0\end{matrix}]}{} \\ [\begin{matrix}8i−12 \\ 0\end{matrix}] & =\overset{𝑘}{–}\,[\begin{matrix}\overset{−4i}{} \\ \overset{0}{–}\end{matrix}] \\ [\begin{matrix}8i−12 \\ 0\end{matrix}] & =\overset{𝑘}{–}\,[\begin{matrix}4i \\ 0\end{matrix}] \\ [\begin{matrix}8i−12 \\ 0\end{matrix}] & =[\begin{matrix}4i\,\overset{𝑘}{–} \\ 0\end{matrix}]\end{aligned}
+\begin{aligned}\overline{k𝐯} & =\overline{k}\,\overline{𝐯} \\ [\begin{matrix}8i−12 \\ 0\end{matrix}] & =\overline{k}\,\overline{[\begin{matrix}-4i \\ 0\end{matrix}]} \\ [\begin{matrix}8i−12 \\ 0\end{matrix}] & =\overline{k}\,[\begin{matrix}\overline{-4i} \\ \overline{0}\end{matrix}] \\ [\begin{matrix}8i−12 \\ 0\end{matrix}] & =\overline{k}\,[\begin{matrix}4i \\ 0\end{matrix}] \\ [\begin{matrix}8i−12 \\ 0\end{matrix}] & =[\begin{matrix}4i\,\overline{k} \\ 0\end{matrix}]\end{aligned}
 
 
 $$

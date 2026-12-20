@@ -106,11 +106,11 @@ $$
 
 #### Question
 
-$$Find a hyperbolic identity that corresponds to the trigonometric identity $1 + \cot^2{x} = \csc^2{x}.$
+Find a hyperbolic identity that corresponds to the trigonometric identity $1 + \cot^2{x} = \csc^2{x}.$
 
 #### Explanation
 
-$$Osborn's rule allows us to construct a hyperbolic identity from a corresponding trigonometric identity.
+Osborn's rule allows us to construct a hyperbolic identity from a corresponding trigonometric identity.
 
 To apply Osborn's rule, we follow two steps:
 
@@ -194,14 +194,9 @@ $$
 
 #### Question
 
-$$ Evaluate $\displaystyle \int _{-1}^{1} \coth{x}\sinh{x}\,\textrm d x.$
+Evaluate $\displaystyle \int _{-1}^{1} \coth{x}\sinh{x}\,\textrm d x.$
 
 #### Explanation
-
-$$
-
-
-$$
 
 First, we find the hyperbolic identity that corresponds to the trigonometric identity
 
@@ -228,7 +223,7 @@ Now, we rewrite the integral using the above identity, as follows:
 $$
 
 
-\begin{aligned}∫_{1−1}coth⁡𝑥sinh⁡𝑥\,d𝑥 & =∫_{1−1}\frac{cosh⁡𝑥}{sinh⁡𝑥}⋅sinh⁡𝑥\,d𝑥 \\ & =∫_{1−1}cosh⁡𝑥\,d𝑥 \\ & =sinh⁡𝑥\,_{1−1} \\ & =sinh⁡(1)−sinh⁡(−1) \\ & =\frac{𝑒^{1}−𝑒^{−1}}{2}−\frac{𝑒^{−1}−𝑒^{−(−1)}}{2} \\ & =\frac{𝑒^{1}−𝑒^{−1}−𝑒^{−1}+𝑒^{1}}{2} \\ & =\frac{2𝑒−2𝑒^{−1}}{2} \\ & =𝑒−𝑒^{−1}.\end{aligned}
+\begin{aligned}\int_{-1}^{1}coth⁡𝑥sinh⁡𝑥\,d𝑥 & =\int_{-1}^{1}\frac{cosh⁡𝑥}{sinh⁡𝑥}⋅sinh⁡𝑥\,d𝑥 \\ & =\int_{-1}^{1}cosh⁡𝑥\,d𝑥 \\ & =sinh⁡𝑥\,\big|_{-1}^{1} \\ & =sinh⁡(1)−sinh⁡(−1) \\ & =\frac{𝑒^{1}−𝑒^{−1}}{2}−\frac{𝑒^{−1}−𝑒^{−(−1)}}{2} \\ & =\frac{𝑒^{1}−𝑒^{−1}−𝑒^{−1}+𝑒^{1}}{2} \\ & =\frac{2𝑒−2𝑒^{−1}}{2} \\ & =𝑒−𝑒^{−1}.\end{aligned}
 
 
 $$
@@ -237,11 +232,11 @@ $$
 
 #### Question
 
-$$Evaluate $\displaystyle \int _{-1}^{1} \dfrac{\tanh^2{x}}{2\sinh^2 x} \,\textrm d x.$
+Evaluate $\displaystyle \int _{-1}^{1} \dfrac{\tanh^2{x}}{2\sinh^2 x} \,\textrm d x.$
 
 #### Explanation
 
-$$First, we write our integral as
+First, we write our integral as
 
 $$
 
@@ -276,7 +271,7 @@ Then, we use the above identity to write the integral as follows:
 $$
 
 
-\begin{aligned}\frac{1}{2}∫_{1−1}\frac{1}{sinh^{2}⁡𝑥}⋅tanh^{2}⁡𝑥\,d𝑥 & =\frac{1}{2}∫_{1−1}\frac{1}{sinh^{2}⁡𝑥}⋅\frac{sinh^{2}⁡𝑥}{cosh^{2}⁡𝑥}\,d𝑥 \\ & =\frac{1}{2}∫_{1−1}\frac{sinh^{2}⁡𝑥}{sinh^{2}⁡𝑥}⋅\frac{1}{cosh^{2}⁡𝑥}\,d𝑥 \\ & =\frac{1}{2}∫_{1−1}\frac{1}{cosh^{2}⁡𝑥}\,d𝑥 \\ & =\frac{1}{2}∫_{1−1}sech^{2}⁡𝑥 \\ & =\frac{1}{2}tanh⁡𝑥_{1−1} \\ & =\frac{1}{2}(tanh⁡(1)−tanh⁡(−1)) \\ & =\frac{1}{2}(\frac{𝑒−𝑒^{−1}}{𝑒+𝑒^{−1}}−\frac{𝑒^{−1}−𝑒}{𝑒^{−1}+𝑒}) \\ & =\frac{1}{2}(\frac{𝑒^{2}−1}{𝑒^{2}+1}−\frac{1−𝑒^{2}}{1+𝑒^{2}}) \\ & =\frac{1}{2}(2⋅\frac{𝑒^{2}−1}{𝑒^{2}+1}) \\ & =\frac{𝑒^{2}−1}{𝑒^{2}+1}\end{aligned}
+\begin{aligned}\frac{1}{2}\int_{-1}^{1}\frac{1}{sinh^{2}⁡𝑥}⋅tanh^{2}⁡𝑥\,d𝑥 & =\frac{1}{2}\int_{-1}^{1}\frac{1}{sinh^{2}⁡𝑥}⋅\frac{sinh^{2}⁡𝑥}{cosh^{2}⁡𝑥}\,d𝑥 \\ & =\frac{1}{2}\int_{-1}^{1}\frac{sinh^{2}⁡𝑥}{sinh^{2}⁡𝑥}⋅\frac{1}{cosh^{2}⁡𝑥}\,d𝑥 \\ & =\frac{1}{2}\int_{-1}^{1}\frac{1}{cosh^{2}⁡𝑥}\,d𝑥 \\ & =\frac{1}{2}\int_{-1}^{1}sech^{2}⁡𝑥 \\ & =\frac{1}{2}tanh⁡𝑥\big|_{-1}^{1} \\ & =\frac{1}{2}(tanh⁡(1)−tanh⁡(−1)) \\ & =\frac{1}{2}(\frac{𝑒−𝑒^{−1}}{𝑒+𝑒^{−1}}−\frac{𝑒^{−1}−𝑒}{𝑒^{−1}+𝑒}) \\ & =\frac{1}{2}(\frac{𝑒^{2}−1}{𝑒^{2}+1}−\frac{1−𝑒^{2}}{1+𝑒^{2}}) \\ & =\frac{1}{2}(2⋅\frac{𝑒^{2}−1}{𝑒^{2}+1}) \\ & =\frac{𝑒^{2}−1}{𝑒^{2}+1}\end{aligned}
 
 
 $$
@@ -314,7 +309,7 @@ Now, we rewrite the integral as follows:
 $$
 
 
-\begin{aligned}∫_{ln⁡30}tanh⁡𝑥\,d𝑥 & =∫_{ln⁡30}\frac{sinh⁡𝑥}{cosh⁡𝑥}\,d𝑥\end{aligned}
+\begin{aligned}\int_{0}^{\ln 3}tanh⁡𝑥\,d𝑥 & =\int_{0}^{\ln 3}\frac{sinh⁡𝑥}{cosh⁡𝑥}\,d𝑥\end{aligned}
 
 
 $$
@@ -336,7 +331,7 @@ Now, we evaluate the integral, as follows:
 $$
 
 
-\begin{aligned}∫_{ln⁡30}\frac{sinh⁡𝑥}{cosh⁡𝑥}\,d𝑥 & =∫_{5/31}\frac{1}{𝑢}\,d𝑢 \\ & =ln⁡|𝑢|_{5/31} \\ & =ln⁡(\frac{5}{3})−ln⁡1 \\ & =ln⁡(\frac{5}{3})\end{aligned}
+\begin{aligned}\int_{0}^{\ln 3}\frac{sinh⁡𝑥}{cosh⁡𝑥}\,d𝑥 & =\int_{1}^{5/3}\frac{1}{𝑢}\,d𝑢 \\ & =ln⁡|𝑢|\big|_{1}^{5/3} \\ & =ln⁡(\frac{5}{3})−ln⁡1 \\ & =ln⁡(\frac{5}{3})\end{aligned}
 
 
 $$

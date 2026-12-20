@@ -48,7 +48,7 @@ For example, suppose that $R= [a,b] \times [c,d].$ Then, we have the general res
 $$
 
 
-\begin{aligned}\underset{𝑅}{∬}𝑓(𝑥)\,d𝐴 & =\underset{𝑅}{∬}(𝑓(𝑥))(1)\,d𝐴 \\ & =(∫_{𝑏𝑎}𝑓(𝑥)\,d𝑥)(∫_{𝑑𝑐}1\,d𝑦) \\ & =(∫_{𝑏𝑎}𝑓(𝑥)\,d𝑥)(𝑑−𝑐) \\ & =(𝑑−𝑐)∫_{𝑏𝑎}𝑓(𝑥)\,d𝑥.\end{aligned}
+\begin{aligned}\underset{𝑅}{∬}𝑓(𝑥)\,d𝐴 & =\underset{𝑅}{∬}(𝑓(𝑥))(1)\,d𝐴 \\ & =(\int_{a}^{b}𝑓(𝑥)\,d𝑥)(\int_{c}^{d}1\,d𝑦) \\ & =(\int_{a}^{b}𝑓(𝑥)\,d𝑥)(𝑑−𝑐) \\ & =(𝑑−𝑐)\int_{a}^{b}𝑓(𝑥)\,d𝑥.\end{aligned}
 
 
 $$

@@ -145,7 +145,7 @@ $$
 
 
 
-\begin{aligned}4\sqrt[√𝑥]{3}−2\sqrt[√𝑥]{3} & = \\ (4−2)\sqrt[√𝑥]{3} & = \\ 2\sqrt[√𝑥]{3} & \end{aligned}
+\begin{aligned}4\sqrt[3]{𝑥}−2\sqrt[3]{𝑥} & = \\ (4−2)\sqrt[3]{𝑥} & = \\ 2\sqrt[3]{𝑥} & \end{aligned}
 
 
 

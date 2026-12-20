@@ -45,7 +45,7 @@ We start by writing our number into a place value chart, highlighting the ** pla
 
 We then look one digit to the right in the chart (this will be the ** place) and compare it to the number $5{:}$
 
-Since $\color{red}5$ is ** $5$, we must round **. To do this, we follow two steps:
+Since $5=5$, we round **up**. To do this, we follow two steps:
 
 - We put $\color{blue}0$ in the ones place and increase the ** value by one:
 
@@ -65,7 +65,7 @@ We start by writing our number into a place value chart, highlighting the ** pla
 
 We then look one digit to the right in the chart (this will be the ** place) and compare it to the number $5{:}$
 
-Since $\color{red}8$ is ** $5$, we must round **. To do this, we follow two steps:
+Since $8>5$, we round **up**. To do this, we follow two steps:
 
 - We put $\color{blue}0$ in all places to the right of the thousands (into hundreds, tens, and ones) and increase the ** value by one:
 
@@ -85,7 +85,7 @@ We start by writing our number into a place value chart, highlighting the ** pla
 
 We then look one digit to the right in the chart (this will be the ** place) and compare it to the number $5{:}$
 
-Since $\color{red}7$ is ** $5$, we must round **. To do this, we follow three steps:
+Since $7>5$, we round **up**. To do this, we follow three steps:
 
 - We put $\color{blue}0$ in all places to the right of the ten-thousands (into thousands, hundreds, tens, and ones) and increase the ** value by one:
 

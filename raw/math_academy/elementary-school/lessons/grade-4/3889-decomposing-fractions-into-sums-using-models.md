@@ -88,9 +88,9 @@ Let's examine each model in turn.
 
 ![Instructional graphic](../../../lesson-assets/grade-4/topic-3889/865c19053aa82297.png)
 
-- II is ** a decomposition of $\dfrac{3}{4}.$ Each fraction model contains $4$ parts. But the total number of shaded parts equals $5,$ not $3.$ As a result, this cannot be a decomposition of a fraction with a numerator of $3.$
+- II is **not** a decomposition of $\dfrac{3}{4}.$ Each fraction model contains $4$ parts. But the total number of shaded parts equals $5,$ not $3.$ As a result, this cannot be a decomposition of a fraction with a numerator of $3.$
 
-- III is ** a decomposition of $\dfrac{3}{4}.$ Notice that each fraction model contains $6$ parts. As a result, this cannot be a decomposition of a fraction with a denominator of $4.$
+- III is **not** a decomposition of $\dfrac{3}{4}.$ Notice that each fraction model contains $6$ parts. As a result, this cannot be a decomposition of a fraction with a denominator of $4.$
 
 Therefore, the correct answer is "I only."
 

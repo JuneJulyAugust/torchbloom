@@ -48,7 +48,7 @@ So, we obtain
 $$
 
 
-\begin{aligned}∫_{∞0}\frac{1}{1+𝑥^{2}}\,d𝑥 & =\underset{𝑎→∞}{lim}∫_{𝑎0}\frac{1}{1+𝑥^{2}}\,d𝑥 \\ & =\underset{𝑎→∞}{lim}[arctan⁡(𝑥)]_{𝑎0} \\ & =\underset{𝑎→∞}{lim}[arctan⁡(𝑎)−arctan⁡(0)] \\ & =\underset{𝑎→∞}{lim}[arctan⁡(𝑎)].\end{aligned}
+\begin{aligned}\int_{0}^{\infty}\frac{1}{1+𝑥^{2}}\,d𝑥 & =\underset{𝑎→∞}{lim}\int_{0}^{a}\frac{1}{1+𝑥^{2}}\,d𝑥 \\ & =\underset{𝑎→∞}{lim}[arctan⁡(𝑥)]_{0}^{a} \\ & =\underset{𝑎→∞}{lim}[arctan⁡(𝑎)−arctan⁡(0)] \\ & =\underset{𝑎→∞}{lim}[arctan⁡(𝑎)].\end{aligned}
 
 
 $$
@@ -94,7 +94,7 @@ We proceed by setting the lower bound equal to some parameter $a,$ integrating a
 $$
 
 
-\begin{aligned}∫_{0−∞}\frac{4}{1+𝑥^{2}}\,d𝑥 & =4⋅\underset{𝑎→−∞}{lim}∫_{0𝑎}\frac{1}{1+𝑥^{2}}\,d𝑥 \\ & =4⋅\underset{𝑎→−∞}{lim}[arctan⁡(𝑥)]_{0𝑎} \\ & =4⋅\underset{𝑎→−∞}{lim}[arctan⁡(0)−arctan⁡(𝑎)] \\ & =4⋅(0−\underset{𝑎→−∞}{lim}[arctan⁡(𝑎)]) \\ & =−4\underset{𝑎→−∞}{lim}[arctan⁡(𝑎)]\end{aligned}
+\begin{aligned}\int_{-\infty}^{0}\frac{4}{1+𝑥^{2}}\,d𝑥 & =4⋅\underset{𝑎→−∞}{lim}\int_{a}^{0}\frac{1}{1+𝑥^{2}}\,d𝑥 \\ & =4⋅\underset{𝑎→−∞}{lim}[arctan⁡(𝑥)]_{a}^{0} \\ & =4⋅\underset{𝑎→−∞}{lim}[arctan⁡(0)−arctan⁡(𝑎)] \\ & =4⋅(0−\underset{𝑎→−∞}{lim}[arctan⁡(𝑎)]) \\ & =−4\underset{𝑎→−∞}{lim}[arctan⁡(𝑎)]\end{aligned}
 
 
 $$
@@ -112,7 +112,7 @@ Using this to evaluate our integral, we conclude that
 $$
 
 
-\begin{aligned}∫_{0−∞}\frac{4}{1+𝑥^{2}}\,d𝑥 & =−4\underset{𝑎→−∞}{lim}[arctan⁡(𝑎)] \\ & =−4(−\frac{𝜋}{2}) \\ & =2𝜋.\end{aligned}
+\begin{aligned}\int_{-\infty}^{0}\frac{4}{1+𝑥^{2}}\,d𝑥 & =−4\underset{𝑎→−∞}{lim}[arctan⁡(𝑎)] \\ & =−4(−\frac{𝜋}{2}) \\ & =2𝜋.\end{aligned}
 
 
 $$
@@ -154,7 +154,7 @@ We proceed by setting the upper bound equal to some parameter $a,$ integrating a
 $$
 
 
-\begin{aligned}∫_{∞−1/4}\frac{2}{1+16𝑥^{2}}\,d𝑥 & =2⋅\underset{𝑎→∞}{lim}∫_{𝑎−1/4}\frac{1}{1+16𝑥^{2}}\,d𝑥 \\ & =2⋅\underset{𝑎→∞}{lim}∫_{𝑎−1/4}\frac{1}{1+(4𝑥)^{2}}\,d𝑥 \\ & =2⋅\underset{𝑎→∞}{lim}[\frac{1}{4}arctan⁡(4𝑥)]_{𝑎−1/4} \\ & =\frac{1}{2}⋅\underset{𝑎→∞}{lim}(arctan⁡(4𝑎)−arctan⁡(−1)) \\ & =\frac{1}{2}⋅(\underset{𝑎→∞}{lim}[arctan⁡(4𝑎)]−(−\frac{𝜋}{4})) \\ & =\frac{1}{2}⋅(\underset{𝑎→∞}{lim}[arctan⁡(4𝑎)]+\frac{𝜋}{4})\end{aligned}
+\begin{aligned}\int_{-1/4}^{\infty}\frac{2}{1+16𝑥^{2}}\,d𝑥 & =2⋅\underset{𝑎→∞}{lim}\int_{-1/4}^{a}\frac{1}{1+16𝑥^{2}}\,d𝑥 \\ & =2⋅\underset{𝑎→∞}{lim}\int_{-1/4}^{a}\frac{1}{1+(4𝑥)^{2}}\,d𝑥 \\ & =2⋅\underset{𝑎→∞}{lim}[\frac{1}{4}arctan⁡(4𝑥)]_{-1/4}^{a} \\ & =\frac{1}{2}⋅\underset{𝑎→∞}{lim}(arctan⁡(4𝑎)−arctan⁡(−1)) \\ & =\frac{1}{2}⋅(\underset{𝑎→∞}{lim}[arctan⁡(4𝑎)]−(−\frac{𝜋}{4})) \\ & =\frac{1}{2}⋅(\underset{𝑎→∞}{lim}[arctan⁡(4𝑎)]+\frac{𝜋}{4})\end{aligned}
 
 
 $$
@@ -172,7 +172,7 @@ Using this to evaluate our integral, we conclude that
 $$
 
 
-\begin{aligned}∫_{∞−1/4}\frac{2}{1+16𝑥^{2}}\,d𝑥 & =\frac{1}{2}⋅(\underset{𝑎→∞}{lim}[arctan⁡(4𝑎)]+\frac{𝜋}{4}) \\ & =\frac{1}{2}⋅(\frac{𝜋}{2}+\frac{𝜋}{4}) \\ & =\frac{3𝜋}{8}.\end{aligned}
+\begin{aligned}\int_{-1/4}^{\infty}\frac{2}{1+16𝑥^{2}}\,d𝑥 & =\frac{1}{2}⋅(\underset{𝑎→∞}{lim}[arctan⁡(4𝑎)]+\frac{𝜋}{4}) \\ & =\frac{1}{2}⋅(\frac{𝜋}{2}+\frac{𝜋}{4}) \\ & =\frac{3𝜋}{8}.\end{aligned}
 
 
 $$
@@ -200,7 +200,7 @@ We proceed by setting the upper bound equal to some parameter $a,$ integrating a
 $$
 
 
-\begin{aligned}∫_{∞2\sqrt{3}}^{}\frac{6}{𝑥^{2}+4}\,d𝑥 & =6⋅\underset{𝑎→∞}{lim}∫_{𝑎2\sqrt{3}}^{}\frac{1}{𝑥^{2}+4}\,d𝑥 \\ & =6⋅\underset{𝑎→∞}{lim}∫_{𝑎2\sqrt{3}}^{}\frac{1}{𝑥^{2}+2^{2}}\,d𝑥 \\ & =6⋅\underset{𝑎→∞}{lim}[\frac{1}{2}arctan⁡(\frac{𝑥}{2})]_{𝑎2\sqrt{3}}^{} \\ & =3\underset{𝑎→∞}{lim}(arctan⁡(\frac{𝑎}{2})−arctan⁡(\sqrt{3})) \\ & =3\underset{𝑎→∞}{lim}(arctan⁡(\frac{𝑎}{2})−\frac{𝜋}{3}) \\ & =3\underset{𝑎→∞}{lim}[arctan⁡(\frac{𝑎}{2})]−𝜋\end{aligned}
+\begin{aligned}\int_{2\sqrt{3}}^{\infty}\frac{6}{𝑥^{2}+4}\,d𝑥 & =6⋅\underset{𝑎→∞}{lim}\int_{2\sqrt{3}}^{a}\frac{1}{𝑥^{2}+4}\,d𝑥 \\ & =6⋅\underset{𝑎→∞}{lim}\int_{2\sqrt{3}}^{a}\frac{1}{𝑥^{2}+2^{2}}\,d𝑥 \\ & =6⋅\underset{𝑎→∞}{lim}[\frac{1}{2}arctan⁡(\frac{𝑥}{2})]_{2\sqrt{3}}^{a} \\ & =3\underset{𝑎→∞}{lim}(arctan⁡(\frac{𝑎}{2})−arctan⁡(\sqrt{3})) \\ & =3\underset{𝑎→∞}{lim}(arctan⁡(\frac{𝑎}{2})−\frac{𝜋}{3}) \\ & =3\underset{𝑎→∞}{lim}[arctan⁡(\frac{𝑎}{2})]−𝜋\end{aligned}
 
 
 $$
@@ -218,7 +218,7 @@ Using this to evaluate our integral, we conclude that
 $$
 
 
-\begin{aligned}∫_{∞2\sqrt{3}}^{}\frac{6}{𝑥^{2}+4}\,d𝑥 & =3\underset{𝑎→∞}{lim}[arctan⁡(\frac{𝑎}{2})]−𝜋 \\ & =3⋅\frac{𝜋}{2}−𝜋 \\ & =\frac{𝜋}{2}.\end{aligned}
+\begin{aligned}\int_{2\sqrt{3}}^{\infty}\frac{6}{𝑥^{2}+4}\,d𝑥 & =3\underset{𝑎→∞}{lim}[arctan⁡(\frac{𝑎}{2})]−𝜋 \\ & =3⋅\frac{𝜋}{2}−𝜋 \\ & =\frac{𝜋}{2}.\end{aligned}
 
 
 $$
@@ -248,7 +248,7 @@ So, the integral in terms of the new variable $u$ is
 $$
 
 
-\begin{aligned}∫_{∞1}\frac{2𝑥}{1+𝑥^{4}}\,d𝑥 & =∫_{∞1}\frac{1}{1+𝑢^{2}}\,d𝑢.\end{aligned}
+\begin{aligned}\int_{1}^{\infty}\frac{2𝑥}{1+𝑥^{4}}\,d𝑥 & =\int_{1}^{\infty}\frac{1}{1+𝑢^{2}}\,d𝑢.\end{aligned}
 
 
 $$
@@ -258,7 +258,7 @@ Now, we proceed by setting the upper bound equal to some parameter $a,$ integrat
 $$
 
 
-\begin{aligned}∫_{∞1}\frac{2𝑥}{1+𝑥^{4}}\,d𝑥 & =∫_{∞1}\frac{1}{1+𝑢^{2}}\,d𝑢 \\ & =\underset{𝑎→∞}{lim}∫_{𝑎1}\frac{1}{1+𝑢^{2}}\,d𝑢 \\ & =\underset{𝑎→∞}{lim}[arctan⁡(𝑢)]_{𝑎1} \\ & =\underset{𝑎→∞}{lim}[arctan⁡(𝑎)−arctan⁡(1)] \\ & =\underset{𝑎→∞}{lim}[arctan⁡(𝑎)]−\frac{𝜋}{4}\end{aligned}
+\begin{aligned}\int_{1}^{\infty}\frac{2𝑥}{1+𝑥^{4}}\,d𝑥 & =\int_{1}^{\infty}\frac{1}{1+𝑢^{2}}\,d𝑢 \\ & =\underset{𝑎→∞}{lim}\int_{1}^{a}\frac{1}{1+𝑢^{2}}\,d𝑢 \\ & =\underset{𝑎→∞}{lim}[arctan⁡(𝑢)]_{1}^{a} \\ & =\underset{𝑎→∞}{lim}[arctan⁡(𝑎)−arctan⁡(1)] \\ & =\underset{𝑎→∞}{lim}[arctan⁡(𝑎)]−\frac{𝜋}{4}\end{aligned}
 
 
 $$
@@ -276,7 +276,7 @@ Using this to evaluate our integral, we conclude that
 $$
 
 
-\begin{aligned}∫_{∞1}\frac{2𝑥}{1+𝑥^{4}}\,d𝑥 & =\underset{𝑎→∞}{lim}[arctan⁡(𝑎)]−\frac{𝜋}{4} \\ & =\frac{𝜋}{2}−\frac{𝜋}{4} \\ & =\frac{𝜋}{4}.\end{aligned}
+\begin{aligned}\int_{1}^{\infty}\frac{2𝑥}{1+𝑥^{4}}\,d𝑥 & =\underset{𝑎→∞}{lim}[arctan⁡(𝑎)]−\frac{𝜋}{4} \\ & =\frac{𝜋}{2}−\frac{𝜋}{4} \\ & =\frac{𝜋}{4}.\end{aligned}
 
 
 $$

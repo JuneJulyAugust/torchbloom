@@ -140,9 +140,9 @@ Let's examine each expression in turn.
 
 - I is a decomposition of $\dfrac{7}{10}.$ Indeed, each fraction in the expression has a denominator of $10,$ and the sum of numerators is $7.$
 
-- II is ** a decomposition of $\dfrac{7}{10}.$ Indeed, each fraction in the expression has a denominator of $10,$ but the sum of numerators is $9.$
+- II is **not** a decomposition of $\dfrac{7}{10}.$ Indeed, each fraction in the expression has a denominator of $10,$ but the sum of numerators is $9.$
 
-- III is ** a decomposition of $\dfrac{7}{10}.$ Notice that each fraction in the expression has a denominator of $11.$ As a result, this cannot be a decomposition of a fraction with a denominator of $10.$
+- III is **not** a decomposition of $\dfrac{7}{10}.$ Notice that each fraction in the expression has a denominator of $11.$ As a result, this cannot be a decomposition of a fraction with a denominator of $10.$
 
 Therefore, the correct answer is "I only."
 

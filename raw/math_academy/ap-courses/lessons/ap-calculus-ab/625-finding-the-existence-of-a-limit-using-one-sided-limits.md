@@ -149,6 +149,6 @@ Let's analyze each statement in turn.
 
 - Statement II is true. When approaching $x=1$ from the left and from the right, we get respectively. Since $\lim\limits_{x\rightarrow \,1^-}f(x)\ne\lim\limits_{x\rightarrow \,1^+}f(x),$ we conclude that $\lim\limits_{x\rightarrow \,1}f(x)=\text{DNE}.$
 
-- Statement III is false. Both limits $\lim\limits_{x\rightarrow \,-1}f(x)$ and $\lim\limits_{x\rightarrow \,0}f(x)$ do not exist because the function $f(x)$ is not given in the interval $[-1,0)$. We ** say that the limits are equal because we can't compare the undefined values.
+- Statement III is false. Both limits $\lim\limits_{x\rightarrow \,-1}f(x)$ and $\lim\limits_{x\rightarrow \,0}f(x)$ do not exist because the function $f(x)$ is not given in the interval $[-1,0)$. We cannot equate two undefined limits.
 
 In conclusion, only statements I and II are true.

@@ -44,7 +44,7 @@ To compute this improper integral, we start by integrating as usual:
 $$
 
 
-\begin{aligned}\underset{𝑎→∞}{lim}∫_{𝑎2}\frac{1}{𝑥^{2}}\,d𝑥 & =\underset{𝑎→∞}{lim}∫_{𝑎2}𝑥^{−2}\,d𝑥 \\ & =\underset{𝑎→∞}{lim}[\frac{𝑥^{−1}}{−1}]_{𝑎2} \\ & =\underset{𝑎→∞}{lim}[−\frac{1}{𝑥}]_{𝑎2} \\ & =\underset{𝑎→∞}{lim}([−\frac{1}{𝑎}]−[−\frac{1}{2}]) \\ & =\underset{𝑎→∞}{lim}(\frac{1}{2}−\frac{1}{𝑎})\end{aligned}
+\begin{aligned}\underset{𝑎→∞}{lim}\int_{2}^{a}\frac{1}{𝑥^{2}}\,d𝑥 & =\underset{𝑎→∞}{lim}\int_{2}^{a}𝑥^{−2}\,d𝑥 \\ & =\underset{𝑎→∞}{lim}[\frac{𝑥^{−1}}{−1}]_{2}^{a} \\ & =\underset{𝑎→∞}{lim}[−\frac{1}{𝑥}]_{2}^{a} \\ & =\underset{𝑎→∞}{lim}([−\frac{1}{𝑎}]−[−\frac{1}{2}]) \\ & =\underset{𝑎→∞}{lim}(\frac{1}{2}−\frac{1}{𝑎})\end{aligned}
 
 
 $$
@@ -82,7 +82,7 @@ We proceed by setting the upper bound equal to some parameter $a,$ integrating a
 $$
 
 
-\begin{aligned}∫_{∞2}\frac{8}{𝑡^{5}}\,d𝑡 & =\underset{𝑎→∞}{lim}∫_{𝑎2}\frac{8}{𝑡^{5}}\,d𝑡 \\ & =8\underset{𝑎→∞}{lim}∫_{𝑎2}𝑡^{−5}\,d𝑡 \\ & =8\underset{𝑎→∞}{lim}[−\frac{1}{4}𝑡^{−4}]_{𝑎2} \\ & =−2⋅\underset{𝑎→∞}{lim}[\frac{1}{𝑡^{4}}]_{𝑎2} \\ & =−2⋅\underset{𝑎→∞}{lim}(\frac{1}{𝑎^{4}}−\frac{1}{2^{4}}) \\ & =−2(0−\frac{1}{16}) \\ & =\frac{1}{8}\end{aligned}
+\begin{aligned}\int_{2}^{\infty}\frac{8}{𝑡^{5}}\,d𝑡 & =\underset{𝑎→∞}{lim}\int_{2}^{a}\frac{8}{𝑡^{5}}\,d𝑡 \\ & =8\underset{𝑎→∞}{lim}\int_{2}^{a}𝑡^{−5}\,d𝑡 \\ & =8\underset{𝑎→∞}{lim}[−\frac{1}{4}𝑡^{−4}]_{2}^{a} \\ & =−2⋅\underset{𝑎→∞}{lim}[\frac{1}{𝑡^{4}}]_{2}^{a} \\ & =−2⋅\underset{𝑎→∞}{lim}(\frac{1}{𝑎^{4}}−\frac{1}{2^{4}}) \\ & =−2(0−\frac{1}{16}) \\ & =\frac{1}{8}\end{aligned}
 
 
 $$
@@ -122,7 +122,7 @@ Finally, we proceed by setting the upper bound equal to some parameter $a,$ inte
 $$
 
 
-\begin{aligned}∫_{∞0}\frac{1}{(𝑥+1)^{2}}\,d𝑥 & =∫_{∞1}\frac{1}{𝑢^{2}}\,d𝑢 \\ & =∫_{∞1}𝑢^{−2}\,d𝑢 \\ & =\underset{𝑎→∞}{lim}∫_{𝑎1}𝑢^{−2}\,d𝑢 \\ & =\underset{𝑎→∞}{lim}[−𝑢^{−1}]_{𝑎1} \\ & =−\underset{𝑎→∞}{lim}[\frac{1}{𝑢}]_{𝑎1} \\ & =−1⋅\underset{𝑎→∞}{lim}[\frac{1}{𝑎}−\frac{1}{1}] \\ & =−1⋅(0−1) \\ & =1\end{aligned}
+\begin{aligned}\int_{0}^{\infty}\frac{1}{(𝑥+1)^{2}}\,d𝑥 & =\int_{1}^{\infty}\frac{1}{𝑢^{2}}\,d𝑢 \\ & =\int_{1}^{\infty}𝑢^{−2}\,d𝑢 \\ & =\underset{𝑎→∞}{lim}\int_{1}^{a}𝑢^{−2}\,d𝑢 \\ & =\underset{𝑎→∞}{lim}[−𝑢^{−1}]_{1}^{a} \\ & =−\underset{𝑎→∞}{lim}[\frac{1}{𝑢}]_{1}^{a} \\ & =−1⋅\underset{𝑎→∞}{lim}[\frac{1}{𝑎}−\frac{1}{1}] \\ & =−1⋅(0−1) \\ & =1\end{aligned}
 
 
 $$
@@ -164,7 +164,7 @@ Finally, we proceed by setting the lower bound equal to some parameter $a,$ inte
 $$
 
 
-\begin{aligned}∫_{0−∞}\frac{1}{(𝑥−4)^{2}}\,d𝑥 & =∫_{−4−∞}\frac{1}{𝑢^{2}}\,d𝑢 \\ & =∫_{−4−∞}𝑢^{−2}\,d𝑢 \\ & =\underset{𝑎→−∞}{lim}∫_{−4𝑎}𝑢^{−2}\,d𝑢 \\ & =\underset{𝑎→−∞}{lim}[−𝑢^{−1}]_{−4𝑎} \\ & =−1⋅\underset{𝑎→−∞}{lim}[\frac{1}{𝑢}]_{−4𝑎} \\ & =−1⋅\underset{𝑎→−∞}{lim}[\frac{1}{(−4)}−\frac{1}{𝑎}] \\ & =−1⋅\underset{𝑎→−∞}{lim}(−\frac{1}{4}−\frac{1}{𝑎}) \\ & =−1⋅(−\frac{1}{4}−0) \\ & =\frac{1}{4}\end{aligned}
+\begin{aligned}\int_{-\infty}^{0}\frac{1}{(𝑥−4)^{2}}\,d𝑥 & =\int_{-\infty}^{-4}\frac{1}{𝑢^{2}}\,d𝑢 \\ & =\int_{-\infty}^{-4}𝑢^{−2}\,d𝑢 \\ & =\underset{𝑎→−∞}{lim}\int_{a}^{-4}𝑢^{−2}\,d𝑢 \\ & =\underset{𝑎→−∞}{lim}[−𝑢^{−1}]_{a}^{-4} \\ & =−1⋅\underset{𝑎→−∞}{lim}[\frac{1}{𝑢}]_{a}^{-4} \\ & =−1⋅\underset{𝑎→−∞}{lim}[\frac{1}{(−4)}−\frac{1}{𝑎}] \\ & =−1⋅\underset{𝑎→−∞}{lim}(−\frac{1}{4}−\frac{1}{𝑎}) \\ & =−1⋅(−\frac{1}{4}−0) \\ & =\frac{1}{4}\end{aligned}
 
 
 $$
@@ -194,7 +194,7 @@ We can attempt to work out $I$ by integrating over $x\in[1,a]$ as usual and taki
 $$
 
 
-\begin{aligned}∫_{∞1}\frac{1}{𝑥}d𝑥 & =\underset{𝑎→∞}{lim}∫_{𝑎1}\frac{1}{𝑥}d𝑥 \\ & =\underset{𝑎→∞}{lim}[ln⁡|𝑥|]_{𝑎1} \\ & =\underset{𝑎→∞}{lim}([ln⁡𝑎]−[ln⁡1]) \\ & =\underset{𝑎→∞}{lim}([ln⁡𝑎]−[0]) \\ & =\underset{𝑎→∞}{lim}(ln⁡𝑎) \\ & =∞.\end{aligned}
+\begin{aligned}\int_{1}^{\infty}\frac{1}{𝑥}d𝑥 & =\underset{𝑎→∞}{lim}\int_{1}^{a}\frac{1}{𝑥}d𝑥 \\ & =\underset{𝑎→∞}{lim}[ln⁡|𝑥|]_{1}^{a} \\ & =\underset{𝑎→∞}{lim}([ln⁡𝑎]−[ln⁡1]) \\ & =\underset{𝑎→∞}{lim}([ln⁡𝑎]−[0]) \\ & =\underset{𝑎→∞}{lim}(ln⁡𝑎) \\ & =∞.\end{aligned}
 
 
 $$

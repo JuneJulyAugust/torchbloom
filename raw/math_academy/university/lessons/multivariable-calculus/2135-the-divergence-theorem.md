@@ -151,7 +151,7 @@ Expressing our triple integral as a repeated integral, we have
 $$
 
 
-\begin{aligned}\underset{𝑅}{∭}𝑧+1\,d𝑉 & =∫_{1−1}∫_{10}∫_{1+𝑥^{2}+𝑦^{2}𝑦}^{}\,𝑧+1\,d𝑧\,d𝑦\,d𝑥.\end{aligned}
+\begin{aligned}\underset{𝑅}{∭}𝑧+1\,d𝑉 & =\int_{-1}^{1}\int_{0}^{1}\int_{y}^{1+x^{2}+y^{2}}\,𝑧+1\,d𝑧\,d𝑦\,d𝑥.\end{aligned}
 
 
 $$
@@ -227,7 +227,7 @@ Let $R$ be the solid region enclosed by $S.$ Then, using the divergence theorem,
 $$
 
 
-\begin{aligned}\underset{𝑆}{∬}𝐅⋅d𝐒 & =\underset{𝑅}{∭}6𝑥^{2}𝑦\,d𝑉 \\ & =∫_{10}∫_{20}∫_{21}6𝑥^{2}𝑦\,d𝑧\,d𝑦\,d𝑥 \\ & =∫_{10}3𝑥^{2}\,d𝑥⋅∫_{20}2𝑦\,d𝑦⋅∫_{21}\,d𝑧 \\ & =[𝑥^{3}]_{𝑥=1𝑥=0}⋅[𝑦^{2}]_{𝑦=2𝑦=0}⋅(2−1) \\ & =(1−0)⋅(4−0)⋅1 \\ & =4.\end{aligned}
+\begin{aligned}\underset{𝑆}{∬}𝐅⋅d𝐒 & =\underset{𝑅}{∭}6𝑥^{2}𝑦\,d𝑉 \\ & =\int_{0}^{1}\int_{0}^{2}\int_{1}^{2}6𝑥^{2}𝑦\,d𝑧\,d𝑦\,d𝑥 \\ & =\int_{0}^{1}3𝑥^{2}\,d𝑥⋅\int_{0}^{2}2𝑦\,d𝑦⋅\int_{1}^{2}\,d𝑧 \\ & =[𝑥^{3}]_{x=0}^{x=1}⋅[𝑦^{2}]_{y=0}^{y=2}⋅(2−1) \\ & =(1−0)⋅(4−0)⋅1 \\ & =4.\end{aligned}
 
 
 $$

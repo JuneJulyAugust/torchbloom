@@ -92,7 +92,7 @@ Now, $\triangle AMB$ and $\triangle QMP$ are congruent by the SAS criterion sinc
 $$
 
 
-\begin{aligned}\overset{𝐴𝑀}{} & ≅\overset{𝑀𝑄}{} \\ \overset{𝐵𝑀}{} & ≅\overset{𝑀𝑃}{} \\ ∠𝐴𝑀𝐵 & ≅∠𝑄𝑀𝑃\end{aligned}
+\begin{aligned}\overline{AM} & ≅\overline{MQ} \\ \overline{BM} & ≅\overline{MP} \\ ∠𝐴𝑀𝐵 & ≅∠𝑄𝑀𝑃\end{aligned}
 
 
 $$
@@ -122,7 +122,7 @@ Notice that $\triangle PSQ$ and $\triangle PSR$ are congruent by SAS (side-angle
 $$
 
 
-\begin{aligned}\overset{𝑆𝑄}{} & ≅\overset{𝑆𝑅}{} \\ ∠𝑃𝑆𝑄 & ≅∠𝑃𝑆𝑅\end{aligned}
+\begin{aligned}\overline{SQ} & ≅\overline{SR} \\ ∠𝑃𝑆𝑄 & ≅∠𝑃𝑆𝑅\end{aligned}
 
 
 $$

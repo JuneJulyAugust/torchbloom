@@ -12,7 +12,7 @@ Topic ID: 3255
 
 ### Introduction
 
-The derivatives of the inverse reciprocal hyperbolic functions are shown below: $$
+The derivatives of the inverse reciprocal hyperbolic functions are shown below:
 
 $$
 
@@ -48,13 +48,9 @@ $$
 
 #### Question
 
-$$
-
 If $y =7\operatorname{arcsch}(1-x),$ then $\dfrac {\text{d}y}{\text{d}x}=$
 
 #### Explanation
-
-$$
 
 The formula for the derivative of the inverse hyperbolic cosecant function is
 
@@ -80,13 +76,9 @@ $$
 
 #### Question
 
-$$
-
 If $y = 5\operatorname{arsech}{2x},$ then $\dfrac {\text{d}y}{\text{d}x}=$
 
 #### Explanation
-
-$$
 
 The formula for the derivative of the inverse hyperbolic secant function is
 
@@ -112,13 +104,9 @@ $$
 
 #### Question
 
-$$
-
 If $y = \operatorname{arcoth}{e^x},$ then $\dfrac {\text{d}y}{\text{d}x}=$
 
 #### Explanation
-
-$$
 
 The formula for the derivative of the inverse hyperbolic cotangent function is
 
@@ -144,13 +132,9 @@ $$
 
 #### Question
 
-$$
-
 If $f(x) = \sin{x} \cdot \operatorname{arcsch}{x},$ then $f'(x) = \cos{x} \operatorname{arcsch}{x} + g(x).$ What is $g(x)?$
 
 #### Explanation
-
-$$
 
 In this case, the expression for $f(x)$ is a product $u(x) \cdot v(x)$ with $u(x) = \sin{x}$ and $v(x) = \operatorname{arcsch}{x}.$
 

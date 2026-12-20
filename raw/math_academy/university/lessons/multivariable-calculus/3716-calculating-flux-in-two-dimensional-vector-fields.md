@@ -93,7 +93,7 @@ Finally, we evaluate the integral as follows:
 $$
 
 
-\begin{aligned}\underset{𝐶}{∮}𝐅⋅𝐧\,d𝑠 & =\underset{𝐶}{∮}𝑃\,d𝑦−𝑄\,d𝑥 \\ & =∫_{2𝜋0}(𝑃⋅\frac{d𝑦}{d𝑡}−𝑄⋅\frac{d𝑥}{d𝑡})d𝑡 \\ & =∫_{2𝜋0}(4(sin⁡𝑡−cos⁡𝑡))⋅(4cos⁡𝑡)−(−4(cos⁡𝑡+sin⁡𝑡))⋅(−4sin⁡𝑡)\,d𝑡 \\ & =16∫_{2𝜋0}sin⁡𝑡cos⁡𝑡−cos^{2}⁡𝑡−sin⁡𝑡cos⁡𝑡−sin^{2}⁡𝑡\,d𝑡 \\ & =16∫_{2𝜋0}(−1)\,d𝑡 \\ & =−16𝑡_{2𝜋0} \\ & =−16(2𝜋−0) \\ & =−32𝜋\end{aligned}
+\begin{aligned}\underset{𝐶}{∮}𝐅⋅𝐧\,d𝑠 & =\underset{𝐶}{∮}𝑃\,d𝑦−𝑄\,d𝑥 \\ & =\int_{0}^{2\pi}(𝑃⋅\frac{d𝑦}{d𝑡}−𝑄⋅\frac{d𝑥}{d𝑡})d𝑡 \\ & =\int_{0}^{2\pi}(4(sin⁡𝑡−cos⁡𝑡))⋅(4cos⁡𝑡)−(−4(cos⁡𝑡+sin⁡𝑡))⋅(−4sin⁡𝑡)\,d𝑡 \\ & =16\int_{0}^{2\pi}sin⁡𝑡cos⁡𝑡−cos^{2}⁡𝑡−sin⁡𝑡cos⁡𝑡−sin^{2}⁡𝑡\,d𝑡 \\ & =16\int_{0}^{2\pi}(−1)\,d𝑡 \\ & =−16𝑡\big|_{0}^{2\pi} \\ & =−16(2𝜋−0) \\ & =−32𝜋\end{aligned}
 
 
 $$
@@ -173,7 +173,7 @@ Finally, we evaluate the integral using the substitution $u=\cos t, \textrm d u 
 $$
 
 
-\begin{aligned}\underset{𝐶}{∮}𝐅⋅𝐧\,d𝑠 & =\underset{𝐶}{∮}𝑃\,d𝑦−𝑄\,d𝑥 \\ & =∫_{2𝜋0}(𝑃⋅\frac{d𝑦}{d𝑡}−𝑄⋅\frac{d𝑥}{d𝑡})d𝑡 \\ & =∫_{2𝜋0}(3sin⁡𝑡cos⁡𝑡)⋅(3cos⁡𝑡)−(cos^{2}⁡𝑡)⋅(−sin⁡𝑡)\,d𝑡 \\ & =∫_{2𝜋0}9sin⁡𝑡cos^{2}⁡𝑡+sin⁡𝑡cos^{2}⁡𝑡\,d𝑡 \\ & =∫_{2𝜋0}10sin⁡𝑡cos^{2}⁡𝑡\,d𝑡 \\ & =−∫_{11}10𝑢^{2}\,d𝑢 \\ & =0\end{aligned}
+\begin{aligned}\underset{𝐶}{∮}𝐅⋅𝐧\,d𝑠 & =\underset{𝐶}{∮}𝑃\,d𝑦−𝑄\,d𝑥 \\ & =\int_{0}^{2\pi}(𝑃⋅\frac{d𝑦}{d𝑡}−𝑄⋅\frac{d𝑥}{d𝑡})d𝑡 \\ & =\int_{0}^{2\pi}(3sin⁡𝑡cos⁡𝑡)⋅(3cos⁡𝑡)−(cos^{2}⁡𝑡)⋅(−sin⁡𝑡)\,d𝑡 \\ & =\int_{0}^{2\pi}9sin⁡𝑡cos^{2}⁡𝑡+sin⁡𝑡cos^{2}⁡𝑡\,d𝑡 \\ & =\int_{0}^{2\pi}10sin⁡𝑡cos^{2}⁡𝑡\,d𝑡 \\ & =−\int_{1}^{1}10𝑢^{2}\,d𝑢 \\ & =0\end{aligned}
 
 
 $$
@@ -273,7 +273,7 @@ Finally, we evaluate the integral as follows:
 $$
 
 
-\begin{aligned}\underset{𝐶}{∫}𝐅⋅𝐧\,d𝑠 & =\underset{𝐶}{∫}𝑃\,d𝑦−𝑄\,d𝑥 \\ & =∫_{40}(𝑃⋅\frac{d𝑦}{d𝑡}−𝑄⋅\frac{d𝑥}{d𝑡})d𝑡 \\ & =∫_{40}(−2)⋅(\frac{𝑡}{2})−(𝑡)⋅(1)\,d𝑡 \\ & =∫_{40}−2𝑡\,d𝑡 \\ & =−𝑡^{2}_{40} \\ & =−16−0 \\ & =−16\end{aligned}
+\begin{aligned}\underset{𝐶}{∫}𝐅⋅𝐧\,d𝑠 & =\underset{𝐶}{∫}𝑃\,d𝑦−𝑄\,d𝑥 \\ & =\int_{0}^{4}(𝑃⋅\frac{d𝑦}{d𝑡}−𝑄⋅\frac{d𝑥}{d𝑡})d𝑡 \\ & =\int_{0}^{4}(−2)⋅(\frac{𝑡}{2})−(𝑡)⋅(1)\,d𝑡 \\ & =\int_{0}^{4}−2𝑡\,d𝑡 \\ & =−𝑡^{2}\big|_{0}^{4} \\ & =−16−0 \\ & =−16\end{aligned}
 
 
 $$

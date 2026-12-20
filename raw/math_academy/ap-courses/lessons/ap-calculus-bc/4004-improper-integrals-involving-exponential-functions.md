@@ -33,7 +33,7 @@ We proceed as we would with any other improper integral. We set the lower bound 
 $$
 
 
-\begin{aligned}∫_{1−∞}𝑒^{𝑥}\,d𝑥 & =\underset{𝑎→−∞}{lim}∫_{1𝑎}𝑒^{𝑥}\,d𝑥 \\ & =\underset{𝑎→−∞}{lim}[𝑒^{𝑥}]_{1𝑎} \\ & =\underset{𝑎→−∞}{lim}(𝑒^{1}−𝑒^{𝑎}) \\ & =\underset{𝑎→−∞}{lim}(𝑒−𝑒^{𝑎})\end{aligned}
+\begin{aligned}\int_{-\infty}^{1}𝑒^{𝑥}\,d𝑥 & =\underset{𝑎→−∞}{lim}\int_{a}^{1}𝑒^{𝑥}\,d𝑥 \\ & =\underset{𝑎→−∞}{lim}[𝑒^{𝑥}]_{a}^{1} \\ & =\underset{𝑎→−∞}{lim}(𝑒^{1}−𝑒^{𝑎}) \\ & =\underset{𝑎→−∞}{lim}(𝑒−𝑒^{𝑎})\end{aligned}
 
 
 $$
@@ -49,7 +49,7 @@ Knowing this, we can solve our integral by evaluating the limit:
 $$
 
 
-\begin{aligned}∫_{1−∞}𝑒^{𝑥}\,d𝑥 & =\underset{𝑎→−∞}{lim}(𝑒−𝑒^{𝑎}) \\ & =𝑒−0 \\ & =𝑒\end{aligned}
+\begin{aligned}\int_{-\infty}^{1}𝑒^{𝑥}\,d𝑥 & =\underset{𝑎→−∞}{lim}(𝑒−𝑒^{𝑎}) \\ & =𝑒−0 \\ & =𝑒\end{aligned}
 
 
 $$
@@ -91,7 +91,7 @@ We proceed by setting the upper bound equal to some parameter $a,$ integrating a
 $$
 
 
-\begin{aligned}∫_{∞−1}𝑒^{−3𝑥}\,d𝑥 & =\underset{𝑎→∞}{lim}∫_{𝑎−1}𝑒^{−3𝑥}\,d𝑥 \\ & =\underset{𝑎→∞}{lim}[−\frac{𝑒^{−3𝑥}}{3}\,]_{𝑎−1} \\ & =−\frac{1}{3}⋅\underset{𝑎→∞}{lim}[𝑒^{−3𝑥}]_{𝑎−1} \\ & =−\frac{1}{3}⋅(\underset{𝑎→∞}{lim}𝑒^{−3𝑎}−𝑒^{3})\end{aligned}
+\begin{aligned}\int_{-1}^{\infty}𝑒^{−3𝑥}\,d𝑥 & =\underset{𝑎→∞}{lim}\int_{-1}^{a}𝑒^{−3𝑥}\,d𝑥 \\ & =\underset{𝑎→∞}{lim}[−\frac{𝑒^{−3𝑥}}{3}\,]_{-1}^{a} \\ & =−\frac{1}{3}⋅\underset{𝑎→∞}{lim}[𝑒^{−3𝑥}]_{-1}^{a} \\ & =−\frac{1}{3}⋅(\underset{𝑎→∞}{lim}𝑒^{−3𝑎}−𝑒^{3})\end{aligned}
 
 
 $$
@@ -109,7 +109,7 @@ Using this to evaluate our integral, we conclude that
 $$
 
 
-\begin{aligned}∫_{∞−1}𝑒^{−3𝑥} & =−\frac{1}{3}⋅(\underset{𝑎→∞}{lim}𝑒^{−3𝑎}−𝑒^{3}) \\ & =−\frac{1}{3}⋅(0−𝑒^{3}) \\ & =\frac{𝑒^{3}}{3}.\end{aligned}
+\begin{aligned}\int_{-1}^{\infty}𝑒^{−3𝑥} & =−\frac{1}{3}⋅(\underset{𝑎→∞}{lim}𝑒^{−3𝑎}−𝑒^{3}) \\ & =−\frac{1}{3}⋅(0−𝑒^{3}) \\ & =\frac{𝑒^{3}}{3}.\end{aligned}
 
 
 $$
@@ -137,7 +137,7 @@ We proceed by setting the lower bound equal to some parameter $a,$ integrating a
 $$
 
 
-\begin{aligned}∫_{0−∞}3⋅2^{2𝑥+1}\,d𝑥 & =3⋅\underset{𝑎→−∞}{lim}∫_{0𝑎}2^{2𝑥+1}\,d𝑥 \\ & =3⋅\underset{𝑎→−∞}{lim}[\frac{2^{2𝑥+1}}{2ln⁡(2)}]_{0𝑎} \\ & =\frac{3⋅2^{1}}{2ln⁡(2)}⋅\underset{𝑎→−∞}{lim}[2^{2𝑥}]_{0𝑎} \\ & =\frac{3}{ln⁡(2)}⋅\underset{𝑎→−∞}{lim}(2^{0}−2^{2𝑎}) \\ & =\frac{3}{ln⁡(2)}⋅(1−\underset{𝑎→−∞}{lim}2^{2𝑎})\end{aligned}
+\begin{aligned}\int_{-\infty}^{0}3⋅2^{2𝑥+1}\,d𝑥 & =3⋅\underset{𝑎→−∞}{lim}\int_{a}^{0}2^{2𝑥+1}\,d𝑥 \\ & =3⋅\underset{𝑎→−∞}{lim}[\frac{2^{2𝑥+1}}{2ln⁡(2)}]_{a}^{0} \\ & =\frac{3⋅2^{1}}{2ln⁡(2)}⋅\underset{𝑎→−∞}{lim}[2^{2𝑥}]_{a}^{0} \\ & =\frac{3}{ln⁡(2)}⋅\underset{𝑎→−∞}{lim}(2^{0}−2^{2𝑎}) \\ & =\frac{3}{ln⁡(2)}⋅(1−\underset{𝑎→−∞}{lim}2^{2𝑎})\end{aligned}
 
 
 $$
@@ -155,7 +155,7 @@ Using this to evaluate our integral, we conclude that
 $$
 
 
-\begin{aligned}∫_{0−∞}3⋅2^{2𝑥+1}\,d𝑥 & =\frac{3}{ln⁡(2)}⋅(1−\underset{𝑎→−∞}{lim}2^{2𝑎}) \\ & =\frac{3}{ln⁡(2)}⋅(1−0) \\ & =\frac{3}{ln⁡(2)}.\end{aligned}
+\begin{aligned}\int_{-\infty}^{0}3⋅2^{2𝑥+1}\,d𝑥 & =\frac{3}{ln⁡(2)}⋅(1−\underset{𝑎→−∞}{lim}2^{2𝑎}) \\ & =\frac{3}{ln⁡(2)}⋅(1−0) \\ & =\frac{3}{ln⁡(2)}.\end{aligned}
 
 
 $$
@@ -185,7 +185,7 @@ So, the integral in terms of the new variable $u$ is
 $$
 
 
-\begin{aligned}∫_{∞1}𝑥^{3}⋅2^{−𝑥^{4}}\,d𝑥 & =\frac{1}{4}∫_{∞1}2^{−𝑢}\,d𝑢.\end{aligned}
+\begin{aligned}\int_{1}^{\infty}𝑥^{3}⋅2^{−𝑥^{4}}\,d𝑥 & =\frac{1}{4}\int_{1}^{\infty}2^{−𝑢}\,d𝑢.\end{aligned}
 
 
 $$
@@ -195,7 +195,7 @@ Now, we proceed by setting the upper bound equal to some parameter $a,$ integrat
 $$
 
 
-\begin{aligned}∫_{∞1}𝑥^{3}⋅2^{−𝑥^{4}}\,d𝑥 & =\frac{1}{4}∫_{∞1}2^{−𝑢}\,d𝑢 \\ & =\frac{1}{4}⋅\underset{𝑎→∞}{lim}∫_{𝑎1}2^{−𝑢}\,d𝑢 \\ & =\frac{1}{4}⋅\underset{𝑎→∞}{lim}[−\frac{2^{−𝑢}}{ln⁡2}]_{𝑎1} \\ & =−\frac{1}{4ln⁡2}⋅\underset{𝑎→∞}{lim}[2^{−𝑢}]_{𝑎1} \\ & =−\frac{1}{4ln⁡2}⋅(\underset{𝑎→∞}{lim}\frac{1}{2^{𝑎}}−\frac{1}{2})\end{aligned}
+\begin{aligned}\int_{1}^{\infty}𝑥^{3}⋅2^{−𝑥^{4}}\,d𝑥 & =\frac{1}{4}\int_{1}^{\infty}2^{−𝑢}\,d𝑢 \\ & =\frac{1}{4}⋅\underset{𝑎→∞}{lim}\int_{1}^{a}2^{−𝑢}\,d𝑢 \\ & =\frac{1}{4}⋅\underset{𝑎→∞}{lim}[−\frac{2^{−𝑢}}{ln⁡2}]_{1}^{a} \\ & =−\frac{1}{4ln⁡2}⋅\underset{𝑎→∞}{lim}[2^{−𝑢}]_{1}^{a} \\ & =−\frac{1}{4ln⁡2}⋅(\underset{𝑎→∞}{lim}\frac{1}{2^{𝑎}}−\frac{1}{2})\end{aligned}
 
 
 $$
@@ -213,7 +213,7 @@ Using this to evaluate our integral, we conclude that
 $$
 
 
-\begin{aligned}∫_{∞1}𝑥^{3}⋅2^{−𝑥^{4}}\,d𝑥 & =−\frac{1}{4ln⁡2}⋅(\underset{𝑎→∞}{lim}\frac{1}{2^{𝑎}}−\frac{1}{2}) \\ & =−\frac{1}{4ln⁡2}⋅(0−\frac{1}{2}) \\ & =\frac{1}{8ln⁡2}.\end{aligned}
+\begin{aligned}\int_{1}^{\infty}𝑥^{3}⋅2^{−𝑥^{4}}\,d𝑥 & =−\frac{1}{4ln⁡2}⋅(\underset{𝑎→∞}{lim}\frac{1}{2^{𝑎}}−\frac{1}{2}) \\ & =−\frac{1}{4ln⁡2}⋅(0−\frac{1}{2}) \\ & =\frac{1}{8ln⁡2}.\end{aligned}
 
 
 $$

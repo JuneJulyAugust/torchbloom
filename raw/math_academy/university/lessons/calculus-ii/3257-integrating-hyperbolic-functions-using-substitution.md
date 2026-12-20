@@ -12,7 +12,7 @@ Topic ID: 3257
 
 ### Introduction
 
-Consider the integral $$
+Consider the integral
 
 $$
 
@@ -79,7 +79,7 @@ Using the above, we can write the integral in terms of $u$ and evaluate:
 $$
 
 
-\begin{aligned}∫_{1−2}sinh⁡(2𝑥+1)\,d𝑥 & =∫_{3−3}sinh⁡𝑢⋅\frac{1}{2}\,d𝑢 \\ & =\frac{1}{2}∫_{3−3}sinh⁡𝑢\,d𝑢 \\ & =\frac{1}{2}cosh⁡𝑢_{3−3} \\ & =\frac{1}{2}(cosh⁡3−cosh⁡(−3)) \\ & =\frac{1}{2}(cosh⁡3−cosh⁡3) \\ & =0\end{aligned}
+\begin{aligned}\int_{-2}^{1}sinh⁡(2𝑥+1)\,d𝑥 & =\int_{-3}^{3}sinh⁡𝑢⋅\frac{1}{2}\,d𝑢 \\ & =\frac{1}{2}\int_{-3}^{3}sinh⁡𝑢\,d𝑢 \\ & =\frac{1}{2}cosh⁡𝑢\big|_{-3}^{3} \\ & =\frac{1}{2}(cosh⁡3−cosh⁡(−3)) \\ & =\frac{1}{2}(cosh⁡3−cosh⁡3) \\ & =0\end{aligned}
 
 
 $$
@@ -149,8 +149,6 @@ $$
 Calculate $\displaystyle \int \dfrac{x\sinh{x^2}}{\cosh{x^2}}\, \text{d}x.$
 
 #### Explanation
-
-$$
 
 Let $u= \cosh{x^2}.$ Differentiating, we have
 

@@ -12,7 +12,7 @@ Topic ID: 3258
 
 ### Introduction
 
-Consider the integral $$
+Consider the integral
 
 $$
 
@@ -72,8 +72,6 @@ $\displaystyle \int \dfrac{\pi}{\sqrt{2x^2+1}} \, \text{d}x=$
 
 #### Explanation
 
-$$
-
 This integral resembles the basic integral for the inverse hyperbolic sine,
 
 $$
@@ -110,13 +108,11 @@ $$
 
 #### Question
 
-$$
+
 
 $\displaystyle \int \dfrac{3}{\sqrt{x^2-4}} \,\text{d}x =$
 
 #### Explanation
-
-$$
 
 Let's rewrite our integral as
 
@@ -164,13 +160,11 @@ $$
 
 #### Question
 
-$$
+
 
 $\displaystyle \int \dfrac{10}{1 - 4x^2} \, \text{d}x =$
 
 #### Explanation
-
-$$
 
 This integral resembles the basic integral for the inverse hyperbolic tangent,
 
@@ -210,13 +204,9 @@ Note that this result is subject to the condition $\left|2x \right| < 1.$
 
 #### Question
 
-$$
-
 Evaluate the integral $\displaystyle{\int_{4}^{2\sqrt{5}} \dfrac{1}{\sqrt{x^2 - 4}}\, \text{d}x}.$
 
 #### Explanation
-
-$$
 
 Note that we can rewrite this integral as
 

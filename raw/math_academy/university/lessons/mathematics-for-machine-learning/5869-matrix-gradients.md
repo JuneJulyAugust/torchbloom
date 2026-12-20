@@ -370,7 +370,7 @@ Putting our two results together gives
 $$
 
 
-\begin{aligned}\frac{𝜕𝐿}{𝜕𝑎_{𝑖𝑗}} & =\underset{\underset{𝑘=1}{∑}}{\overset{}{2}}\frac{𝜕𝐿}{𝜕𝑦_{𝑘}}⋅\frac{𝜕𝑦_{𝑘}}{𝜕𝑎_{𝑖𝑗}} \\ & =\frac{𝜕𝐿}{𝜕𝑦_{𝑖}}⋅\frac{𝜕𝑦_{𝑖}}{𝜕𝑎_{𝑖𝑗}} \\ & =𝑦_{𝑖}𝑥_{𝑗},\end{aligned}
+\begin{aligned}\frac{𝜕𝐿}{𝜕𝑎_{𝑖𝑗}} & =\sum_{k=1}^{2}\frac{𝜕𝐿}{𝜕𝑦_{𝑘}}⋅\frac{𝜕𝑦_{𝑘}}{𝜕𝑎_{𝑖𝑗}} \\ & =\frac{𝜕𝐿}{𝜕𝑦_{𝑖}}⋅\frac{𝜕𝑦_{𝑖}}{𝜕𝑎_{𝑖𝑗}} \\ & =𝑦_{𝑖}𝑥_{𝑗},\end{aligned}
 
 
 $$
@@ -472,7 +472,7 @@ This means that
 $$
 
 
-\begin{aligned}\frac{𝜕𝐿}{𝜕𝑎_{𝑖𝑗}} & =\underset{\underset{𝑘=1}{∑}}{\overset{}{2}}\frac{𝜕𝐿}{𝜕𝑦_{𝑘}}⋅\frac{𝜕𝑦_{𝑘}}{𝜕𝑎_{𝑖𝑗}} \\ & =\frac{𝜕𝐿}{𝜕𝑦_{𝑖}}⋅\frac{𝜕𝑦_{𝑖}}{𝜕𝑎_{𝑖𝑗}} \\ & =𝑦_{𝑖}⋅\frac{𝜕𝑦_{𝑖}}{𝜕𝑎_{𝑖𝑗}} \\ & =𝑦_{𝑖}𝑥_{𝑗}.\end{aligned}
+\begin{aligned}\frac{𝜕𝐿}{𝜕𝑎_{𝑖𝑗}} & =\sum_{k=1}^{2}\frac{𝜕𝐿}{𝜕𝑦_{𝑘}}⋅\frac{𝜕𝑦_{𝑘}}{𝜕𝑎_{𝑖𝑗}} \\ & =\frac{𝜕𝐿}{𝜕𝑦_{𝑖}}⋅\frac{𝜕𝑦_{𝑖}}{𝜕𝑎_{𝑖𝑗}} \\ & =𝑦_{𝑖}⋅\frac{𝜕𝑦_{𝑖}}{𝜕𝑎_{𝑖𝑗}} \\ & =𝑦_{𝑖}𝑥_{𝑗}.\end{aligned}
 
 
 $$

@@ -132,7 +132,7 @@ Therefore, by expressing the double integral over $D$ as a repeated integral, we
 $$
 
 
-\begin{aligned}\underset{𝐷}{∬}[∫_{𝑦𝑒^{𝑧+2}−2}^{}𝑓(𝑥,𝑦,𝑧)\,d𝑥]d𝐴 & =∫_{41}∫_{\sqrt{𝑦}−𝑦^{2}}^{}[∫_{𝑦𝑒^{𝑧+2}−2}^{}𝑓(𝑥,𝑦,𝑧)\,d𝑥]d𝑧\,d𝑦 \\ & =∫_{41}∫_{\sqrt{𝑦}−𝑦^{2}}^{}∫_{𝑦𝑒^{𝑧+2}−2}^{}𝑓(𝑥,𝑦,𝑧)\,d𝑥\,d𝑧\,d𝑦.\end{aligned}
+\begin{aligned}\underset{𝐷}{∬}[\int_{e^{z+2}-2}^{y}𝑓(𝑥,𝑦,𝑧)\,d𝑥]d𝐴 & =\int_{1}^{4}\int_{-y^{2}}^{\sqrt{y}}[\int_{e^{z+2}-2}^{y}𝑓(𝑥,𝑦,𝑧)\,d𝑥]d𝑧\,d𝑦 \\ & =\int_{1}^{4}\int_{-y^{2}}^{\sqrt{y}}\int_{e^{z+2}-2}^{y}𝑓(𝑥,𝑦,𝑧)\,d𝑥\,d𝑧\,d𝑦.\end{aligned}
 
 
 $$
@@ -168,7 +168,7 @@ First, we evaluate the inner integral with respect to $x,$ treating $y$ and $z$ 
 $$
 
 
-\begin{aligned}\underset{𝐷}{∬}[∫_{𝑧0}\frac{cos⁡(2𝑦)}{1−𝑦}\,d𝑥]\,d𝐴 & =\underset{𝐷}{∬}\frac{cos⁡(2𝑦)}{1−𝑦}[𝑥]_{𝑥=𝑧𝑥=0}\,d𝐴 \\ & =\underset{𝐷}{∬}\frac{cos⁡(2𝑦)}{1−𝑦}(𝑧−0)\,d𝐴 \\ & =\underset{𝐷}{∬}\frac{𝑧cos⁡(2𝑦)}{1−𝑦}\,d𝐴\end{aligned}
+\begin{aligned}\underset{𝐷}{∬}[\int_{0}^{z}\frac{cos⁡(2𝑦)}{1−𝑦}\,d𝑥]\,d𝐴 & =\underset{𝐷}{∬}\frac{cos⁡(2𝑦)}{1−𝑦}[𝑥]_{x=0}^{x=z}\,d𝐴 \\ & =\underset{𝐷}{∬}\frac{cos⁡(2𝑦)}{1−𝑦}(𝑧−0)\,d𝐴 \\ & =\underset{𝐷}{∬}\frac{𝑧cos⁡(2𝑦)}{1−𝑦}\,d𝐴\end{aligned}
 
 
 $$
@@ -178,7 +178,7 @@ Next, we evaluate the double integral:
 $$
 
 
-\begin{aligned}\underset{𝐷}{∬}\frac{𝑧cos⁡(2𝑦)}{1−𝑦}\,d𝐴 & =∫_{𝜋/60}∫_{2\sqrt{1−𝑦}0}^{}\frac{𝑧cos⁡(2𝑦)}{1−𝑦}\,d𝑧\,d𝑦 \\ & =∫_{𝜋/60}\frac{cos⁡(2𝑦)}{1−𝑦}[\frac{𝑧^{2}}{2}]_{𝑧=2\sqrt{1−𝑦}𝑧=0}^{}\,d𝑦 \\ & =∫_{𝜋/60}\frac{cos⁡(2𝑦)}{1−𝑦}(\frac{4(1−𝑦)}{2}−0)\,d𝑦 \\ & =∫_{𝜋/60}2cos⁡(2𝑦)\,d𝑦 \\ & =[sin⁡(2𝑦)]_{𝑦=𝜋/6𝑦=0} \\ & =sin⁡(\frac{𝜋}{3})−sin⁡(0) \\ & =\frac{\sqrt{3}}{2}\end{aligned}
+\begin{aligned}\underset{𝐷}{∬}\frac{𝑧cos⁡(2𝑦)}{1−𝑦}\,d𝐴 & =\int_{0}^{\pi /6}\int_{0}^{2\sqrt{1-y}}\frac{𝑧cos⁡(2𝑦)}{1−𝑦}\,d𝑧\,d𝑦 \\ & =\int_{0}^{\pi /6}\frac{cos⁡(2𝑦)}{1−𝑦}[\frac{𝑧^{2}}{2}]_{z=0}^{z=2\sqrt{1-y}}\,d𝑦 \\ & =\int_{0}^{\pi /6}\frac{cos⁡(2𝑦)}{1−𝑦}(\frac{4(1−𝑦)}{2}−0)\,d𝑦 \\ & =\int_{0}^{\pi /6}2cos⁡(2𝑦)\,d𝑦 \\ & =[sin⁡(2𝑦)]_{y=0}^{y=\pi /6} \\ & =sin⁡(\frac{𝜋}{3})−sin⁡(0) \\ & =\frac{\sqrt{3}}{2}\end{aligned}
 
 
 $$
@@ -226,7 +226,7 @@ First, we evaluate the inner integral with respect to $x,$ treating $y$ and $z$ 
 $$
 
 
-\begin{aligned}\underset{𝐷}{∬}[∫_{\sqrt{𝑦}0}^{}4𝑥^{3}\,d𝑥]d𝐴 & =\underset{𝐷}{∬}[𝑥^{4}]_{𝑥=\sqrt{𝑦}𝑥=0}^{}\,d𝐴 \\ & =\underset{𝐷}{∬}(\sqrt{𝑦})^{4}\,d𝐴 \\ & =\underset{𝐷}{∬}𝑦^{2}\,d𝐴\end{aligned}
+\begin{aligned}\underset{𝐷}{∬}[\int_{0}^{\sqrt{y}}4𝑥^{3}\,d𝑥]d𝐴 & =\underset{𝐷}{∬}[𝑥^{4}]_{x=0}^{x=\sqrt{y}}\,d𝐴 \\ & =\underset{𝐷}{∬}(\sqrt{𝑦})^{4}\,d𝐴 \\ & =\underset{𝐷}{∬}𝑦^{2}\,d𝐴\end{aligned}
 
 
 $$
@@ -240,7 +240,7 @@ We can evaluate our double integral as follows:
 $$
 
 
-\begin{aligned}\underset{𝐷}{∬}𝑦^{2}\,d𝐴 & =∫_{40}∫_{4−𝑦0}𝑦^{2}\,d𝑧\,d𝑦 \\ & =∫_{40}[∫_{4−𝑦0}𝑦^{2}\,d𝑧]d𝑦 \\ & =∫_{40}[𝑦^{2}𝑧]_{𝑧=4−𝑦𝑧=0}d𝑦 \\ & =∫_{40}𝑦^{2}(4−𝑦)\,d𝑦 \\ & =∫_{40}4𝑦^{2}−𝑦^{3}\,d𝑦 \\ & =[\frac{4}{3}𝑦^{3}−\frac{1}{4}𝑦^{4}]_{𝑦=4𝑦=0} \\ & =\frac{4}{3}(64−0)−\frac{1}{4}(256−0) \\ & =\frac{64}{3}\end{aligned}
+\begin{aligned}\underset{𝐷}{∬}𝑦^{2}\,d𝐴 & =\int_{0}^{4}\int_{0}^{4-y}𝑦^{2}\,d𝑧\,d𝑦 \\ & =\int_{0}^{4}[\int_{0}^{4-y}𝑦^{2}\,d𝑧]d𝑦 \\ & =\int_{0}^{4}[𝑦^{2}𝑧]_{z=0}^{z=4-y}d𝑦 \\ & =\int_{0}^{4}𝑦^{2}(4−𝑦)\,d𝑦 \\ & =\int_{0}^{4}4𝑦^{2}−𝑦^{3}\,d𝑦 \\ & =[\frac{4}{3}𝑦^{3}−\frac{1}{4}𝑦^{4}]_{y=0}^{y=4} \\ & =\frac{4}{3}(64−0)−\frac{1}{4}(256−0) \\ & =\frac{64}{3}\end{aligned}
 
 
 $$
@@ -342,7 +342,7 @@ First, we evaluate the inner integral with respect to $x$, treating $y$ and $z$ 
 $$
 
 
-\begin{aligned}∫_{10}∫_{10}∫_{3−𝑦−𝑧0}12𝑧^{2}\,d𝑥\,d𝑧\,d𝑦 & =∫_{10}∫_{10}[∫_{3−𝑦−𝑧0}12𝑧^{2}\,d𝑥]d𝑧\,d𝑦 \\ & =∫_{10}∫_{10}12𝑧^{2}[𝑥]_{𝑥=3−𝑦−𝑧𝑥=0}\,d𝑧\,d𝑦 \\ & =∫_{10}∫_{10}12𝑧^{2}(3−𝑦−𝑧)\,d𝑧\,d𝑦 \\ & =∫_{10}∫_{10}(36𝑧^{2}−12𝑦𝑧^{2}−12𝑧^{3})\,d𝑧\,d𝑦\end{aligned}
+\begin{aligned}\int_{0}^{1}\int_{0}^{1}\int_{0}^{3-y-z}12𝑧^{2}\,d𝑥\,d𝑧\,d𝑦 & =\int_{0}^{1}\int_{0}^{1}[\int_{0}^{3-y-z}12𝑧^{2}\,d𝑥]d𝑧\,d𝑦 \\ & =\int_{0}^{1}\int_{0}^{1}12𝑧^{2}[𝑥]_{x=0}^{x=3-y-z}\,d𝑧\,d𝑦 \\ & =\int_{0}^{1}\int_{0}^{1}12𝑧^{2}(3−𝑦−𝑧)\,d𝑧\,d𝑦 \\ & =\int_{0}^{1}\int_{0}^{1}(36𝑧^{2}−12𝑦𝑧^{2}−12𝑧^{3})\,d𝑧\,d𝑦\end{aligned}
 
 
 $$
@@ -352,7 +352,7 @@ Next, we evaluate the inner integral with respect to $z$, treating $y$ as a cons
 $$
 
 
-\begin{aligned}∫_{10}∫_{10}(36𝑧^{2}−12𝑦𝑧^{2}−12𝑧^{3})\,d𝑧\,d𝑦 & =∫_{10}[∫_{10}(36𝑧^{2}−12𝑦𝑧^{2}−12𝑧^{3})\,d𝑧]d𝑦 \\ & =∫_{10}[12𝑧^{3}−4𝑦𝑧^{3}−3𝑧^{4}]_{𝑧=1𝑧=0}\,d𝑦 \\ & =∫_{10}(12−4𝑦−3)\,d𝑦 \\ & =∫_{10}(9−4𝑦)\,d𝑦\end{aligned}
+\begin{aligned}\int_{0}^{1}\int_{0}^{1}(36𝑧^{2}−12𝑦𝑧^{2}−12𝑧^{3})\,d𝑧\,d𝑦 & =\int_{0}^{1}[\int_{0}^{1}(36𝑧^{2}−12𝑦𝑧^{2}−12𝑧^{3})\,d𝑧]d𝑦 \\ & =\int_{0}^{1}[12𝑧^{3}−4𝑦𝑧^{3}−3𝑧^{4}]_{z=0}^{z=1}\,d𝑦 \\ & =\int_{0}^{1}(12−4𝑦−3)\,d𝑦 \\ & =\int_{0}^{1}(9−4𝑦)\,d𝑦\end{aligned}
 
 
 $$
@@ -362,7 +362,7 @@ Finally, we integrate with respect to $y{:}$
 $$
 
 
-\begin{aligned}∫_{10}(9−4𝑦)\,d𝑦 & =[9𝑦−2𝑦^{2}]_{𝑦=1𝑦=0} \\ & =(9−2)−0 \\ & =7\end{aligned}
+\begin{aligned}\int_{0}^{1}(9−4𝑦)\,d𝑦 & =[9𝑦−2𝑦^{2}]_{y=0}^{y=1} \\ & =(9−2)−0 \\ & =7\end{aligned}
 
 
 $$

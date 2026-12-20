@@ -39,7 +39,7 @@ A **partial sum** $s_k$ of an infinite series is a sum of the first $k$ terms. F
 $$
 
 
-\begin{aligned}𝑠_{1}=\underset{\underset{𝑛=1}{∑}}{\overset{}{1}}\frac{1}{𝑛} & =\frac{1}{1}=1 \\ 𝑠_{2}=\underset{\underset{𝑛=1}{∑}}{\overset{}{2}}\frac{1}{𝑛} & =\frac{1}{1}+\frac{1}{2}=\frac{3}{2} \\ 𝑠_{3}=\underset{\underset{𝑛=1}{∑}}{\overset{}{3}}\frac{1}{𝑛} & =\frac{1}{1}+\frac{1}{2}+\frac{1}{3}=\frac{11}{6} \\ 𝑠_{4}=\underset{\underset{𝑛=1}{∑}}{\overset{}{4}}\frac{1}{𝑛} & =\frac{1}{1}+\frac{1}{2}+\frac{1}{3}+\frac{1}{4}=\frac{25}{12}.\end{aligned}
+\begin{aligned}𝑠_{1}=\sum_{n=1}^{1}\frac{1}{𝑛} & =\frac{1}{1}=1 \\ 𝑠_{2}=\sum_{n=1}^{2}\frac{1}{𝑛} & =\frac{1}{1}+\frac{1}{2}=\frac{3}{2} \\ 𝑠_{3}=\sum_{n=1}^{3}\frac{1}{𝑛} & =\frac{1}{1}+\frac{1}{2}+\frac{1}{3}=\frac{11}{6} \\ 𝑠_{4}=\sum_{n=1}^{4}\frac{1}{𝑛} & =\frac{1}{1}+\frac{1}{2}+\frac{1}{3}+\frac{1}{4}=\frac{25}{12}.\end{aligned}
 
 
 $$

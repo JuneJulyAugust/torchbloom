@@ -136,7 +136,7 @@ $$
 
 
 
-\begin{aligned}\overset{𝐴𝐵}{} & =𝐛−𝐚 \\ & =(2𝐢+𝐣+𝐤)−(3𝐢−𝐣+2𝐤) \\ & =−𝐢+2𝐣−𝐤 \\ & =⟨−1,2,−1⟩ \\ \overset{𝐴𝐶}{} & =𝐜−𝐚 \\ & =(−𝐢+2𝐣+𝐤)−(3𝐢−𝐣+2𝐤) \\ & =−4𝐢+3𝐣−𝐤 \\ & =⟨−4,3,−1⟩ \\ \overset{𝐴𝐷}{} & =𝐝−𝐚 \\ & =(4𝐢+4𝐣+2𝐤)−(3𝐢−𝐣+2𝐤) \\ & =𝐢+5𝐣 \\ & =⟨1,5,0⟩\end{aligned}
+\begin{aligned}\overrightarrow{AB} & =𝐛−𝐚 \\ & =(2𝐢+𝐣+𝐤)−(3𝐢−𝐣+2𝐤) \\ & =−𝐢+2𝐣−𝐤 \\ & =⟨−1,2,−1⟩ \\ \overrightarrow{AC} & =𝐜−𝐚 \\ & =(−𝐢+2𝐣+𝐤)−(3𝐢−𝐣+2𝐤) \\ & =−4𝐢+3𝐣−𝐤 \\ & =⟨−4,3,−1⟩ \\ \overrightarrow{AD} & =𝐝−𝐚 \\ & =(4𝐢+4𝐣+2𝐤)−(3𝐢−𝐣+2𝐤) \\ & =𝐢+5𝐣 \\ & =⟨1,5,0⟩\end{aligned}
 
 
 
@@ -150,7 +150,7 @@ $$
 
 
 
-\begin{aligned}\overset{𝐴𝐵}{}⋅(\overset{𝐴𝐶}{}×\overset{𝐴𝐷}{}) & =\begin{matrix}−1 & 2 & −1 \\ −4 & 3 & −1 \\ 1 & 5 & 0\end{matrix} \\ & =(−1)⋅\begin{matrix}3 & −1 \\ 5 & 0\end{matrix}−2⋅\begin{matrix}−4 & −1 \\ 1 & 0\end{matrix}+(−1)⋅\begin{matrix}−4 & 3 \\ 1 & 5\end{matrix} \\ & =−(3⋅0−5⋅(−1))−2((−4)⋅0−1⋅(−1))−((−4)⋅5−1⋅3) \\ & =−5−2+23 \\ & =16.\end{aligned}
+\begin{aligned}\overrightarrow{AB}⋅(\overrightarrow{AC}×\overrightarrow{AD}) & =\begin{matrix}−1 & 2 & −1 \\ −4 & 3 & −1 \\ 1 & 5 & 0\end{matrix} \\ & =(−1)⋅\begin{matrix}3 & −1 \\ 5 & 0\end{matrix}−2⋅\begin{matrix}−4 & −1 \\ 1 & 0\end{matrix}+(−1)⋅\begin{matrix}−4 & 3 \\ 1 & 5\end{matrix} \\ & =−(3⋅0−5⋅(−1))−2((−4)⋅0−1⋅(−1))−((−4)⋅5−1⋅3) \\ & =−5−2+23 \\ & =16.\end{aligned}
 
 
 

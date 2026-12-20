@@ -173,7 +173,7 @@ Therefore, substituting $r = 4h$ into the formula and solving for $h,$ we get
 $$
 
 
-\begin{aligned}𝑉 & =𝜋𝑟^{2}ℎ \\ 𝑉 & =𝜋(4ℎ)^{2}ℎ \\ 𝑉 & =16𝜋ℎ^{3} \\ ℎ^{3} & =\frac{𝑉}{16𝜋} \\ ℎ & =\sqrt[√\frac{𝑉}{16𝜋}]{3}.\end{aligned}
+\begin{aligned}𝑉 & =𝜋𝑟^{2}ℎ \\ 𝑉 & =𝜋(4ℎ)^{2}ℎ \\ 𝑉 & =16𝜋ℎ^{3} \\ ℎ^{3} & =\frac{𝑉}{16𝜋} \\ ℎ & =\sqrt[3]{\frac{𝑉}{16𝜋}}.\end{aligned}
 
 
 $$

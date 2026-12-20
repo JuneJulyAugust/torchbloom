@@ -112,7 +112,7 @@ Finally, we evaluate the integral, as follows:
 $$
 
 
-\begin{aligned}\underset{𝐶}{∫}𝐅⋅d𝐫 & =∫_{10}𝐅(𝐫(𝑡))⋅𝐫^{′}(𝑡)\,d𝑡 \\ & =∫_{10}4𝑡^{2}−6𝑡+1\,d𝑡 \\ & =(\frac{4}{3}𝑡^{3}−3𝑡^{2}+𝑡)_{10} \\ & =(\frac{4}{3}−3+1)−0 \\ & =−\frac{2}{3}\end{aligned}
+\begin{aligned}\underset{𝐶}{∫}𝐅⋅d𝐫 & =\int_{0}^{1}𝐅(𝐫(𝑡))⋅𝐫^{′}(𝑡)\,d𝑡 \\ & =\int_{0}^{1}4𝑡^{2}−6𝑡+1\,d𝑡 \\ & =(\frac{4}{3}𝑡^{3}−3𝑡^{2}+𝑡)\big|_{0}^{1} \\ & =(\frac{4}{3}−3+1)−0 \\ & =−\frac{2}{3}\end{aligned}
 
 
 $$
@@ -200,7 +200,7 @@ Finally, we evaluate the integral, as follows:
 $$
 
 
-\begin{aligned}\underset{𝐶}{∫}𝐅⋅d𝐫 & =∫_{10}𝐅(𝐫(𝑡))⋅𝐫^{′}(𝑡)\,d𝑡 \\ & =∫_{10}4𝑡^{3}+5\,d𝑡 \\ & =[𝑡^{4}+5𝑡]_{10} \\ & =1+5−0 \\ & =6\end{aligned}
+\begin{aligned}\underset{𝐶}{∫}𝐅⋅d𝐫 & =\int_{0}^{1}𝐅(𝐫(𝑡))⋅𝐫^{′}(𝑡)\,d𝑡 \\ & =\int_{0}^{1}4𝑡^{3}+5\,d𝑡 \\ & =[𝑡^{4}+5𝑡]_{0}^{1} \\ & =1+5−0 \\ & =6\end{aligned}
 
 
 $$
@@ -280,7 +280,7 @@ Finally, we can evaluate the integral, as follows:
 $$
 
 
-\begin{aligned}\underset{𝐶}{∮}𝐅(𝐫)⋅d𝐫 & =∫_{2𝜋0}𝐅(𝐫(𝑡))⋅𝐫^{′}(𝑡)\,d𝑡 \\ & =∫_{2𝜋0}cos⁡2𝑡\,d𝑡 \\ & =[\frac{1}{2}sin⁡2𝑡]_{2𝜋0} \\ & =\frac{1}{2}sin⁡4𝜋−\frac{1}{2}sin⁡(0) \\ & =0.\end{aligned}
+\begin{aligned}\underset{𝐶}{∮}𝐅(𝐫)⋅d𝐫 & =\int_{0}^{2\pi}𝐅(𝐫(𝑡))⋅𝐫^{′}(𝑡)\,d𝑡 \\ & =\int_{0}^{2\pi}cos⁡2𝑡\,d𝑡 \\ & =[\frac{1}{2}sin⁡2𝑡]_{0}^{2\pi} \\ & =\frac{1}{2}sin⁡4𝜋−\frac{1}{2}sin⁡(0) \\ & =0.\end{aligned}
 
 
 $$

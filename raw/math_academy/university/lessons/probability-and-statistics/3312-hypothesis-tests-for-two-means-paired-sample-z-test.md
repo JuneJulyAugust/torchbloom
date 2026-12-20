@@ -136,7 +136,7 @@ Assuming the null hypothesis, i.e., $\mu=0,$ we compute the test statistic:
 $$
 
 
-\begin{aligned}𝑧 & =\frac{\overset{𝑑}{–}−𝜇}{𝜎/\sqrt{𝑛}} \\ & =\frac{3.2−0}{3.5/\sqrt{5}} \\ & ≈2.044\end{aligned}
+\begin{aligned}𝑧 & =\frac{\overline{d}−𝜇}{𝜎/\sqrt{𝑛}} \\ & =\frac{3.2−0}{3.5/\sqrt{5}} \\ & ≈2.044\end{aligned}
 
 
 $$
@@ -234,7 +234,7 @@ Assuming the null hypothesis, i.e., $\mu=0,$ we compute the test statistic:
 $$
 
 
-\begin{aligned}𝑧 & =\frac{\overset{𝑑}{–}−𝜇}{𝜎/\sqrt{𝑛}} \\ & =\frac{−1−0}{2.5/\sqrt{65}} \\ & ≈−3.225\end{aligned}
+\begin{aligned}𝑧 & =\frac{\overline{d}−𝜇}{𝜎/\sqrt{𝑛}} \\ & =\frac{−1−0}{2.5/\sqrt{65}} \\ & ≈−3.225\end{aligned}
 
 
 $$
@@ -330,7 +330,7 @@ Assuming the null hypothesis, i.e., $\mu=0,$ we compute the test statistic:
 $$
 
 
-\begin{aligned}𝑧 & =\frac{\overset{𝑑}{–}−𝜇}{𝜎/\sqrt{𝑛}} \\ & =\frac{−0.45−0}{2.6/\sqrt{49}} \\ & ≈−1.212\end{aligned}
+\begin{aligned}𝑧 & =\frac{\overline{d}−𝜇}{𝜎/\sqrt{𝑛}} \\ & =\frac{−0.45−0}{2.6/\sqrt{49}} \\ & ≈−1.212\end{aligned}
 
 
 $$
@@ -432,7 +432,7 @@ Assuming the null hypothesis, i.e., $\mu=0,$ we compute the test statistic:
 $$
 
 
-\begin{aligned}𝑧 & =\frac{\overset{𝑑}{–}−𝜇}{𝜎/\sqrt{𝑛}} \\ & =\frac{0.4}{1.1/\sqrt{42}} \\ & ≈2.357\end{aligned}
+\begin{aligned}𝑧 & =\frac{\overline{d}−𝜇}{𝜎/\sqrt{𝑛}} \\ & =\frac{0.4}{1.1/\sqrt{42}} \\ & ≈2.357\end{aligned}
 
 
 $$

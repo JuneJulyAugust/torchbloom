@@ -20,8 +20,6 @@ Osborn's rule states that to convert a trigonometric identity to a corresponding
 
 - for any product of two trigonometric sines, change the sign of the corresponding product of hyperbolic sines.
 
-$\displaystyle $
-
 For example, suppose we want to calculate the following integral:
 
 $$
@@ -68,13 +66,11 @@ Let's see another example.
 
 #### Question
 
-$$
-
 Calculate $\displaystyle{\int} \dfrac{1}{1+\sinh^2 x} \, \text{d}x.$
 
 #### Explanation
 
-$$First, we find the hyperbolic identity that corresponds to the Pythagorean identity
+First, we find the hyperbolic identity that corresponds to the Pythagorean identity
 
 $$
 
@@ -126,7 +122,7 @@ $$
 
 ### Calculating Integrals Using Related Hyperbolic Identities
 
-$$We can use Osborn's rule to write down the hyperbolic equivalents of the sectant-tangent and cotangent-cosecant identities.
+We can use Osborn's rule to write down the hyperbolic equivalents of the sectant-tangent and cotangent-cosecant identities.
 
 From the secant-tangent identity
 
@@ -184,11 +180,11 @@ These identities can be used to solve certain integrals involving the expression
 
 #### Question
 
-$$Evaluate $\displaystyle \int_{0}^{\ln 2} \dfrac{\tanh{x}-\tanh^3{x}}{\operatorname{sech}{x}} \, \text{d}x.$
+Evaluate $\displaystyle \int_{0}^{\ln 2} \dfrac{\tanh{x}-\tanh^3{x}}{\operatorname{sech}{x}} \, \textrm{d}x.$
 
 #### Explanation
 
-$$First, we find the hyperbolic identity that corresponds to the secant-tangent identity
+First, we find the hyperbolic identity that corresponds to the secant-tangent identity
 
 $$
 
@@ -213,7 +209,7 @@ Using the above, we rewrite the integral and evaluate it as follows:
 $$
 
 
-\begin{aligned}∫_{ln⁡20}\frac{tanh⁡𝑥−tanh^{3}⁡𝑥}{sech⁡𝑥}\,d𝑥 & =∫_{ln⁡20}\frac{(1−tanh^{2}⁡𝑥)tanh⁡𝑥}{sech⁡𝑥}\,d𝑥 \\ & =∫_{ln⁡20}\frac{sech^{2}⁡𝑥tanh⁡𝑥}{sech⁡𝑥}\,d𝑥 \\ & =∫_{ln⁡20}sech⁡𝑥tanh⁡𝑥\,d𝑥 \\ & =−sech⁡𝑥\,_{ln⁡20} \\ & =−sech⁡(ln⁡2)+sech⁡0 \\ & =−\frac{2}{𝑒^{ln⁡2}+𝑒^{−ln⁡2}}+\frac{2}{𝑒^{0}+𝑒^{0}} \\ & =−\frac{2}{(2+\frac{1}{2})}+1 \\ & =−\frac{2}{(\frac{5}{2})}+1 \\ & =−\frac{4}{5}+1 \\ & =\frac{1}{5}\end{aligned}
+\begin{aligned}\int_{0}^{\ln 2}\frac{tanh⁡𝑥−tanh^{3}⁡𝑥}{sech⁡𝑥}\,d𝑥 & =\int_{0}^{\ln 2}\frac{(1−tanh^{2}⁡𝑥)tanh⁡𝑥}{sech⁡𝑥}\,d𝑥 \\ & =\int_{0}^{\ln 2}\frac{sech^{2}⁡𝑥tanh⁡𝑥}{sech⁡𝑥}\,d𝑥 \\ & =\int_{0}^{\ln 2}sech⁡𝑥tanh⁡𝑥\,d𝑥 \\ & =−sech⁡𝑥\,\big|_{0}^{\ln 2} \\ & =−sech⁡(ln⁡2)+sech⁡0 \\ & =−\frac{2}{𝑒^{ln⁡2}+𝑒^{−ln⁡2}}+\frac{2}{𝑒^{0}+𝑒^{0}} \\ & =−\frac{2}{(2+\frac{1}{2})}+1 \\ & =−\frac{2}{(\frac{5}{2})}+1 \\ & =−\frac{4}{5}+1 \\ & =\frac{1}{5}\end{aligned}
 
 
 $$
@@ -222,7 +218,7 @@ $$
 
 #### Question
 
-$$Evaluate $\displaystyle \int_{\ln 3}^{\ln 6} \dfrac{\operatorname{csch}{x}}{\coth^2{x} - 1} \, \text{d}x.$
+Evaluate $\displaystyle \int_{\ln 3}^{\ln 6} \dfrac{\operatorname{csch}{x}}{\coth^2{x} - 1} \, \textrm{d}x.$
 
 #### Explanation
 
@@ -260,11 +256,11 @@ $$
 
 #### Question
 
-$$Calculate $\displaystyle{\int \dfrac{2}{\cosh^2(2x+1)-1} \, \text{d}x}.$
+Calculate $\displaystyle{\int \dfrac{2}{\cosh^2(2x+1)-1} \, \textrm{d}x}.$
 
 #### Explanation
 
-$$First, we find the hyperbolic identity that corresponds to the Pythagorean identity
+First, we find the hyperbolic identity that corresponds to the Pythagorean identity
 
 $$
 

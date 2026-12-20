@@ -153,7 +153,7 @@ In general, the **total moment** about the origin $O$ of a collection of masses 
 $$
 
 
-\begin{aligned}𝑀_{𝑂} & =𝑚_{1}⋅𝑥_{1}+𝑚_{2}⋅𝑥_{2}+⋯+𝑚_{𝑛}𝑥_{𝑛} \\ & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑚_{𝑖}𝑥_{𝑖}.\end{aligned}
+\begin{aligned}𝑀_{𝑂} & =𝑚_{1}⋅𝑥_{1}+𝑚_{2}⋅𝑥_{2}+⋯+𝑚_{𝑛}𝑥_{𝑛} \\ & =\sum_{i=1}^{n}𝑚_{𝑖}𝑥_{𝑖}.\end{aligned}
 
 
 $$
@@ -185,7 +185,7 @@ We calculate the total moment of this system about the origin as follows:
 $$
 
 
-\begin{aligned}𝑀_{𝑂} & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑚_{𝑖}𝑥_{𝑖} \\ & =𝑚_{1}𝑥_{1}+𝑚_{2}𝑥_{2} \\ & =5⋅(−2)+4⋅3 \\ & =−10+12 \\ & =2\end{aligned}
+\begin{aligned}𝑀_{𝑂} & =\sum_{i=1}^{n}𝑚_{𝑖}𝑥_{𝑖} \\ & =𝑚_{1}𝑥_{1}+𝑚_{2}𝑥_{2} \\ & =5⋅(−2)+4⋅3 \\ & =−10+12 \\ & =2\end{aligned}
 
 
 $$
@@ -225,7 +225,7 @@ We calculate the total moment of this system about the origin as follows:
 $$
 
 
-\begin{aligned}𝑀_{𝑂} & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑚_{𝑖}𝑥_{𝑖} \\ & =𝑚_{1}𝑥_{1}+𝑚_{2}𝑥_{2}+𝑚_{3}𝑥_{3}+𝑚_{4}𝑥_{4} \\ & =1⋅(−1)+2⋅1+3⋅3+3⋅5 \\ & =−1+2+9+15 \\ & =25\end{aligned}
+\begin{aligned}𝑀_{𝑂} & =\sum_{i=1}^{n}𝑚_{𝑖}𝑥_{𝑖} \\ & =𝑚_{1}𝑥_{1}+𝑚_{2}𝑥_{2}+𝑚_{3}𝑥_{3}+𝑚_{4}𝑥_{4} \\ & =1⋅(−1)+2⋅1+3⋅3+3⋅5 \\ & =−1+2+9+15 \\ & =25\end{aligned}
 
 
 $$
@@ -247,7 +247,7 @@ The total moment of the distributed masses about the origin is given by
 $$
 
 
-\begin{aligned}𝑀_{𝑂}=\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑚_{𝑖}𝑥_{𝑖}.\end{aligned}
+\begin{aligned}𝑀_{𝑂}=\sum_{i=1}^{n}𝑚_{𝑖}𝑥_{𝑖}.\end{aligned}
 
 
 $$
@@ -335,7 +335,7 @@ So, the total mass of the system is
 $$
 
 
-\begin{aligned}𝑚 & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑚_{𝑖} \\ & =𝑚_{1}+𝑚_{2}+𝑚_{3} \\ & =2+4+3 \\ & =9\end{aligned}
+\begin{aligned}𝑚 & =\sum_{i=1}^{n}𝑚_{𝑖} \\ & =𝑚_{1}+𝑚_{2}+𝑚_{3} \\ & =2+4+3 \\ & =9\end{aligned}
 
 
 $$
@@ -345,7 +345,7 @@ and the total moment of the system about the origin is
 $$
 
 
-\begin{aligned}𝑀_{𝑂} & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑚_{𝑖}𝑥_{𝑖} \\ & =𝑚_{1}𝑥_{1}+𝑚_{2}𝑥_{2}+𝑚_{3}𝑥_{3} \\ & =2⋅(−1)+4⋅2+3⋅4 \\ & =−2+8+12 \\ & =18.\end{aligned}
+\begin{aligned}𝑀_{𝑂} & =\sum_{i=1}^{n}𝑚_{𝑖}𝑥_{𝑖} \\ & =𝑚_{1}𝑥_{1}+𝑚_{2}𝑥_{2}+𝑚_{3}𝑥_{3} \\ & =2⋅(−1)+4⋅2+3⋅4 \\ & =−2+8+12 \\ & =18.\end{aligned}
 
 
 $$
@@ -417,7 +417,7 @@ So, the total mass of the system is
 $$
 
 
-\begin{aligned}𝑚 & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑚_{𝑖} \\ & =𝑚_{1}+𝑚_{2}+𝑚_{3} \\ & =3+5+4 \\ & =12\,kg\end{aligned}
+\begin{aligned}𝑚 & =\sum_{i=1}^{n}𝑚_{𝑖} \\ & =𝑚_{1}+𝑚_{2}+𝑚_{3} \\ & =3+5+4 \\ & =12\,kg\end{aligned}
 
 
 $$
@@ -427,7 +427,7 @@ and the moment of the system about the $\boldsymbol y$**-axis** is
 $$
 
 
-\begin{aligned}𝑀_{𝑦} & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑚_{𝑖}𝑥_{𝑖} \\ & =𝑚_{1}𝑥_{1}+𝑚_{2}𝑥_{2}+𝑚_{3}𝑥_{3} \\ & =3⋅(−2)+5⋅(−1)+4⋅4 \\ & =−6−5+16 \\ & =5.\end{aligned}
+\begin{aligned}𝑀_{𝑦} & =\sum_{i=1}^{n}𝑚_{𝑖}𝑥_{𝑖} \\ & =𝑚_{1}𝑥_{1}+𝑚_{2}𝑥_{2}+𝑚_{3}𝑥_{3} \\ & =3⋅(−2)+5⋅(−1)+4⋅4 \\ & =−6−5+16 \\ & =5.\end{aligned}
 
 
 $$
@@ -497,7 +497,7 @@ So, the total mass of the system is
 $$
 
 
-\begin{aligned}𝑚 & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑚_{𝑖} \\ & =𝑚_{1}+𝑚_{2}+𝑚_{3} \\ & =3+5+1 \\ & =9\end{aligned}
+\begin{aligned}𝑚 & =\sum_{i=1}^{n}𝑚_{𝑖} \\ & =𝑚_{1}+𝑚_{2}+𝑚_{3} \\ & =3+5+1 \\ & =9\end{aligned}
 
 
 $$
@@ -507,7 +507,7 @@ and the moment of the system about the $x$-axis is
 $$
 
 
-\begin{aligned}𝑀_{𝑥} & =\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑛}}𝑚_{𝑖}𝑦_{𝑖} \\ & =𝑚_{1}𝑦_{1}+𝑚_{2}𝑦_{2}+𝑚_{3}𝑦_{3} \\ & =3⋅3+5⋅0+1⋅3 \\ & =9+0+3 \\ & =12.\end{aligned}
+\begin{aligned}𝑀_{𝑥} & =\sum_{i=1}^{n}𝑚_{𝑖}𝑦_{𝑖} \\ & =𝑚_{1}𝑦_{1}+𝑚_{2}𝑦_{2}+𝑚_{3}𝑦_{3} \\ & =3⋅3+5⋅0+1⋅3 \\ & =9+0+3 \\ & =12.\end{aligned}
 
 
 $$

@@ -41,7 +41,7 @@ For example, the **alternating harmonic series** is given by
 $$
 
 
-\begin{aligned}\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}\frac{(−1)^{𝑛+1}}{𝑛} & =\frac{(−1)^{2}}{1}+\frac{(−1)^{3}}{2}+\frac{(−1)^{4}}{3}+\frac{(−1)^{5}}{4}+⋯ \\ & =1−\frac{1}{2}+\frac{1}{3}−\frac{1}{4}+⋯.\end{aligned}
+\begin{aligned}\sum_{n=1}^{∞}\frac{(−1)^{𝑛+1}}{𝑛} & =\frac{(−1)^{2}}{1}+\frac{(−1)^{3}}{2}+\frac{(−1)^{4}}{3}+\frac{(−1)^{5}}{4}+⋯ \\ & =1−\frac{1}{2}+\frac{1}{3}−\frac{1}{4}+⋯.\end{aligned}
 
 
 $$

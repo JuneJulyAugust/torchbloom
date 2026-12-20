@@ -89,7 +89,7 @@ More precisely, if $n$ is any positive integer and $\lim\limits_{x\rightarrow a}
 $$
 
 
-\begin{aligned}\underset{𝑥→𝑎}{lim}\sqrt[√𝑓(𝑥)]{𝑛}=\sqrt[√\underset{𝑥→𝑎}{lim}𝑓(𝑥)]{𝑛}=\sqrt[√𝐿]{𝑛}\,.\end{aligned}
+\begin{aligned}\underset{𝑥→𝑎}{lim}\sqrt[𝑛]{𝑓(𝑥)}=\sqrt[𝑛]{\underset{𝑥→𝑎}{lim}𝑓(𝑥)}=\sqrt[𝑛]{𝐿}\,.\end{aligned}
 
 
 $$
@@ -243,7 +243,7 @@ So we get
 $$
 
 
-\begin{aligned}\underset{𝑥→−2}{lim}(\frac{𝑓(𝑥)}{𝑥^{2}−1})^{2/3} & =\frac{\underset{𝑥→−2}{lim}𝑓(𝑥)}{\underset{𝑥→−2}{lim}(𝑥^{2}−1)}^{2/3} \\ & =(\frac{1}{3})^{2/3} \\ & =\sqrt[√\frac{1}{9}]{3}.\end{aligned}
+\begin{aligned}\underset{𝑥→−2}{lim}(\frac{𝑓(𝑥)}{𝑥^{2}−1})^{2/3} & =\frac{\underset{𝑥→−2}{lim}𝑓(𝑥)}{\underset{𝑥→−2}{lim}(𝑥^{2}−1)}^{2/3} \\ & =(\frac{1}{3})^{2/3} \\ & =\sqrt[3]{\frac{1}{9}}.\end{aligned}
 
 
 $$

@@ -128,7 +128,7 @@ So we can calculate our line integral as follows:
 $$
 
 
-\begin{aligned}−\underset{𝐶}{∮}𝑦\,d𝑥 & =−∫_{2𝜋0}sin⁡𝑡⋅(−2sin⁡𝑡)\,d𝑡 \\ & =∫_{2𝜋0}2sin^{2}⁡𝑡\,d𝑡 \\ & =∫_{2𝜋0}2(\frac{1−cos⁡2𝑡}{2})\,d𝑡 \\ & =∫_{2𝜋0}1−cos⁡2𝑡\,d𝑡 \\ & =[𝑡−\frac{1}{2}sin⁡2𝑡]_{2𝜋0} \\ & =2𝜋\end{aligned}
+\begin{aligned}−\underset{𝐶}{∮}𝑦\,d𝑥 & =−\int_{0}^{2\pi}sin⁡𝑡⋅(−2sin⁡𝑡)\,d𝑡 \\ & =\int_{0}^{2\pi}2sin^{2}⁡𝑡\,d𝑡 \\ & =\int_{0}^{2\pi}2(\frac{1−cos⁡2𝑡}{2})\,d𝑡 \\ & =\int_{0}^{2\pi}1−cos⁡2𝑡\,d𝑡 \\ & =[𝑡−\frac{1}{2}sin⁡2𝑡]_{0}^{2\pi} \\ & =2𝜋\end{aligned}
 
 
 $$
@@ -298,7 +298,7 @@ Therefore, we can write our line integral as
 $$
 
 
-\begin{aligned}\underset{𝐶}{∮}𝑦\,d𝑥 & =∫_{2𝜋0}2cos⁡𝑡⋅2cos⁡𝑡\,d𝑡 \\ & =∫_{2𝜋0}4cos^{2}⁡𝑡\,d𝑡.\end{aligned}
+\begin{aligned}\underset{𝐶}{∮}𝑦\,d𝑥 & =\int_{0}^{2\pi}2cos⁡𝑡⋅2cos⁡𝑡\,d𝑡 \\ & =\int_{0}^{2\pi}4cos^{2}⁡𝑡\,d𝑡.\end{aligned}
 
 
 $$
@@ -368,7 +368,7 @@ Therefore, we can write our line integral as
 $$
 
 
-\begin{aligned}−\underset{𝐶}{∮}𝑦\,d𝑥 & =−\underset{𝐶_{1}∪𝐶_{2}}{∮}𝑦\,d𝑥 \\ & =−\underset{𝐶_{1}}{∮}𝑦\,d𝑥−\underset{𝐶_{2}}{∮}𝑦\,d𝑥 \\ & =−∫_{1−1}𝑡^{3}⋅(−8𝑡^{3})\,d𝑡−∫_{1−1}(−𝑡)⋅0\,d𝑡 \\ & =8∫_{1−1}𝑡^{6}\,d𝑡+0 \\ & =8[\frac{𝑡^{7}}{7}]_{1−1} \\ & =8⋅\frac{2}{7} \\ & =\frac{16}{7}.\end{aligned}
+\begin{aligned}−\underset{𝐶}{∮}𝑦\,d𝑥 & =−\underset{𝐶_{1}∪𝐶_{2}}{∮}𝑦\,d𝑥 \\ & =−\underset{𝐶_{1}}{∮}𝑦\,d𝑥−\underset{𝐶_{2}}{∮}𝑦\,d𝑥 \\ & =−\int_{-1}^{1}𝑡^{3}⋅(−8𝑡^{3})\,d𝑡−\int_{-1}^{1}(−𝑡)⋅0\,d𝑡 \\ & =8\int_{-1}^{1}𝑡^{6}\,d𝑡+0 \\ & =8[\frac{𝑡^{7}}{7}]_{-1}^{1} \\ & =8⋅\frac{2}{7} \\ & =\frac{16}{7}.\end{aligned}
 
 
 $$

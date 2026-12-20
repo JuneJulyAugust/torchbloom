@@ -109,7 +109,7 @@ We'll write down each step of our framework for this particular case.
 $$
 
 
-\begin{aligned}𝑃(1):\,\underset{\underset{𝑖=1}{∑}}{\overset{}{1}}𝑖=\frac{1}{2}⋅1⋅(1+1)\end{aligned}
+\begin{aligned}𝑃(1):\,\sum_{i=1}^{1}𝑖=\frac{1}{2}⋅1⋅(1+1)\end{aligned}
 
 
 $$
@@ -177,7 +177,7 @@ What are the missing entries in the proof template below?
 $$
 
 
-\begin{aligned}\underset{\underset{𝑖=1}{∑}}{\overset{}{1}}3𝑖(𝑖+3)=(1)(1+1)(1+5)\end{aligned}
+\begin{aligned}\sum_{i=1}^{1}3𝑖(𝑖+3)=(1)(1+1)(1+5)\end{aligned}
 
 
 $$
@@ -235,7 +235,7 @@ In our case, this gives the following:
 $$
 
 
-\begin{aligned}\underset{\underset{𝑖=1}{∑}}{\overset{}{1}}3𝑖(𝑖+3)=1⋅(1+1)(1+5)\end{aligned}
+\begin{aligned}\sum_{i=1}^{1}3𝑖(𝑖+3)=1⋅(1+1)(1+5)\end{aligned}
 
 
 $$
@@ -391,7 +391,7 @@ We start by proving the so-called base case, $P(1).$ To do this, we substitute $
 $$
 
 
-\begin{aligned}\underset{\underset{𝑖=1}{∑}}{\overset{}{1}}𝑖=1,\end{aligned}
+\begin{aligned}\sum_{i=1}^{1}𝑖=1,\end{aligned}
 
 
 $$
@@ -451,7 +451,7 @@ Let's apply this technique in this case:
 $$
 
 
-\begin{aligned}\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑘+1}}𝑖=(\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑘}}𝑖)+(𝑘+1).\end{aligned}
+\begin{aligned}\sum_{i=1}^{k+1}𝑖=(\sum_{i=1}^{k}𝑖)+(𝑘+1).\end{aligned}
 
 
 $$
@@ -461,7 +461,7 @@ $$
 $$
 
 
-\begin{aligned}(\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑘}}𝑖)+(𝑘+1) & =\frac{1}{2}𝑘(𝑘+1)+(𝑘+1) \\ & =(𝑘+1)(\frac{1}{2}𝑘+1) \\ & =(𝑘+1)(\frac{𝑘+2}{2}) \\ & =\frac{1}{2}(𝑘+1)(𝑘+2),\end{aligned}
+\begin{aligned}(\sum_{i=1}^{k}𝑖)+(𝑘+1) & =\frac{1}{2}𝑘(𝑘+1)+(𝑘+1) \\ & =(𝑘+1)(\frac{1}{2}𝑘+1) \\ & =(𝑘+1)(\frac{𝑘+2}{2}) \\ & =\frac{1}{2}(𝑘+1)(𝑘+2),\end{aligned}
 
 
 $$
@@ -485,7 +485,7 @@ So, when communicating the full proof that $\displaystyle \sum_{i=1}^n i = \dfra
 $$
 
 
-\begin{aligned}\underset{\underset{𝑖=1}{∑}}{\overset{}{1}}𝑖=1,\end{aligned}
+\begin{aligned}\sum_{i=1}^{1}𝑖=1,\end{aligned}
 
 
 $$
@@ -527,7 +527,7 @@ $$
 $$
 
 
-\begin{aligned}\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑘+1}}𝑖 & =(\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑘}}𝑖)+(𝑘+1).\end{aligned}
+\begin{aligned}\sum_{i=1}^{k+1}𝑖 & =(\sum_{i=1}^{k}𝑖)+(𝑘+1).\end{aligned}
 
 
 $$
@@ -537,7 +537,7 @@ $$
 $$
 
 
-\begin{aligned}(\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑘}}𝑖)+(𝑘+1) & =\frac{1}{2}𝑘(𝑘+1)+(𝑘+1) \\ & =\frac{1}{2}(𝑘+1)(𝑘+2),\end{aligned}
+\begin{aligned}(\sum_{i=1}^{k}𝑖)+(𝑘+1) & =\frac{1}{2}𝑘(𝑘+1)+(𝑘+1) \\ & =\frac{1}{2}(𝑘+1)(𝑘+2),\end{aligned}
 
 
 $$
@@ -587,7 +587,7 @@ We proceed using induction on $n.$
 $$
 
 
-\begin{aligned}\underset{\underset{𝑖=1}{∑}}{\overset{}{1}}\frac{1}{4^{𝑖}}=\frac{1}{4^{1}}=\frac{1}{4},\end{aligned}
+\begin{aligned}\sum_{i=1}^{1}\frac{1}{4^{𝑖}}=\frac{1}{4^{1}}=\frac{1}{4},\end{aligned}
 
 
 $$
@@ -649,7 +649,7 @@ We write
 $$
 
 
-\begin{aligned}\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑘+1}}\frac{1}{4^{𝑖}} & =(\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑘}}\frac{1}{4^{𝑖}})+(\frac{1}{4^{𝑘+1}}).\end{aligned}
+\begin{aligned}\sum_{i=1}^{k+1}\frac{1}{4^{𝑖}} & =(\sum_{i=1}^{k}\frac{1}{4^{𝑖}})+(\frac{1}{4^{𝑘+1}}).\end{aligned}
 
 
 $$
@@ -659,7 +659,7 @@ By the inductive hypothesis, we have
 $$
 
 
-\begin{aligned}(\underset{\underset{𝑖=1}{∑}}{\overset{}{𝑘}}\frac{1}{4^{𝑖}})+(\frac{1}{4^{𝑘+1}}) & =\frac{1}{3}(1−\frac{1}{4^{𝑘}})+\frac{1}{4^{𝑘+1}} \\ & =\frac{1}{3}−\frac{1}{3⋅4^{𝑘}}+\frac{1}{4^{𝑘+1}} \\ & =\frac{1}{3}−\frac{1}{4^{𝑘}}(\frac{1}{3}−\frac{1}{4}) \\ & =\frac{1}{3}−\frac{1}{4^{𝑘}}(\frac{1}{12}) \\ & =\frac{1}{3}−\frac{1}{4^{𝑘}}(\frac{1}{3⋅4}) \\ & =\frac{1}{3}−\frac{1}{3⋅4^{𝑘+1}} \\ & =\frac{1}{3}(1−\frac{1}{4^{𝑘+1}}),\end{aligned}
+\begin{aligned}(\sum_{i=1}^{k}\frac{1}{4^{𝑖}})+(\frac{1}{4^{𝑘+1}}) & =\frac{1}{3}(1−\frac{1}{4^{𝑘}})+\frac{1}{4^{𝑘+1}} \\ & =\frac{1}{3}−\frac{1}{3⋅4^{𝑘}}+\frac{1}{4^{𝑘+1}} \\ & =\frac{1}{3}−\frac{1}{4^{𝑘}}(\frac{1}{3}−\frac{1}{4}) \\ & =\frac{1}{3}−\frac{1}{4^{𝑘}}(\frac{1}{12}) \\ & =\frac{1}{3}−\frac{1}{4^{𝑘}}(\frac{1}{3⋅4}) \\ & =\frac{1}{3}−\frac{1}{3⋅4^{𝑘+1}} \\ & =\frac{1}{3}(1−\frac{1}{4^{𝑘+1}}),\end{aligned}
 
 
 $$

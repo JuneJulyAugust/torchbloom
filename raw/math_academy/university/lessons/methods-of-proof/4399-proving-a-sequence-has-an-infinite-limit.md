@@ -170,7 +170,7 @@ So, we solve the inequality $a_n > M$ for $n \geq 4{:}$
 $$
 
 
-\begin{aligned}2\sqrt[√𝑛]{3}−3 & >𝑀 \\ 2\sqrt[√𝑛]{3} & >𝑀+3 \\ \sqrt[√𝑛]{3} & >\frac{𝑀+3}{2} \\ 𝑛 & >\frac{(𝑀+3)^{3}}{8}\end{aligned}
+\begin{aligned}2\sqrt[3]{𝑛}−3 & >𝑀 \\ 2\sqrt[3]{𝑛} & >𝑀+3 \\ \sqrt[3]{𝑛} & >\frac{𝑀+3}{2} \\ 𝑛 & >\frac{(𝑀+3)^{3}}{8}\end{aligned}
 
 
 $$

@@ -101,7 +101,7 @@ Therefore, we can write the integral as
 $$
 
 
-\begin{aligned}\underset{𝐶}{∫}\frac{𝑥}{𝑦}\,d𝑠 & =∫_{2𝜋0}𝑓(𝐫(𝑡))\,‖𝐫^{′}(𝑡)‖\,d𝑡 \\ & =∫_{2𝜋0}4cot⁡𝑡\sqrt{15sin^{2}⁡𝑡+1}\,d𝑡 \\ & =4∫_{2𝜋0}cot⁡𝑡\sqrt{15sin^{2}⁡𝑡+1}\,d𝑡.\end{aligned}
+\begin{aligned}\underset{𝐶}{∫}\frac{𝑥}{𝑦}\,d𝑠 & =\int_{0}^{2\pi}𝑓(𝐫(𝑡))\,‖𝐫^{′}(𝑡)‖\,d𝑡 \\ & =\int_{0}^{2\pi}4cot⁡𝑡\sqrt{15sin^{2}⁡𝑡+1}\,d𝑡 \\ & =4\int_{0}^{2\pi}cot⁡𝑡\sqrt{15sin^{2}⁡𝑡+1}\,d𝑡.\end{aligned}
 
 
 $$
@@ -171,7 +171,7 @@ Therefore, we can write the integral as
 $$
 
 
-\begin{aligned}\underset{𝐶}{∫}2𝑥𝑦\,d𝑠 & =∫_{𝜋/2−𝜋/2}𝑓(𝐫(𝑡))\,‖𝐫^{′}(𝑡)‖\,d𝑡 \\ & =∫_{𝜋/2−𝜋/2}12sin⁡𝑡cos⁡𝑡\sqrt{5cos^{2}⁡𝑡+4}\,d𝑡 \\ & =12∫_{𝜋/2−𝜋/2}sin⁡𝑡cos⁡𝑡\sqrt{5cos^{2}⁡𝑡+4}\,d𝑡.\end{aligned}
+\begin{aligned}\underset{𝐶}{∫}2𝑥𝑦\,d𝑠 & =\int_{-\pi /2}^{\pi /2}𝑓(𝐫(𝑡))\,‖𝐫^{′}(𝑡)‖\,d𝑡 \\ & =\int_{-\pi /2}^{\pi /2}12sin⁡𝑡cos⁡𝑡\sqrt{5cos^{2}⁡𝑡+4}\,d𝑡 \\ & =12\int_{-\pi /2}^{\pi /2}sin⁡𝑡cos⁡𝑡\sqrt{5cos^{2}⁡𝑡+4}\,d𝑡.\end{aligned}
 
 
 $$
@@ -241,7 +241,7 @@ Therefore, we can write the integral as
 $$
 
 
-\begin{aligned}\underset{𝐶}{∫}12𝑥𝑦\,d𝑠 & =∫_{𝜋𝜋/2}𝑓(𝐫(𝑡))\,‖𝐫^{′}(𝑡)‖\,d𝑡 \\ & =∫_{𝜋𝜋/2}24sin⁡𝑡cos⁡𝑡⋅\sqrt{1+3cos^{2}⁡𝑡}⋅d𝑡 \\ & =24∫_{𝜋𝜋/2}sin⁡𝑡cos⁡𝑡\sqrt{1+3cos^{2}⁡𝑡}\,d𝑡.\end{aligned}
+\begin{aligned}\underset{𝐶}{∫}12𝑥𝑦\,d𝑠 & =\int_{\pi /2}^{\pi}𝑓(𝐫(𝑡))\,‖𝐫^{′}(𝑡)‖\,d𝑡 \\ & =\int_{\pi /2}^{\pi}24sin⁡𝑡cos⁡𝑡⋅\sqrt{1+3cos^{2}⁡𝑡}⋅d𝑡 \\ & =24\int_{\pi /2}^{\pi}sin⁡𝑡cos⁡𝑡\sqrt{1+3cos^{2}⁡𝑡}\,d𝑡.\end{aligned}
 
 
 $$
@@ -251,7 +251,7 @@ We can solve this using the substitution $u=1+3\cos^2 {t},$ $\textrm d u=-6\sin 
 $$
 
 
-\begin{aligned}24∫_{𝜋𝜋/2}sin⁡𝑡cos⁡𝑡\sqrt{1+3cos^{2}⁡𝑡}\,d𝑡 & =−4∫_{41}\sqrt{𝑢}\,d𝑢 \\ & =−4⋅\frac{2}{3}𝑢^{3/2}_{41} \\ & =−\frac{8}{3}(4^{3/2}−1^{3/2}) \\ & =−\frac{8}{3}(8−1) \\ & =−\frac{56}{3}\end{aligned}
+\begin{aligned}24\int_{\pi /2}^{\pi}sin⁡𝑡cos⁡𝑡\sqrt{1+3cos^{2}⁡𝑡}\,d𝑡 & =−4\int_{1}^{4}\sqrt{𝑢}\,d𝑢 \\ & =−4⋅\frac{2}{3}𝑢^{3/2}\big|_{1}^{4} \\ & =−\frac{8}{3}(4^{3/2}−1^{3/2}) \\ & =−\frac{8}{3}(8−1) \\ & =−\frac{56}{3}\end{aligned}
 
 
 $$

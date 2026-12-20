@@ -32,6 +32,8 @@ So, when we check a mapping diagram, we do not count the number of inputs or out
 
 #### Question
 
+Which of diagrams I, II and III represent a function?
+
 ![Instructional graphic](../../../lesson-assets/grade-8/topic-7937/4e39b38b4aa8a903.png)
 
 #### Explanation
@@ -40,33 +42,25 @@ A mapping diagram represents a function if and only if each input is assigned to
 
 Let's check each diagram:
 
-- In diagram the input has no arrows pointing from it. Since it is not assigned to any output, this diagram does not represent a function.
+- In diagram I, the input $6$ has no arrows pointing from it. Since it is not assigned to any output, this diagram does not represent a function.
 
 ![Instructional graphic](../../../lesson-assets/grade-8/topic-7937/b0b2a8c73191ac64.png)
 
-- In diagram each input (and) has exactly one arrow pointing from it. It is perfectly fine for multiple inputs to point to the same output (like inputs and both pointing to), as long as no single input points to multiple outputs.
+- In diagram II, each input ($4$, $6$ and $8$) has exactly one arrow pointing from it. It is perfectly fine for multiple inputs to point to the same output (like inputs $4$ and $6$ both pointing to $2$), as long as no single input points to multiple outputs.
 
-- In diagram the input has two arrows pointing from it (to outputs and). So, it does not represent a function.
+- In diagram III, the input $6$ has two arrows pointing from it (to outputs $9$ and $3$). So, it does not represent a function.
 
 ![Instructional graphic](../../../lesson-assets/grade-8/topic-7937/a3e2f505e05edfe0.png)
 
-Therefore, only mapping diagram represents a function.
+Therefore, only mapping diagram II represents a function.
 
 ### Checking Ordered Pairs for a Function
 
-For ordered pairs, the input is the first coordinate and the output is the second coordinate. So, in the ordered pair the input is and the output is
+For ordered pairs, the input is the first coordinate and the output is the second coordinate. In $(x,y)$, the input is $x$ and the output is $y$.
 
 To decide whether a set of ordered pairs represents a function, we scan the first coordinates.
 
-Consider the set
-
-The input appears in two ordered pairs: and That means the same input is paired with two different outputs, and
-
-So, this set does not represent a function.
-
-Now, compare that with
-
-Here, the inputs and are all different. Since no input is assigned to more than one output, this set represents a function.
+> Incomplete capture. The two sets of ordered pairs are missing.
 
 **Watch out!** Repeated outputs are not the problem. Repeated inputs are only a problem when the same input is paired with different outputs.
 
@@ -76,45 +70,15 @@ Here, the inputs and are all different. Since no input is assigned to more than 
 
 Which of the following sets of ordered pairs represents a function?
 
-- Set A:
-
-- Set B:
-
-- Set C:
-
-- Set D:
-
-- Set E:
+> Incomplete capture. The ordered pairs for sets A through E are missing.
 
 #### Explanation
 
-A set of ordered pairs represents a function if and only if each input (the first coordinate) is assigned to exactly one output (the second coordinate). This means that no two ordered pairs in the set can have the same first coordinate but different second coordinates.
-
-Let's check the given sets for repeated inputs:
-
-- In Set A, the input is paired with both and
-
-- In Set B, the input is paired with both and (and the input is also repeated).
-
-- In Set D, the input is paired with both and
-
-- In Set E, the input is paired with both and
-
-Since these sets have at least one input assigned to more than one output, they do not represent functions.
-
-Now consider Set C, Every input (and) is distinct and is paired with exactly one output.
-
-Therefore, Set C represents a function.
+The explanation identifies C as the only set with distinct inputs. In A, B, D and E, at least one input has two different outputs. The missing pairs prevent an independent check.
 
 ### Checking Tables for a Function
 
-A table can also show input-output pairings. In an - table, the -values are the inputs and the -values are the outputs.
-
-Let's check this table by scanning the -column.
-
-The input appears twice. Looking across those rows, is paired with in one row and in another row.
-
-Because the same input has two different outputs, the table does not represent a function.
+A table can also show input-output pairings. In an $x$–$y$ table, the $x$-values are the inputs and the $y$-values are the outputs.
 
 If every input value appears only once, then each input is automatically paired with exactly one output. If an input appears more than once, we check whether it is being assigned to different outputs.
 
@@ -122,24 +86,26 @@ If every input value appears only once, then each input is automatically paired 
 
 #### Question
 
+> Reconstructed from the explanation. Which of the two tables below represents a function?
+
 #### Explanation
 
 A relation is a function if and only if each input is paired with exactly one output.
 
-If any input is paired with more than one output, the relation is ** a function.
+If any input is paired with more than one output, the relation is **not** a function.
 
 Let's examine the two given tables by looking for any repeated inputs.
 
-Consider Table P. The inputs are and Notice that the input appears twice.
+Consider Table P. The input $5$ appears twice.
 
 ![Instructional graphic](../../../lesson-assets/grade-8/topic-7937/a212d45cef6360c3.png)
 
-Looking at the corresponding outputs, the input is paired with the output and it is also paired with the output Because the input is assigned to two different outputs, Table P does ** represent a function.
+The input $5$ has two different outputs, $6$ and $9$. Table P does **not** represent a function.
 
-Consider Table Q. The inputs are and Since each input value appears only once, we know that each input is paired with exactly one output.
+Consider Table Q. The inputs are $3$, $4$, $7$ and $9$. Since each input value appears only once, we know that each input is paired with exactly one output.
 
 ![Instructional graphic](../../../lesson-assets/grade-8/topic-7937/371a057a73209ae1.png)
 
-Because no input is assigned to more than one output, Table Q ** represent a function.
+Because no input is assigned to more than one output, Table Q **does** represent a function.
 
 Therefore, only Table Q represents a function.

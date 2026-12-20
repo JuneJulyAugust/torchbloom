@@ -151,7 +151,7 @@ $$
 
 
 
-\begin{aligned}𝜇−\overset{𝜎}{ˆ} & =7 \\ 𝜇+\overset{𝜎}{ˆ} & =17\end{aligned}
+\begin{aligned}𝜇−\hat{𝜎} & =7 \\ 𝜇+\hat{𝜎} & =17\end{aligned}
 
 
 
@@ -221,7 +221,7 @@ $$
 
 
 
-\begin{aligned}𝜇−2\overset{𝜎}{ˆ} & =4 \\ 𝜇+2\overset{𝜎}{ˆ} & =16\end{aligned}
+\begin{aligned}𝜇−2\hat{𝜎} & =4 \\ 𝜇+2\hat{𝜎} & =16\end{aligned}
 
 
 

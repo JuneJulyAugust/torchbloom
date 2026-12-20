@@ -11,8 +11,6 @@ Topic ID: 3251
 
 ### Introduction
 
-$$
-
 The derivatives of the reciprocal hyperbolic functions are as follows:
 
 $$
@@ -47,13 +45,9 @@ $$
 
 #### Question
 
-$$
-
 Find the derivative of $y = 3\operatorname{sech}{x}+\coth{x}.$
 
 #### Explanation
-
-$$
 
 First, we recall the results for the derivatives of the basic reciprocal hyperbolic functions:
 
@@ -79,13 +73,9 @@ $$
 
 #### Question
 
-$$
-
 Find the derivative of $f(x) =\coth(5x - 2).$
 
 #### Explanation
-
-$$
 
 First, we express $f(x)$ as a composite function:
 
@@ -141,13 +131,9 @@ $$
 
 #### Question
 
-$$
-
 Find the derivative of $f(x) = x^2\coth{x}.$
 
 #### Explanation
-
-$$
 
 Here, we have the product of two functions $u(x) = x^2$ and $v(x) = \coth{x}.$ So, we apply the product rule:
 
@@ -163,13 +149,9 @@ $$
 
 #### Question
 
-$$
-
 Find the derivative of $f(x) = \dfrac{\operatorname{sech}{x}}{4x}.$
 
 #### Explanation
-
-$$
 
 In this case, the expression for $f(x)$ is a quotient $\dfrac{u(x)}{v(x)}$ with $u(x) = \operatorname{sech}{x}$ and $v(x) = 4x.$
 
@@ -184,8 +166,6 @@ $$
 $$
 
 ### Deriving the Result for the Derivative of the Hyperbolic Secant
-
-$$
 
 We wish to prove the following result:
 

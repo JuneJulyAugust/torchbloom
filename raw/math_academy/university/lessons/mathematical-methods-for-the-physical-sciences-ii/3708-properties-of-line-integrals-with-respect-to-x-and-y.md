@@ -29,7 +29,7 @@ Now, if we set $f(x,y) = 1,$ then by the change of variables formula, we have
 $$
 
 
-\begin{aligned}∫_{𝐶}\,d𝑥 & =\underset{\underset{𝑎}{∫}}{\overset{}{𝑏}}\frac{d𝑥}{d𝑡}\,d𝑡 \\ & =\underset{\underset{𝑥_{1}}{∫}}{\overset{}{𝑥_{2}}}\,d𝑥 \\ & =𝑥_{2}−𝑥_{1},\end{aligned}
+\begin{aligned}∫_{𝐶}\,d𝑥 & =\int_{a}^{b}\frac{d𝑥}{d𝑡}\,d𝑡 \\ & =\int_{x_1}^{x_2}\,d𝑥 \\ & =𝑥_{2}−𝑥_{1},\end{aligned}
 
 
 $$

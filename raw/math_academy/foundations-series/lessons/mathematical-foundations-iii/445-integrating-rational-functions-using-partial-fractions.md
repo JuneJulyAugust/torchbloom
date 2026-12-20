@@ -251,7 +251,7 @@ Finally, the definite integral is
 $$
 
 
-\begin{aligned}∫_{41}\frac{2𝑥+3}{4𝑥^{2}−1}\,d𝑥 & =ln⁡\frac{2𝑥−1}{\sqrt{2𝑥+1}}_{41} \\ & =ln⁡(\frac{7}{3})−ln⁡(\frac{1}{\sqrt{3}}) \\ & =ln⁡(\frac{7}{3})+ln⁡(\sqrt{3}) \\ & =ln⁡(\frac{7\sqrt{3}}{3}).\end{aligned}
+\begin{aligned}\int_{1}^{4}\frac{2𝑥+3}{4𝑥^{2}−1}\,d𝑥 & =ln⁡\frac{2𝑥−1}{\sqrt{2𝑥+1}}\big|_{1}^{4} \\ & =ln⁡(\frac{7}{3})−ln⁡(\frac{1}{\sqrt{3}}) \\ & =ln⁡(\frac{7}{3})+ln⁡(\sqrt{3}) \\ & =ln⁡(\frac{7\sqrt{3}}{3}).\end{aligned}
 
 
 $$

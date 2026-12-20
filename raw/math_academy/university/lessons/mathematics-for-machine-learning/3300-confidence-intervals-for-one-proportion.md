@@ -141,7 +141,7 @@ So, our confidence interval can be written as follows:
 $$
 
 
-\begin{aligned}(\overset{\,𝑝}{ˆ}−[margin of error], & \,\overset{\,𝑝}{ˆ}+[margin of error]) \\ (\overset{\,𝑝}{ˆ}−[z-score]⋅[standard error], & \,\overset{\,𝑝}{ˆ}+[z-score]⋅[standard error]) \\ (\overset{\,𝑝}{ˆ}−𝑧_{𝛼/2}⋅\sqrt{\frac{\overset{\,𝑝}{ˆ}(1−\overset{\,𝑝}{ˆ})}{𝑛}}, & \,\overset{\,𝑝}{ˆ}+𝑧_{𝛼/2}⋅\sqrt{\frac{\overset{\,𝑝}{ˆ}(1−\overset{\,𝑝}{ˆ})}{𝑛}})\end{aligned}
+\begin{aligned}(\hat{\,p}−[margin of error], & \,\hat{\,p}+[margin of error]) \\ (\hat{\,p}−[z-score]⋅[standard error], & \,\hat{\,p}+[z-score]⋅[standard error]) \\ (\hat{\,p}−𝑧_{𝛼/2}⋅\sqrt{\frac{\hat{\,p}(1−\hat{\,p})}{𝑛}}, & \,\hat{\,p}+𝑧_{𝛼/2}⋅\sqrt{\frac{\hat{\,p}(1−\hat{\,p})}{𝑛}})\end{aligned}
 
 
 $$

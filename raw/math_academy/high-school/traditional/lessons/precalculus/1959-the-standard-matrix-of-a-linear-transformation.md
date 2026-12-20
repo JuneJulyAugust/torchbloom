@@ -44,7 +44,7 @@ $$
 
 
 
-\begin{aligned}\overset{[\begin{matrix}−3 & 7 \\ 1 & −5\end{matrix}]}{}}{𝑆}⋅[\begin{matrix}𝑥 \\ 𝑦\end{matrix}] & =[\begin{matrix}−3⋅𝑥+7⋅𝑦 \\ 1⋅𝑥+(−5)⋅𝑦\end{matrix}] \\ & =[\begin{matrix}−3𝑥+7𝑦 \\ 𝑥−5𝑦\end{matrix}] \\ & =𝐒[\begin{matrix}𝑥 \\ 𝑦\end{matrix}].\end{aligned}
+\begin{aligned}\overset{[\begin{matrix}−3 & 7 \\ 1 & −5\end{matrix}]}{𝑆}⋅[\begin{matrix}𝑥 \\ 𝑦\end{matrix}] & =[\begin{matrix}−3⋅𝑥+7⋅𝑦 \\ 1⋅𝑥+(−5)⋅𝑦\end{matrix}] \\ & =[\begin{matrix}−3𝑥+7𝑦 \\ 𝑥−5𝑦\end{matrix}] \\ & =𝐒[\begin{matrix}𝑥 \\ 𝑦\end{matrix}].\end{aligned}
 
 
 

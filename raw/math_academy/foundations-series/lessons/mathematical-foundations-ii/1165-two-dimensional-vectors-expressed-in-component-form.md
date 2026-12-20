@@ -35,7 +35,7 @@ We have
 $$
 
 
-\begin{aligned} & \overset{𝑂𝑋}{}=2𝐢, \\ & \overset{𝑋𝐴}{}=\overset{𝑂𝑌}{}=3𝐣.\end{aligned}
+\begin{aligned} & \overrightarrow{OX}=2𝐢, \\ & \overrightarrow{XA}=\overrightarrow{OY}=3𝐣.\end{aligned}
 
 
 $$
@@ -45,7 +45,7 @@ Now, from $\triangle OXA,$ we have
 $$
 
 
-\begin{aligned}\overset{𝑂𝐴}{} & =\overset{𝑂𝑋}{}+\overset{𝑋𝐴}{} \\ & =2𝐢+3𝐣.\end{aligned}
+\begin{aligned}\overrightarrow{OA} & =\overrightarrow{OX}+\overrightarrow{XA} \\ & =2𝐢+3𝐣.\end{aligned}
 
 
 $$
@@ -55,7 +55,7 @@ So, the point $A$ with coordinates $(2,3)$ has a position vector
 $$
 
 
-\begin{aligned}\overset{𝑂𝐴}{} & =2𝐢+3𝐣.\end{aligned}
+\begin{aligned}\overrightarrow{OA} & =2𝐢+3𝐣.\end{aligned}
 
 
 $$
@@ -97,7 +97,7 @@ Here, the point $A$ has coordinates $(-1,2),$ so its position vector is given by
 $$
 
 
-\begin{aligned}\overset{𝑂𝐴}{} & =(−1)⋅𝐢+2⋅𝐣 \\ & =−𝐢+2𝐣.\end{aligned}
+\begin{aligned}\overrightarrow{OA} & =(−1)⋅𝐢+2⋅𝐣 \\ & =−𝐢+2𝐣.\end{aligned}
 
 
 $$
@@ -175,7 +175,7 @@ We have
 $$
 
 
-\begin{aligned} & \overset{𝑂𝐴}{}=𝐚=−2𝐢+𝐣, \\ & \overset{𝑂𝐵}{}=𝐛=2𝐢+3𝐣.\end{aligned}
+\begin{aligned} & \overrightarrow{OA}=𝐚=−2𝐢+𝐣, \\ & \overrightarrow{OB}=𝐛=2𝐢+3𝐣.\end{aligned}
 
 
 $$
@@ -185,7 +185,7 @@ Now, from $\triangle OAB,$ we have
 $$
 
 
-\begin{aligned}\overset{𝐴𝐵}{} & =\overset{𝐴𝑂}{}+\overset{𝑂𝐵}{} \\ & =−\overset{𝑂𝐴}{}+\overset{𝑂𝐵}{} \\ & =𝐛−𝐚 \\ & =(2𝐢+3𝐣)−(−2𝐢+𝐣) \\ & =4𝐢+2𝐣.\end{aligned}
+\begin{aligned}\overrightarrow{AB} & =\overrightarrow{AO}+\overrightarrow{OB} \\ & =−\overrightarrow{OA}+\overrightarrow{OB} \\ & =𝐛−𝐚 \\ & =(2𝐢+3𝐣)−(−2𝐢+𝐣) \\ & =4𝐢+2𝐣.\end{aligned}
 
 
 $$
@@ -207,7 +207,7 @@ To understand why the equation above is true, remember that $\overrightarrow{OA}
 $$
 
 
-\begin{aligned}\overset{𝐴𝐵}{} & =\overset{𝐴𝑂}{}+\overset{𝑂𝐵}{} \\ & =−\overset{𝑂𝐴}{}+\overset{𝑂𝐵}{} \\ & =−𝐚+𝐛 \\ & =𝐛−𝐚.\end{aligned}
+\begin{aligned}\overrightarrow{AB} & =\overrightarrow{AO}+\overrightarrow{OB} \\ & =−\overrightarrow{OA}+\overrightarrow{OB} \\ & =−𝐚+𝐛 \\ & =𝐛−𝐚.\end{aligned}
 
 
 $$
@@ -217,7 +217,7 @@ For example, given $A(5,13)$ and $B(-2,-35)$, we have
 $$
 
 
-\begin{aligned} & \overset{𝑂𝐴}{}=𝐚=5𝐢+13𝐣, \\ & \overset{𝑂𝐵}{}=𝐛=−2𝐢−35𝐣.\end{aligned}
+\begin{aligned} & \overrightarrow{OA}=𝐚=5𝐢+13𝐣, \\ & \overrightarrow{OB}=𝐛=−2𝐢−35𝐣.\end{aligned}
 
 
 $$
@@ -227,7 +227,7 @@ Now, using the formula, we obtain
 $$
 
 
-\begin{aligned}\overset{𝐴𝐵}{} & =𝐛−𝐚 \\ & =(−2𝐢−35𝐣)−(5𝐢+13𝐣) \\ & =−7𝐢−48𝐣.\end{aligned}
+\begin{aligned}\overrightarrow{AB} & =𝐛−𝐚 \\ & =(−2𝐢−35𝐣)−(5𝐢+13𝐣) \\ & =−7𝐢−48𝐣.\end{aligned}
 
 
 $$

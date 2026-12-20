@@ -98,7 +98,7 @@ So, we have
 $$
 
 
-\begin{aligned}𝑦 & =𝐶+\frac{𝐶}{1}\,𝑥+\frac{𝐶}{1⋅2}\,𝑥^{2}+\frac{𝐶}{1⋅2⋅3}\,𝑥^{3}+⋯+\frac{𝐶}{𝑛!}\,𝑥^{𝑛}+⋯ \\ & =𝐶(1+𝑥+\frac{1}{2!}𝑥^{2}+⋯+\frac{𝑥^{𝑛}}{𝑛!}+⋯) \\ & =𝐶(\underset{\underset{𝑛=0}{∑}}{\overset{}{∞}}\frac{𝑥^{𝑛}}{𝑛!}).\end{aligned}
+\begin{aligned}𝑦 & =𝐶+\frac{𝐶}{1}\,𝑥+\frac{𝐶}{1⋅2}\,𝑥^{2}+\frac{𝐶}{1⋅2⋅3}\,𝑥^{3}+⋯+\frac{𝐶}{𝑛!}\,𝑥^{𝑛}+⋯ \\ & =𝐶(1+𝑥+\frac{1}{2!}𝑥^{2}+⋯+\frac{𝑥^{𝑛}}{𝑛!}+⋯) \\ & =𝐶(\sum_{n=0}^{∞}\frac{𝑥^{𝑛}}{𝑛!}).\end{aligned}
 
 
 $$
@@ -138,7 +138,7 @@ First, we find $y'(x){:}$
 $$
 
 
-\begin{aligned}𝑦^{′}(𝑥) & =(\underset{\underset{𝑛=0}{∑}}{\overset{}{∞}}𝑎_{𝑛}𝑥^{𝑛})^{′} \\ & =(𝑎_{0}+\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}𝑎_{𝑛}𝑥^{𝑛})^{′} \\ & =0+\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}𝑛𝑎_{𝑛}𝑥^{𝑛−1} \\ & =\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}𝑛𝑎_{𝑛}𝑥^{𝑛−1}\end{aligned}
+\begin{aligned}𝑦^{′}(𝑥) & =(\sum_{n=0}^{∞}𝑎_{𝑛}𝑥^{𝑛})^{′} \\ & =(𝑎_{0}+\sum_{n=1}^{∞}𝑎_{𝑛}𝑥^{𝑛})^{′} \\ & =0+\sum_{n=1}^{∞}𝑛𝑎_{𝑛}𝑥^{𝑛−1} \\ & =\sum_{n=1}^{∞}𝑛𝑎_{𝑛}𝑥^{𝑛−1}\end{aligned}
 
 
 $$
@@ -178,7 +178,7 @@ Since both sums now start with $n=0$, we can combine them as follows:
 $$
 
 
-\begin{aligned}\underset{\underset{𝑛=0}{∑}}{\overset{}{∞}}(𝑛+1)𝑎_{𝑛+1}𝑥^{𝑛}−\underset{\underset{𝑛=0}{∑}}{\overset{}{∞}}3𝑎_{𝑛}𝑥^{𝑛} & =0 \\ \underset{\underset{𝑛=0}{∑}}{\overset{}{∞}}[(𝑛+1)𝑎_{𝑛+1}𝑥^{𝑛}−3𝑎_{𝑛}𝑥^{𝑛}] & =0 \\ \underset{\underset{𝑛=0}{∑}}{\overset{}{∞}}[(𝑛+1)𝑎_{𝑛+1}−3𝑎_{𝑛}]𝑥^{𝑛} & =0\end{aligned}
+\begin{aligned}\sum_{n=0}^{∞}(𝑛+1)𝑎_{𝑛+1}𝑥^{𝑛}−\sum_{n=0}^{∞}3𝑎_{𝑛}𝑥^{𝑛} & =0 \\ \sum_{n=0}^{∞}[(𝑛+1)𝑎_{𝑛+1}𝑥^{𝑛}−3𝑎_{𝑛}𝑥^{𝑛}] & =0 \\ \sum_{n=0}^{∞}[(𝑛+1)𝑎_{𝑛+1}−3𝑎_{𝑛}]𝑥^{𝑛} & =0\end{aligned}
 
 
 $$
@@ -218,7 +218,7 @@ First, we find $y'(x){:}$
 $$
 
 
-\begin{aligned}𝑦^{′}(𝑥) & =(\underset{\underset{𝑛=0}{∑}}{\overset{}{∞}}𝑎_{𝑛}𝑥^{𝑛})^{′} \\ & =(𝑎_{0}+\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}𝑎_{𝑛}𝑥^{𝑛})^{′} \\ & =\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}𝑛𝑎_{𝑛}𝑥^{𝑛−1}\end{aligned}
+\begin{aligned}𝑦^{′}(𝑥) & =(\sum_{n=0}^{∞}𝑎_{𝑛}𝑥^{𝑛})^{′} \\ & =(𝑎_{0}+\sum_{n=1}^{∞}𝑎_{𝑛}𝑥^{𝑛})^{′} \\ & =\sum_{n=1}^{∞}𝑛𝑎_{𝑛}𝑥^{𝑛−1}\end{aligned}
 
 
 $$
@@ -228,7 +228,7 @@ Now, we substitute the expressions for $y(x)$ and $y'(x)$ into the given differe
 $$
 
 
-\begin{aligned}\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}𝑛𝑎_{𝑛}𝑥^{𝑛−1}+4𝑥\underset{\underset{𝑛=0}{∑}}{\overset{}{∞}}𝑎_{𝑛}𝑥^{𝑛} & =0 \\ \underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}𝑛𝑎_{𝑛}𝑥^{𝑛−1}+\underset{\underset{𝑛=0}{∑}}{\overset{}{∞}}4𝑎_{𝑛}𝑥^{𝑛+1} & =0\end{aligned}
+\begin{aligned}\sum_{n=1}^{∞}𝑛𝑎_{𝑛}𝑥^{𝑛−1}+4𝑥\sum_{n=0}^{∞}𝑎_{𝑛}𝑥^{𝑛} & =0 \\ \sum_{n=1}^{∞}𝑛𝑎_{𝑛}𝑥^{𝑛−1}+\sum_{n=0}^{∞}4𝑎_{𝑛}𝑥^{𝑛+1} & =0\end{aligned}
 
 
 $$
@@ -278,7 +278,7 @@ We now combine the series as follows:
 $$
 
 
-\begin{aligned}𝑎_{1}+\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}[(𝑛+1)𝑎_{𝑛+1}𝑥^{𝑛}+4𝑎_{𝑛−1}𝑥^{𝑛}] & =0 \\ 𝑎_{1}+\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}[(𝑛+1)𝑎_{𝑛+1}+4𝑎_{𝑛−1}]𝑥^{𝑛} & =0\end{aligned}
+\begin{aligned}𝑎_{1}+\sum_{n=1}^{∞}[(𝑛+1)𝑎_{𝑛+1}𝑥^{𝑛}+4𝑎_{𝑛−1}𝑥^{𝑛}] & =0 \\ 𝑎_{1}+\sum_{n=1}^{∞}[(𝑛+1)𝑎_{𝑛+1}+4𝑎_{𝑛−1}]𝑥^{𝑛} & =0\end{aligned}
 
 
 $$
@@ -336,7 +336,7 @@ First, we find $y'(x)\mathbin{:}$
 $$
 
 
-\begin{aligned}𝑦^{′}(𝑥) & =(\underset{\underset{𝑛=0}{∑}}{\overset{}{∞}}𝑎_{𝑛}𝑥^{𝑛})^{′} \\ & =(𝑎_{0}+\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}𝑎_{𝑛}𝑥^{𝑛})^{′} \\ & =0+\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}𝑛𝑎_{𝑛}𝑥^{𝑛−1} \\ & =\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}𝑛𝑎_{𝑛}𝑥^{𝑛−1}\end{aligned}
+\begin{aligned}𝑦^{′}(𝑥) & =(\sum_{n=0}^{∞}𝑎_{𝑛}𝑥^{𝑛})^{′} \\ & =(𝑎_{0}+\sum_{n=1}^{∞}𝑎_{𝑛}𝑥^{𝑛})^{′} \\ & =0+\sum_{n=1}^{∞}𝑛𝑎_{𝑛}𝑥^{𝑛−1} \\ & =\sum_{n=1}^{∞}𝑛𝑎_{𝑛}𝑥^{𝑛−1}\end{aligned}
 
 
 $$
@@ -346,7 +346,7 @@ Similarly, we find $y''(x)\mathbin{:}$
 $$
 
 
-\begin{aligned}𝑦^{″}(𝑥) & =(\underset{\underset{𝑛=1}{∑}}{\overset{}{∞}}𝑛𝑎_{𝑛}𝑥^{𝑛−1})^{′} \\ & =(𝑎_{1}+\underset{\underset{𝑛=2}{∑}}{\overset{}{∞}}𝑛𝑎_{𝑛}𝑥^{𝑛−1})^{′} \\ & =0+\underset{\underset{𝑛=2}{∑}}{\overset{}{∞}}𝑛(𝑛−1)𝑎_{𝑛}𝑥^{𝑛−2} \\ & =\underset{\underset{𝑛=2}{∑}}{\overset{}{∞}}𝑛(𝑛−1)𝑎_{𝑛}𝑥^{𝑛−2}\end{aligned}
+\begin{aligned}𝑦^{″}(𝑥) & =(\sum_{n=1}^{∞}𝑛𝑎_{𝑛}𝑥^{𝑛−1})^{′} \\ & =(𝑎_{1}+\sum_{n=2}^{∞}𝑛𝑎_{𝑛}𝑥^{𝑛−1})^{′} \\ & =0+\sum_{n=2}^{∞}𝑛(𝑛−1)𝑎_{𝑛}𝑥^{𝑛−2} \\ & =\sum_{n=2}^{∞}𝑛(𝑛−1)𝑎_{𝑛}𝑥^{𝑛−2}\end{aligned}
 
 
 $$
@@ -386,7 +386,7 @@ Since both sums now start with $n=0,$ we can combine them as follows:
 $$
 
 
-\begin{aligned}\underset{\underset{𝑛=0}{∑}}{\overset{}{∞}}2(𝑛+2)(𝑛+1)𝑎_{𝑛+2}𝑥^{𝑛}+\underset{\underset{𝑛=0}{∑}}{\overset{}{∞}}𝑎_{𝑛}𝑥^{𝑛} & =0 \\ \underset{\underset{𝑛=0}{∑}}{\overset{}{∞}}[2(𝑛+2)(𝑛+1)𝑎_{𝑛+2}𝑥^{𝑛}+𝑎_{𝑛}𝑥^{𝑛}] & =0 \\ \underset{\underset{𝑛=0}{∑}}{\overset{}{∞}}[2(𝑛+2)(𝑛+1)𝑎_{𝑛+2}+𝑎_{𝑛}]𝑥^{𝑛} & =0\end{aligned}
+\begin{aligned}\sum_{n=0}^{∞}2(𝑛+2)(𝑛+1)𝑎_{𝑛+2}𝑥^{𝑛}+\sum_{n=0}^{∞}𝑎_{𝑛}𝑥^{𝑛} & =0 \\ \sum_{n=0}^{∞}[2(𝑛+2)(𝑛+1)𝑎_{𝑛+2}𝑥^{𝑛}+𝑎_{𝑛}𝑥^{𝑛}] & =0 \\ \sum_{n=0}^{∞}[2(𝑛+2)(𝑛+1)𝑎_{𝑛+2}+𝑎_{𝑛}]𝑥^{𝑛} & =0\end{aligned}
 
 
 $$

@@ -156,7 +156,7 @@ We use the table below to change our limits of integration from $x$ to $u{:}$
 $$
 
 
-\begin{aligned}∫_{𝑒^{4}𝑒}^{}\frac{3}{𝑥\sqrt{ln⁡𝑥}}\,d𝑥 & =∫_{𝑒^{4}𝑒}^{}\frac{3}{\sqrt{ln⁡𝑥}}⋅\frac{d𝑥}{𝑥} \\ & =∫_{41}\frac{3}{\sqrt{𝑢}}⋅d𝑢 \\ & =3∫_{41}𝑢^{−1/2}\,d𝑢 \\ & =6𝑢^{1/2}\,_{41} \\ & =6(\sqrt{4}−\sqrt{1}) \\ & =6(2−1) \\ & =6.\end{aligned}
+\begin{aligned}\int_{e}^{e^{4}}\frac{3}{𝑥\sqrt{ln⁡𝑥}}\,d𝑥 & =\int_{e}^{e^{4}}\frac{3}{\sqrt{ln⁡𝑥}}⋅\frac{d𝑥}{𝑥} \\ & =\int_{1}^{4}\frac{3}{\sqrt{𝑢}}⋅d𝑢 \\ & =3\int_{1}^{4}𝑢^{−1/2}\,d𝑢 \\ & =6𝑢^{1/2}\,\big|_{1}^{4} \\ & =6(\sqrt{4}−\sqrt{1}) \\ & =6(2−1) \\ & =6.\end{aligned}
 
 
 $$
