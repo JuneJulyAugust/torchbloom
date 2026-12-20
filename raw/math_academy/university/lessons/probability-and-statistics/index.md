@@ -185,4 +185,3 @@ Lessons are listed in Math Academy course order. Each page includes captured pre
 179. [Testing Normal Models Using Chi-Square Goodness-of-Fit](./3018-testing-normal-models-using-chi-square-goodness-of-fit.md)
 180. [Chi-Square Tests of Independence and Homogeneity](./3317-chi-square-tests-of-independence-and-homogeneity.md)
 181. [Introduction to Order Statistics](./3326-introduction-to-order-statistics.md)
-

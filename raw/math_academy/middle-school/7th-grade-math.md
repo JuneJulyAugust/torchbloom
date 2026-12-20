@@ -437,4 +437,3 @@ Upon successful completion of this course, students will have mastered the follo
 - 5.27.3. Computing Probabilities of Compound Events
 
 - 5.27.4. Simulating Compound Events
-

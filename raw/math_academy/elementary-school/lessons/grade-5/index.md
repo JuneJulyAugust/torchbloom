@@ -139,4 +139,3 @@ This raw archive follows the exact topic links visible in the student's course-p
 131. [Rectangles, Rhombuses, and Squares](./3751-rectangles-rhombuses-and-squares.md) — topic `3751`; prerequisites: Quadrilaterals
 132. [Perimeters of Shapes](./7743-perimeters-of-shapes.md) — topic `7743`; prerequisites: Units of Length; Rectangles, Rhombuses, and Squares
 133. [Classifying Quadrilaterals](./570-classifying-quadrilaterals.md) — topic `570`; prerequisites: Rectangles, Rhombuses, and Squares
-

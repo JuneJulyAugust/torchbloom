@@ -599,4 +599,3 @@ Upon successful completion of this course, students will have mastered the follo
 - 12.40.4. Sample Means From Normal Populations
 
 - 12.40.5. The Central Limit Theorem
-

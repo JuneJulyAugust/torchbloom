@@ -139,4 +139,3 @@ Lessons are listed in Math Academy course order. Each page includes captured pre
 133. [Residue Classes](./2655-residue-classes.md)
 134. [Equivalence Classes](./2642-equivalence-classes.md)
 135. [The Integers Modulo N](./4823-the-integers-modulo-n.md)
-

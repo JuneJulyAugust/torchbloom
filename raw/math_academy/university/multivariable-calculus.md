@@ -492,4 +492,3 @@ Upon successful completion of this course, students will have mastered the follo
 - 6.29.4. Joint Distributions for Discrete Random Variables
 
 - 6.29.5. Joint Distributions for Continuous Random Variables
-

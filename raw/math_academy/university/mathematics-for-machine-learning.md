@@ -761,4 +761,3 @@ Upon successful completion of this course, students will have mastered the follo
 - 12.47.5. Confidence Intervals for Linear Regression Slope Parameters
 
 - 12.47.6. Confidence Intervals for Linear Regression Intercept Parameters
-

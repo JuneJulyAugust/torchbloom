@@ -183,4 +183,3 @@ Lessons are listed in Math Academy course order. Each page includes captured pre
 177. [Properties of Transformed Secant and Cosecant Functions](./778-properties-of-transformed-secant-and-cosecant-functions.md)
 178. [Interpreting Trigonometric Models](./2566-interpreting-trigonometric-models.md)
 179. [Modeling With Trigonometric Functions](./4934-modeling-with-trigonometric-functions.md)
-

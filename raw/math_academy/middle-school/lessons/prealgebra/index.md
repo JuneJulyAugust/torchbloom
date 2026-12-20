@@ -216,4 +216,3 @@ This raw archive follows the exact 210 topic links visible in the student's acti
 208. [Histograms](./2510-histograms.md) — topic 2510
 209. [Comparing Measures of Center](./2516-comparing-measures-of-center.md) — topic 2516
 210. [Comparing Measures of Spread](./3758-comparing-measures-of-spread.md) — topic 3758
-

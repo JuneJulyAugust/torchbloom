@@ -473,4 +473,3 @@ Upon successful completion of this course, students will have mastered the follo
 - 8.31.2. Polynomial Regression With Matrices
 
 - 8.31.3. Multiple Linear Regression With Matrices
-

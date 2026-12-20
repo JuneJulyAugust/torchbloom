@@ -300,4 +300,3 @@ Lessons are listed in Math Academy course order. Each page includes captured pre
 294. [Quadratic Regression](./1058-quadratic-regression.md)
 295. [Semi-Log Scatter Plots](./1059-semi-log-scatter-plots.md)
 296. [Exponential Regression](./3759-exponential-regression.md)
-

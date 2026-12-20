@@ -392,4 +392,3 @@ Upon successful completion of this course, students will have mastered the follo
 - 7.20.7. Equivalence Classes
 
 - 7.20.8. The Integers Modulo N
-

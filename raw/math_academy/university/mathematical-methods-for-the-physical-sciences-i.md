@@ -736,4 +736,3 @@ Upon successful completion of this course, students will have mastered the follo
 - 13.46.2. Variation of Parameters for Second-Order ODEs
 
 - 13.46.3. Solving Second-Order ODEs Using Variation of Parameters
-

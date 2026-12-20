@@ -309,4 +309,3 @@ Lessons are listed in Math Academy course order. Each page includes captured pre
 303. [Finding Improper Integrals Using a Graphing Calculator](./4084-finding-improper-integrals-using-a-graphing-calculator.md)
 304. [Exploring Functions Using Technology](./3213-exploring-functions-using-technology.md)
 305. [Plotting Parametric and Polar Curves Using Technology](./3812-plotting-parametric-and-polar-curves-using-technology.md)
-

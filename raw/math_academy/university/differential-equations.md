@@ -414,4 +414,3 @@ Upon successful completion of this course, students will have mastered the follo
 - 7.26.3. Order of Numerical Methods
 
 - 7.26.4. Stability of Numerical Methods
-

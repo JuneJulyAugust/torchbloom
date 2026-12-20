@@ -840,4 +840,3 @@ Upon successful completion of this course, students will have mastered the follo
 - 15.53.5. Percentage Points of the Standard Normal Distribution
 
 - 15.53.6. Modeling With the Normal Distribution
-

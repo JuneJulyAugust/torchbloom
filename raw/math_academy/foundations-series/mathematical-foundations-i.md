@@ -878,4 +878,3 @@ Upon successful completion of this course, students will have mastered the follo
 - 13.45.3. Areas of Trapezoids
 
 - 13.45.4. Areas and Perimeters of Composite Shapes
-

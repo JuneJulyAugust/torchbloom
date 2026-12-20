@@ -282,4 +282,3 @@ Lessons are listed in Math Academy course order. Each page includes captured pre
 276. [Percentage Points of the Standard Normal Distribution](./3214-percentage-points-of-the-standard-normal-distribution.md)
 277. [Modeling With the Normal Distribution](./788-modeling-with-the-normal-distribution.md)
 278. [The Empirical Rule for the Normal Distribution](./3594-the-empirical-rule-for-the-normal-distribution.md)
-

@@ -490,4 +490,3 @@ Upon successful completion of this course, students will have mastered the follo
 - 8.28.3. The Mean of a Data Set
 
 - 8.28.4. Variance and Standard Deviation
-

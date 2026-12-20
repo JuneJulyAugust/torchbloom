@@ -236,4 +236,3 @@ Lessons are listed in Math Academy course order. Each page includes captured pre
 230. [Variance of Sample Means](./3013-variance-of-sample-means.md)
 231. [Sample Means From Normal Populations](./3067-sample-means-from-normal-populations.md)
 232. [The Central Limit Theorem](./359-the-central-limit-theorem.md)
-

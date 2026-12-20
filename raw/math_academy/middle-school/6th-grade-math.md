@@ -448,4 +448,3 @@ Upon successful completion of this course, students will have mastered the follo
 - 8.28.7. Measuring Quartiles and IQR From Dot Plots
 
 - 8.28.8. Symmetry, Skew, and Outliers
-

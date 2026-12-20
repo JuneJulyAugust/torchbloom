@@ -203,4 +203,3 @@ Lessons are listed in Math Academy course order. Each page includes captured pre
 197. [Calculating Perimeters in the Plane](./1479-calculating-perimeters-in-the-plane.md)
 198. [Calculating Areas of Rectangles in the Plane](./1478-calculating-areas-of-rectangles-in-the-plane.md)
 199. [Calculating Areas of Triangles and Quadrilaterals in the Plane](./2977-calculating-areas-of-triangles-and-quadrilaterals-in-the-plane.md)
-

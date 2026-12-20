@@ -216,4 +216,3 @@ Lessons are listed in Math Academy course order. Each page includes captured pre
 210. [Finding Derivatives Using a Graphing Calculator](./3172-finding-derivatives-using-a-graphing-calculator.md)
 211. [Finding Definite Integrals Using a Graphing Calculator](./4080-finding-definite-integrals-using-a-graphing-calculator.md)
 212. [Exploring Functions Using Technology](./3213-exploring-functions-using-technology.md)
-

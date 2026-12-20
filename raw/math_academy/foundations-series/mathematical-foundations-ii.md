@@ -903,4 +903,3 @@ Upon successful completion of this course, students will have mastered the follo
 - 14.52.6. Combinations
 
 - 14.52.7. Computing Probabilities Using Combinatorics
-

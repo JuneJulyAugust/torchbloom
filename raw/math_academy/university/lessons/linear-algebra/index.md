@@ -185,4 +185,3 @@ Lessons are listed in Math Academy course order. Each page includes captured pre
 179. [Linear Regression With Matrices](./2169-linear-regression-with-matrices.md)
 180. [Polynomial Regression With Matrices](./2170-polynomial-regression-with-matrices.md)
 181. [Multiple Linear Regression With Matrices](./2171-multiple-linear-regression-with-matrices.md)
-

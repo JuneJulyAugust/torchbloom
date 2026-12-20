@@ -191,4 +191,3 @@ Lessons are listed in Math Academy course order. Each page includes captured pre
 185. [Continuous Random Variables Over Infinite Domains](./4100-continuous-random-variables-over-infinite-domains.md)
 186. [Joint Distributions for Discrete Random Variables](./3001-joint-distributions-for-discrete-random-variables.md)
 187. [Joint Distributions for Continuous Random Variables](./3052-joint-distributions-for-continuous-random-variables.md)
-

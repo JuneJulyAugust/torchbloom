@@ -298,4 +298,3 @@ Lessons are listed in Math Academy course order. Each page includes captured pre
 292. [Variation of Parameters for First-Order Linear ODEs](./2973-variation-of-parameters-for-first-order-linear-odes.md)
 293. [Variation of Parameters for Second-Order ODEs](./2527-variation-of-parameters-for-second-order-odes.md)
 294. [Solving Second-Order ODEs Using Variation of Parameters](./6704-solving-second-order-odes-using-variation-of-parameters.md)
-

@@ -305,4 +305,3 @@ Lessons are listed in Math Academy course order. Each page includes captured pre
 299. [Confidence Intervals for Two Means: Known and Unequal Population Variances](./3298-confidence-intervals-for-two-means-known-and-unequal-population-variances.md)
 300. [Confidence Intervals for Linear Regression Slope Parameters](./3322-confidence-intervals-for-linear-regression-slope-parameters.md)
 301. [Confidence Intervals for Linear Regression Intercept Parameters](./4116-confidence-intervals-for-linear-regression-intercept-parameters.md)
-

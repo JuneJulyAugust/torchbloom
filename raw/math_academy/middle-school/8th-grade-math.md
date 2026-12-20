@@ -492,4 +492,3 @@ Upon successful completion of this course, students will have mastered the follo
 - 9.27.2. Calculating Relative Frequencies From Two-Way Tables
 
 - 9.27.3. Identifying Patterns of Association From Two-Way Tables
-

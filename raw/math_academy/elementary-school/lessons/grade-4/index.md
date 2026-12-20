@@ -146,4 +146,3 @@ This raw archive follows the exact topic links visible in the student's course-p
 138. [Solving Angle Problems](./3965-solving-angle-problems.md) — topic `3965`; prerequisites: Sums of Angles; Acute, Obtuse, and Reflex Angles; Two-Digit by One-Digit Multiplication Using Place Value; Strategies to Simplify Whole Number and Fraction Multiplication; Connecting Angles and Circles
 139. [Parallel and Perpendicular Lines](./3979-parallel-and-perpendicular-lines.md) — topic `3979`; prerequisites: Right, Straight, Full, and Null Angles
 140. [Modeling With Rectangles](./3960-modeling-with-rectangles.md) — topic `3960`; prerequisites: Units of Length; Representing Comparison Statements as Equations
-

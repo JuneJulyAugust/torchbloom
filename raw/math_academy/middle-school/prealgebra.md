@@ -518,4 +518,3 @@ Upon successful completion of this course, students will have mastered the follo
 - 7.30.9. Comparing Measures of Center
 
 - 7.30.10. Comparing Measures of Spread
-

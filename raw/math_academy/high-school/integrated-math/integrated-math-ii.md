@@ -557,4 +557,3 @@ Upon successful completion of this course, students will have mastered the follo
 - 6.23.7. Selecting a Regression Model
 
 - 6.23.8. Correlation vs. Causation
-

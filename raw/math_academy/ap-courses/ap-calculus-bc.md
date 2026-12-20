@@ -779,4 +779,3 @@ Upon successful completion of this course, students will have mastered the follo
 - 16.53.8. Exploring Functions Using Technology
 
 - 16.53.9. Plotting Parametric and Polar Curves Using Technology
-

@@ -180,4 +180,3 @@ Lessons are listed in Math Academy course order. Each page includes captured pre
 174. [Sigma Notation](./673-sigma-notation.md)
 175. [The Mean of a Data Set](./1634-the-mean-of-a-data-set.md)
 176. [Variance and Standard Deviation](./1632-variance-and-standard-deviation.md)
-

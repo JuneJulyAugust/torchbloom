@@ -444,4 +444,3 @@ Upon successful completion of this course, students will have mastered the follo
 - 8.33.2. Big-Omega Notation
 
 - 8.33.3. Big-Theta Notation
-

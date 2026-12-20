@@ -476,4 +476,3 @@ Upon successful completion of this course, students will have mastered the follo
 - 9.29.5. Interpreting Trigonometric Models
 
 - 9.29.6. Modeling With Trigonometric Functions
-

@@ -1562,4 +1562,3 @@ Upon successful completion of this course, students will have mastered the follo
 - 17.68.9. Finding Conditional Probabilities From Frequency Tables
 
 - 17.68.10. Independent Events
-

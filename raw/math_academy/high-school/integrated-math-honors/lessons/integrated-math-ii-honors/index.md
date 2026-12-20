@@ -339,4 +339,3 @@ Lessons are listed in Math Academy course order. Each page includes captured pre
 333. [The Linear Correlation Coefficient](./1056-the-linear-correlation-coefficient.md)
 334. [Residuals and Residual Plots](./3595-residuals-and-residual-plots.md)
 335. [Selecting a Regression Model](./736-selecting-a-regression-model.md)
-

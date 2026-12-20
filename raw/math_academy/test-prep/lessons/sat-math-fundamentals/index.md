@@ -655,4 +655,3 @@ Lessons are listed in Math Academy course order. Each page includes captured pre
 649. [The Multiplication Law for Conditional Probability](./715-the-multiplication-law-for-conditional-probability.md)
 650. [Finding Conditional Probabilities From Frequency Tables](./6222-finding-conditional-probabilities-from-frequency-tables.md)
 651. [Independent Events](./183-independent-events.md)
-

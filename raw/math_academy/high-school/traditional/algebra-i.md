@@ -558,4 +558,3 @@ Upon successful completion of this course, students will have mastered the follo
 - 12.28.5. Linear Correlation
 
 - 12.28.6. Selecting a Regression Model
-

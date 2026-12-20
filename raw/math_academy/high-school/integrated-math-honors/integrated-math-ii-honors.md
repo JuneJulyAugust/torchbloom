@@ -895,4 +895,3 @@ Upon successful completion of this course, students will have mastered the follo
 - 12.45.2. Residuals and Residual Plots
 
 - 12.45.3. Selecting a Regression Model
-

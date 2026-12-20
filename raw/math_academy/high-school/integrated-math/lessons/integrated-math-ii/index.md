@@ -217,4 +217,3 @@ Lessons are listed in Math Academy course order. Each page includes captured pre
 211. [Linear Correlation](./734-linear-correlation.md)
 212. [Selecting a Regression Model](./736-selecting-a-regression-model.md)
 213. [Correlation vs. Causation](./3589-correlation-vs-causation.md)
-

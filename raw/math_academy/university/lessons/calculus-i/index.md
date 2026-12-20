@@ -179,4 +179,3 @@ Lessons are listed in Math Academy course order. Each page includes captured pre
 173. [Maximizing a Function Using the Graph of Its Derivative](./1230-maximizing-a-function-using-the-graph-of-its-derivative.md)
 174. [Minimizing a Function Using the Graph of its Derivative](./1250-minimizing-a-function-using-the-graph-of-its-derivative.md)
 175. [Further Optimizing Functions Using Graphs of Derivatives](./3896-further-optimizing-functions-using-graphs-of-derivatives.md)
-

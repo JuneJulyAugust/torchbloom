@@ -730,4 +730,3 @@ Upon successful completion of this course, students will have mastered the follo
 - 12.43.4. Semi-Log Scatter Plots
 
 - 12.43.5. Exponential Regression
-

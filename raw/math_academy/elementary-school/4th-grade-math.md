@@ -363,4 +363,3 @@ Upon successful completion of this course, students will have mastered the follo
 - 7.22.10. Parallel and Perpendicular Lines
 
 - 7.22.11. Modeling With Rectangles
-

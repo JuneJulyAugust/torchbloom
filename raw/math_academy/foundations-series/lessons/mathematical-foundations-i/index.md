@@ -361,4 +361,3 @@ Lessons are listed in Math Academy course order. Each page includes captured pre
 355. [Areas of Triangles](./1397-areas-of-triangles.md)
 356. [Areas of Trapezoids](./1353-areas-of-trapezoids.md)
 357. [Areas and Perimeters of Composite Shapes](./1468-areas-and-perimeters-of-composite-shapes.md)
-

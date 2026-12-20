@@ -453,4 +453,3 @@ Upon successful completion of this course, students will have mastered the follo
 - 8.27.4. Minimizing a Function Using the Graph of its Derivative
 
 - 8.27.5. Further Optimizing Functions Using Graphs of Derivatives
-

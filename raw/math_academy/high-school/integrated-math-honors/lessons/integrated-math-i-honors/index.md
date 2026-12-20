@@ -230,4 +230,3 @@ Lessons are listed in Math Academy course order. Each page includes captured pre
 224. [Interpreting Trend Line Coefficients](./3590-interpreting-trend-line-coefficients.md)
 225. [Linear Correlation](./734-linear-correlation.md)
 226. [Correlation vs. Causation](./3589-correlation-vs-causation.md)
-

@@ -529,4 +529,3 @@ Upon successful completion of this course, students will have mastered the follo
 - 9.24.10. Calculating Areas of Rectangles in the Plane
 
 - 9.24.11. Calculating Areas of Triangles and Quadrilaterals in the Plane
-

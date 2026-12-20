@@ -151,4 +151,3 @@ Lessons are listed in Math Academy course order. Each page includes captured pre
 ## Supplemental prerequisite pages
 
 - [Edge and Vertex Connectivity](./5555-edge-and-vertex-connectivity.md)
-

@@ -229,4 +229,3 @@ Lessons are listed in Math Academy course order. Each page includes captured pre
 223. [Interpreting Trend Line Coefficients](./3590-interpreting-trend-line-coefficients.md)
 224. [Linear Correlation](./734-linear-correlation.md)
 225. [Selecting a Regression Model](./736-selecting-a-regression-model.md)
-

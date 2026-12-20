@@ -700,4 +700,3 @@ Upon successful completion of this course, students will have mastered the follo
 - 15.42.7. Modeling With the Normal Distribution
 
 - 15.42.8. The Empirical Rule for the Normal Distribution
-

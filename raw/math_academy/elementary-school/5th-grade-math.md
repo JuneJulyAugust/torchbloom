@@ -353,4 +353,3 @@ Upon successful completion of this course, students will have mastered the follo
 - 9.19.4. Perimeters of Shapes
 
 - 9.19.5. Classifying Quadrilaterals
-

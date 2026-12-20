@@ -420,4 +420,3 @@ Upon successful completion of this course, students will have mastered the follo
 - 5.29.1. Euler's Method: Calculating One Step
 
 - 5.29.2. Euler's Method: Calculating Multiple Steps
-

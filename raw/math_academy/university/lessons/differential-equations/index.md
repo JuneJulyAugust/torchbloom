@@ -163,4 +163,3 @@ Lessons are listed in Math Academy course order. Each page includes captured pre
 157. [Error in Numerical Methods](./3246-error-in-numerical-methods.md)
 158. [Order of Numerical Methods](./6399-order-of-numerical-methods.md)
 159. [Stability of Numerical Methods](./6685-stability-of-numerical-methods.md)
-

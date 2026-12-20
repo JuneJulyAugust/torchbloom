@@ -556,4 +556,3 @@ Upon successful completion of this course, students will have mastered the follo
 - 10.33.6. Chi-Square Tests of Independence and Homogeneity
 
 - 10.33.7. Introduction to Order Statistics
-

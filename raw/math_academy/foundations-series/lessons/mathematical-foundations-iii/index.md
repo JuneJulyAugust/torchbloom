@@ -327,4 +327,3 @@ Lessons are listed in Math Academy course order. Each page includes captured pre
 321. [Mean and Variance of the Normal Distribution](./1470-mean-and-variance-of-the-normal-distribution.md)
 322. [Percentage Points of the Standard Normal Distribution](./3214-percentage-points-of-the-standard-normal-distribution.md)
 323. [Modeling With the Normal Distribution](./788-modeling-with-the-normal-distribution.md)
-

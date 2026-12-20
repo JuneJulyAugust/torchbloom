@@ -487,4 +487,3 @@ Upon successful completion of this course, students will have mastered the follo
 - 6.19.6. Combinations
 
 - 6.19.7. Computing Probabilities Using Combinatorics
-

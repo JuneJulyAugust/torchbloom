@@ -545,4 +545,3 @@ Upon successful completion of this course, students will have mastered the follo
 - 9.36.6. Finding Definite Integrals Using a Graphing Calculator
 
 - 9.36.7. Exploring Functions Using Technology
-

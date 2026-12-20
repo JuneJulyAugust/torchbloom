@@ -183,4 +183,3 @@ Lessons are listed in Math Academy course order. Each page includes captured pre
 177. [Permutations](./703-permutations.md)
 178. [Combinations](./705-combinations.md)
 179. [Computing Probabilities Using Combinatorics](./132-computing-probabilities-using-combinatorics.md)
-

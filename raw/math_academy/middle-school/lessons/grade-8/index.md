@@ -136,4 +136,3 @@ Lessons are listed in Math Academy course order. Each page includes captured pre
 130. [Joint Frequency Tables](./1498-joint-frequency-tables.md)
 131. [Calculating Relative Frequencies From Two-Way Tables](./7935-calculating-relative-frequencies-from-two-way-tables.md)
 132. [Identifying Patterns of Association From Two-Way Tables](./7936-identifying-patterns-of-association-from-two-way-tables.md)
-
