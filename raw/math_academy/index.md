@@ -7,8 +7,10 @@ This index mirrors the catalog hierarchy. Course captures and their lesson archi
 
 ## Lesson archive
 
-- [Global lesson archive](./lessons/index.md) — category navigation for all captured lesson pages.
-- [Completed Grade 4 lesson task samples](./lesson-samples/grade-4/index.md) — completed activity pages with visible questions, results, timing, and graphics.
+- [Lesson archive](./lessons/index.md) — course order, worked example counts and empty pages.
+- [Grade 4 attempts by lesson](./lesson-samples/grade-4/index.md) and [derived answer key](../../wiki/math-academy/grade-4-answers.md) — 35 attempts with 272 questions. The key marks 17 for review.
+- [Grade 5 capture status](./lesson-samples/grade-5/index.md) — worked examples are available. No completed task was captured.
+- [Archive checks and data export](../../docs/math-academy-archive.md) — how to rebuild the local index and review queue.
 
 ## Course hierarchy
 
